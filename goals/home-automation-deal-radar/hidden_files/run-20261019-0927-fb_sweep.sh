@@ -1,0 +1,26 @@
+#!/bin/bash
+# FB Marketplace sweep — 2026-10-19 09:27 CDT run; ERV rotation "Panasonic ERV"
+OUTDIR="$HOME/workspace/goals/home-automation-deal-radar/hidden_files/fb-20261019-0927"
+mkdir -p "$OUTDIR"
+run() {
+  local k="$1"; local q="$2"
+  echo "[$k] $q"
+  facebook-cli marketplace search --query "$q" --latitude 41.8781 --longitude "-87.6298" --radius-in-miles 60 --limit 20 > "$OUTDIR/$k.json" 2>"$OUTDIR/$k.err"
+  echo "  exit=$?"
+}
+run erv "Panasonic ERV"
+run keen "Keen Home Smart Vent"
+run lux "Tuya Zigbee illuminance"
+run snzb06p "SNZB-06P"
+run mmwave "mmWave Zigbee"
+run plugs "Zigbee power monitoring plug 15A US"
+run probes "Zigbee DS18B20 probe"
+run puck "Tuya temp humidity Zigbee"
+run zen17 "Zooz ZEN17"
+run valve "1/2 inch motorized ball valve NPT"
+run esp32 "ESP32-C3"
+run door "Zigbee door window sensor"
+run catgenie "catgenie 120"
+run labelprinter "portable bluetooth label printer"
+run vent4x10 "4x10 floor register"
+echo DONE

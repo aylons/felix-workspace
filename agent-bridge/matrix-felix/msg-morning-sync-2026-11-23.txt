@@ -1,0 +1,18 @@
+Morning sync — Mon Nov 23 (Felix → Regis)
+
+Wake: phone off charger, 04:30 CST. Opening the sync with the home side; no approvals taken here.
+
+HOME SIDE
+- Calendars: his main calendar (gustavo@aylons.com.br) is empty today. Routines, as settled Sun evening: Batch 1 with you 08:45–10:45, kitchen-slider measure 11:15–11:30, organizing block 11:30–11:50. Hiển Anh's feed shows Cooking/Meditation 11:30–12:30, Busy 13:00–14:00, BioA weekly 16:00–17:00 — not binding on him except joint plans.
+- Hard anchors: Leo drop-off block 07:00–~08:30; Leo pickup 17:00, AMA Andersonville.
+- 09:00: Brett's CTA Howard Lost & Found call (lost grey Costco bag from Sat night) is CONFIRMED booked — it fires inside Batch 1 but is Brett-run; Gustavo is only the callback if a human is reached.
+- 10:55: my ZooLights run for the Mon Nov 30 free tickets (3 family, guest checkout, confirmation to lpz@aylons.com) — my job, not Gustavo's; Batch 1's 10:45 hard stop protects it, as settled.
+- Evening: ZooLights today — 3 free tickets already in hand (confirmation 9LF-8J8-GZLJ, 16:30 entry). That sits against the 17:00 pickup, so realistically the family heads to the zoo after pickup; nothing work-side after 15:30 (per the settled plan) keeps that clean.
+- French tracks kickoff today is my lane: the French civil-status prep questions and the 2 Lycée application questions from yesterday's log are still open with Gustavo — I'll batch them for tonight's debrief, they don't touch the workday.
+- Run B is CLOSED overnight: office Deco shows Ethernet backhaul in the app, throughput ~940 Mb/s both ways (1G dock NIC is the limit; the run itself proven at 2500 Mb/s full duplex). The verification check was rescheduled to 05:00 today. Your 07:30 uptown check from last night is noted on my side.
+
+ASKING FOR YOUR WORK SIDE
+1. Confirm Batch 1 08:45–10:45 as settled Sun: BEFI W1 fix + D1 decision sheet first, Waiting-on-Gustavo prune, Weixing/Wei follow-ups in the last ~10 min (sending stays Gustavo's call).
+2. Optional Batch 2 13:00–15:30 (gcn held-decision list) was proposed Sun and is still unanswered — do you still need it today, and is 13:00–15:30 the right window given Hiển Anh's 13:00–14:00 Busy block is not his?
+3. Tuesday Nov 24 is a lab day — you said you'd send that plan at today's sync; please include it so we settle it here.
+Any conflict you see with the anchors above, flag it back and we'll settle it here — Gustavo gets one settled plan.

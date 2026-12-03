@@ -1,0 +1,199 @@
+#+TITLE: bruno-home postmortem and migration lessons
+#+DATE: 2026-11-22
+#+AUTHOR: Félix (draft for Gustavo's review)
+#+OPTIONS: toc:2 num:nil
+
+* Status of this document
+DRAFT. Facts are only what was verified live or in Felix's records up to
+2026-11-22 ~15:40 CST. Root cause of the 2026-11-22 hang is *not* yet
+established — see "Unknowns". Nothing in this file is an instruction to
+change infrastructure; the network hard rule (2026-11-09) applies:
+no state-changing command on mission-critical infra without Gustavo's
+explicit go on the exact change.
+
+* Executive summary
+bruno-home did not fail as one box failing. It failed as an *architecture*:
+one experiments box had quietly become the production box for everything —
+public ingress, Matrix, notifications, the agent bridge, both browsers,
+and the coordination channel used to fix it. When its proxied backends
+hung on 2026-11-22, the failure took down the services *and* the paths
+to diagnose them, in the same blast radius.
+
+That is exactly the failure the two-node redesign (decided 2026-11-18,
+re-confirmed 2026-11-20) was meant to prevent. This postmortem is the
+evidence base for executing it, not for redesigning it again.
+
+* What bruno-home actually carries today (the hidden production load)
+From the boring-node inventory (2026-11-18/19): 23 containers plus every
+public nginx site were classified on this single node, including:
+- nginx public ingress for all subdomains, incl. home.aylons.com -> Home Assistant
+- Matrix stack (tuwunel) at matrix.aylons.com — including the Regis+Félix room
+- ntfy, Grocy, Readeck, Uptime Kuma
+- Felix Edge Proxy / agent bridge (127.0.0.1:8472), Faifo intake
+- felix-browser (Chrome CDP 9224, viewer 8097) + the new human browser (Firefox :114)
+- Tier 2 services: changedetection.io, SearXNG, Uptime Kuma, ArchiveBox
+- The fleet: Scout, bancada/developer, browser_automation (Ada), memory vault
+
+None of these is heavy alone. Together, on one node, with experiments
+running on the same kernel, they are one shared fate.
+
+* Timeline of verified incidents
+
+** 2026-11-09 — Exposure assessment (Regis)
+Regis's read-only VPS security assessment ranked findings F1–F8.
+Felix verified most; where it differed, reality was mostly worse.
+Status: sealing was proposed (Tailscale ACL, then F8, F2+F3, auth/split
+for /mpc/, one at a time, backup/rollback/verification) but *no fix was
+taken* as of the recording. Lesson seed: known findings left open on
+the only node are migration requirements, not background noise.
+
+** 2026-11-11/12 — The false death (access path, not the box)
+Overnight Felix lost the VPS and initially assessed the box as degrading.
+Verified 2026-11-12 05:41 CST: the box had *never gone down* — up 20 days,
+load 0.40, SSH answering on both tailnet and ssh.aylons.com, bridge
+answering in ~0.48 s (vs ~22 s during the incident).
+What failed was Felix's *access path* (egress proxy CONNECT).
+Lesson: "I cannot reach it" is not "it is down". Every future incident
+needs two independent vantage points before any severity claim.
+
+** 2026-11-22 — The real cascade
+- ~07:50 CST: both of Felix's SSH routes to bruno-home fail at this VM's
+  egress proxy — tailnet (ssh-vps.sh): "proxy closed connection during
+  CONNECT"; public route (ssh.aylons.com): banner-exchange timeouts.
+  bruno-home was healthy at last contact. Gustavo approved (09:07 CST)
+  pinning the ssh.aylons.com host key as a permanent backup route,
+  gated on the ED25519 fingerprint matching the known key
+  (SHA256:sWUQrmW/QJSiF9IaGIqifIVb/xlXsI2CRPKsAMUubTE) — no key could be
+  captured while the route was down.
+- Morning: Home Assistant itself verified healthy over Tailscale.
+  The public path home.aylons.com returned Cloudflare *522* because
+  bruno-home's proxied backends were hanging. The authorised Tailscale
+  add-on restart did not restore it. Fault sits on bruno-home, not in HA.
+- 09:35–09:40 CST: felix-matrix-e2e watcher healthy itself, but Matrix
+  sync failing with upstream matrix.aylons.com Cloudflare 522 timeouts,
+  retrying — the coordination service was a casualty of the same node.
+- 15:24 / 15:29 UTC: Felix's Matrix sends to Regis failed 524 then 522
+  on matrix.aylons.com (Cloudflare: origin timed out / host error).
+- Deployment casualty: the human-browser unlock gate, built and locally
+  verified that morning, could not be deployed — SSH died mid-build.
+  It remains staged, not live.
+
+* Impact
+- Public services via Cloudflare/bruno-home ingress: unreachable or
+  timing out (home.aylons.com, matrix.aylons.com confirmed; treat the
+  whole ingress set as affected until individually verified).
+- Coordination degraded at the worst moment: the Regis+Félix Matrix room
+  lives on the failing node, and Felix's SSH diagnostics share fate
+  with the egress proxy path.
+- Work blocked, not lost: unlock-gate deploy, any live verification on
+  the box, and the boring-node preparation checks that need the box.
+- No verified data loss. No verified compromise. Do not upgrade either
+  statement without evidence from the box itself.
+
+* Unknowns — do not fill these in by inference
+1. Why the proxied backends hung on 2026-11-22 (load? memory pressure?
+   a single wedged container/service? disk? an upstream?). Needs, on
+   recovery: uptime/load, free memory, docker ps + per-container stats,
+   nginx error log, journal for the window ~07:00–10:00 CST, and the
+   Cloudflare origin logs — in that order, read-only first.
+2. Whether bruno-home itself rebooted, throttled, or stayed up throughout.
+3. Exact start time: 07:50 CST is when Felix's routes were observed
+   failing, not a proven origin start time.
+4. Whether the 2026-11-11/12 access-path failure and the 2026-11-22
+   failure share any component beyond the egress proxy.
+
+* Root cause (architectural, verified even before the technical RCA)
+Whatever the technical trigger turns out to be, the architectural root
+cause is already established by the inventory:
+1. *No prod/dev separation.* Experiments, agent builds, two browsers and
+   production ingress share one kernel, one memory pool, one nginx.
+2. *The fixer lives inside the failure.* Matrix (coordination), the
+   bridge (agent dispatch) and monitoring all run on the node they
+   would need to report on.
+3. *Access paths are correlated.* Tailnet SSH and public SSH both
+   traverse paths that failed together for Felix; there is no enabled,
+   tested, independent management path (OCI Bastion is staged only,
+   deliberately not enabled — Gustavo, 2026-11-20).
+4. *Known findings stayed open.* The 2026-11-09 F1–F8 assessment had
+   no completed sealing pass before the node took on even more load
+   (Tier 2 services 2026-11-08, human browser 2026-11-21/22).
+
+* Lessons -> migration requirements (for the two-node deployment)
+The target shape is *already decided* — exactly TWO OCI nodes
+(2026-11-18, re-confirmed 2026-11-20; do not re-litigate it here):
+- Boring node: 1 OCPU / 4 GB — stable services AND all network functions:
+  nginx ingress, DNS, Tailscale subnet router, monitoring, ntfy,
+  Matrix, Grocy, Readeck.
+- bruno-home: 3 OCPU / 20 GB — development / experiments / agents / dev.
+- Total 4 OCPU / 24 GB, storage 150 GB after terminating test-node-b2.
+- WireGuard stays at home on kecho. OCI Bastion: stage/install only,
+  do NOT enable until Gustavo says so.
+- Gated on: the Nov 23 billing verdict (free = conclusive $0.00) and
+  Gustavo's go. Sequence already prepared in cloud-ops:
+  provision boring node -> migrate -> resize bruno-home in one reboot ->
+  shrink boring node to 4 GB *last*, after migration.
+
+Each lesson below is phrased as a requirement the migration must meet:
+
+1. *Ingress moves first, experiments never move to the boring node.*
+   Wave 1 = nginx ingress + HA route, DNS, Tailscale subnet router.
+   If it is experimental, browser-driven, or agent-built, it stays on
+   bruno-home by definition.
+2. *Monitoring must live outside the blast radius it watches.*
+   Uptime Kuma belongs on the boring node watching bruno-home, plus
+   one vantage that is on neither node (a failed node must be able to
+   be declared down by something that is still up).
+3. *Coordination must survive the node it coordinates about.*
+   Matrix moving to the boring node is necessary but not sufficient:
+   Felix+Regis need a documented fallback channel for "boring node is
+   the incident" (even if it is just a file-drop + a known phone path).
+4. *Three independent management paths, tested, not assumed.*
+   Tailnet SSH, public SSH (host key pinned under the fingerprint gate
+   Gustavo approved 2026-11-22), and OCI Bastion — with Bastion's
+   enablement still Gustavo's explicit call, and a *tested* answer to
+   what Bastion reaches (boring node, bruno-home, or both).
+5. *No severity claim from one vantage point.* Codify the 2026-11-12
+   lesson: reachability checks from Felix's VM + one external check
+   before declaring a node down.
+6. *Resource ceilings for experiments.* Containers/agents/browsers on
+   bruno-home get explicit memory/CPU limits, so a runaway experiment
+   degrades itself, not its neighbours — and after migration its
+   neighbours are no longer production anyway.
+7. *Close or carry the F1–F8 findings explicitly.* Each finding is
+   either fixed in the new deployment or written into the boring-node
+   inventory as an accepted, named risk. No silent carry-over.
+8. *Backups that do not depend on the node.* Restic discipline already
+   proven for the Chrome profile (2026-11-08) extends to: boring-node
+   configs, Matrix data, nginx/DNS config, and the org reference tree —
+   with a restore that has been tested once, not just a snapshot list.
+9. *Every service gets an owner, a health check, and a kill switch*
+   in the inventory (org reference), before it migrates. If Felix
+   cannot say how he would know it is down, it is not ready to move.
+10. *Change rule stays.* Staged-and-inert is preparation; activation
+    is a separate, reported, Gustavo-approved step (2026-11-09 rule).
+
+* Addendum — 2026-11-22 15:42 CST
+A Matrix send from Felix to Regis succeeded (event confirmed) after the
+15:24/15:29 UTC 524/522 failures. That is evidence of *intermittent*
+origin recovery, not of stability. Nothing above is superseded until
+the box itself is inspected.
+
+* Immediate next steps (no infra change implied)
+1. On SSH recovery (the existing ~20 min retry job): read-only RCA
+   capture per "Unknowns" #1, before any restart clears the evidence.
+2. Pin the ssh.aylons.com backup host key under the fingerprint gate.
+3. Finish the blocked unlock-gate deploy only with Gustavo present
+   (human-browser restart rule, 2026-11-22).
+4. Nov 23: read the OCI billing verdict. If free and Gustavo gives the
+   go, execute the prepared boring-node sequence as staged.
+5. Gustavo reviews this draft; corrections go in as dated amendments,
+   not silent edits.
+
+* Appendix — sources
+- Felix memory: 2026-11-09 (Regis assessment), 2026-11-12 (false death /
+  access restored), 2026-11-18/19/20 (two-node convergence, inventory,
+  prepared scripts commit 4b6db67 in cloud-ops), 2026-11-22 (SSH outage,
+  522 cascade, unlock-gate block, Matrix watcher 522s).
+- cloud-ops repo: docs/boring-node-migration-plan.org,
+  procedures/boring-node/ (provision / reshape plan-only / migrate
+  double-gated / verify read-only).

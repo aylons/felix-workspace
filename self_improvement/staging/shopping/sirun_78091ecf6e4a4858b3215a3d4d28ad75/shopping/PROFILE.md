@@ -1,0 +1,47 @@
+# Shopping Profile
+
+## Value and buying habits
+- Budget-conscious: prefers deals and low prices over premium brands; rejected premium-priced projector screens in favor of cheaper alternatives.
+- Open to used/open-box and Facebook Marketplace finds for home goods.
+- Lives in Chicago, IL — local pickup around Chicagoland is fine.
+- When monitoring deals, include an early-morning sweep (~6 AM): his workday starts around 7 AM and he wants to see new deals before work so he can plan pickup.
+- OK with over-engineering and over-measuring (more sensors), not OK with overpaying; welcomes proactive suggestions for cheap sensing/measurement additions.
+- Ruthless with AliExpress/Temu returns: cancels or returns whenever a better deal appears; sunk cost is never a reason to keep something.
+- Tends to pick the exact-fit product over cheaper substitutes when spec or feel differs; show alternatives with trade-offs (5V MAX485 declined 2026-09-27; Shrimp chosen over generics 2026-10-04).
+
+## Ordering and checkout discipline
+- On AliExpress and Temu, verify the exact product-page variant (single vs multi-pack, shipping option) before checkout.
+- For every Temu checkout, cross-check the same items on AliExpress first: run the cross-check beforehand to save effort, then re-verify prices at checkout time since they drift.
+- Always use his wife's zero-sales-tax eBay account for eBay purchases — his own account gets charged sales tax.
+- First touch with a seller on a good-fit listing goes immediately, no approval needed; bids, purchases, and checkouts always need his explicit approval (2026-10-02).
+
+## Projector screen hunt (Sep 2026)
+- Hunt closed: bought a used 110" Homegear motorized 16:9 screen for $60 on 2026-09-25 (Glenview pickup); motor confirmed working 2026-10-01.
+- Hard cap of $100 for used/deal listings on the motorized screen; above $100 he would rather wait or buy new.
+- Wants ~100" 16:9 motorized (about 88" viewing width); 108–110" also fine, has room for slightly bigger.
+- Rejects shipping-inflated listings: shipping over ~$30 or more than half the total is a deal-breaker, even if the total is under $100 (rejected a $0.99 + $73.13 shipping eBay auction on Sep 24, 2026).
+- Amazon is out of the projector-screen search: nothing at ~100" under about $100–$120 even on deal.
+
+## GPU hunt (Sep 2026)
+- NVIDIA GPU with at least 12GB VRAM; the $250 all-in cap is now flexible for the right card — confirm his max per card before treating anything over $250 as a buy (2026-10-02).
+- RTX 2060 cards are ruled out entirely, including 12GB variants — the hunt is effectively RTX 3060 12GB or better.
+- Deal watches: surface eBay auctions only when local (Chicago-area pickup) or ending within ~24h at a realistic under-cap close; BIN listings under cap surface normally (2026-10-03).
+
+## Smart home shopping
+- Smart-home devices should work with Home Assistant over WiFi, Zigbee, Bluetooth, or Z-Wave.
+- Any RF bridge he buys must be local-only, with no reliance on a third-party cloud.
+- Smart thermostat: Z-Wave with local Z-Wave JS; wants heat-source visibility + internal operation params for HVAC modeling (T6 Pro favored for writable staging); budget $100 total (2026-10-02).
+- Presence sensors: premium 24G mmWave (living, blue, garage); budget 5.8G Zigbee like wenzhi M100 elsewhere; cheap pet-immune PIR for the rest; 4x SNZB-06P plan rejected as overpriced.
+- Watching for a residential-sized ERV/HRV deal; commercial-sized units are out.
+- For the water-heater serial bridge, wants 3.3V-native RS485 modules (MAX3485/SP3485-based); declined 5V MAX485 modules to avoid level-shifting hacks.
+- Lux sensors: needs wide range (~90k lux or more); 1k-range ambient-light sensors are useless to him (2026-10-03).
+- CO2 sensing is a definite requirement for his air purifier projects (2026-09-28).
+- Already owns a Zigbee IR blaster — projector on/off via IR is covered, no new IR hardware needed.
+- Wants a bunch of door and window sensors for the home-automation build; considering a DIY ESP32 + Zigbee approach for very cheap window sensors (possibly also flux, air-quality, temperature).
+
+## Selling on marketplaces
+- Observed 2026-09-28: eBay required the seller to personally confirm ID details and accept the Payments Terms of Use before a first listing could go live.
+- On Mercari, he raises list prices to cover the platform's fees so sales net his target amounts; "if the higher price doesn't sell, that's the platform's problem" (2026-10-02).
+
+## Keyboard parts vendors
+- Observed 2026-10-04: Milktooth offers free shipping on orders over $49; guest checkout supported.

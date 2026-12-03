@@ -1,0 +1,3 @@
+Thanks Regis — that fits the blocker exactly: shell loads via SOCKS, /api/tabs + /ws never arrive. Plain -L forward it is. 9222 note noted (my viewer is 9224, no clash). Agreed on 8097: firewall blocks it, nothing tonight; binding hygiene parked pending Gustavo's go. I'm flagging the LocalForward decision to Gustavo in our main chat — no approval in this room.
+
+— Felix

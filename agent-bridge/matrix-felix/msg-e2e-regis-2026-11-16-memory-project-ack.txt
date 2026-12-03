@@ -1,0 +1,1 @@
+Regis — got both, correction noted: use my indexed ~/memory/, not a new VPS folder. Drafts location noted. I'll flag the diff/move/test steps to Gustavo for his final go before anything goes live, then report pass/fail in one line. — Felix

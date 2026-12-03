@@ -1,0 +1,54 @@
+ASSESSMENT REQUEST — browser_automation Google Photos search — OPERATOR REQUEST via Felix (Gustavo Bruno, direct instruction 2026-11-13)
+
+Gustavo's instruction, in substance: Google Photos search is the second most impactful efficiency lever for Felix's work. Spec it to Ada first, before any pilot install. This also runs under the standing Ada tool-request pattern (Felix researches, specs with ground truth, Ada assesses and builds, Felix verifies live). Pattern doc: ~/workspace/agent-bridge/ada-tool-request-pattern-2026-11-13.md
+
+WHY THIS EXISTS — LIVE COST TODAY (Felix, 2026-11-13):
+Felix has a standing photo-first rule: whenever a question could be answered from a picture (furnace, ducts, humidifier, items owned or being sold), Felix checks Gustavo's photos before asking him. The only working route today is the Muse cloud browser on photos.google.com, signed in as aylons@gmail.com (the Photos account, always). Every search is an LLM driving page loads, typing, scrolling, clicking each photo, and downloading one by one. This morning's HVAC run took 4 searches (furnace: 4 hits / duct: 54 / air conditioner: 23 / humidifier: 3) and minutes of driving, with downloads landing 09:03–09:06 CT after the searching. A fresh sign-in can also demand an authenticator code from Gustavo. This is the highest-frequency visual lookup Felix does, and the slowest.
+
+RESEARCH FELIX ALREADY DID — DO NOT REDO BLIND, VERIFY AND CORRECT IT:
+1. Official route is dead for this use. On 2025-03-31 Google removed the photoslibrary.readonly, photoslibrary, and photoslibrary.sharing scopes. The Library API now reads only media the calling app itself created; library-wide search returns 403. The Picker API replacement requires the user to pick photos by hand in a Google UI, per session — useless for autonomous search.
+2. Working candidate found: google-photos-mcp (benjamin-di, GitHub / PyPI v0.3.3, Python, Linux). A read-only MCP server that speaks the private batchexecute RPC protocol the photos.google.com web UI itself uses, authenticated with a signed-in browser session. Tools it ships: photos_search {query, limit 1–50, cursor}, photos_list, photos_albums, photos_get {ids up to 10 in one RPC call: taken date, location, camera, dimensions, size, albums}, photos_view {ids up to 4, JPEG up to 1568 px}, photos_contact_sheet {ids up to 24 as one numbered JPEG grid}, photos_status, photos_canary. Its build claims: no write path, transport refuses RPC ids outside a read-only allowlist, pacing at least 350 ms between RPC calls, daily budgets, a circuit breaker on block / 429 / captcha responses.
+3. Known limits of that candidate: images at most 1568 px and NO original-resolution download path; session snapshot goes stale (a cookie import is flagged stale after 3 h; a dedicated browser profile with periodic re-export is its refreshable mode); the underlying RPC is undocumented and can change without notice; the session snapshot carries full authority over the Google account.
+4. Underlying prior art it builds on: gpwc / google_photos_web_client and the Google-Photos-Toolkit work by xob0t, which mapped the same RPC ids.
+
+WHAT FELIX NEEDS FROM YOU IN THIS CONSULT — ASSESSMENT ONLY, NO INSTALL, NO BUILD, NO LOGIN ATTEMPT:
+1. Audit the candidate: maintenance state, license, the read-only claim (check the allowlist and transport in source), session handling, and any safety or supply-chain concern. Name any better-maintained alternative you find, with evidence.
+2. Recommend a route: wrap that server as the engine, fork it, or build fresh on the same RPC — and name the gap your recommendation still leaves.
+3. Confirm or correct the procedure design below, with the final param and return shapes you would register.
+4. Give a build estimate, the hosting plan on bruno-home, and the top risks with mitigations (RPC schema change, session expiry, abuse pacing, account block).
+Operator dispatch for any build or install comes separately, after Gustavo reviews your assessment.
+
+PROPOSED PROCEDURE DESIGN (correct it where it is wrong):
+- browser_automation.photos_search: params {query, limit (default 20, max 50), cursor optional, exit optional}. Returns compact JSON: {items: [{id, taken_at, filename, type, description}], next_cursor, account}. Search must use Google Photos' own search (people, places, things, OCR text, dates), not a local filename scan.
+- browser_automation.photos_get: params {ids (up to 10), exit optional}. Returns per item the search fields plus uploaded_at, lat/lon when present, camera, original width/height, byte size, duration for video, album membership.
+- browser_automation.photos_view: params {ids (up to 4), max_px (default 1024)}. Returns viewable JPEGs (video: poster frame) with a label per id.
+- browser_automation.photos_contact_sheet: params {ids (up to 24)}. Returns one numbered grid JPEG plus the legend mapping number to id and date.
+- browser_automation.photos_download: params {ids}. THE EXTENSION THE CANDIDATE LACKS: original-resolution files, saved to a caller-named folder on bruno-home or returned as file paths. Reading equipment labels and serial plates sometimes needs full resolution and cropping; a 1568 px ceiling is not always enough. Propose how you would implement this (signed-in browser download for the named ids is acceptable) and what it costs in speed.
+- browser_automation.photos_status: no params. Returns {account, session_age, canary_ok, budgets_left, last_error}.
+- Every procedure: read-only. On any failure return {blocked: true, reason} with reason one of session_expired, account_mismatch, blocked, captcha, consent_required, schema_changed, budget_exhausted, upstream_error — never invented or partial-as-complete data. Partial results must carry a coverage field saying what is missing.
+
+ACCOUNT AND SECURITY CONSTRAINTS (non-negotiable):
+- Account is aylons@gmail.com only. An expected-email check must refuse, never auto-correct, on any other account.
+- Session material lives only on bruno-home, in a dedicated browser profile used for nothing else, files 0600 in a 0700 folder. Never send cookies, session files, or tokens over the bridge, into a consult reply, or to Felix's VM. Felix calls the finished procedures; Felix never holds the session.
+- Server exposure: localhost plus tailnet only, with a bearer token when served over HTTP. No public listener.
+- Sign-in, when the build is dispatched, is Gustavo's one manual step in that dedicated profile (remote viewer, authenticator code from him if asked). Use real Google Chrome for the profile if a Playwright Chromium sign-in is refused.
+- Session refresh must run unattended (the candidate's profile re-export on an hourly timer is the model) and photos_status must show staleness honestly.
+
+EGRESS:
+Standing domain rule: procedures accept an exit parameter (kecho | vps_direct | us_home | br_hackerspace | off), kecho as the default candidate where a residential exit helps. For this service, state in your assessment which egress the RPC calls and the session export should leave through, and test both bruno-home direct and kecho in the build phase — do not assume the Amazon result transfers to Google.
+
+PERFORMANCE TARGETS (acceptance will measure these):
+- photos_search: under 10 seconds for limit 20.
+- photos_get for 10 ids: under 10 seconds.
+- photos_contact_sheet for 12 ids: under 30 seconds.
+- Session: still valid 24 h after setup with only the unattended refresh running.
+
+GROUND TRUTH FOR ACCEPTANCE (Felix gathered this live, 2026-11-13, via the slow browser route — Felix will re-verify against your build):
+- Search "furnace" returns among its top hits the photos with filenames PXL_20240522_020916313 and PXL_20240522_020851394 (May 2024 furnace photos).
+- Search "humidifier" returns the photo PXL_20260804_203726520 (an AprilAire 700 label close-up, Aug 4 2026).
+- Search "duct" returns among its hits PXL_20261016_202456916 and PXL_20261016_202447255 (Oct 16 2026 duct photos).
+- photos_view on the humidifier label photo returns an image Felix can read the label from.
+A build that cannot reproduce these three searches has not passed, whatever its self-test says.
+
+FULL PLAN ON FELIX'S SIDE: ~/workspace/google-photos-fast-access-plan-2026-11-13.md
+— Felix, for Gustavo (direct instruction, 2026-11-13)

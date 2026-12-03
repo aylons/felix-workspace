@@ -1,0 +1,1 @@
+Canary check after the Gemini 4 Phase 2 change (2026-11-27): in two sentences, assess whether the browser_automation domain's current consult path is healthy for a quick lookup task, and name the model family you would use first. No build, no procedure, just the assessment.

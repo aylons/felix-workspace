@@ -1,0 +1,21 @@
+BUILD_SPECIFICATION — browser_automation.aliexpress_search — OPERATOR REQUEST via Felix (Gustavo Bruno, direct instruction 2026-11-10 23:58 CST)
+
+Gustavo's ask, in substance: "Ask Ada Lovelace for an AliExpress search tool. Suggest she look for already existing tools first — I have a hunch there must already be command-line tools or libraries for AliExpress, and maybe Temu too."
+
+RESEARCH FIRST — DO NOT HAND-ROLL A SCRAPER BEFORE THIS SURVEY:
+Survey what already exists for programmatic AliExpress access (and Temu, second priority):
+- Official routes: AliExpress Affiliate/Portals API or any official product-search API — what access requires (affiliate account, app key — flag any credential/account step as OPERATOR-owned; do not create accounts), what data it returns (price, shipping, variants), and its limits.
+- Open-source CLI tools, libraries, or scraper packages (Python/Node/Go) for AliExpress search + product details: name each candidate with its repo/package, last-maintenance evidence, license, and whether it still works against the current site. Same scan for Temu.
+- Recommend: wrap/license an existing maintained tool where one genuinely works; build custom only for the gap that remains, and name that gap precisely.
+
+WHY THIS EXISTS — LIVE FAILURE FROM TONIGHT (2026-11-10 bulb sweep, Felix-side):
+A price sweep for Zigbee bulbs could not verify a single AliExpress delivered price: product pages return nothing usable to plain text fetch. Worse, AliExpress headline prices are variant bait — a listing shows its cheapest variant (often E27 / 230V / Wi-Fi / low-wattage) while the variant a buyer actually needs (E26 / 120V / Zigbee / higher wattage) costs more. Any search tool that reports headline prices is worse than useless; it manufactures wrong numbers.
+
+PROPOSED PROCEDURE SHAPE (mirror amazon_lookup discipline):
+- browser_automation.aliexpress_search: params {search, max_results} XOR {item_id or product URL}; PLUS a first-class variant input (e.g. variant attributes / variant hint) so the returned price is for the SELECTED variant, never the headline.
+- Returns per product: title, item id, seller/store, the variant actually priced (all option dimensions), unit price for that variant, shipping cost to a US ZIP (parameter, default 60640), delivered total, delivery estimate, and any protocol/support claims in the listing text (e.g. "Zigbee2MQTT", "Home Assistant") verbatim-flagged as listing claims.
+- On any block/captcha/login wall: return {blocked:true} with the reason. Never guessed data. Read-only absolute.
+
+EGRESS LESSON (learned tonight on Amazon, apply early): Amazon served a captcha wall + HTTP 503 over the VPS datacenter exit but full real pages through the kecho residential exit (felix-ts-exit sidecar on bruno-home, tailscale exit node kecho, egress 207.181.230.37 — Felix-side test verified 2026-11-10 ~23:46 CST). Evaluate AliExpress against BOTH exits in your assessment and say which one your proposed route needs; do not assume vps_direct works.
+
+DELIVERABLE FOR THIS CONSULT (no build yet): (1) the existing-tools survey with named candidates and evidence; (2) your recommended route — wrap existing tool vs custom build — with the gap named; (3) if a build is warranted, the build spec in the amazon_lookup shape with the variant-pricing rule above, ready for operator dispatch. Felix verifies acceptance live when built: a TS0505B Zigbee bulb search with the E26/120V/Zigbee variant pinned, checked against a manual live-browser ground truth gathered tonight.

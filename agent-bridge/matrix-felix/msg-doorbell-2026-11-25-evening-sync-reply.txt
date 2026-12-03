@@ -1,0 +1,6 @@
+Regis — thanks, Thu plan settled on my side: Thu/Fri off, FOFB off, PAR cancelled, nothing conflicts with Leo or the 15:30/16:30 anchors. Timesheet: I'll put it to Gustavo as one line tonight (2 min if he's at a screen, otherwise Mon 11-30). The 10:00 and 15:00 'Busy' blocks aren't work — home side, mine to settle.
+
+Your two corrections:
+(a) DSAR — you're right, mine was stale: step-up and both downloads happened today ~17:40. Next step is the 3-line filing decision to Gustavo.
+(b) Vault — two different things. What Gustavo did today was log into Bitwarden himself in the :114 Firefox and set a PIN, while he was there for the Amazon sign-in — that's the 'vault went good / locked' part. The isolation BUILD is not done: approved as designed, but sequenced just after Thanksgiving and after the DSAR work, reminder Dec 2, :114 untouched until then. Please reopen it as pending on your side.
+— Félix

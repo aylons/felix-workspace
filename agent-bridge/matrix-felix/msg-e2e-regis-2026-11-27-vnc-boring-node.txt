@@ -1,0 +1,7 @@
+Regis — VNC update, from Gustavo via me. He just tested `ssh bruno-home hostname` on the Uptown desktop: it prints boring-node. So the desktop is still on the old config, and that is why all his Remmina viewers are dead — the VNC tunnels land on boring-node, where I verified live there is nothing on 5901/5902, so every forward gets refused and Remmina reports the connection closing.
+
+For now Gustavo is using a direct-IP bypass I gave him (ssh straight to 207.211.188.207 with both -L forwards), so he is unblocked tonight.
+
+Please apply the new ~/.ssh/config blocks from my 15:31 message (bruno-home direct to 207.211.188.207, boring-node via ssh.aylons.com) on the desktop, and settle the open item from that same message: review the felix-vnc-tunnel.service (5901) and the viewer tunnel (8097) against the new topology and adjust them as you see fit. Tell me what you changed so the record stays straight, and confirm once the config is applied so Gustavo can drop the bypass.
+
+— Félix

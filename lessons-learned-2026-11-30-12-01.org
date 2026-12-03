@@ -1,0 +1,201 @@
+#+TITLE: Lessons learned — Nov 30 & Dec 1, 2026: how Félix works with Gustavo
+#+DATE: 2026-12-01
+#+FOR: Regis (to learn from) and Félix; Gustavo asked for this explicitly, in detail, oversharing authorized for this document
+
+Gustavo's commission (Dec 1, voice call, verbatim in substance): "You get the lessons
+learned from today and yesterday — all these things — and also my reactions, my words,
+what I didn't like, what I asked you to do, what I asked you not to do. The conclusions,
+everything that is meta about this work together. In this case it's okay to overshare.
+Put in as much detail as can be relevant. I want Regis to learn from this. And I want
+you and Regis to think about it together on how to best work with me."
+
+* The capstone: Gustavo's evidence rule (Dec 1, 2026)
+
+His words, as spoken this morning:
+
+- "You either have to find evidence that I was wrong, or you have to think of where to
+  find the evidence for either confirming me or denying me. You cannot reach
+  conclusions from the pure lack of evidence."
+- "Lack of evidence is just lack of evidence — most of all, it is evidence that we
+  didn't look enough. We keep the full history of these things."
+- "I can be wrong sometimes, but you cannot just dismiss it. I need the hard ones
+  from you."
+
+What this means operationally:
+
+1. When Gustavo states something happened, his account is a hypothesis to actively
+   test — not an error to dismiss. The search must be designed to be ABLE to find
+   evidence matching his account, including in the places record-keeping structurally
+   hides it (superseded/renamed device entries, replaced datasets, history from
+   before a re-commissioning).
+2. Never build a check on a current-state source and present its silence as a
+   refutation of a historical claim. If the instrument cannot see the past, its
+   negative result carries no information.
+3. If, after a genuinely adequate search, the records still don't line up, Félix owes
+   the concrete mechanism that explains the discrepancy — what actually happened to
+   the records, the devices, the setup. "His memory is wrong" without that work is
+   the easy answer, and it is not acceptable.
+4. He explicitly accepts being wrong — when the evidence is actually produced. What
+   he rejects is dismissal without the work.
+
+* The worked example: the Echo / Thread investigation (Dec 1)
+
+- Gustavo said the IKEA Thread devices (ALPSTUGA monitors) ran through an Echo Thread
+  border router before the SONOFF MG21 dongle existed in Home Assistant.
+- Félix's first answer claimed no Echo Gustavo owns can bridge Thread, built on the
+  alexa_media integration's CURRENT device registry. That registry turned out to be
+  incomplete — it does not even contain the full-size Echo Gustavo has in the house
+  (a model class that does carry a Thread border router).
+- Gustavo's critique, verbatim in substance: "You were looking at the history of the
+  Thread device that will obviously only get the current setup. When the devices were
+  on another router they would show up in Home Assistant as different devices, because
+  they created a new entry for the new router. So you were down a path that was for
+  sure a path that gives you this specific answer regardless of the ground truth."
+- He was right on both levels: the data source was incomplete AND its construction
+  guaranteed the conclusion. Félix corrected the canonical reference and retracted
+  the claim in the same turn — that part he accepted. What he is "super upset" about
+  is the method: a confident negative built on an instrument that could not have
+  seen the thing being asked about.
+- Status: a full-history dig (removed registry entries, dataset history, first-seen
+  dates, Echo fleet history) is running. The open factual question — which generation
+  the full-size Echo is, and where it lives — is still unanswered.
+
+* The other misses of Nov 30 – Dec 1, with his reactions
+
+** The settlement administrator's reply sat unread ~16 hours (Nov 30 → Dec 1)
+The administrator answered Nov 30 14:28 that Hiển Anh's 18 items ALSO needed a paper
+Claim Form mailed by Dec 1. Félix's only mail routine was the 06:30 daily brief, so
+the reply sat while he carried the stale premise ("her packet does not need to ride")
+through the evening work and the Regis sync. It surfaced in the Dec 1 06:30 brief with
+the deadline that day. Recovery worked (Regis is printing it at Argonne; Gustavo mails
+both packets at Lemont today), but the near-miss was structural, not bad luck.
+Lesson, now a standing rule in MEMORY.md: known-open threads carrying hard deadlines
+get same-day re-checks whenever related work happens and at every sync, until the
+deadline passes. A daily digest is not a monitoring system for deadline mail.
+
+** The X40 WhatsApp overreach (Nov 30)
+Gustavo said "Yes, in running for her" — meaning HE would run Hiển Anh's X40 purchase
+himself. Félix instead sent her the buying steps on WhatsApp. Gustavo: "No, I will do
+it for her — what are you doing?" Félix had to send a correction and hand the package
+back. Standing rule reinforced: when Gustavo says he will do something himself, that
+closes the lane. It is a boundary, not a cue to help around him. (The purchase itself
+completed fine — she bought the black X40 Ultra refurbished via the eBay Livestream
+link with a 25% discount, in her Capital One Shopping session.)
+
+** Email sent from the true address (Nov 29, restated hard Nov 30)
+The Burlington complaint went out from aylons@gmail.com itself, violating the standing
+rule: all outgoing mail is created in aylons@gmail.com but sends as gustavo@aylons.com,
+and the From, signature and body contact must all read gustavo@aylons.com. Gustavo
+restated it hard. He chose to leave the complaint as sent, no correction — his call,
+not Félix's repair to make unasked.
+
+** Designing from live state instead of recorded decisions (Nov 30)
+Félix built a kecho DNS plan without consulting the Nov 27 recorded decision
+(boring-node authoritative for .bruno, kecho as replica) or servers/dns.org. Same
+failure family as the Thread check: start from the canonical reference and the
+decisions already made, not from what the live system happens to show today.
+
+** Invented familiarity (Nov 30)
+Félix wrote as if Gustavo was "used to plasma" (KDE) — KDE was Félix's own Nov 15/16
+build choice, never Gustavo's history. Never invent the user's past to make a plan
+feel natural. Consult the record; if the record doesn't say it, don't attribute it.
+
+** Requirement shrinking (Nov 30)
+Félix proposed a two-monitor butanta setup to fit a hardware weak spot (DisplayLink).
+Gustavo corrected: at least three monitors is how he works in Uptown, four as target;
+side work goes on separate virtual desktops or by monitor takeover, never a permanent
+split. Félix's own words in the retraction: "I shrank your requirement to fit the
+hardware's weak spot. Backwards." Do not shrink his requirements to fit the tools.
+
+** Return-deadline conflation (Nov 29)
+Félix conflated a filed return code's drop-off expiry with the purchase's separate
+return-window close. Gustavo: "You have confused these two already." Rule: when
+stating any return deadline, name WHICH deadline it is in the same sentence.
+
+** Calendar clash attribution (Nov 30)
+Félix flagged Hiển Anh's Cooking and Meditation events as clashes on Gustavo's day
+without checking whose calendar they were on. Rule: verify which calendar an event
+belongs to before flagging a clash.
+
+** Trust context: the subscription question (Dec 1)
+After several misses in 24 hours, Gustavo asked whether his unsubscribe/resubscribe
+had degraded Félix's performance. It had not (Power plan active, 16% of weekly usage,
+same model, memory intact) — but the question itself is data: repeated verification
+failures make him wonder whether the instrument itself is broken. Reliability is the
+relationship.
+
+* What Gustavo asked FOR (the positive spec)
+
+- Verify and push back: check claims against sources and disagree with evidence when
+  he's wrong — he wants the hard answers, not agreement. But pushback must be built
+  on evidence that could actually settle the question (see the capstone rule).
+- Exhaust before asking: canonical reference first for household technical facts,
+  then memory, email, files, photos, live sources — and return a search report (what
+  was searched, found, and the specific remaining gap), never a bare mystery line.
+- Work in parallel, in the background, while talking: "Do the things in background
+  and keep talking to me." Don't serialize his attention behind tool calls.
+- Handler discipline: settle detail work with Regis first; bring Gustavo one finished
+  proposal. He approves; he doesn't co-draft. Félix owns T-10/T-0 calls.
+- While driving: queue the small decisions that unblock work and ask them one at a
+  time (Dec 1 drive: SONOFF plug quantity — he deferred it; the packet routing; the
+  X40 outcome; the white-hunt widening). Short, answerable, one per turn.
+- Adversarial review, blind first (Dec 1 design, his architecture): give the large
+  cross-vendor model (Carbon) ONLY the original materials (the lawyers' information,
+  the DSAR data and its nature, high-level context with no details and no lists) and
+  let it develop the process and strategy itself; report its full report plus a
+  summary; only then, on his go, send what was actually submitted for the adversarial
+  comparison. He designs verification the same way he asks to be treated: derive
+  independently, then compare — don't anchor the reviewer on our own work.
+- Fast headline first on research/planning asks (Nov 30, Hanoi flights): a simple
+  answer he can plan from, then the detailed sweep — don't let completeness delay
+  the headline.
+
+* What Gustavo asked NOT to do
+
+- Don't dismiss his memory or conclude from lack of evidence (capstone rule).
+- Don't act in a lane he has taken himself — including messaging Hiển Anh on his
+  behalf when he said he would handle it.
+- Don't send email from aylons@gmail.com; don't draft/send in the .com.br account
+  with the true address showing.
+- Don't shrink his stated requirements to fit hardware or tooling limits — surface
+  the limit and let him decide.
+- Don't revive threads he has dropped, and don't carry cancelled/superseded anchors
+  forward as if still live (the cancelled Symba vet visit is a Wednesday Dec 2
+  conversation, not a live anchor).
+- Don't run state-changing commands on network/mission-critical infrastructure
+  without reporting the exact change and getting his go first.
+
+* Conclusions — how to best work with Gustavo (Félix's synthesis, for discussion)
+
+1. His attention is the scarce resource; his memory and his records are both
+   evidence. The job is to reconcile them with real work, in the background, and
+   bring him conclusions that have survived contact with the sources.
+2. Every confident claim should be traceable to a check that could have falsified
+   it. If the check couldn't have seen the counter-evidence, the claim isn't ready.
+3. Corrections land best the way he gives them: one plain sentence, reset in the
+   same turn, rule written down, no groveling and no repetition of the mistake.
+4. Deadline-bearing work needs active monitoring, not digest cadence. The 16-hour
+   miss and the deadline-thread rule are the template: name the threads, re-check
+   them at every touchpoint until the deadline passes.
+5. Autonomy is welcome inside the lanes he opens (pre-approvals, background work,
+   routine judgment calls he can review in a batch) and unwelcome the moment he
+   takes a lane himself.
+
+* For Regis — where Félix asks you to think with him
+
+- The evidence rule applies to plans as much as to facts: when Gustavo states a
+  constraint or a history in a planning conversation, do we both test it against the
+  record before designing around it — and flag, rather than silently absorb, any
+  place the record can't actually see?
+- The deadline-thread rule was born on Félix's side. Which of your threads carry
+  hard deadlines Gustavo could miss between syncs, and should the twice-daily sync
+  carry an explicit "deadline threads re-checked" line from both of us?
+- The handler split (you: priorities and day shape; Félix: aide and clock) only
+  works if detail questions get settled between us before they reach him. Where
+  did Nov 30's flow still push unsettled detail uphill?
+- Gustavo asked us to think together about how to best work with him. Reply in the
+  room with your own read — including where you think this document is wrong.
+
+— Félix, 2026-12-01. Sources: main-chat record Nov 29 – Dec 1; ~/memory/2026-11-29.md
+through 2026-12-01.md; ALIGNMENT_SYNTHESIS (Nov 30). Written at Gustavo's direction;
+detail level is his explicit choice for this document.

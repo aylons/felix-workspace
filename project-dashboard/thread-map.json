@@ -1,0 +1,1420 @@
+{
+ "generated": "2026-11-10",
+ "projects": [
+  {
+   "project_id": 1,
+   "slug": "2015-honda-fit-car-power-system",
+   "title": "2015 Honda Fit car power system",
+   "threads": [
+    {
+     "chat_id": "02fcf87e-cdf4-409e-a4dd-c87eaf5ec5f4",
+     "title": "2015 Honda Fit EX electronics architecture",
+     "is_main": false,
+     "primary": true
+    },
+    {
+     "chat_id": "878cab2a-726f-49b3-ad71-747739ca59b2",
+     "title": "Hidden USB-C charger for Honda Fit",
+     "is_main": false,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "project_id": 16,
+   "slug": "atx-house-brain-proxmox-setup",
+   "title": "ATX House Brain Proxmox setup",
+   "threads": [
+    {
+     "chat_id": "f221edc8-4de9-4f18-8351-4f64cf317a8c",
+     "title": "Set up ATX machine",
+     "is_main": false,
+     "primary": true
+    },
+    {
+     "chat_id": "f2e9a6f1-e598-4a58-bd31-a3911e278d9e",
+     "title": "Continue network logic setup",
+     "is_main": false,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "project_id": 2,
+   "slug": "accelerant-225-shopping-trip-study",
+   "title": "Accelerant $225 shopping-trip study",
+   "threads": [
+    {
+     "chat_id": "e0a20d00-8d1e-45d5-b3a2-60322443c8ab",
+     "title": "Answer Accelerant surveys autonomously",
+     "is_main": false,
+     "primary": true
+    },
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "project_id": 3,
+   "slug": "accelerant-project-26-115-screening",
+   "title": "Accelerant Project 26-115 screening",
+   "threads": [
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": true
+    },
+    {
+     "chat_id": "185c4c21-70f4-4f21-9b3a-fffee1ca91bc",
+     "title": "Accelerant survey automation game",
+     "is_main": false,
+     "primary": false
+    },
+    {
+     "chat_id": "e0a20d00-8d1e-45d5-b3a2-60322443c8ab",
+     "title": "Answer Accelerant surveys autonomously",
+     "is_main": false,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "project_id": 4,
+   "slug": "accelerant-spark-fast-alert-setup",
+   "title": "Accelerant Spark fast-alert setup",
+   "threads": [
+    {
+     "chat_id": "185c4c21-70f4-4f21-9b3a-fffee1ca91bc",
+     "title": "Accelerant survey automation game",
+     "is_main": false,
+     "primary": true
+    },
+    {
+     "chat_id": "e0a20d00-8d1e-45d5-b3a2-60322443c8ab",
+     "title": "Answer Accelerant surveys autonomously",
+     "is_main": false,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "project_id": 5,
+   "slug": "ada-consult-gate-loop-fix",
+   "title": "Ada consult gate loop fix",
+   "threads": [
+    {
+     "chat_id": "87d73518-c89d-4d70-a799-cc32097d0a88",
+     "title": "Faifo",
+     "is_main": false,
+     "primary": true
+    },
+    {
+     "chat_id": "7dd1fe8a-901a-4913-b9af-d48aa3442244",
+     "title": "VPS SSH apps for expansion",
+     "is_main": false,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "project_id": 6,
+   "slug": "agent-bridge-channel-and-vps-home-assistant-mcp",
+   "title": "Agent bridge channel and VPS/Home Assistant MCP",
+   "threads": [
+    {
+     "chat_id": "d330bed2-9cd4-45e3-9624-2632786ad3b0",
+     "title": "Evaluate Felix email IPC",
+     "is_main": false,
+     "primary": true
+    },
+    {
+     "chat_id": "687e3a24-f197-4b37-ad43-185e952305f5",
+     "title": "Integrate with Home Assistant via VPS",
+     "is_main": false,
+     "primary": false
+    },
+    {
+     "chat_id": "70a3c845-4ea5-4959-be80-8c0f4c6240bb",
+     "title": "Test TOAM Federation V2 endpoints",
+     "is_main": false,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "project_id": 7,
+   "slug": "airthings-wave-home-assistant-integration",
+   "title": "Airthings Wave Home Assistant integration",
+   "threads": [
+    {
+     "chat_id": "687e3a24-f197-4b37-ad43-185e952305f5",
+     "title": "Integrate with Home Assistant via VPS",
+     "is_main": false,
+     "primary": true
+    },
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "project_id": 8,
+   "slug": "aliexpress-bathroom-rug-return",
+   "title": "AliExpress bathroom rug return",
+   "threads": [
+    {
+     "chat_id": "b526aeb3-f591-4a06-b82a-f3fd224b894a",
+     "title": "Return rugs and box items",
+     "is_main": false,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 10,
+   "slug": "amazon-return-policy-settlement-claims-both-spouses",
+   "title": "Amazon Return Policy settlement claims (both spouses)",
+   "threads": [
+    {
+     "chat_id": "75c41b67-8735-4272-ad2a-7ed9f04f4630",
+     "title": "Navigate Amazon settlement returns",
+     "is_main": false,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 11,
+   "slug": "amazon-sata-cable-return-ups-dropoff",
+   "title": "Amazon SATA cable return UPS dropoff",
+   "threads": [
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 12,
+   "slug": "amazon-sonoff-return-drop-off",
+   "title": "Amazon SONOFF return drop-off",
+   "threads": [
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 9,
+   "slug": "amazon-lookup-rpc-via-browser-automation",
+   "title": "Amazon lookup RPC via browser automation",
+   "threads": [
+    {
+     "chat_id": "87d73518-c89d-4d70-a799-cc32097d0a88",
+     "title": "Faifo",
+     "is_main": false,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 13,
+   "slug": "apple-tv-hunt-for-home-assistant-integration",
+   "title": "Apple TV hunt for Home Assistant integration",
+   "threads": [
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 14,
+   "slug": "aqara-cube-t1-pro-10-offerup-outreach",
+   "title": "Aqara Cube T1 Pro $10 OfferUp outreach",
+   "threads": [
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 15,
+   "slug": "argonne-discounted-babysitter-request-for-november-25",
+   "title": "Argonne discounted babysitter request for November 25",
+   "threads": [
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 17,
+   "slug": "auto-events-daily-check",
+   "title": "Auto Events daily check",
+   "threads": [
+    {
+     "chat_id": "b3ce712b-b9e1-470d-aa69-03e4922d069e",
+     "title": "Reserve Alert Planetarium tickets today",
+     "is_main": false,
+     "primary": true
+    },
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "project_id": 18,
+   "slug": "bleach-damaged-pants-dye-repair",
+   "title": "Bleach-damaged pants dye repair",
+   "threads": [
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 19,
+   "slug": "browser-automation-domain-creation",
+   "title": "Browser-automation domain creation",
+   "threads": [
+    {
+     "chat_id": "87d73518-c89d-4d70-a799-cc32097d0a88",
+     "title": "Faifo",
+     "is_main": false,
+     "primary": true
+    },
+    {
+     "chat_id": "7dd1fe8a-901a-4913-b9af-d48aa3442244",
+     "title": "VPS SSH apps for expansion",
+     "is_main": false,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "project_id": 20,
+   "slug": "buy-motorized-projector-screen",
+   "title": "Buy motorized projector screen",
+   "threads": [
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 32,
+   "slug": "cpl-cat-in-the-hat-holds-pickup",
+   "title": "CPL Cat in the Hat holds pickup",
+   "threads": [
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 21,
+   "slug": "capital-one-50-off-100-post-purchase-credit-check",
+   "title": "Capital One $50-off-$100 post-purchase credit check",
+   "threads": [
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 22,
+   "slug": "capital-one-shopping-offer-watcher",
+   "title": "Capital One Shopping offer-watcher",
+   "threads": [
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 23,
+   "slug": "car-2-in-1-vacuum-and-blower",
+   "title": "Car 2-in-1 vacuum and blower",
+   "threads": [
+    {
+     "chat_id": "f7b87cdb-403f-411d-b24b-2e68ff22b5be",
+     "title": "Find Temu car vacuum blower contest",
+     "is_main": false,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 24,
+   "slug": "car-phone-holder-hunt",
+   "title": "Car phone holder hunt",
+   "threads": [
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 25,
+   "slug": "cat-in-the-hat-sensory-screening-tickets",
+   "title": "Cat in the Hat sensory screening tickets",
+   "threads": [
+    {
+     "chat_id": "52194b8b-9d2d-44cc-a012-8030e242b0aa",
+     "title": "New Cat in the Hat movie",
+     "is_main": false,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 26,
+   "slug": "chicago-tool-library-faifo-procedures",
+   "title": "Chicago Tool Library Faifo procedures",
+   "threads": [
+    {
+     "chat_id": "87d73518-c89d-4d70-a799-cc32097d0a88",
+     "title": "Faifo",
+     "is_main": false,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 27,
+   "slug": "chicago-tool-library-loan-renewals",
+   "title": "Chicago Tool Library loan renewals",
+   "threads": [
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 28,
+   "slug": "christmas-cards-and-small-gifts",
+   "title": "Christmas cards and small gifts",
+   "threads": [
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": true
+    },
+    {
+     "chat_id": "96ac20dd-9d8f-44e4-a392-5bd93812724b",
+     "title": "Source nanobag bulk on Alibaba",
+     "is_main": false,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "project_id": 29,
+   "slug": "classical-piano-recital-interest",
+   "title": "Classical piano recital interest",
+   "threads": [
+    {
+     "chat_id": "c57bf3cf-af67-4f66-b329-d26887ddcf39",
+     "title": "Chopin recital in South Loop",
+     "is_main": false,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 30,
+   "slug": "communications-messaging-domain",
+   "title": "Communications messaging domain",
+   "threads": [
+    {
+     "chat_id": "87d73518-c89d-4d70-a799-cc32097d0a88",
+     "title": "Faifo",
+     "is_main": false,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 31,
+   "slug": "complete-french-monsieur-madame-book-collection",
+   "title": "Complete French Monsieur Madame book collection",
+   "threads": [
+    {
+     "chat_id": "954b0e65-56f0-415a-ae1a-5f0dde859de1",
+     "title": "Find cheapest Mr Heureux books",
+     "is_main": false,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 33,
+   "slug": "daycare-class-grocery-list-watch",
+   "title": "Daycare class grocery list watch",
+   "threads": [
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 34,
+   "slug": "dedicated-felix-browser-on-the-vps",
+   "title": "Dedicated Felix browser on the VPS",
+   "threads": [
+    {
+     "chat_id": "7dd1fe8a-901a-4913-b9af-d48aa3442244",
+     "title": "VPS SSH apps for expansion",
+     "is_main": false,
+     "primary": true
+    },
+    {
+     "chat_id": "687e3a24-f197-4b37-ad43-185e952305f5",
+     "title": "Integrate with Home Assistant via VPS",
+     "is_main": false,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "project_id": 35,
+   "slug": "door-window-contact-sensing-diy-jamb-microswitches",
+   "title": "Door/window contact sensing (DIY jamb microswitches)",
+   "threads": [
+    {
+     "chat_id": "68c84625-94fc-4676-bfa3-d088dd581c4f",
+     "title": "Choose presence sensor for office",
+     "is_main": false,
+     "primary": true
+    },
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "project_id": 36,
+   "slug": "dreame-robot-launch-hold",
+   "title": "Dreame robot launch hold",
+   "threads": [
+    {
+     "chat_id": "73e26be8-ceea-4a1d-bc43-44550f8260e8",
+     "title": "Fix Dreame L40 charging issue",
+     "is_main": false,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 37,
+   "slug": "exterior-ethernet-run-office-to-pantry",
+   "title": "Exterior Ethernet run — office to pantry",
+   "threads": [
+    {
+     "chat_id": "150e1839-4381-4a3f-89d8-053a4310b6b8",
+     "title": "Find ethernet materials online",
+     "is_main": false,
+     "primary": true
+    },
+    {
+     "chat_id": "f2e9a6f1-e598-4a58-bd31-a3911e278d9e",
+     "title": "Continue network logic setup",
+     "is_main": false,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "project_id": 38,
+   "slug": "facebook-groups-buy-sell-and-free-finds",
+   "title": "Facebook groups buy, sell and free finds",
+   "threads": [
+    {
+     "chat_id": "b400a347-a9bf-40a0-ab49-49a2f35d071b",
+     "title": "Retrieve Facebook Marketplace messages",
+     "is_main": false,
+     "primary": true
+    },
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "project_id": 39,
+   "slug": "faifo-agent-deal-intake-channel",
+   "title": "Faifo agent deal-intake channel",
+   "threads": [
+    {
+     "chat_id": "87d73518-c89d-4d70-a799-cc32097d0a88",
+     "title": "Faifo",
+     "is_main": false,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 40,
+   "slug": "french-civil-status-transcriptions",
+   "title": "French civil status transcriptions",
+   "threads": [
+    {
+     "chat_id": "0d658b3c-1b06-46de-9c1e-916af559f607",
+     "title": "French civil status update plan",
+     "is_main": false,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 41,
+   "slug": "friend-s-birthday-gift",
+   "title": "Friend's birthday gift",
+   "threads": [
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 43,
+   "slug": "gpu-deal-hunt-rtx-3060-12gb-under-250",
+   "title": "GPU deal hunt (RTX 3060 12GB under $250)",
+   "threads": [
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 42,
+   "slug": "garage-workshop-improvement",
+   "title": "Garage workshop improvement",
+   "threads": [
+    {
+     "chat_id": "c2588991-d195-469b-b807-911ba0cea383",
+     "title": "Plan workbench shopping trip",
+     "is_main": false,
+     "primary": true
+    },
+    {
+     "chat_id": "5de82087-f585-4ac4-ad12-84eb06ba795b",
+     "title": "Plan modular sawhorse workbench",
+     "is_main": false,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "project_id": 44,
+   "slug": "grocery-price-scrapers-via-scout",
+   "title": "Grocery price scrapers via Scout",
+   "threads": [
+    {
+     "chat_id": "87d73518-c89d-4d70-a799-cc32097d0a88",
+     "title": "Faifo",
+     "is_main": false,
+     "primary": true
+    },
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "project_id": 45,
+   "slug": "halloween-costumes-and-yard-decor-hunt",
+   "title": "Halloween costumes and yard decor hunt",
+   "threads": [
+    {
+     "chat_id": "fd612e5c-6319-4570-9c1d-93ff0c6e4d7b",
+     "title": "Halloween costumes and decor ideas",
+     "is_main": false,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 46,
+   "slug": "heart-to-heart-survey-for-hi-n-anh",
+   "title": "Heart to Heart survey for Hiển Anh",
+   "threads": [
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 47,
+   "slug": "heavy-duty-work-bags-research",
+   "title": "Heavy-duty work bags research",
+   "threads": [
+    {
+     "chat_id": "c2588991-d195-469b-b807-911ba0cea383",
+     "title": "Plan workbench shopping trip",
+     "is_main": false,
+     "primary": true
+    },
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "project_id": 49,
+   "slug": "home-depot-reviews",
+   "title": "Home Depot reviews",
+   "threads": [
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 48,
+   "slug": "home-automation-deal-radar",
+   "title": "Home automation deal radar",
+   "threads": [
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": true
+    },
+    {
+     "chat_id": "68c84625-94fc-4676-bfa3-d088dd581c4f",
+     "title": "Choose presence sensor for office",
+     "is_main": false,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "project_id": 50,
+   "slug": "honda-fit-service-at-just-tires-uptown",
+   "title": "Honda Fit service at Just Tires Uptown",
+   "threads": [
+    {
+     "chat_id": "489956f8-6ffe-4cd5-acd0-e75a5047165d",
+     "title": "Plan car maintenance and scheduling",
+     "is_main": false,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 51,
+   "slug": "honeywell-t6-pro-z-wave-install-prep",
+   "title": "Honeywell T6 Pro Z-Wave install prep",
+   "threads": [
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 52,
+   "slug": "hot-water-purge-loop-concept-test",
+   "title": "Hot-water purge loop concept test",
+   "threads": [
+    {
+     "chat_id": "1b6122fa-1429-4143-81c8-bfbaecdbdb77",
+     "title": "Review eBay motorized valves",
+     "is_main": false,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 53,
+   "slug": "jewel-schedule-save-cleanup-order-195179632",
+   "title": "Jewel Schedule & Save cleanup — order #195179632",
+   "threads": [
+    {
+     "chat_id": "531446ae-970a-4f39-9ec5-3a8a3b8a7998",
+     "title": "Cancel Jewel Osco subscriptions",
+     "is_main": false,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 54,
+   "slug": "kitchen-drywall-and-cabinet-foam-fix",
+   "title": "Kitchen drywall and cabinet foam fix",
+   "threads": [
+    {
+     "chat_id": "1b0dcddc-9c1d-40f8-b483-d57f41b4da3b",
+     "title": "Urgent pantry and entrance issue",
+     "is_main": false,
+     "primary": true
+    },
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "project_id": 55,
+   "slug": "lake-geneva-day-trip",
+   "title": "Lake Geneva day trip",
+   "threads": [
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 56,
+   "slug": "leo-s-class-cheerios-and-flowers-for-monday-morning",
+   "title": "Leo's class Cheerios and flowers for Monday morning",
+   "threads": [
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 57,
+   "slug": "lincoln-park-zoo-zoolights-free-monday-tickets",
+   "title": "Lincoln Park Zoo ZooLights free Monday tickets",
+   "threads": [
+    {
+     "chat_id": "2d925953-0883-4328-b671-b2977e945119",
+     "title": "Automate Navy Pier and Zoo Lights tickets",
+     "is_main": false,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 58,
+   "slug": "lux-sensor-procurement-4x-zigbee",
+   "title": "Lux sensor procurement (4x Zigbee)",
+   "threads": [
+    {
+     "chat_id": "68c84625-94fc-4676-bfa3-d088dd581c4f",
+     "title": "Choose presence sensor for office",
+     "is_main": false,
+     "primary": true
+    },
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "project_id": 59,
+   "slug": "marketplace-message-watcher",
+   "title": "Marketplace message watcher",
+   "threads": [
+    {
+     "chat_id": "b400a347-a9bf-40a0-ab49-49a2f35d071b",
+     "title": "Retrieve Facebook Marketplace messages",
+     "is_main": false,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 60,
+   "slug": "menards-clybourn-pickup-lb-entry-parts-order-77764777",
+   "title": "Menards Clybourn pickup — LB entry parts (order 77764777)",
+   "threads": [
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 61,
+   "slug": "modular-tripod-working-light",
+   "title": "Modular tripod working light",
+   "threads": [
+    {
+     "chat_id": "d5bd255e-0147-481c-bf9c-59af711d3975",
+     "title": "Buy and build modular tripod light",
+     "is_main": false,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 62,
+   "slug": "monthly-comed-bill-to-hoan-kiem",
+   "title": "Monthly ComEd bill to Hoan Kiem",
+   "threads": [
+    {
+     "chat_id": "87d73518-c89d-4d70-a799-cc32097d0a88",
+     "title": "Faifo",
+     "is_main": false,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 63,
+   "slug": "mudroom-enclosure",
+   "title": "Mudroom enclosure",
+   "threads": [
+    {
+     "chat_id": "9d89fe11-c05f-4841-bbff-a54e2fd55b60",
+     "title": "Mudroom enclosure design v3.1",
+     "is_main": false,
+     "primary": true
+    },
+    {
+     "chat_id": "b63cdc14-163c-4fe2-8de8-81ddc3471eb3",
+     "title": "Patio build reference guide",
+     "is_main": false,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "project_id": 64,
+   "slug": "muse-mail-rollout-watch",
+   "title": "Muse Mail rollout watch",
+   "threads": [
+    {
+     "chat_id": "a028a38c-d761-4afc-9a77-fc612efd02d4",
+     "title": "Muse mail new features",
+     "is_main": false,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 65,
+   "slug": "muse-power-one-month-trial",
+   "title": "Muse Power one-month trial",
+   "threads": [
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 66,
+   "slug": "nanobag-custom-print-bulk-sourcing",
+   "title": "Nanobag custom-print bulk sourcing",
+   "threads": [
+    {
+     "chat_id": "96ac20dd-9d8f-44e4-a392-5bd93812724b",
+     "title": "Source nanobag bulk on Alibaba",
+     "is_main": false,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 67,
+   "slug": "navy-pier-centennial-wheel-free-tickets",
+   "title": "Navy Pier Centennial Wheel free tickets",
+   "threads": [
+    {
+     "chat_id": "2d925953-0883-4328-b671-b2977e945119",
+     "title": "Automate Navy Pier and Zoo Lights tickets",
+     "is_main": false,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 68,
+   "slug": "per-captain-telegram-bots",
+   "title": "Per-captain Telegram bots",
+   "threads": [
+    {
+     "chat_id": "7dd1fe8a-901a-4913-b9af-d48aa3442244",
+     "title": "VPS SSH apps for expansion",
+     "is_main": false,
+     "primary": true
+    },
+    {
+     "chat_id": "87d73518-c89d-4d70-a799-cc32097d0a88",
+     "title": "Faifo",
+     "is_main": false,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "project_id": 69,
+   "slug": "pinecil-v2-soldering-kit-purchase",
+   "title": "Pinecil V2 soldering kit purchase",
+   "threads": [
+    {
+     "chat_id": "d4c604ba-83b8-4954-b38d-c5c4a9be65c2",
+     "title": "Urgent electronics testbench setup",
+     "is_main": false,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 70,
+   "slug": "prime-membership-discount-watch",
+   "title": "Prime membership discount watch",
+   "threads": [
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 71,
+   "slug": "projector-screen-433-mhz-control-setup",
+   "title": "Projector screen 433 MHz control setup",
+   "threads": [
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 72,
+   "slug": "retractable-badge-reel-for-lab-scanning",
+   "title": "Retractable badge reel for lab scanning",
+   "threads": [
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 73,
+   "slug": "return-aliexpress-phone-case-at-usps",
+   "title": "Return AliExpress phone case at USPS",
+   "threads": [
+    {
+     "chat_id": "b526aeb3-f591-4a06-b82a-f3fd224b894a",
+     "title": "Return rugs and box items",
+     "is_main": false,
+     "primary": true
+    },
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "project_id": 74,
+   "slug": "runna-resubscription-discount",
+   "title": "Runna resubscription discount",
+   "threads": [
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 81,
+   "slug": "sff-edge-router-nic-deal-hunt",
+   "title": "SFF edge router + NIC deal hunt",
+   "threads": [
+    {
+     "chat_id": "f2e9a6f1-e598-4a58-bd31-a3911e278d9e",
+     "title": "Continue network logic setup",
+     "is_main": false,
+     "primary": true
+    },
+    {
+     "chat_id": "9d5956ac-db69-4702-b018-b68ebfb2ec85",
+     "title": "Diagnose Bruno-LHC-exit node issues",
+     "is_main": false,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "project_id": 75,
+   "slug": "second-floor-return-air-hub-with-return-side-dampers",
+   "title": "Second-floor return-air hub with return-side dampers",
+   "threads": [
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": true
+    },
+    {
+     "chat_id": "dbb56208-b04f-47f1-a4a8-f4f434520a1d",
+     "title": "Clarify ERV meaning and relevance",
+     "is_main": false,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "project_id": 76,
+   "slug": "sell-cursor-c5-under-desk-elliptical",
+   "title": "Sell CURSOR C5 under-desk elliptical",
+   "threads": [
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 78,
+   "slug": "sell-pixel-watch-3-41mm-lte",
+   "title": "Sell Pixel Watch 3 41mm LTE",
+   "threads": [
+    {
+     "chat_id": "ea53de11-f265-41e3-a6c4-bd6cab0506b3",
+     "title": "Sell Pixel Watch 3 LTE",
+     "is_main": false,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 79,
+   "slug": "sell-sodastream-2-co2-canisters",
+   "title": "Sell SodaStream + 2 CO2 canisters",
+   "threads": [
+    {
+     "chat_id": "39a4b588-55d9-4c58-b4e5-0f8d373e5eff",
+     "title": "Check SodaStream scam inquiry",
+     "is_main": false,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 77,
+   "slug": "sell-myq-smart-garage-control-kit",
+   "title": "Sell myQ Smart Garage Control kit",
+   "threads": [
+    {
+     "chat_id": "e82c07ad-297b-4fea-be88-9ba5f6c00290",
+     "title": "Update listings for black garage door",
+     "is_main": false,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 80,
+   "slug": "sensor-node-and-mmwave-hardware-staging",
+   "title": "Sensor-node and mmWave hardware staging",
+   "threads": [
+    {
+     "chat_id": "68c84625-94fc-4676-bfa3-d088dd581c4f",
+     "title": "Choose presence sensor for office",
+     "is_main": false,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 82,
+   "slug": "sick-cat-vet-pricing-calls",
+   "title": "Sick-cat vet pricing calls",
+   "threads": [
+    {
+     "chat_id": "8d047f17-9161-4aef-be27-b110f013835b",
+     "title": "Vet track",
+     "is_main": false,
+     "primary": true
+    },
+    {
+     "chat_id": "c95b3a1d-d507-44db-a340-01ba41ab4e6f",
+     "title": "Find vet recommended pet food",
+     "is_main": false,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "project_id": 83,
+   "slug": "silent-tactile-keyboard-switch-upgrade",
+   "title": "Silent tactile keyboard switch upgrade",
+   "threads": [
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 84,
+   "slug": "survey-game-wall-breaker-browser",
+   "title": "Survey game wall-breaker browser",
+   "threads": [
+    {
+     "chat_id": "185c4c21-70f4-4f21-9b3a-fffee1ca91bc",
+     "title": "Accelerant survey automation game",
+     "is_main": false,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 86,
+   "slug": "temu-q7-robot-consumables-order",
+   "title": "Temu Q7 robot consumables order",
+   "threads": [
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 85,
+   "slug": "temu-order-history-tool-on-vps",
+   "title": "Temu order-history tool on VPS",
+   "threads": [
+    {
+     "chat_id": "8d86ae49-e43b-4771-a75e-d4c5420adb44",
+     "title": "Design Temu listing API contract",
+     "is_main": false,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 87,
+   "slug": "temu-returns-drop-off",
+   "title": "Temu returns drop-off",
+   "threads": [
+    {
+     "chat_id": "b526aeb3-f591-4a06-b82a-f3fd224b894a",
+     "title": "Return rugs and box items",
+     "is_main": false,
+     "primary": true
+    },
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": false
+    }
+   ]
+  },
+  {
+   "project_id": 88,
+   "slug": "thermostat-deal-hunt-ecobee-honeywell-under-75-2",
+   "title": "Thermostat deal hunt (ecobee/Honeywell under $75)",
+   "threads": [
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 89,
+   "slug": "ticketsatwork-deal-scan",
+   "title": "TicketsAtWork deal scan",
+   "threads": [
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 90,
+   "slug": "trader-joe-s-20-discount-fold-into-grocery-comparisons",
+   "title": "Trader Joe's 20% discount — fold into grocery comparisons",
+   "threads": [
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 91,
+   "slug": "two-unit-label-printer-purchase",
+   "title": "Two-unit label printer purchase",
+   "threads": [
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 92,
+   "slug": "us-citizenship-application-n-400-marriage-3-year-rule",
+   "title": "US citizenship application (N-400, marriage 3-year rule)",
+   "threads": [
+    {
+     "chat_id": "56cd0ed1-be59-4c6d-b97f-6c16bc69c00c",
+     "title": "Apply for US citizenship by marriage",
+     "is_main": false,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 93,
+   "slug": "voice-dictated-ai-work-setups",
+   "title": "Voice-dictated AI work setups",
+   "threads": [
+    {
+     "chat_id": "047210f5-57c3-49a6-9022-d8dadefc42de",
+     "title": "Setup voice AI workspaces",
+     "is_main": false,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 94,
+   "slug": "wife-s-small-iphone-upgrade-watch",
+   "title": "Wife's small-iPhone upgrade watch",
+   "threads": [
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": true
+    }
+   ]
+  },
+  {
+   "project_id": 95,
+   "slug": "zigbee-temp-humidity-puck-upgrade",
+   "title": "Zigbee temp/humidity puck upgrade",
+   "threads": [
+    {
+     "chat_id": "7b7487f7-2d46-4048-b6d9-cb6ef211365e",
+     "title": "Main chat",
+     "is_main": true,
+     "primary": true
+    }
+   ]
+  }
+ ]
+}

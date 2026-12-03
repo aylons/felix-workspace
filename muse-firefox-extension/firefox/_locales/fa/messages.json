@@ -1,0 +1,506 @@
+{
+  "actionAllowMicrophone": {
+    "message": "مجاز کردن میکروفون",
+    "description": "Button on the microphone page that makes Chrome ask the user for microphone permission."
+  },
+  "actionBack": {
+    "message": "بازگشت",
+    "description": "Button: the tour's previous step."
+  },
+  "actionDisconnect": {
+    "message": "قطع اتصال",
+    "description": "Button in the popup after the user cancelled Chrome's debugging bar with no task in progress: takes the tab the user is viewing back from the assistant. The tab stays open."
+  },
+  "actionKeepConnected": {
+    "message": "حفظ اتصال",
+    "description": "Default button in the popup after the user cancelled Chrome's debugging bar with no task in progress: the assistant stays connected to the tab the user is viewing."
+  },
+  "actionKeepWorking": {
+    "message": "ادامه کار",
+    "description": "Default button in the popup after the user cancelled Chrome's debugging bar: the assistant attaches again and its tasks continue."
+  },
+  "actionNext": {
+    "message": "بعدی",
+    "description": "Button: the tour's next step."
+  },
+  "actionOpenSiteSettings": {
+    "message": "باز کردن تنظیمات سایت",
+    "description": "Button on the microphone page that opens Chrome's settings for the extension, where the user can allow the microphone."
+  },
+  "actionReload": {
+    "message": "بارگیری مجدد",
+    "description": "Button that loads the conversation in the side panel again."
+  },
+  "actionSignIn": {
+    "message": "ورود به سیستم",
+    "description": "Button: opens Muse to sign in."
+  },
+  "actionStartChatting": {
+    "message": "شروع گفتگو",
+    "description": "Button: ends the tour and shows the chat with the user's AI assistant."
+  },
+  "actionStopTask": {
+    "message": "توقف تکلیف",
+    "description": "Button in the popup after the user cancelled Chrome's debugging bar, when one task is in progress: stops it and closes its tabs."
+  },
+  "actionStopTasks": {
+    "message": "توقف $COUNT$ تکلیف",
+    "description": "Button in the popup after the user cancelled Chrome's debugging bar, when several tasks are in progress: stops them and closes their tabs. The placeholder is the number of tasks.",
+    "placeholders": {
+      "COUNT": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "actionTryAgain": {
+    "message": "امتحان مجدد",
+    "description": "Button: retries setup."
+  },
+  "actionTurnOn": {
+    "message": "روشن کردن",
+    "description": "Button: turns Muse back on for this browser."
+  },
+  "browserNameWithOs": {
+    "message": "‏$BROWSER$ در $OS$",
+    "description": "Name of this browser in Muse's device lists, including its operating system. Keep the browser and OS product names unchanged.",
+    "placeholders": {
+      "BROWSER": {
+        "content": "$1",
+        "example": "Chrome"
+      },
+      "OS": {
+        "content": "$2",
+        "example": "macOS"
+      }
+    }
+  },
+  "commandAskMuse": {
+    "message": "درباره این صفحه از Muse بپرسید یا در برگه‌ای که در آن کار می‌کند پاسخ دهید",
+    "description": "Keyboard shortcut's description on Chrome's extension shortcuts page: opens the side panel with the current tab attached to a message to Muse, the user's AI assistant, or with a reply started in a tab Muse is working in."
+  },
+  "confirmCancelBody": {
+    "message": "‏Chrome این نوار را هنگامی که $NAME$ در برگه‌هایش کار می‌کند نشان می‌دهد و وقتی $NAME$ کارش تمام شود آن را پنهان می‌کند.",
+    "description": "Body of the popup after the user cancelled Chrome's debugging bar: why the bar shows, and that it goes away by itself. The placeholder is the assistant's name.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Ava"
+      }
+    }
+  },
+  "confirmCancelTitle": {
+    "message": "به $NAME$ اجازه دهید کار را ادامه دهد؟",
+    "description": "Heading of the small popup shown after the user cancelled Chrome's \"Muse started debugging this browser\" bar while their AI assistant, called by its name, was working in its tabs.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Ava"
+      }
+    }
+  },
+  "confirmDisconnectBody": {
+    "message": "‏Chrome این نوار را زمانی که شما در‌حال مشاهده برگه‌ای هستید که $NAME$ به آن متصل است نشان می‌دهد و زمانی که به برگه دیگری می‌روید آن را پنهان می‌کند.",
+    "description": "Body of the popup after the user cancelled Chrome's debugging bar with no task in progress: why the bar shows, and that it goes away by itself. The placeholder is the assistant's name.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Ava"
+      }
+    }
+  },
+  "confirmDisconnectTitle": {
+    "message": "ارتباط $NAME$ را با این برگه حفظ می‌کنید؟",
+    "description": "Heading of the small popup shown after the user cancelled Chrome's \"Muse started debugging this browser\" bar while no task was in progress and they were viewing a tab their AI assistant, called by its name, is connected to.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Ava"
+      }
+    }
+  },
+  "extensionDescription": {
+    "message": "عامل هوش مصنوعی شخصی‌تان در Chrome. وظایف را تحویل دهید، کارهای اضافی را از دستانتان خارج کنید و کنترل را حفظ کنید.",
+    "description": "Short description of the extension shown on the Chrome extensions page and the Chrome Web Store."
+  },
+  "extensionName": {
+    "message": "‏‏‫Muse از Meta",
+    "description": "Extension name shown in the Chrome toolbar, the extensions page, Chrome's debugging bar and the Chrome Web Store."
+  },
+  "extensionNameDev": {
+    "message": "Muse (توسعه)",
+    "description": "Extension name for internal development builds, shown in the Chrome toolbar and extensions page."
+  },
+  "menuAskMuse": {
+    "message": "درباره این صفحه از $NAME$ بپرسید",
+    "description": "Item in a web page's right-click menu: opens the side panel with the page's tab attached to the user's next message to their AI assistant, called by its name.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Nova"
+      }
+    }
+  },
+  "menuOpenMuse": {
+    "message": "باز کردن Muse در برگه",
+    "description": "Item in the side panel's menu that opens Muse, the user's AI assistant, in a full browser tab."
+  },
+  "menuReplyToMuse": {
+    "message": "پاسخ به $NAME$",
+    "description": "Item in the right-click menu of a page the user's AI assistant, called by its name, is working in or finished in: opens the side panel with a reply to that task started.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Nova"
+      }
+    }
+  },
+  "menuUseBrowser": {
+    "message": "استفاده از این مرورگر",
+    "description": "Switch in the side panel's menu and checkbox in the toolbar button's menu: lets Muse, the user's AI assistant, open and work in tabs in this browser."
+  },
+  "menuUseBrowserDetail": {
+    "message": "‏‫$NAME$ می‌تواند در گروه برگه خودش برای شما مرور کند.",
+    "description": "Explains the Use this browser switch: the user's AI assistant, called by its name, can browse in this browser, in a tab group of its own.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Nova"
+      }
+    }
+  },
+  "microphoneBlockedBody": {
+    "message": "کروم میکروفون را برای Muse مسدود می‌کند. آن را در تنظیمات سایت Muse مجاز کنید، سپس دوباره در پانل جانبی امتحان کنید.",
+    "description": "Shown on the microphone page when the user has blocked the microphone for the extension, so Chrome will not ask again."
+  },
+  "microphoneBody": {
+    "message": "‏Muse از میکروفون شما برای تماس‌های صوتی و املا در پانل کناری استفاده می‌کند. Chrome یک‌بار درخواست می‌کند.",
+    "description": "Explains, on the microphone page, why Muse needs the microphone; Chrome then shows its own permission prompt."
+  },
+  "microphoneDocumentTitle": {
+    "message": "میکروفون Muse",
+    "description": "Browser tab title of the extension page requesting microphone permission."
+  },
+  "microphoneTitle": {
+    "message": "به Muse اجازه دهید از میکروفون شما استفاده کند",
+    "description": "Heading of the page that asks the user to allow the microphone for voice calls with Muse, the user's AI assistant, in the browser's side panel."
+  },
+  "noticeUnreachableBody": {
+    "message": "اتصال اینترنت را بررسی کنید، سپس دوباره امتحان کنید.",
+    "description": "Body when no Muse server answered."
+  },
+  "noticeUnreachableBodyDev": {
+    "message": "وب Hatch را در localhost:3000 راه‌اندازی کنید، سپس دوباره امتحان کنید.",
+    "description": "Development builds: body when local Hatch web is not running."
+  },
+  "panelBarBrowserFailed": {
+    "message": "‫$NAME$ نمی‌تواند از این مرورگر استفاده کند",
+    "description": "Status at the top of the browser's side panel when the extension's browser support failed to start, so the user's AI assistant, called by its name, cannot work in this browser. Shown beside a Try again button.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Nova"
+      }
+    }
+  },
+  "panelBarReady": {
+    "message": "‏$NAME$ می‌تواند از این مرورگر استفاده کند",
+    "description": "Status at the top of the browser's side panel: the user's AI assistant, called by its name, may open and work in tabs in this browser.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Nova"
+      }
+    }
+  },
+  "panelBarWorking": {
+    "message": "‏‫$NAME$ در $COUNT$ برگه در‌حال کار است",
+    "description": "Status at the top of the browser's side panel while the user's AI assistant, called by its name, is working in several tabs of this browser.",
+    "placeholders": {
+      "COUNT": {
+        "content": "$2",
+        "example": "3"
+      },
+      "NAME": {
+        "content": "$1",
+        "example": "Nova"
+      }
+    }
+  },
+  "panelBarWorkingOne": {
+    "message": "‏‫$NAME$ در ۱ برگه در‌حال کار است",
+    "description": "Status at the top of the browser's side panel while the user's AI assistant, called by its name, is working in one tab of this browser.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Nova"
+      }
+    }
+  },
+  "panelConnecting": {
+    "message": "درحال اتصال به $NAME$…",
+    "description": "Shown under the user's AI assistant's avatar in the browser's side panel while the conversation is still loading after a few seconds.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Nova"
+      }
+    }
+  },
+  "panelFrameTitle": {
+    "message": "گفتگوی Muse",
+    "description": "Accessible name of the area of the side panel that shows the conversation with Muse, the user's AI assistant."
+  },
+  "panelLoadStalled": {
+    "message": "بارگیری مدتی Muse طول می‌کشد.",
+    "description": "Shown under the user's AI assistant's avatar in the browser's side panel when the conversation has not finished loading after several seconds, above a Reload button."
+  },
+  "panelMenu": {
+    "message": "بیشتر",
+    "description": "Accessible name of the button at the top right of the browser's side panel that opens a menu of extension options."
+  },
+  "panelSignedOutBody": {
+    "message": "برای گفتگو کردن در اینجا، در کنار هر صفحه، وارد سیستم Muse شوید.",
+    "description": "Shown in the side panel when nobody is signed in to Muse, the user's AI assistant, above a Sign in button."
+  },
+  "productName": {
+    "message": "‏Muse",
+    "description": "Product name, used in the side panel in place of the user's Muse's name when it has none yet."
+  },
+  "statusConnecting": {
+    "message": "در‌حال اتصال…",
+    "description": "Status: connecting to the user's Muse."
+  },
+  "statusDisconnected": {
+    "message": "استفاده از مرورگر غیرفعال شد",
+    "description": "Status: the user turned off Muse's use of this browser."
+  },
+  "statusError": {
+    "message": "اتصال برقرار نشد",
+    "description": "Status: connecting failed."
+  },
+  "statusSettingUp": {
+    "message": "در‌حال راه‌اندازی…",
+    "description": "Status: pairing this browser with the user's Muse account."
+  },
+  "statusSignedOut": {
+    "message": "از سیستم خارج شد",
+    "description": "Status: nobody is signed in to Muse in this browser."
+  },
+  "takeoverCancel": {
+    "message": "لغو",
+    "description": "Button that keeps the assistant connected to the tab."
+  },
+  "takeoverClose": {
+    "message": "قطع اتصال $NAME$ از این برگه",
+    "description": "Label of the × in the tab's top bar, which lets the user take the tab back from the assistant. The placeholder is the assistant's name.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Ava"
+      }
+    }
+  },
+  "takeoverConfirmDisconnect": {
+    "message": "ارتباط $NAME$ را از این برگه قطع می‌کنید؟",
+    "description": "Asked in the tab's top bar after the user pressed the ×, when the assistant can carry on without this tab or has already finished. The placeholder is the assistant's name.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Ava"
+      }
+    }
+  },
+  "takeoverConfirmStop": {
+    "message": "‏$NAME$ متوقف شود و ارتباطش از این برگه قطع شود؟",
+    "description": "Asked in the tab's top bar after the user pressed the ×, when this is the last tab of a task the assistant is still working on, so disconnecting also stops the task. The placeholder is the assistant's name.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Ava"
+      }
+    }
+  },
+  "takeoverCouldntFinish": {
+    "message": "‏‏$NAME$ کار را تمام نکرد",
+    "description": "Top bar of a tab the assistant still holds after its task failed. The placeholder is the assistant's name.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Ava"
+      }
+    }
+  },
+  "takeoverDisconnect": {
+    "message": "قطع اتصال",
+    "description": "Button that confirms taking the tab back from the assistant. The tab stays open."
+  },
+  "takeoverDone": {
+    "message": "تمام",
+    "description": "Button in the top bar that hands the tab back to the assistant so it continues the task."
+  },
+  "takeoverDoneLabel": {
+    "message": "برگرداندن کنترل به $NAME$",
+    "description": "Accessible label of the Done button. The placeholder is the assistant's name.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Ava"
+      }
+    }
+  },
+  "takeoverFailed": {
+    "message": "کنترل گرفته نشد. دوباره امتحان کنید.",
+    "description": "Shown briefly in the tab's top bar when taking control from the assistant failed."
+  },
+  "takeoverFinished": {
+    "message": "‏$NAME$ تمام شد",
+    "description": "Top bar of a tab the assistant still holds after finishing its task, so it can continue there. The placeholder is the assistant's name.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Ava"
+      }
+    }
+  },
+  "takeoverHint": {
+    "message": "برای کنترل کردن، کلیک کنید",
+    "description": "Pill under the pointer in a tab the assistant is using. Clicking anywhere in the tab pauses the assistant and gives the user the tab."
+  },
+  "takeoverInControl": {
+    "message": "کنترل در دست شماست",
+    "description": "Top bar of a tab the user took over from the assistant."
+  },
+  "takeoverNeedsYou": {
+    "message": "به کمک شما نیاز دارد",
+    "description": "Shown next to the assistant's name when it is waiting for the user to take over, for example to sign in."
+  },
+  "takeoverPaused": {
+    "message": "‏$NAME$ موقتاً متوقف شده است",
+    "description": "Next to \"You're in control\" while the user drives a tab. The placeholder is the assistant's name.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Ava"
+      }
+    }
+  },
+  "takeoverReclaimed": {
+    "message": "‏$NAME$ کنترل را پس گرفت",
+    "description": "Shown briefly when the assistant resumed on its own while the user had control, for example after a long pause. The placeholder is the assistant's name.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Ava"
+      }
+    }
+  },
+  "takeoverResuming": {
+    "message": "در‌حال ازسرگیری…",
+    "description": "Shown in the tab's top bar after the user pressed Done, until the assistant continues."
+  },
+  "takeoverShared": {
+    "message": "با $NAME$ اشتراک‌گذاری شد",
+    "description": "Top bar of a browser tab the user gave the assistant, before it starts working there; the user can keep using the page. The placeholder is the assistant's name.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Ava"
+      }
+    }
+  },
+  "takeoverStopped": {
+    "message": "‏$NAME$ متوقف شد",
+    "description": "Top bar of a tab the assistant still holds after its task was stopped. The placeholder is the assistant's name.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Ava"
+      }
+    }
+  },
+  "takeoverWorking": {
+    "message": "در‌حال کار…",
+    "description": "Shown next to the assistant's name in a tab it controls, before it says what it is doing."
+  },
+  "welcomeBrowseBody": {
+    "message": "برگه‌های Muse در گروه خودش باز خواهد شد. Muse بااستفاده از حساب‌هایی که قبلاً وارد آن‌ها شده‌اید، در مرورگر Chrome شما کار خواهد کرد.",
+    "description": "Body of the second tour step. 'Group' is a Chrome tab group. It is required legal disclosure: translate the meaning exactly. 'Muse' is the product name; keep it as is."
+  },
+  "welcomeBrowseFootnote": {
+    "message": "وقتی Muse از Chrome استفاده می‌کند، مرورگر و وب‌سایت‌هایی که Muse بازدید می‌کند ممکن است اطلاعاتی را جمع‌آوری کنند. از هر حسابی که نمی‌خواهید Muse از آن استفاده کند خارج شوید. $LEARN_MORE$.",
+    "description": "Fine print under the second tour step, above its buttons. LEARN_MORE is a link; move it as the language needs. It is required legal disclosure: translate the meaning exactly. 'Muse' is the product name; keep it as is.",
+    "placeholders": {
+      "LEARN_MORE": {
+        "content": "$1",
+        "example": "Learn more"
+      }
+    }
+  },
+  "welcomeBrowseTitle": {
+    "message": "‏Muse می‌تواند مستقیماً در Chrome شما مرور کند",
+    "description": "Title of the second tour step: Muse can open and use tabs in the user's own Chrome browser, with their accounts and sign-ins. 'Muse' is the product name; keep it as is."
+  },
+  "welcomeHello": {
+    "message": "سلام، من $NAME$ هستم",
+    "description": "Shown once in the browser's side panel under the avatar of the user's AI assistant right after they sign in, in its voice, before a short tour.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Nova"
+      }
+    }
+  },
+  "welcomeLearnMoreLink": {
+    "message": "بیشتر بدانید",
+    "description": "Link in the tour's fine print to the help article about how Muse browses the web."
+  },
+  "welcomeProgress": {
+    "message": "مرحله $STEP$ از $COUNT$",
+    "description": "Read by screen readers for the tour's progress dots.",
+    "placeholders": {
+      "COUNT": {
+        "content": "$2",
+        "example": "3"
+      },
+      "STEP": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "welcomeSettingsLink": {
+    "message": "تنظیمات",
+    "description": "Link in the tour's fine print to where the user decides whether their interactions with Muse can be used to improve AI at Meta."
+  },
+  "welcomeSidebarBody": {
+    "message": "از هر صفحه‌ای که باز می‌کنید با Muse گفتگو کنید.",
+    "description": "Body of the first tour step, under its title."
+  },
+  "welcomeSidebarFootnote": {
+    "message": "اطلاعاتی که برای تکالیفتان استفاده می‌شود بخشی از تعاملاتتان با Muse است که ممکن است برای بهبود هوش مصنوعی در Meta استفاده کنیم. می‌توانید این مورد را در $SETTINGS$ مدیریت کنید. $LEARN_MORE$.",
+    "description": "Fine print under the first tour step, above its buttons. SETTINGS and LEARN_MORE are links; move them as the language needs. It is required legal disclosure: translate the meaning exactly. 'Muse' is the product name; keep it as is.",
+    "placeholders": {
+      "LEARN_MORE": {
+        "content": "$2",
+        "example": "Learn more"
+      },
+      "SETTINGS": {
+        "content": "$1",
+        "example": "Settings"
+      }
+    }
+  },
+  "welcomeSidebarTitle": {
+    "message": "‏Muse در این نوار جانبی قرار دارد",
+    "description": "Title of the first step of a short tour in Chrome's side panel. 'Muse' is the product name; keep it as is."
+  },
+  "welcomeTakeBackBody": {
+    "message": "می‌توانید در هر‌زمان فعالیت Muse را در مرورگر مشاهده کنید، موقتاً متوقف کنید یا کنترل آن را دردست بگیرید. برای کنترل کردن، برگه‌ای از گروه Muse را بکشید.",
+    "description": "Body of the third tour step. 'Group' is a Chrome tab group. It is required legal disclosure: translate the meaning exactly. 'Muse' is the product name; keep it as is."
+  },
+  "welcomeTakeBackTitle": {
+    "message": "هر‌وقت خواستید کنترل را دردست بگیرید",
+    "description": "Title of the third tour step: the user can take control from Muse at any time."
+  }
+}

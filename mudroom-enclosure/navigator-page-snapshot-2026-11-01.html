@@ -1,0 +1,945 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Mudroom vFINAL Assembly Navigator & Staging Hub</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen flex flex-col select-none font-sans pb-16">
+
+  <!-- Sticky Global Header -->
+  <header class="bg-slate-900 border-b border-slate-800 px-3 py-2 sticky top-0 z-30 flex items-center justify-between gap-2 shadow-md">
+    <button id="prevBtn" onclick="changeStep(-1)"
+      class="bg-slate-800 active:bg-slate-700 disabled:opacity-30 px-3 py-2 rounded-lg font-bold text-xs border border-slate-700 shrink-0">
+      &lt; Prev
+    </button>
+
+    <div class="text-center flex-1 truncate px-1 cursor-pointer" onclick="toggleViewMode()">
+      <div class="text-[10px] uppercase tracking-wider text-orange-400 font-bold" id="stepEvening">PRE-ASSEMBLY</div>
+      <div class="text-sm font-extrabold truncate" id="stepHeader">📦 Staging &amp; Hardware Kitting</div>
+    </div>
+
+    <button id="nextBtn" onclick="changeStep(1)"
+      class="bg-slate-800 active:bg-slate-700 disabled:opacity-30 px-3 py-2 rounded-lg font-bold text-xs border border-slate-700 shrink-0">
+      Next &gt;
+    </button>
+  </header>
+
+  <!-- Navigation Mode Bar -->
+  <nav class="bg-slate-900/90 border-b border-slate-800 px-3 py-1.5 flex items-center justify-between gap-2 text-xs">
+    <div class="flex items-center gap-1.5">
+      <button id="tabStagingBtn" onclick="switchToStaging()"
+        class="px-2.5 py-1 rounded-md font-bold text-xs border transition bg-orange-600 text-white border-orange-500">
+        📦 Staging &amp; Bags
+      </button>
+      <button id="tabStepsBtn" onclick="switchToStep(0)"
+        class="px-2.5 py-1 rounded-md font-bold text-xs border transition bg-slate-800 text-slate-300 border-slate-700 hover:text-white">
+        🔨 Steps 1–12
+      </button>
+    </div>
+
+    <div class="flex items-center gap-2">
+      <span id="bleStatusBadge" class="text-[11px] font-mono text-amber-400 truncate max-w-[140px]">BLE: Disconnected</span>
+      <button onclick="ensureBlePrinterConnected()" class="text-[10px] bg-slate-800 hover:bg-slate-700 border border-slate-700 px-2 py-0.5 rounded font-bold text-slate-200">
+        Pair
+      </button>
+    </div>
+  </nav>
+
+  <!-- Step Pills Scroller -->
+  <div id="stepPills" class="bg-slate-900/60 px-3 py-1.5 flex gap-1.5 overflow-x-auto border-b border-slate-800/80 scrollbar-none"></div>
+
+  <!-- MAIN CONTAINER -->
+  <main class="flex-1 flex flex-col p-3 gap-3 max-w-xl mx-auto w-full">
+
+    <!-- ===================================================================== -->
+    <!-- VIEW A: STAGING & KITTING HUB (STEP 0) -->
+    <!-- ===================================================================== -->
+    <div id="stagingView" class="space-y-3">
+
+      <!-- Staging Hero & Batch Actions -->
+      <section class="bg-gradient-to-br from-slate-900 to-slate-900/90 rounded-xl p-3.5 border border-slate-800 space-y-3 shadow-sm">
+        <div class="flex items-start justify-between gap-2">
+          <div>
+            <h1 class="text-sm font-bold text-white flex items-center gap-1.5">
+              <span>📦 Pre-Assembly Material Separation</span>
+            </h1>
+            <p class="text-xs text-slate-300 mt-0.5 leading-relaxed">
+              Separate fasteners into 11 labeled Ziploc bags, stage lumber offcuts, and verify tools before building.
+            </p>
+          </div>
+          <span class="text-[10px] uppercase font-mono bg-orange-500/20 text-orange-400 border border-orange-500/40 px-2 py-0.5 rounded-full shrink-0 font-bold">
+            vFINAL Rev A
+          </span>
+        </div>
+
+        <!-- Metric Badges -->
+        <div class="grid grid-cols-3 gap-2 text-center text-xs">
+          <div class="bg-slate-950/70 p-2 rounded-lg border border-slate-800">
+            <div class="text-[10px] text-slate-400 uppercase font-semibold">Hardware Bags</div>
+            <div class="text-base font-extrabold text-orange-400 font-mono" id="stagedBagsCount">0 / 11</div>
+          </div>
+          <div class="bg-slate-950/70 p-2 rounded-lg border border-slate-800">
+            <div class="text-[10px] text-slate-400 uppercase font-semibold">Pairs Windows</div>
+            <div class="text-base font-extrabold text-sky-400 font-mono">4 (Jimmy)</div>
+          </div>
+          <div class="bg-slate-950/70 p-2 rounded-lg border border-slate-800">
+            <div class="text-[10px] text-slate-400 uppercase font-semibold">Cut Parts</div>
+            <div class="text-base font-extrabold text-emerald-400 font-mono" id="printedPartsCount">0 / 27</div>
+          </div>
+        </div>
+
+        <!-- Batch Print Controls -->
+        <div class="space-y-1.5 pt-1">
+          <button onclick="printAllBagLabels()"
+            class="w-full py-2.5 px-3 rounded-lg font-bold text-xs bg-orange-600 hover:bg-orange-500 active:bg-orange-700 text-white flex items-center justify-center gap-2 shadow">
+            <span>🖨️ Print All 11 Hardware Bag Labels (PT-210)</span>
+          </button>
+          <button onclick="printAllLumberLabels()"
+            class="w-full py-2 px-3 rounded-lg font-semibold text-xs bg-slate-800 hover:bg-slate-700 active:bg-slate-700 text-slate-200 border border-slate-700 flex items-center justify-center gap-2">
+            <span>🏷️ Print All 27 Lumber / Cladding Labels</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Thermal Label Live Preview Section -->
+      <section class="bg-slate-900 rounded-xl p-3 border border-slate-800 flex flex-col items-center gap-2">
+        <div class="w-full flex justify-between items-center text-[11px] text-slate-400">
+          <span class="font-semibold text-slate-300">PT-210 Active Label Preview (384 dots)</span>
+          <span id="labelPreviewTitle" class="text-orange-400 font-mono truncate max-w-[180px]">BAG-1</span>
+        </div>
+        <canvas id="labelCanvas" width="384" height="192" class="bg-white rounded border border-slate-700 w-full max-w-[340px] h-auto shadow-inner"></canvas>
+      </section>
+
+      <!-- Section: Crew & Personnel Schedule (Solo vs. Pairs) -->
+      <section class="bg-slate-900 rounded-xl p-3.5 border border-slate-800 space-y-2.5">
+        <div class="flex items-center justify-between">
+          <h2 class="text-xs font-bold uppercase tracking-wider text-slate-300 flex items-center gap-1.5">
+            <span>👥 Personnel Schedule: Solo vs. Pairs</span>
+          </h2>
+          <span class="text-[11px] text-sky-400 font-medium">4 Windows with Jimmy</span>
+        </div>
+        <div id="crewScheduleList" class="space-y-2 text-xs"></div>
+      </section>
+
+      <!-- Section: Hardware Bags Station -->
+      <section class="bg-slate-900 rounded-xl p-3.5 border border-slate-800 space-y-3">
+        <div class="flex items-center justify-between">
+          <div>
+            <h2 class="text-xs font-bold uppercase tracking-wider text-slate-300">
+              🗂️ Hardware Bagging Station (11 Bags)
+            </h2>
+            <p class="text-[11px] text-slate-400 mt-0.5">Separate all screws, angles, and ties into labeled gallon Ziplocs.</p>
+          </div>
+          <button onclick="resetBagChecks()" class="text-[10px] text-slate-500 hover:text-slate-400 underline">Reset</button>
+        </div>
+
+        <div id="bagsListContainer" class="space-y-2.5"></div>
+      </section>
+
+      <!-- Section: Master Tool Kit Checklist -->
+      <section class="bg-slate-900 rounded-xl p-3.5 border border-slate-800 space-y-2.5">
+        <div class="flex items-center justify-between">
+          <div>
+            <h2 class="text-xs font-bold uppercase tracking-wider text-slate-300">
+              🛠️ Required Tools &amp; Bit Checklist
+            </h2>
+            <p class="text-[11px] text-slate-400 mt-0.5">Check off tools as you stage them in your work bucket.</p>
+          </div>
+          <span id="toolsGatheredCount" class="text-xs font-mono text-emerald-400 font-bold">0 / 18</span>
+        </div>
+
+        <div id="toolsCategoriesContainer" class="space-y-3"></div>
+      </section>
+
+      <!-- Section: Lumber & Panel Stock Summary -->
+      <section class="bg-slate-900 rounded-xl p-3.5 border border-slate-800 space-y-2.5">
+        <div class="flex items-center justify-between">
+          <h2 class="text-xs font-bold uppercase tracking-wider text-slate-300">
+            📐 Cut Lumber &amp; Panel Stock (27 Pieces)
+          </h2>
+          <span class="text-[11px] text-slate-400">100% 90° Square Cuts</span>
+        </div>
+        <div id="stockSummaryContainer" class="space-y-2"></div>
+      </section>
+
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- VIEW B: STEP-BY-STEP ASSEMBLY NAVIGATOR (STEPS 1–12) -->
+    <!-- ===================================================================== -->
+    <div id="stepNavigatorView" class="hidden space-y-3">
+
+      <!-- 3D Render Box -->
+      <div class="relative bg-slate-900 rounded-xl border border-slate-800 overflow-hidden aspect-[4/3] flex items-center justify-center group cursor-pointer"
+           onclick="openFullRender()" title="Tap to open full-resolution 3D CAD render">
+        <img id="stepRenderImg" src="/static/renders/step_1.png" alt="OpenSCAD Step Render"
+          class="w-full h-full object-contain transition-transform duration-200 group-hover:scale-[1.02]"
+          onerror="this.style.display='none'; document.getElementById('imgFallback').style.display='flex';" />
+        <div id="imgFallback" class="hidden flex-col items-center justify-center text-slate-500 p-6 text-center text-xs">
+          <span class="text-orange-400 font-mono mb-1">Render Pending</span>
+          Run <code class="bg-slate-800 px-1.5 py-0.5 rounded text-slate-300">./scripts/render_steps.sh</code>
+        </div>
+        <span id="doneBadge" class="hidden absolute top-2.5 right-2.5 bg-emerald-600/90 text-white text-[11px] font-bold px-2.5 py-1 rounded-full shadow">
+          COMPLETED ✓
+        </span>
+        <div class="absolute bottom-2 left-2 bg-slate-950/80 text-slate-400 text-[10px] px-2 py-0.5 rounded border border-slate-800 pointer-events-none">
+          🔍 Tap to zoom full 3D CAD
+        </div>
+      </div>
+
+      <!-- Step Summary & Hardware Card -->
+      <section class="bg-slate-900 rounded-xl p-3.5 border border-slate-800 space-y-2.5">
+        <p id="stepSummary" class="text-xs text-slate-300 leading-relaxed"></p>
+
+        <div class="bg-slate-950/70 p-2.5 rounded-lg border border-slate-800/80">
+          <div class="flex items-center justify-between mb-1.5">
+            <h3 class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Required Bag &amp; Fasteners</h3>
+            <span id="stepLinkedBagBadge" class="text-[11px] font-mono text-orange-400 font-bold cursor-pointer" onclick="jumpToLinkedBag()"></span>
+          </div>
+          <ul id="fastenerList" class="text-xs text-amber-300 space-y-1 list-disc list-inside"></ul>
+        </div>
+      </section>
+
+      <!-- Active Parts & Label Printing -->
+      <section class="bg-slate-900 rounded-xl p-3.5 border border-slate-800 space-y-2.5">
+        <div class="flex items-center justify-between">
+          <h3 class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Active Stock Pieces &amp; Labels</h3>
+          <button onclick="printAllStepLabels()"
+            class="text-xs bg-orange-600 hover:bg-orange-500 active:bg-orange-700 text-white font-bold px-2.5 py-1 rounded-md">
+            Print Step Labels
+          </button>
+        </div>
+        <div id="partsContainer" class="space-y-2"></div>
+      </section>
+
+      <!-- Step Mark Completed Button -->
+      <footer class="pt-1">
+        <button id="toggleDoneBtn" onclick="toggleStepCompleted()"
+          class="w-full py-3.5 rounded-xl font-bold text-sm transition bg-emerald-600 active:bg-emerald-500 text-white shadow-md">
+          MARK STEP AS COMPLETED
+        </button>
+      </footer>
+
+    </div>
+
+  </main>
+
+  <!-- Scratch QR container for canvas rendering -->
+  <div id="qrScratch" class="hidden"></div>
+
+  <script>
+    let stepsData = [];
+    let stagingData = null;
+    let currentStepIndex = -1; // -1 = Staging Mode, 0..11 = Steps 1..12
+    let bleCharacteristic = null;
+
+    const STORAGE_KEY = "mudroom_vfinal_progress_v2";
+    const state = JSON.parse(localStorage.getItem(STORAGE_KEY) || JSON.stringify({
+      completedSteps: {},
+      printedParts: {},
+      stagedBags: {},
+      gatheredTools: {}
+    }));
+
+    function saveState() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      updateMetricCounts();
+    }
+
+    async function initApp() {
+      try {
+        const [stepsRes, stagingRes] = await Promise.all([
+          fetch("/data/steps.json"),
+          fetch("/data/staging.json")
+        ]);
+        stepsData = await stepsRes.json();
+        stagingData = await stagingRes.json();
+
+        // Check hash
+        const hash = window.location.hash;
+        if (hash.startsWith("#step=")) {
+          const stepNum = parseInt(hash.replace("#step=", ""), 10);
+          if (stepNum >= 1 && stepNum <= stepsData.length) {
+            currentStepIndex = stepNum - 1;
+          }
+        } else if (hash === "#staging" || hash === "" || hash === "#") {
+          currentStepIndex = -1;
+        }
+
+        renderApp();
+      } catch (err) {
+        console.error("Initialization failed:", err);
+      }
+    }
+
+    function renderApp() {
+      renderPills();
+      updateMetricCounts();
+
+      if (currentStepIndex === -1) {
+        // Render Staging View
+        document.getElementById("stagingView").classList.remove("hidden");
+        document.getElementById("stepNavigatorView").classList.add("hidden");
+
+        document.getElementById("tabStagingBtn").className = "px-2.5 py-1 rounded-md font-bold text-xs border transition bg-orange-600 text-white border-orange-500";
+        document.getElementById("tabStepsBtn").className = "px-2.5 py-1 rounded-md font-bold text-xs border transition bg-slate-800 text-slate-300 border-slate-700 hover:text-white";
+
+        document.getElementById("stepEvening").textContent = "PRE-ASSEMBLY";
+        document.getElementById("stepHeader").textContent = "📦 Staging & Hardware Kitting";
+
+        document.getElementById("prevBtn").disabled = true;
+        document.getElementById("nextBtn").disabled = false;
+
+        renderStagingContent();
+      } else {
+        // Render Step View
+        document.getElementById("stagingView").classList.add("hidden");
+        document.getElementById("stepNavigatorView").classList.remove("hidden");
+
+        document.getElementById("tabStagingBtn").className = "px-2.5 py-1 rounded-md font-bold text-xs border transition bg-slate-800 text-slate-300 border-slate-700 hover:text-white";
+        document.getElementById("tabStepsBtn").className = "px-2.5 py-1 rounded-md font-bold text-xs border transition bg-orange-600 text-white border-orange-500";
+
+        document.getElementById("prevBtn").disabled = false;
+        document.getElementById("nextBtn").disabled = currentStepIndex === stepsData.length - 1;
+
+        renderStepContent();
+      }
+    }
+
+    function renderPills() {
+      const pills = document.getElementById("stepPills");
+      const isStaging = currentStepIndex === -1;
+      const stagingCls = isStaging
+        ? "bg-orange-600 text-white border-orange-400"
+        : "bg-slate-800 text-slate-400 border-slate-700";
+
+      let html = `<button onclick="switchToStaging()" class="px-2.5 py-1 rounded text-xs font-bold font-mono border shrink-0 ${stagingCls}">📦 STAGING</button>`;
+
+      html += stepsData.map((s, idx) => {
+        const isDone = !!state.completedSteps[s.step];
+        const isCurrent = idx === currentStepIndex;
+        const cls = isCurrent
+          ? "bg-orange-600 text-white border-orange-400"
+          : isDone
+          ? "bg-emerald-900/70 text-emerald-200 border-emerald-700"
+          : "bg-slate-800 text-slate-400 border-slate-700";
+        return `<button onclick="switchToStep(${idx})" class="px-2.5 py-1 rounded text-xs font-mono border shrink-0 ${cls}">${s.step}${isDone ? '✓' : ''}</button>`;
+      }).join("");
+
+      pills.innerHTML = html;
+    }
+
+    function switchToStaging() {
+      currentStepIndex = -1;
+      window.location.hash = "staging";
+      renderApp();
+    }
+
+    function switchToStep(idx) {
+      currentStepIndex = idx;
+      window.location.hash = `step=${stepsData[currentStepIndex].step}`;
+      renderApp();
+    }
+
+    function changeStep(delta) {
+      if (currentStepIndex === -1 && delta > 0) {
+        switchToStep(0);
+        return;
+      }
+      const target = currentStepIndex + delta;
+      if (target >= 0 && target < stepsData.length) {
+        switchToStep(target);
+      } else if (target < 0) {
+        switchToStaging();
+      }
+    }
+
+    function toggleViewMode() {
+      if (currentStepIndex === -1) {
+        switchToStep(0);
+      } else {
+        switchToStaging();
+      }
+    }
+
+    function updateMetricCounts() {
+      if (!stagingData) return;
+      const stagedCount = Object.values(state.stagedBags || {}).filter(Boolean).length;
+      const elBags = document.getElementById("stagedBagsCount");
+      if (elBags) elBags.textContent = `${stagedCount} / ${stagingData.bags.length}`;
+
+      const printedCount = Object.values(state.printedParts || {}).filter(Boolean).length;
+      const elParts = document.getElementById("printedPartsCount");
+      if (elParts) elParts.textContent = `${printedCount} / 27`;
+
+      const gatheredCount = Object.values(state.gatheredTools || {}).filter(Boolean).length;
+      const elTools = document.getElementById("toolsGatheredCount");
+      let totalTools = 0;
+      stagingData.tools_master.forEach(c => totalTools += c.items.length);
+      if (elTools) elTools.textContent = `${gatheredCount} / ${totalTools}`;
+    }
+
+    // =========================================================================
+    // STAGING VIEW RENDERER
+    // =========================================================================
+    function renderStagingContent() {
+      if (!stagingData) return;
+
+      // 1. Crew Schedule
+      const schedContainer = document.getElementById("crewScheduleList");
+      schedContainer.innerHTML = stagingData.crew_schedule.pairs_windows.map(w => `
+        <div class="bg-slate-950/80 p-2.5 rounded-lg border border-slate-800 space-y-1">
+          <div class="flex items-center justify-between">
+            <div class="flex items-center gap-2">
+              <span class="font-bold text-sky-400">${w.window}: ${w.title}</span>
+              <span class="text-[10px] bg-sky-950 text-sky-300 border border-sky-800 px-1.5 py-0.2 rounded font-mono">${w.duration}</span>
+            </div>
+            <span class="text-[11px] text-slate-400">${w.evening} • Step ${w.step}</span>
+          </div>
+          <div class="text-[11px] text-slate-300"><strong>Jimmy's Role:</strong> ${w.role_jimmy}</div>
+          <div class="text-[11px] text-amber-400/90"><strong>Solo Pre-req:</strong> ${w.pre_reqs_solo}</div>
+        </div>
+      `).join("");
+
+      // 2. Hardware Bags
+      const bagsContainer = document.getElementById("bagsListContainer");
+      bagsContainer.innerHTML = stagingData.bags.map(b => {
+        const isStaged = !!(state.stagedBags && state.stagedBags[b.id]);
+        const isPairs = b.crew_badge === "PAIRS";
+        return `
+          <div class="bg-slate-950/90 rounded-lg p-3 border ${isStaged ? 'border-emerald-700/60' : 'border-slate-800'} space-y-2">
+            <div class="flex items-start justify-between gap-2">
+              <div class="cursor-pointer flex-1" onclick="previewBagLabel('${b.id}')">
+                <div class="flex items-center gap-2">
+                  <span class="font-mono font-extrabold text-sm text-orange-400">${b.id}</span>
+                  <span class="text-xs font-bold text-white">${b.name}</span>
+                </div>
+                <div class="flex items-center gap-2 mt-0.5">
+                  <span class="text-[10px] font-mono px-1.5 py-0.2 rounded font-bold ${
+                    isPairs ? 'bg-sky-950 text-sky-300 border border-sky-800' : 'bg-emerald-950 text-emerald-300 border border-emerald-800'
+                  }">
+                    ${b.crew}
+                  </span>
+                  <span class="text-[11px] text-slate-400">${b.evening} • Step ${b.step}</span>
+                </div>
+              </div>
+              <label class="flex items-center gap-1.5 cursor-pointer bg-slate-900 border border-slate-700 px-2 py-1 rounded text-xs shrink-0">
+                <input type="checkbox" onchange="toggleBagStaged('${b.id}')" ${isStaged ? 'checked' : ''} class="accent-emerald-500 rounded">
+                <span class="text-[11px] ${isStaged ? 'text-emerald-400 font-bold' : 'text-slate-400'}">Staged</span>
+              </label>
+            </div>
+
+            <p class="text-[11px] text-slate-300 leading-tight">${b.summary}</p>
+
+            <div class="bg-slate-900/60 p-2 rounded border border-slate-800/80 text-[11px] space-y-1">
+              <div class="text-[10px] font-bold uppercase tracking-wider text-amber-400">Bag Hardware Contents:</div>
+              <ul class="text-slate-300 list-disc list-inside space-y-0.5">
+                ${b.fasteners.map(f => `<li>${f}</li>`).join("")}
+              </ul>
+            </div>
+
+            <div class="flex items-center justify-between text-[11px] text-slate-400 pt-1">
+              <span class="truncate max-w-[200px]">Parts: <strong class="text-slate-300 font-mono">${b.parts.join(", ")}</strong></span>
+              <button onclick="printSingleBag('${b.id}')"
+                class="px-2.5 py-1 rounded font-bold text-xs bg-orange-600 hover:bg-orange-500 active:bg-orange-700 text-white shrink-0">
+                Print Bag Label
+              </button>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      // 3. Tools Checklist
+      const toolsContainer = document.getElementById("toolsCategoriesContainer");
+      toolsContainer.innerHTML = stagingData.tools_master.map(cat => `
+        <div class="space-y-1.5">
+          <h3 class="text-[11px] font-bold uppercase tracking-wider text-slate-400">${cat.category}</h3>
+          <div class="grid grid-cols-1 gap-1.5">
+            ${cat.items.map(t => {
+              const isGathered = !!(state.gatheredTools && state.gatheredTools[t.name]);
+              return `
+                <label class="flex items-start gap-2 p-2 rounded bg-slate-950/70 border border-slate-800/80 cursor-pointer hover:bg-slate-800/50">
+                  <input type="checkbox" onchange="toggleToolGathered('${t.name}')" ${isGathered ? 'checked' : ''} class="mt-0.5 accent-emerald-500 rounded">
+                  <div class="flex-1 text-xs">
+                    <div class="font-semibold ${isGathered ? 'text-emerald-300 line-through' : 'text-slate-200'}">${t.name}</div>
+                    <div class="text-[10px] text-slate-400 leading-tight">${t.role}</div>
+                  </div>
+                </label>
+              `;
+            }).join("")}
+          </div>
+        </div>
+      `).join("");
+
+      // 4. Stock & Cut Pieces summary
+      const stockContainer = document.getElementById("stockSummaryContainer");
+      const allParts = [];
+      stepsData.forEach(s => s.parts.forEach(p => allParts.push({ ...p, step: s.step, evening: s.evening })));
+
+      stockContainer.innerHTML = allParts.map((p, idx) => {
+        const isPrinted = !!(state.printedParts && state.printedParts[p.id]);
+        return `
+          <div class="flex items-center justify-between bg-slate-950/70 p-2 rounded border border-slate-800 text-xs">
+            <div class="cursor-pointer" onclick="drawLumberLabelToCanvas('${p.id}', '${p.dim}', '${p.stock}', ${p.step}, '${p.evening}', '${p.role}')">
+              <span class="font-mono font-bold text-orange-400 mr-1.5">${p.id}</span>
+              <span class="bg-slate-800 px-1 py-0.2 rounded font-mono text-[11px] mr-1.5">${p.dim} mm</span>
+              <span class="text-slate-400 text-[11px]">${p.stock}</span>
+              <div class="text-[10px] text-slate-400 mt-0.5">${p.role}</div>
+            </div>
+            <button onclick="printLumberPartDirect('${p.id}', '${p.dim}', '${p.stock}', ${p.step}, '${p.evening}', '${p.role}')"
+              class="px-2 py-1 rounded text-[11px] font-bold ${
+                isPrinted ? 'bg-slate-800 text-emerald-400 border border-emerald-700/60' : 'bg-blue-600 active:bg-blue-500 text-white'
+              }">
+              ${isPrinted ? 'REPRINT' : 'PRINT'}
+            </button>
+          </div>
+        `;
+      }).join("");
+
+      // Preview Bag 1 by default
+      previewBagLabel("BAG-1");
+    }
+
+    function toggleBagStaged(bagId) {
+      state.stagedBags = state.stagedBags || {};
+      state.stagedBags[bagId] = !state.stagedBags[bagId];
+      saveState();
+      renderStagingContent();
+    }
+
+    function resetBagChecks() {
+      if (confirm("Reset all staged bag checkmarks?")) {
+        state.stagedBags = {};
+        saveState();
+        renderStagingContent();
+      }
+    }
+
+    function toggleToolGathered(toolName) {
+      state.gatheredTools = state.gatheredTools || {};
+      state.gatheredTools[toolName] = !state.gatheredTools[toolName];
+      saveState();
+      renderStagingContent();
+    }
+
+    // =========================================================================
+    // STEP VIEW RENDERER
+    // =========================================================================
+    function renderStepContent() {
+      const stepObj = stepsData[currentStepIndex];
+      document.getElementById("stepEvening").textContent = stepObj.evening;
+      document.getElementById("stepHeader").textContent = `Step ${stepObj.step}: ${stepObj.title}`;
+      document.getElementById("stepSummary").textContent = stepObj.summary;
+
+      const img = document.getElementById("stepRenderImg");
+      const fallback = document.getElementById("imgFallback");
+      img.style.display = "block";
+      fallback.style.display = "none";
+      img.src = `/static/renders/step_${stepObj.step}.png?v=${Date.now()}`;
+
+      // Fasteners
+      document.getElementById("fastenerList").innerHTML = stepObj.fasteners
+        .map(f => `<li>${f}</li>`).join("");
+
+      // Linked Bag badge
+      const linkedBag = stagingData ? stagingData.bags.find(b => b.step === stepObj.step) : null;
+      const bagBadge = document.getElementById("stepLinkedBagBadge");
+      if (linkedBag) {
+        bagBadge.textContent = `📦 Open ${linkedBag.id} (${linkedBag.crew_badge})`;
+        bagBadge.title = "Jump to hardware bag in Staging";
+      } else {
+        bagBadge.textContent = "";
+      }
+
+      // Parts
+      const partsHtml = stepObj.parts.map((p, idx) => {
+        const printed = !!state.printedParts[p.id];
+        return `
+          <div class="flex items-center justify-between bg-slate-950/80 p-2.5 rounded-lg border border-slate-800">
+            <div onclick="drawLumberLabelToCanvas('${p.id}', '${p.dim}', '${p.stock}', ${stepObj.step}, '${stepObj.evening}', '${p.role}')" class="cursor-pointer flex-1 pr-2">
+              <div class="flex items-center gap-2">
+                <span class="font-mono font-bold text-sm text-orange-400">${p.id}</span>
+                <span class="text-xs bg-slate-800 px-1.5 py-0.5 rounded font-mono">${p.dim} mm</span>
+                <span class="text-[11px] text-slate-400">${p.stock}</span>
+              </div>
+              <div class="text-xs text-slate-300 mt-0.5">${p.role}</div>
+            </div>
+            <button onclick="printSinglePart(${idx})"
+              class="px-3 py-2 rounded-lg font-bold text-xs shrink-0 border ${
+                printed
+                  ? 'bg-slate-800 text-emerald-400 border-emerald-700/60'
+                  : 'bg-blue-600 active:bg-blue-500 text-white border-blue-500'
+              }">
+              ${printed ? 'REPRINT' : 'PRINT PT-210'}
+            </button>
+          </div>
+        `;
+      }).join("");
+      document.getElementById("partsContainer").innerHTML = partsHtml;
+
+      const isCompleted = !!state.completedSteps[stepObj.step];
+      const doneBadge = document.getElementById("doneBadge");
+      const toggleBtn = document.getElementById("toggleDoneBtn");
+      doneBadge.classList.toggle("hidden", !isCompleted);
+      if (isCompleted) {
+        toggleBtn.textContent = "STEP COMPLETED (TAP TO UNDO)";
+        toggleBtn.className = "w-full py-3.5 rounded-xl font-bold text-sm transition bg-slate-800 text-emerald-400 border border-emerald-700";
+      } else {
+        toggleBtn.textContent = "MARK STEP AS COMPLETED";
+        toggleBtn.className = "w-full py-3.5 rounded-xl font-bold text-sm transition bg-emerald-600 active:bg-emerald-500 text-white";
+      }
+
+      if (stepObj.parts.length > 0) {
+        const p = stepObj.parts[0];
+        drawLumberLabelToCanvas(p.id, p.dim, p.stock, stepObj.step, stepObj.evening, p.role);
+      }
+    }
+
+    function jumpToLinkedBag() {
+      switchToStaging();
+    }
+
+    function openFullRender() {
+      if (currentStepIndex >= 0) {
+        const stepNum = stepsData[currentStepIndex].step;
+        window.open(`/static/renders/step_${stepNum}.png`, '_blank');
+      }
+    }
+
+    function toggleStepCompleted() {
+      const stepNum = stepsData[currentStepIndex].step;
+      state.completedSteps[stepNum] = !state.completedSteps[stepNum];
+      saveState();
+      renderStepContent();
+      renderPills();
+    }
+
+    // =========================================================================
+    // LABEL CANVAS RENDERING (PT-210 384x192)
+    // =========================================================================
+    async function drawBagLabelToCanvas(bag) {
+      document.getElementById("labelPreviewTitle").textContent = `${bag.id} (${bag.crew_badge})`;
+      const canvas = document.getElementById("labelCanvas");
+      const ctx = canvas.getContext("2d", { willReadFrequently: true });
+      canvas.width = 384;
+      canvas.height = 192;
+
+      ctx.fillStyle = "#FFFFFF";
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+      // Top & bottom thick black borders
+      ctx.fillStyle = "#000000";
+      ctx.fillRect(0, 0, 384, 5);
+      ctx.fillRect(0, 187, 384, 5);
+
+      // Bag ID & Name
+      ctx.font = "bold 20px monospace";
+      ctx.fillText(`${bag.id}: ${bag.name.slice(0, 19)}`, 8, 26);
+
+      // Step & Evening info
+      ctx.font = "bold 13px sans-serif";
+      ctx.fillText(`Step ${bag.step} (${bag.evening}) | ${bag.crew_badge}`, 8, 46);
+
+      // Divider line
+      ctx.fillRect(8, 52, 275, 1.5);
+
+      // Fasteners list
+      ctx.font = "12px sans-serif";
+      let y = 68;
+      for (let i = 0; i < Math.min(bag.fasteners.length, 4); i++) {
+        let fText = bag.fasteners[i].replace(/\(.*?\)/g, "").trim();
+        ctx.fillText(`• ${fText.slice(0, 34)}`, 8, y);
+        y += 18;
+      }
+
+      // Footer: Crew & Parts
+      ctx.font = "bold 11px sans-serif";
+      ctx.fillText(`Crew: ${bag.crew.slice(0, 36)}`, 8, 158);
+      ctx.font = "10px monospace";
+      ctx.fillText(`Parts: ${bag.parts.join(", ").slice(0, 42)}`, 8, 175);
+
+      // QR Code pointing to this specific step
+      const qrDiv = document.getElementById("qrScratch");
+      qrDiv.innerHTML = "";
+      const deepLink = `${window.location.origin}/#step=${bag.step}`;
+      new QRCode(qrDiv, {
+        text: deepLink,
+        width: 80,
+        height: 80,
+        colorDark: "#000000",
+        colorLight: "#FFFFFF",
+        correctLevel: QRCode.CorrectLevel.L
+      });
+
+      await new Promise(r => setTimeout(r, 35));
+      const qrImg = qrDiv.querySelector("canvas") || qrDiv.querySelector("img");
+      if (qrImg) {
+        ctx.drawImage(qrImg, 294, 10, 80, 80);
+      }
+    }
+
+    async function previewBagLabel(bagId) {
+      if (!stagingData) return;
+      const bag = stagingData.bags.find(b => b.id === bagId);
+      if (bag) await drawBagLabelToCanvas(bag);
+    }
+
+    async function drawLumberLabelToCanvas(partId, dim, stock, step, evening, role) {
+      document.getElementById("labelPreviewTitle").textContent = `${partId} (${dim} mm)`;
+      const canvas = document.getElementById("labelCanvas");
+      const ctx = canvas.getContext("2d", { willReadFrequently: true });
+      canvas.width = 384;
+      canvas.height = 192;
+
+      ctx.fillStyle = "#FFFFFF";
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+      ctx.fillStyle = "#000000";
+      ctx.fillRect(0, 0, 384, 5);
+      ctx.fillRect(0, 187, 384, 5);
+
+      ctx.font = "bold 32px monospace";
+      ctx.fillText(partId, 10, 42);
+
+      ctx.font = "bold 22px sans-serif";
+      ctx.fillText(`Cut: ${dim} mm (90° Sq)`, 10, 76);
+
+      ctx.font = "16px sans-serif";
+      ctx.fillText(`Stock: ${stock}`, 10, 106);
+      ctx.fillText(`Step ${step} • ${evening}`, 10, 134);
+
+      ctx.font = "bold 14px sans-serif";
+      ctx.fillText(role.slice(0, 28), 10, 164);
+
+      const qrDiv = document.getElementById("qrScratch");
+      qrDiv.innerHTML = "";
+      const deepLink = `${window.location.origin}/#step=${step}`;
+      new QRCode(qrDiv, {
+        text: deepLink,
+        width: 88,
+        height: 88,
+        colorDark: "#000000",
+        colorLight: "#FFFFFF",
+        correctLevel: QRCode.CorrectLevel.L
+      });
+
+      await new Promise(r => setTimeout(r, 35));
+      const qrImg = qrDiv.querySelector("canvas") || qrDiv.querySelector("img");
+      if (qrImg) {
+        ctx.drawImage(qrImg, 284, 15, 88, 88);
+      }
+    }
+
+    // =========================================================================
+    // ESC/POS BIT PACKER & WEB BLUETOOTH PIPELINE
+    // =========================================================================
+    function rasterizeCanvasToEscPos(ctx, width, height) {
+      const imgData = ctx.getImageData(0, 0, width, height).data;
+      const bytesPerRow = Math.ceil(width / 8);
+      const rasterData = new Uint8Array(bytesPerRow * height);
+
+      for (let y = 0; y < height; y++) {
+        for (let x = 0; x < width; x++) {
+          const rgbaIdx = (y * width + x) * 4;
+          const lum = 0.299 * imgData[rgbaIdx] + 0.587 * imgData[rgbaIdx + 1] + 0.114 * imgData[rgbaIdx + 2];
+          if (lum < 140) {
+            const byteIdx = y * bytesPerRow + (x >> 3);
+            const bitMask = 0x80 >> (x & 7);
+            rasterData[byteIdx] |= bitMask;
+          }
+        }
+      }
+
+      const xL = bytesPerRow & 0xff;
+      const xH = (bytesPerRow >> 8) & 0xff;
+      const yL = height & 0xff;
+      const yH = (height >> 8) & 0xff;
+
+      const header = new Uint8Array([0x1b, 0x40, 0x1d, 0x76, 0x30, 0x00, xL, xH, yL, yH]);
+      const footer = new Uint8Array([0x1b, 0x64, 0x03]); // feed 3 lines
+
+      const packet = new Uint8Array(header.length + rasterData.length + footer.length);
+      packet.set(header, 0);
+      packet.set(rasterData, header.length);
+      packet.set(footer, header.length + rasterData.length);
+      return packet;
+    }
+
+    async function ensureBlePrinterConnected() {
+      if (bleCharacteristic && bleCharacteristic.service.device.gatt.connected) {
+        return bleCharacteristic;
+      }
+
+      const statusEl = document.getElementById("bleStatusBadge");
+      statusEl.textContent = "BLE: Pairing...";
+
+      const SERVICE_UUIDS = [
+        "000018f0-0000-1000-8000-00805f9b34fb",
+        "e7810a71-73ae-499d-8c15-faa9aef0c3f2",
+        "49535343-fe7d-4158-9d10-f30ff7404279"
+      ];
+
+      const device = await navigator.bluetooth.requestDevice({
+        filters: [{ namePrefix: "PT-" }, { namePrefix: "MTP-" }],
+        optionalServices: SERVICE_UUIDS
+      }).catch(() => navigator.bluetooth.requestDevice({
+        acceptAllDevices: true,
+        optionalServices: SERVICE_UUIDS
+      }));
+
+      const server = await device.gatt.connect();
+      const services = await server.getPrimaryServices();
+      for (const s of services) {
+        const chars = await s.getCharacteristics();
+        for (const c of chars) {
+          if (c.properties.writeWithoutResponse || c.properties.write) {
+            bleCharacteristic = c;
+            break;
+          }
+        }
+        if (bleCharacteristic) break;
+      }
+
+      if (!bleCharacteristic) {
+        throw new Error("No writable GATT characteristic found on PT-210.");
+      }
+
+      statusEl.textContent = `BLE: Connected (${device.name || 'PT-210'})`;
+      return bleCharacteristic;
+    }
+
+    async function transmitEscPosBuffer(buffer) {
+      const char = await ensureBlePrinterConnected();
+      const CHUNK_SIZE = 32;
+      for (let offset = 0; offset < buffer.length; offset += CHUNK_SIZE) {
+        const slice = buffer.slice(offset, offset + CHUNK_SIZE);
+        if (char.properties.writeWithoutResponse) {
+          await char.writeValueWithoutResponse(slice);
+        } else {
+          await char.writeValue(slice);
+        }
+        await new Promise(r => setTimeout(r, 15));
+      }
+    }
+
+    // Single Bag Print
+    async function printSingleBag(bagId) {
+      try {
+        const bag = stagingData.bags.find(b => b.id === bagId);
+        if (!bag) return;
+        await drawBagLabelToCanvas(bag);
+
+        const canvas = document.getElementById("labelCanvas");
+        const ctx = canvas.getContext("2d");
+        const escposBuffer = rasterizeCanvasToEscPos(ctx, canvas.width, canvas.height);
+        await transmitEscPosBuffer(escposBuffer);
+
+        state.stagedBags = state.stagedBags || {};
+        state.stagedBags[bag.id] = true;
+        saveState();
+        renderStagingContent();
+      } catch (err) {
+        alert("Printer Error: " + err.message);
+      }
+    }
+
+    // Batch Print All 11 Bags
+    async function printAllBagLabels() {
+      if (!confirm(`Print all ${stagingData.bags.length} hardware bag labels on PT-210?`)) return;
+      try {
+        for (let i = 0; i < stagingData.bags.length; i++) {
+          const bag = stagingData.bags[i];
+          document.getElementById("bleStatusBadge").textContent = `Printing Bag ${i+1}/${stagingData.bags.length}...`;
+          await drawBagLabelToCanvas(bag);
+
+          const canvas = document.getElementById("labelCanvas");
+          const ctx = canvas.getContext("2d");
+          const escposBuffer = rasterizeCanvasToEscPos(ctx, canvas.width, canvas.height);
+          await transmitEscPosBuffer(escposBuffer);
+
+          state.stagedBags = state.stagedBags || {};
+          state.stagedBags[bag.id] = true;
+          saveState();
+
+          await new Promise(r => setTimeout(r, 350)); // pause between labels
+        }
+        document.getElementById("bleStatusBadge").textContent = "BLE: All Bags Printed!";
+        renderStagingContent();
+      } catch (err) {
+        alert("Batch Print Error: " + err.message);
+      }
+    }
+
+    // Single Lumber Print
+    async function printLumberPartDirect(partId, dim, stock, step, evening, role) {
+      try {
+        await drawLumberLabelToCanvas(partId, dim, stock, step, evening, role);
+        const canvas = document.getElementById("labelCanvas");
+        const ctx = canvas.getContext("2d");
+        const escposBuffer = rasterizeCanvasToEscPos(ctx, canvas.width, canvas.height);
+        await transmitEscPosBuffer(escposBuffer);
+
+        state.printedParts = state.printedParts || {};
+        state.printedParts[partId] = true;
+        saveState();
+        if (currentStepIndex === -1) {
+          renderStagingContent();
+        } else {
+          renderStepContent();
+        }
+      } catch (err) {
+        alert("Printer Error: " + err.message);
+      }
+    }
+
+    // Batch Print All 27 Lumber Labels
+    async function printAllLumberLabels() {
+      const allParts = [];
+      stepsData.forEach(s => s.parts.forEach(p => allParts.push({ ...p, step: s.step, evening: s.evening })));
+
+      if (!confirm(`Print all ${allParts.length} lumber cut labels on PT-210?`)) return;
+      try {
+        for (let i = 0; i < allParts.length; i++) {
+          const p = allParts[i];
+          document.getElementById("bleStatusBadge").textContent = `Printing Part ${i+1}/${allParts.length}...`;
+          await drawLumberLabelToCanvas(p.id, p.dim, p.stock, p.step, p.evening, p.role);
+
+          const canvas = document.getElementById("labelCanvas");
+          const ctx = canvas.getContext("2d");
+          const escposBuffer = rasterizeCanvasToEscPos(ctx, canvas.width, canvas.height);
+          await transmitEscPosBuffer(escposBuffer);
+
+          state.printedParts = state.printedParts || {};
+          state.printedParts[p.id] = true;
+          saveState();
+
+          await new Promise(r => setTimeout(r, 350));
+        }
+        document.getElementById("bleStatusBadge").textContent = "BLE: All Parts Printed!";
+        renderStagingContent();
+      } catch (err) {
+        alert("Batch Lumber Print Error: " + err.message);
+      }
+    }
+
+    async function printSinglePart(partIdx) {
+      const stepObj = stepsData[currentStepIndex];
+      const p = stepObj.parts[partIdx];
+      await printLumberPartDirect(p.id, p.dim, p.stock, stepObj.step, stepObj.evening, p.role);
+    }
+
+    async function printAllStepLabels() {
+      const parts = stepsData[currentStepIndex].parts;
+      for (let i = 0; i < parts.length; i++) {
+        await printSinglePart(i);
+        await new Promise(r => setTimeout(r, 300));
+      }
+    }
+
+    initApp();
+  </script>
+</body>
+</html>

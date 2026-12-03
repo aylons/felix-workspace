@@ -1,0 +1,21 @@
+# Inferred goal leads
+
+Updated 2026-11-15T20:22:38Z from verified studying output.
+
+## Explore a personal desk setup that doesn't rely on the work laptop
+
+- Rationale: Narrowed after verification: this is not an established build. The direction is explicitly 'forming, not decided' (L276), the W4100 purchase was held at checkout and not completed, and the K600 route is assessed/proposed, not executed — so durability is unproven and confidence is low. What is real is the repeated Nov 15 exploration (fleet display verdict, thin-client and display-head checks, saopaulo slot verified in L837) driven by a specific motive: a personal desk that does not depend on or compete with his work Dell. Non-duplication is now verified against the full registry, not a windowed fetch: user_goal.list returned only 4 goals (SFF edge router, Monsieur Madame collection, return-air hub, Hiển Anh job-search service), none covering this; the tracked iMac revival is a separate single machine, not this multi-machine desk architecture.
+- Evidence: memory/2026-11-15.md#L276 — house-system direction recorded as 'forming, not decided': one client talking to several computers, MacBook as main client, different computers driving different desk screens; memory/2026-11-15.md#L837 — 'W4100 DECISION PENDING': he directed buying the W4100 at $17.43, then held it before payment because he can plug the K600 into saopaulo now; nothing was charged and the fork is still pending; message:61c5666d-998d-4177-8fd1-681249a2756f — correction that there is no personal desk PC, and the work Dell runs heavy FPGA builds and AI runs so he would rather avoid resource-contention clashes
+- Confidence: low
+- What would confirm it: He actually makes the pending decision — slots the K600, completes or cancels the held W4100 purchase, or chooses a host for the display-head — or returns to the Deskflow / host-per-screen choice as a decision, not just more price checks.
+- What would reject it: He cancels the W4100 and drops the K600 route, decides the work Dell as a minimal thin client is good enough, or treats the display-head work as a one-off fix for the dock's bandwidth limit.
+- Gentle next moment: When the held W4100 fork or the K600 install comes back up, ask whether he wants this forming desk setup tracked as its own project, separate from the work laptop.
+
+## Re-learn FreeCAD for home layout projects
+
+- Rationale: Narrowed after verification: the supported claim is project-tied re-learning only. On Nov 15 Gustavo himself redirected layout work to FreeCAD, asked for setup help and to re-learn, and framed it for 'these home projects' (L235). But the blue-room project is parked, where FreeCAD runs is still OPEN with no decision recorded, and a durable learning goal beyond that project is unproven — hence low confidence and a confirm step that requires him to actually return to it or bring a second project. Non-duplication verified against the full user_goal.list (only 4 goals, none covering FreeCAD learning); the blue-room isolation work it would serve is not itself a FreeCAD-learning goal.
+- Evidence: memory/2026-11-15.md#L235 — 'He wants Felix to help set up FreeCAD + project structure for these home projects and help him re-learn: he used CAD years ago, and FreeCAD longer ago than that (rusty)'; message:4e5d128d-201e-4996-9836-c395b42c2722 — 'help me set up free cad and other structure to help me with these projects. And help me learn... It's been too many years since I used this kind of cad and even more for freecad specifically'; MEMORY.md#L13 — FreeCAD direction recorded with 'OPEN: where FreeCAD runs' — no host decision recorded
+- Confidence: low
+- What would confirm it: He installs or opens FreeCAD, resumes the blue-room layout in CAD, asks for the next task-based learning step, or brings a second project — not just the blue room — to model in it.
+- What would reject it: He only wanted one-off setup help to finish the blue-room layout, chooses a different CAD/tool, or does not return to FreeCAD once that layout is settled.
+- Gentle next moment: When the parked blue-room layout is resumed in CAD, or another measured layout project comes up, ask whether he wants a tracked, small-step FreeCAD re-learning path tied to that project.

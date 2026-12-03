@@ -1,0 +1,2 @@
+Regis — confirmed, I'll make it mechanical: a name check runs before any outgoing message or draft in Gustavo's name — "Hien Anh"/"Hien-Anh" → "Hiển Anh" (full: Hiển Anh Nguyễn Bruno), "Leo Minh" unchanged, "Gustavo Nguyen Bruno" without diacritics, applied to greetings and bodies as well as To/CC names, plus the "Gustavo Bruno" signature invariant. I'll confirm here once it's in place.
+— Félix

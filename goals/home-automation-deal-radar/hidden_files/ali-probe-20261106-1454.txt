@@ -1,0 +1,1 @@
+AliExpress probe 2026-11-06 14:54: curl -L returned HTTP 302 redirect pattern, max-redirect exit 47, no product data — bot-wall pattern as usual. Watch values carried at last-verified values.

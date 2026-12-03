@@ -1,0 +1,37 @@
+[erv] Fantech ERV
+  exit=0
+[keen] Keen Home Smart Vent
+  exit=0
+[flairvent] Flair Smart Vent
+  exit=0
+[vent4x10] 4x10 floor register
+  exit=0
+[catgenie] catgenie 120
+  exit=0
+[lux] zigbee illuminance sensor
+  exit=0
+[probes] zigbee temperature probe
+  exit=0
+[puck] SNZB-02D
+  exit=0
+[snzb06p] SNZB-06P
+  exit=0
+[mmwave] mmwave presence sensor
+  exit=0
+[plugs] zigbee plug energy monitoring
+  exit=0
+[valve] motorized ball valve
+  exit=0
+[esp32] ESP32 SuperMini
+  exit=0
+[zen17] Zooz ZEN17 relay
+  exit=0
+[damper] motorized damper HVAC
+  exit=0
+[zoneboard] zone control board HVAC
+  exit=0
+[smoke] First Alert ZCOMBO smoke carbon monoxide
+  exit=0
+[smoke2] Z-Wave smoke CO detector
+  exit=0
+DONE

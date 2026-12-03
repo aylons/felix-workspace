@@ -1,0 +1,11 @@
+eBay leg — 2026-10-19 21:27 CDT run (Scout V2 eBay actions still fail server-side: EBAY_APP_ID/EBAY_CERT_ID not set — NOT re-probed this run; last characterized 18:27 today. V1 gone deliberately / V2 being phased out fast per Gustavo ~20:11 — no further legacy probing.)
+Bridge routes: /v1/health -> 200, /v2/federation/capabilities -> 200 (standing state, unchanged).
+eBay item pages still 403/bot-walled from VM (standing diagnosis).
+
+Web-search index fallback (discovery only, no item verification possible from VM):
+- Keen Home Smart Vent 4x10: NO eBay listings — only background pieces (Shark Tank history, SmartThings community). Nothing buyable.
+- CatGenie 120: no used-120 eBay hits — only catgenie.com reconditioned A.I. at $449 (not a 120, not a deal).
+- Heat recovery ventilator (ERV rotation this run): eBay-nothing in index; retail landscape only — Broan B110H65R $919, B150H75N $1,029–1,035, B230H75R, HRVH100SE $1,082.95, HRV150TE. All ~$900+ new retail — nothing near the $250 reference deal.
+- Stainless 1/2" NPT motorized valve: not re-queried this run (carried from 18:27/15:27: nothing under cap; JFMSV00007 at $34.42/ea remains the price floor; purchase parked per Gustavo).
+
+Nothing qualifying on any target. Nothing reportable.

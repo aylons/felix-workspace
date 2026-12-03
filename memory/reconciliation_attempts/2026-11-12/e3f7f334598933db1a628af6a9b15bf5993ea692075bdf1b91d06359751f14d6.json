@@ -1,0 +1,9 @@
+{
+  "attempted_day": "2026-11-12",
+  "claim_id": "sirun_0ff6790859264b4d8a4e93bd5ee65e7c",
+  "memory_sha256": "e3f7f334598933db1a628af6a9b15bf5993ea692075bdf1b91d06359751f14d6",
+  "projection_state": "present",
+  "recorded_at": "2026-11-12T03:24:41.625724662+00:00",
+  "source": "objective_apply",
+  "version": 1
+}

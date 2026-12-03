@@ -1,0 +1,46 @@
+plug_thirdreality: ERROR [Errno 2] No such file or directory: '/tmp/full_plug_thirdreality.json'
+plug_sonoff: NO REQ ID stdout=HTTP 200
+
+plug_ikea: ERROR [Errno 2] No such file or directory: '/tmp/full_plug_ikea.json'
+== plug_generic (Zigbee smart plug energy monitoring Home Assistant) count=2 ==
+  $16.54+$0.00=$16.54 [cornerstonedeals100] Zigbee Smart Plug Gen2 with Energy Monitoring 15A Outlet Repeater Home Assistant | v1|168805619841|0
+  $18.12+$0.00=$18.12 [laisi_67] 15A Zigbee Smart Outlet with Real Time Energy Monitoring for Home Assistant Echo | v1|800828170556|0
+mmwave_sonoff: ERROR [Errno 2] No such file or directory: '/tmp/full_mmwave_sonoff.json'
+mmwave_tuya: NO REQ ID stdout=HTTP 200
+
+== lux_zigbee (Zigbee illuminance light sensor lux) count=0 ==
+== lux_ts0222 (TS0222 Zigbee light sensor) count=0 ==
+leak_zigbee: NO REQ ID stdout=HTTP 200
+
+leak_sonoff: NO REQ ID stdout=HTTP 200
+
+bulb_zl1: ERROR [Errno 2] No such file or directory: '/tmp/full_bulb_zl1.json'
+bulb_zigbee_e26: NO REQ ID stdout=HTTP 200
+
+smoke_zcombo: ERROR [Errno 2] No such file or directory: '/tmp/full_smoke_zcombo.json'
+smoke_zwave: ERROR [Errno 2] No such file or directory: '/tmp/full_smoke_zwave.json'
+== keen_vent (Keen Home Smart Vent 4x10) count=1 ==
+  $74.99+$0.00=$74.99 [wolverinevsx23] KEEN HOME SMART VENT 4" x 10" WHITE SMARTPHONE CONTROLLED WIRELESS NEW NOB*READ* | v1|377657193563|0
+nic_i350t2: NO REQ ID stdout=HTTP 200
+
+nic_i350t4: ERROR [Errno 2] No such file or directory: '/tmp/full_nic_i350t4.json'
+nic_i226: NO REQ ID stdout=
+esp32c3: ERROR [Errno 2] No such file or directory: '/tmp/full_esp32c3.json'
+esp32c6: ERROR [Errno 2] No such file or directory: '/tmp/full_esp32c6.json'
+microswitch: NO REQ ID stdout=
+microswitch_gl: NO REQ ID stdout=HTTP 200
+
+reed: NO REQ ID stdout=HTTP 200
+
+== secolarm (Seco-Larm SM-4103 recessed magnetic contact) count=0 ==
+magnets: ERROR [Errno 2] No such file or directory: '/tmp/full_magnets.json'
+badge_reel: NO REQ ID stdout=HTTP 200
+
+badge_reel2: NO REQ ID stdout=HTTP 200
+
+monsieur: ERROR [Errno 2] No such file or directory: '/tmp/full_monsieur.json'
+monsieur2: ERROR [Errno 2] No such file or directory: '/tmp/full_monsieur2.json'
+catgenie: ERROR [Errno 2] No such file or directory: '/tmp/full_catgenie.json'
+dji_micmini: NO REQ ID stdout=HTTP 200
+
+DONE

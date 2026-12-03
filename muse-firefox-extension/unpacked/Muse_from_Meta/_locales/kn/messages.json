@@ -1,0 +1,422 @@
+{
+  "actionAllowMicrophone": {
+    "message": "ಮೈಕ್ರೋಫೋನ್ ಅನ್ನು ಅನುಮತಿಸಿ",
+    "description": "Button on the microphone page that makes Chrome ask the user for microphone permission."
+  },
+  "actionBack": {
+    "message": "ಹಿಂದೆ",
+    "description": "Button: the tour's previous step."
+  },
+  "actionKeepWorking": {
+    "message": "ಕೆಲಸ ಮಾಡುತ್ತಿರು",
+    "description": "Default button in the popup after the user cancelled Chrome's debugging bar: the assistant attaches again and its tasks continue."
+  },
+  "actionNext": {
+    "message": "ಮುಂದಿನದು",
+    "description": "Button: the tour's next step."
+  },
+  "actionOpenSiteSettings": {
+    "message": "ಸೈಟ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ತೆರೆಯಿರಿ",
+    "description": "Button on the microphone page that opens Chrome's settings for the extension, where the user can allow the microphone."
+  },
+  "actionReload": {
+    "message": "ಮರುಲೋಡ್ ಮಾಡಿ",
+    "description": "Button that loads the conversation in the side panel again."
+  },
+  "actionSignIn": {
+    "message": "ಸೈನ್ ಇನ್",
+    "description": "Button: opens Muse to sign in."
+  },
+  "actionStartChatting": {
+    "message": "ಚಾಟ್ ಮಾಡಲು ಆರಂಭಿಸಿ",
+    "description": "Button: ends the tour and shows the chat with the user's AI assistant."
+  },
+  "actionStopTask": {
+    "message": "ಕಾರ್ಯ ನಿಲ್ಲಿಸಿ",
+    "description": "Button in the popup after the user cancelled Chrome's debugging bar, when one task is in progress: stops it and closes its tabs."
+  },
+  "actionStopTasks": {
+    "message": "$COUNT$ ಕಾರ್ಯಗಳನ್ನು ನಿಲ್ಲಿಸಿ",
+    "description": "Button in the popup after the user cancelled Chrome's debugging bar, when several tasks are in progress: stops them and closes their tabs. The placeholder is the number of tasks.",
+    "placeholders": {
+      "COUNT": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "actionTryAgain": {
+    "message": "ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ",
+    "description": "Button: retries setup."
+  },
+  "actionTurnOn": {
+    "message": "ಆನ್ ಮಾಡಿ",
+    "description": "Button: turns Muse back on for this browser."
+  },
+  "browserNameWithOs": {
+    "message": "$OS$ ನಲ್ಲಿ $BROWSER$",
+    "description": "Name of this browser in Muse's device lists, including its operating system. Keep the browser and OS product names unchanged.",
+    "placeholders": {
+      "BROWSER": {
+        "content": "$1",
+        "example": "Chrome"
+      },
+      "OS": {
+        "content": "$2",
+        "example": "macOS"
+      }
+    }
+  },
+  "commandAskMuse": {
+    "message": "ಈ ಪುಟದ ಬಗ್ಗೆ Muse ಅನ್ನು ಕೇಳಿ ಅಥವಾ ಅದು ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತಿರುವ ಟ್ಯಾಬ್‌ನಲ್ಲಿ ಪ್ರತ್ಯುತ್ತರಿಸಿ",
+    "description": "Keyboard shortcut's description on Chrome's extension shortcuts page: opens the side panel with the current tab attached to a message to Muse, the user's AI assistant, or with a reply started in a tab Muse is working in."
+  },
+  "confirmCancelBody": {
+    "message": "$NAME$ ಅದರ ಟ್ಯಾಬ್‌ಗಳಲ್ಲಿ ಕಾರ್ಯನಿರ್ವಹಿಸುವಾಗ Chrome ಆ ಬಾರ್ ಅನ್ನು ತೋರಿಸುತ್ತದೆ ಮತ್ತು $NAME$ ಅದನ್ನು ಮಾಡಿದ ನಂತರ ಅದನ್ನು ಮರೆಮಾಡುತ್ತದೆ.",
+    "description": "Body of the popup after the user cancelled Chrome's debugging bar: why the bar shows, and that it goes away by itself. The placeholder is the assistant's name.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Ava"
+      }
+    }
+  },
+  "confirmCancelTitle": {
+    "message": "$NAME$ ಕೆಲಸ ಮುಂದುವರಿಸುವುದೇ?",
+    "description": "Heading of the small popup shown after the user cancelled Chrome's \"Muse started debugging this browser\" bar while their AI assistant, called by its name, was working in its tabs.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Ava"
+      }
+    }
+  },
+  "extensionDescription": {
+    "message": "Chrome ನಲ್ಲಿ ನಿಮ್ಮ ವೈಯಕ್ತಿಕ AI ಏಜೆಂಟ್. ಕಾರ್ಯಗಳನ್ನು ನಿರ್ವಹಿಸಿ, ನಿಮ್ಮ ಬಳಲಿನಿಂದ ಬ್ಯುಸಿವರ್ಕ್ ತೆಗೆದುಕೊಳ್ಳಿ ಮತ್ತು ನಿಯಂತ್ರಣದಲ್ಲಿರಿ.",
+    "description": "Short description of the extension shown on the Chrome extensions page and the Chrome Web Store."
+  },
+  "extensionName": {
+    "message": "Meta ದಿಂದ Muse",
+    "description": "Extension name shown in the Chrome toolbar, the extensions page, Chrome's debugging bar and the Chrome Web Store."
+  },
+  "extensionNameDev": {
+    "message": "Muse (ಡೆವಲಪರ್)",
+    "description": "Extension name for internal development builds, shown in the Chrome toolbar and extensions page."
+  },
+  "menuAskMuse": {
+    "message": "ಈ ಪುಟದ ಕುರಿತು $NAME$ ಅನ್ನು ಕೇಳಿ",
+    "description": "Item in a web page's right-click menu: opens the side panel with the page's tab attached to the user's next message to their AI assistant, called by its name.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Nova"
+      }
+    }
+  },
+  "menuOpenMuse": {
+    "message": "ಟ್ಯಾಬ್‌ನಲ್ಲಿ Muse ತೆರೆಯಿರಿ",
+    "description": "Item in the side panel's menu that opens Muse, the user's AI assistant, in a full browser tab."
+  },
+  "menuReplyToMuse": {
+    "message": "$NAME$ ಗೆ ಪ್ರತ್ಯುತ್ತರಿಸಿ",
+    "description": "Item in the right-click menu of a page the user's AI assistant, called by its name, is working in or finished in: opens the side panel with a reply to that task started.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Nova"
+      }
+    }
+  },
+  "menuUseBrowser": {
+    "message": "ಈ ಬ್ರೌಸರ್ ಅನ್ನು ಬಳಸಿ",
+    "description": "Switch in the side panel's menu and checkbox in the toolbar button's menu: lets Muse, the user's AI assistant, open and work in tabs in this browser."
+  },
+  "menuUseBrowserDetail": {
+    "message": "$NAME$ ಅದರ ಸ್ವಂತ ಟ್ಯಾಬ್ ಗುಂಪಿನಲ್ಲಿ ನಿಮಗಾಗಿ ಬ್ರೌಸ್ ಮಾಡಬಹುದು.",
+    "description": "Explains the Use this browser switch: the user's AI assistant, called by its name, can browse in this browser, in a tab group of its own.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Nova"
+      }
+    }
+  },
+  "microphoneBlockedBody": {
+    "message": "Chrome ಮೈಕ್ರೋಫೋನ್ ಅನ್ನು Muse ಗಾಗಿ ಬ್ಲಾಕ್ ಮಾಡುತ್ತಿದೆ. Muse ನ ಸೈಟ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಇದನ್ನು ಅನುಮತಿಸಿ, ನಂತರ ಸೈಡ್ ಪ್ಯಾನೆಲ್‌ನಲ್ಲಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
+    "description": "Shown on the microphone page when the user has blocked the microphone for the extension, so Chrome will not ask again."
+  },
+  "microphoneBody": {
+    "message": "Muse ನಿಮ್ಮ ಮೈಕ್ರೊಫೋನ್ ಅನ್ನು ಸೈಡ್ ಪ್ಯಾನೆಲ್‌ನಲ್ಲಿ ಧ್ವನಿ ಕರೆಗಳು ಮತ್ತು ಉಕ್ತಲೇಖನಕ್ಕಾಗಿ ಬಳಸುತ್ತದೆ. Chrome ಒಮ್ಮೆ ಕೇಳುತ್ತದೆ.",
+    "description": "Explains, on the microphone page, why Muse needs the microphone; Chrome then shows its own permission prompt."
+  },
+  "microphoneDocumentTitle": {
+    "message": "Muse ಮೈಕ್ರೋಫೋನ್",
+    "description": "Browser tab title of the extension page requesting microphone permission."
+  },
+  "microphoneTitle": {
+    "message": "Muse ಗೆ ನಿಮ್ಮ ಮೈಕ್ರೋಫೋನ್ ಬಳಸಲು ಅನುಮತಿಸಿ",
+    "description": "Heading of the page that asks the user to allow the microphone for voice calls with Muse, the user's AI assistant, in the browser's side panel."
+  },
+  "noticeUnreachableBody": {
+    "message": "ನಿಮ್ಮ ಸಂಪರ್ಕವನ್ನು ಪರಿಶೀಲಿಸಿ, ನಂತರ ಪುನಃ ಪ್ರಯತ್ನಿಸಿ.",
+    "description": "Body when no Muse server answered."
+  },
+  "noticeUnreachableBodyDev": {
+    "message": "localhost:3000 ನಲ್ಲಿ Hatch ವೆಬ್ ಪ್ರಾರಂಭಿಸಿ, ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
+    "description": "Development builds: body when local Hatch web is not running."
+  },
+  "panelBarBrowserFailed": {
+    "message": "$NAME$ ಈ ಬ್ರೌಸರ್ ಅನ್ನು ಬಳಸಲು ಸಾಧ್ಯವಿಲ್ಲ",
+    "description": "Status at the top of the browser's side panel when the extension's browser support failed to start, so the user's AI assistant, called by its name, cannot work in this browser. Shown beside a Try again button.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Nova"
+      }
+    }
+  },
+  "panelBarReady": {
+    "message": "$NAME$ ಈ ಬ್ರೌಸರ್ ಅನ್ನು ಬಳಸಬಹುದು",
+    "description": "Status at the top of the browser's side panel: the user's AI assistant, called by its name, may open and work in tabs in this browser.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Nova"
+      }
+    }
+  },
+  "panelBarWorking": {
+    "message": "$COUNT$ ಟ್ಯಾಬ್‌ಗಳಲ್ಲಿ $NAME$ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತಿದೆ",
+    "description": "Status at the top of the browser's side panel while the user's AI assistant, called by its name, is working in several tabs of this browser.",
+    "placeholders": {
+      "COUNT": {
+        "content": "$2",
+        "example": "3"
+      },
+      "NAME": {
+        "content": "$1",
+        "example": "Nova"
+      }
+    }
+  },
+  "panelBarWorkingOne": {
+    "message": "$NAME$ 1 ಟ್ಯಾಬ್‌ನಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತಿದೆ",
+    "description": "Status at the top of the browser's side panel while the user's AI assistant, called by its name, is working in one tab of this browser.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Nova"
+      }
+    }
+  },
+  "panelConnecting": {
+    "message": "$NAME$ ಗೆ ಸಂಪರ್ಕಿಸಲಾಗುತ್ತಿದೆ…",
+    "description": "Shown under the user's AI assistant's avatar in the browser's side panel while the conversation is still loading after a few seconds.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Nova"
+      }
+    }
+  },
+  "panelFrameTitle": {
+    "message": "Muse ಚಾಟ್",
+    "description": "Accessible name of the area of the side panel that shows the conversation with Muse, the user's AI assistant."
+  },
+  "panelLoadStalled": {
+    "message": "Muse ಲೋಡ್ ಆಗಲು ಸ್ವಲ್ಪ ಸಮಯ ತೆಗೆದುಕೊಳ್ಳುತ್ತಿದೆ.",
+    "description": "Shown under the user's AI assistant's avatar in the browser's side panel when the conversation has not finished loading after several seconds, above a Reload button."
+  },
+  "panelMenu": {
+    "message": "ಇನ್ನಷ್ಟು",
+    "description": "Accessible name of the button at the top right of the browser's side panel that opens a menu of extension options."
+  },
+  "panelSignedOutBody": {
+    "message": "ಯಾವುದೇ ಪುಟದ ಪಕ್ಕದಲ್ಲಿ, ಇಲ್ಲಿ ಚಾಟ್ ಮಾಡಲು Muse ಗೆ ಸೈನ್ ಇನ್ ಮಾಡಿ.",
+    "description": "Shown in the side panel when nobody is signed in to Muse, the user's AI assistant, above a Sign in button."
+  },
+  "productName": {
+    "message": "Muse",
+    "description": "Product name, used in the side panel in place of the user's Muse's name when it has none yet."
+  },
+  "statusConnecting": {
+    "message": "ಕನೆಕ್ಟ್ ಮಾಡಲಾಗುತ್ತಿದೆ...",
+    "description": "Status: connecting to the user's Muse."
+  },
+  "statusDisconnected": {
+    "message": "ಬ್ರೌಸರ್ ಬಳಕೆಯನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಲಾಗಿದೆ",
+    "description": "Status: the user turned off Muse's use of this browser."
+  },
+  "statusError": {
+    "message": "ಕನೆಕ್ಟ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ",
+    "description": "Status: connecting failed."
+  },
+  "statusSettingUp": {
+    "message": "ಸೆಟಪ್ ಮಾಡಲಾಗುತ್ತಿದೆ...",
+    "description": "Status: pairing this browser with the user's Muse account."
+  },
+  "statusSignedOut": {
+    "message": "ಸೈನ್ ಔಟ್ ಆಗಿದ್ದೀರಿ",
+    "description": "Status: nobody is signed in to Muse in this browser."
+  },
+  "takeoverCancel": {
+    "message": "ರದ್ದುಮಾಡಿ",
+    "description": "Button that keeps the assistant connected to the tab."
+  },
+  "takeoverClose": {
+    "message": "ಈ ಟ್ಯಾಬ್‌ನಿಂದ $NAME$ ನ ಸಂಪರ್ಕ ರದ್ದು ಮಾಡಿ",
+    "description": "Label of the × in the tab's top bar, which lets the user take the tab back from the assistant. The placeholder is the assistant's name.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Ava"
+      }
+    }
+  },
+  "takeoverConfirmDisconnect": {
+    "message": "ಈ ಟ್ಯಾಬ್‌ನಿಂದ $NAME$ ನ ಸಂಪರ್ಕ ಕಡಿತಗೊಳಿಸುವುದೇ?",
+    "description": "Asked in the tab's top bar after the user pressed the ×, when the assistant can carry on without this tab or has already finished. The placeholder is the assistant's name.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Ava"
+      }
+    }
+  },
+  "takeoverConfirmStop": {
+    "message": "$NAME$ ಅನ್ನು ನಿಲ್ಲಿಸಿ ಮತ್ತು ಈ ಟ್ಯಾಬ್‌ನಿಂದ ಸಂಪರ್ಕ ಕಡಿತಗೊಳಿಸುವುದೇ?",
+    "description": "Asked in the tab's top bar after the user pressed the ×, when this is the last tab of a task the assistant is still working on, so disconnecting also stops the task. The placeholder is the assistant's name.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Ava"
+      }
+    }
+  },
+  "takeoverCouldntFinish": {
+    "message": "$NAME$ ಪೂರ್ಣಗೊಳಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ",
+    "description": "Top bar of a tab the assistant still holds after its task failed. The placeholder is the assistant's name.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Ava"
+      }
+    }
+  },
+  "takeoverDisconnect": {
+    "message": "ಸಂಪರ್ಕ ರದ್ದು ಮಾಡಿ",
+    "description": "Button that confirms taking the tab back from the assistant. The tab stays open."
+  },
+  "takeoverDone": {
+    "message": "ಮುಗಿದಿದೆ",
+    "description": "Button in the top bar that hands the tab back to the assistant so it continues the task."
+  },
+  "takeoverDoneLabel": {
+    "message": "ನಿಯಂತ್ರಣವನ್ನು $NAME$ ಗೆ ಹಿಂದಿರುಗಿಸಿ",
+    "description": "Accessible label of the Done button. The placeholder is the assistant's name.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Ava"
+      }
+    }
+  },
+  "takeoverFailed": {
+    "message": "ನಿಯಂತ್ರಣ ತೆಗೆದುಕೊಳ್ಳಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
+    "description": "Shown briefly in the tab's top bar when taking control from the assistant failed."
+  },
+  "takeoverFinished": {
+    "message": "$NAME$ ಮುಗಿದಿದೆ",
+    "description": "Top bar of a tab the assistant still holds after finishing its task, so it can continue there. The placeholder is the assistant's name.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Ava"
+      }
+    }
+  },
+  "takeoverHint": {
+    "message": "ನಿಯಂತ್ರಣ ತೆಗೆದುಕೊಳ್ಳಲು ಕ್ಲಿಕ್ ಮಾಡಿ",
+    "description": "Pill under the pointer in a tab the assistant is using. Clicking anywhere in the tab pauses the assistant and gives the user the tab."
+  },
+  "takeoverInControl": {
+    "message": "ನೀವು ನಿಯಂತ್ರಣದಲ್ಲಿರುವಿರಿ",
+    "description": "Top bar of a tab the user took over from the assistant."
+  },
+  "takeoverNeedsYou": {
+    "message": "ನಿಮ್ಮ ಸಹಾಯದ ಅಗತ್ಯವಿದೆ",
+    "description": "Shown next to the assistant's name when it is waiting for the user to take over, for example to sign in."
+  },
+  "takeoverPaused": {
+    "message": "$NAME$ ಅನ್ನು ವಿರಾಮಗೊಳಿಸಲಾಗಿದೆ",
+    "description": "Next to \"You're in control\" while the user drives a tab. The placeholder is the assistant's name.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Ava"
+      }
+    }
+  },
+  "takeoverReclaimed": {
+    "message": "$NAME$ ನಿಯಂತ್ರಣವನ್ನು ಮರುಪಡೆದುಕೊಂಡಿದೆ",
+    "description": "Shown briefly when the assistant resumed on its own while the user had control, for example after a long pause. The placeholder is the assistant's name.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Ava"
+      }
+    }
+  },
+  "takeoverResuming": {
+    "message": "ಪುನರಾರಂಭಿಸಲಾಗುತ್ತಿದೆ...",
+    "description": "Shown in the tab's top bar after the user pressed Done, until the assistant continues."
+  },
+  "takeoverShared": {
+    "message": "$NAME$ ಜೊತೆಗೆ ಹಂಚಿಕೊಳ್ಳಲಾಗಿದೆ",
+    "description": "Top bar of a browser tab the user gave the assistant, before it starts working there; the user can keep using the page. The placeholder is the assistant's name.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Ava"
+      }
+    }
+  },
+  "takeoverStopped": {
+    "message": "$NAME$ ನಿಲ್ಲಿಸಿದೆ",
+    "description": "Top bar of a tab the assistant still holds after its task was stopped. The placeholder is the assistant's name.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Ava"
+      }
+    }
+  },
+  "takeoverWorking": {
+    "message": "ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತಿದೆ...",
+    "description": "Shown next to the assistant's name in a tab it controls, before it says what it is doing."
+  },
+  "welcomeHello": {
+    "message": "ಹಾಯ್, ನಾನು $NAME$",
+    "description": "Shown once in the browser's side panel under the avatar of the user's AI assistant right after they sign in, in its voice, before a short tour.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Nova"
+      }
+    }
+  },
+  "welcomeProgress": {
+    "message": "$COUNT$ ರಲ್ಲಿ ಹಂತ $STEP$",
+    "description": "Read by screen readers for the tour's progress dots.",
+    "placeholders": {
+      "COUNT": {
+        "content": "$2",
+        "example": "3"
+      },
+      "STEP": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  }
+}

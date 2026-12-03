@@ -1,0 +1,5 @@
+eBay leg — 2026-10-24 18:27 CDT run (web-search index fallback only; item pages 403/bot-mitigation from VM, no verification possible)
+- Keen Home Smart Vent 4x10: NO Keen listings in index — same stale crawls as 15:27 run: Quiet Register Booster Fan 4x10 ($29.99, booster fan, not Zigbee/smart-vent), VOISEN 4x10 6-pack brown steel ($42.99, bulk overkill, not smart). Nothing qualifying.
+- CatGenie 120: NO used-120 eBay hits in index — generic app-control auto litter box only. Nothing qualifying.
+- ERV rotation this run ("heat recovery ventilator"): NO residential units in index — industrial regenerative blowers ($13,000, Saint Paul MN) only. Nothing qualifying.
+Nothing qualifying on any target. Nothing reportable.

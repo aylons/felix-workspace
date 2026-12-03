@@ -1,0 +1,79 @@
+Created At: 2026-12-01T14:23:54Z
+Completed At: 2026-12-01T14:23:57Z
+Command exited with code 0.
+
+Command output:
+==========================================================================================
+TESTING NORMALIZED FACTOR DECOMPOSITION: GUSTAVO
+==========================================================================================
+OH price formula check: 1257 rows, 6 non-trivial diffs
+  OH diff: ('113-1838893-1817850', 'B00CBSHZPW', Decimal('1'), Decimal('83.99'), Decimal('0'), Decimal('0'), Decimal('0'), Decimal('87.48'), Decimal('83.99'))
+  OH diff: ('103-7985290-6747414', 'B002FQJT72', Decimal('1'), Decimal('189'), Decimal('0'), Decimal('0'), Decimal('20.98'), Decimal('409.71'), Decimal('209.98'))
+  OH diff: ('111-1151015-3422654', 'B0027GPAB4', Decimal('1'), Decimal('60.25'), Decimal('3.77'), Decimal('0'), Decimal('0'), Decimal('68.01'), Decimal('64.02'))
+  OH diff: ('111-1151015-3422654', 'B09GYHSXL7', Decimal('1'), Decimal('69'), Decimal('4.31'), Decimal('0'), Decimal('0'), Decimal('77.3'), Decimal('73.31'))
+  OH diff: ('113-6706908-8425867', '150715903X', Decimal('1'), Decimal('19.1'), Decimal('1.53'), Decimal('0'), Decimal('0'), Decimal('24.62'), Decimal('20.63'))
+  OH diff: ('113-2369662-4996201', 'B001D1P348', Decimal('2'), Decimal('28.49'), Decimal('2.77'), Decimal('-3'), Decimal('0'), Decimal('61.22'), Decimal('59.52'))
+RD Cartesian check: 189 orders, non_cartesian=0, |A|!=|B|=4
+  |A|!=|B| RD: ('114-8614600-3596222', 2, 2, 1)
+    A: ('2025-08-11T03:42:50.252Z', '1', 'Final', 'Wrong item was sent', 'Completed', 'Amazon.com')
+    A: ('2025-08-11T03:42:50.252Z', '5', 'Final', 'Wrong item was sent', 'Completed', 'Amazon.com')
+    B: ('2025-08-11T05:44:12.442Z', '23.5', 'USD', '0', 'Refund', 'Completed')
+  |A|!=|B| RD: ('113-6475448-9574631', 2, 2, 1)
+    A: ('2025-09-03T04:28:13.840Z', '1', 'Final', 'Account adjustment', 'Completed', 'Amazon.com')
+    A: ('2025-09-03T04:28:13.840Z', '2', 'Final', 'Account adjustment', 'Completed', 'Amazon.com')
+    B: ('2025-09-03T07:43:00.205Z', '4.63', 'USD', '0', 'Refund', 'Completed')
+  |A|!=|B| RD: ('114-7653700-2039468', 2, 2, 1)
+    A: ('2025-08-13T03:33:21.883Z', '1', 'Final', 'Item not received', 'Completed', 'Amazon.com')
+    A: ('2025-08-13T03:33:21.883Z', '2', 'Final', 'Item not received', 'Completed', 'Amazon.com')
+    B: ('2025-08-13T05:34:39.986Z', '15.4', 'USD', '0', 'Refund', 'Completed')
+  |A|!=|B| RD: ('114-4770317-7333039', 2, 2, 1)
+    A: ('2025-09-03T04:23:04.924Z', '1', 'Final', 'Account adjustment', 'Completed', 'Amazon.com')
+    A: ('2025-09-03T04:23:04.924Z', '2', 'Final', 'Account adjustment', 'Completed', 'Amazon.com')
+    B: ('2025-09-03T07:13:15.436Z', '7.62', 'USD', '0', 'Refund', 'Completed')
+RS 4-way Cartesian check: 192 orders, non_cartesian=0
+==========================================================================================
+TESTING NORMALIZED FACTOR DECOMPOSITION: HIENANH
+==========================================================================================
+OH price formula check: 2216 rows, 26 non-trivial diffs
+  OH diff: ('114-5295166-2177842', 'B000RGWJX8', Decimal('2'), Decimal('2.99'), Decimal('0.05'), Decimal('-0.64'), Decimal('0'), Decimal('5.34'), Decimal('5.44'))
+  OH diff: ('113-5628257-0429821', 'B000QJAG6I', Decimal('2'), Decimal('3.12'), Decimal('0.25'), Decimal('0'), Decimal('0'), Decimal('6.92'), Decimal('6.74'))
+  OH diff: ('114-5295166-2177842', 'B002B8Z98W', Decimal('3'), Decimal('3.99'), Decimal('0.06'), Decimal('-1.24'), Decimal('0'), Decimal('10.73'), Decimal('10.91'))
+  OH diff: ('114-5295166-2177842', 'B003TS4S7Q', Decimal('1'), Decimal('6.58'), Decimal('0.53'), Decimal('0'), Decimal('0'), Decimal('6.58'), Decimal('7.11'))
+  OH diff: ('114-5295166-2177842', 'B000ST1DZO', Decimal('1'), Decimal('4.99'), Decimal('0.32'), Decimal('-1'), Decimal('0'), Decimal('3.99'), Decimal('4.31'))
+  OH diff: ('002-5997897-4309066', 'B006O6EIC0', Decimal('1'), Decimal('39.99'), Decimal('0'), Decimal('0'), Decimal('19.97'), Decimal('71.71'), Decimal('59.96'))
+  OH diff: ('002-5997897-4309066', 'B00EVX1498', Decimal('1'), Decimal('19.99'), Decimal('0'), Decimal('0'), Decimal('9.68'), Decimal('35.49'), Decimal('29.67'))
+  OH diff: ('114-5295166-2177842', 'B074H7CBNL', Decimal('1'), Decimal('5.99'), Decimal('0.09'), Decimal('-0.63'), Decimal('0'), Decimal('5.36'), Decimal('5.45'))
+  OH diff: ('114-5295166-2177842', 'B00WTQZM0Q', Decimal('1'), Decimal('4.32'), Decimal('0.05'), Decimal('-1.35'), Decimal('0'), Decimal('2.97'), Decimal('3.02'))
+  OH diff: ('114-5295166-2177842', 'B00RGHPFYG', Decimal('1'), Decimal('6.49'), Decimal('0.09'), Decimal('-1.58'), Decimal('0'), Decimal('4.91'), Decimal('5.00'))
+RD Cartesian check: 425 orders, non_cartesian=0, |A|!=|B|=6
+  |A|!=|B| RD: ('113-3337605-4513058', 2, 2, 1)
+    A: ('2021-06-14T01:31:04.103Z', '1', 'Final', 'Customer return', 'Completed', 'Amazon.com')
+    A: ('2021-06-14T01:31:04.103Z', '2', 'Final', 'Customer return', 'Completed', 'Amazon.com')
+    B: ('2021-06-14T04:24:42.785Z', '14.28', 'USD', '0', 'Refund', 'Completed')
+  |A|!=|B| RD: ('104-6993557-2038606', 10, 5, 2)
+    A: ('2017-01-27T18:01:32Z', '1', 'Final', 'Item arrived late', 'Completed', 'Amazon.com')
+    A: ('2017-01-27T18:01:32Z', '2', 'Final', 'Item arrived late', 'Completed', 'Amazon.com')
+    A: ('2017-01-27T18:01:32Z', '5', 'Final', 'Item arrived late', 'Completed', 'Amazon.com')
+    A: ('2017-01-27T18:01:35Z', '1', 'Final', 'Item arrived late', 'Completed', 'Amazon.com')
+    A: ('2017-01-27T18:02:59Z', '2', 'Requested', 'Account adjustment', 'Completed', 'Amazon.com')
+    B: ('2017-01-27T20:29:55Z', '43.73', 'USD', '0', 'Refund', 'Completed')
+    B: ('2017-01-27T20:56:29Z', '8.64', 'USD', '0', 'Refund', 'Completed')
+  |A|!=|B| RD: ('111-2844749-5357041', 2, 2, 1)
+    A: ('2022-02-12T17:33:52.876Z', '1', 'Final', 'Item not received', 'Completed', 'Amazon.com')
+    A: ('2022-02-12T17:33:52.876Z', '2', 'Final', 'Item not received', 'Completed', 'Amazon.com')
+    B: ('2022-02-12T19:35:09.084Z', '5.9', 'USD', '0', 'Refund', 'Completed')
+  |A|!=|B| RD: ('112-7548491-1645818', 2, 2, 1)
+    A: ('2018-11-24T21:37:20.525Z', '1', 'Final', 'Customer return', 'Completed', 'Amazon.com')
+    A: ('2018-11-24T21:37:20.525Z', '1', 'Final', 'Item shipped late', 'Completed', 'Amazon.com')
+    B: ('2018-11-25T01:01:58.700Z', '45.73', 'USD', '0', 'Refund', 'Completed')
+  |A|!=|B| RD: ('104-0110557-1640264', 6, 3, 2)
+    A: ('2016-10-15T00:53:59Z', '1', 'Final', 'Customer return', 'Completed', 'Amazon.com')
+    A: ('2016-10-19T03:25:27Z', '1', 'Requested', 'Customer return', 'Completed', 'Amazon.com')
+    A: ('2017-03-11T20:41:58Z', '1', 'Final', 'Account adjustment', 'Completed', 'Amazon.com')
+    B: ('2016-10-15T02:01:39Z', '21.24', 'USD', '0', 'Refund', 'Completed')
+    B: ('2017-03-11T23:10:31Z', '12.99', 'USD', '0', 'Disbursement', 'Completed')
+  |A|!=|B| RD: ('113-2287543-7133800', 2, 2, 1)
+    A: ('2022-01-20T00:15:34.146Z', '1', 'Final', 'Item not satisfactory', 'Completed', 'Amazon.com')
+    A: ('2022-01-20T00:15:34.146Z', '2', 'Final', 'Item not satisfactory', 'Completed', 'Amazon.com')
+    B: ('2022-01-20T02:16:46.453Z', '20.73', 'USD', '0', 'Refund', 'Completed')
+RS 4-way Cartesian check: 411 orders, non_cartesian=0

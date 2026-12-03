@@ -1,0 +1,27 @@
+{
+ "baseline": "/home/hatch/workspace/cat-poop-2026-11-23-evening/01-before-225415-clean.jpg",
+ "current": "/home/hatch/workspace/cat-poop-2026-11-23-evening/01-before-225415-clean.jpg",
+ "roi_set": "crop_test_1800x1000",
+ "frame": [
+  1000,
+  1800
+ ],
+ "global_median_shift": 0.0,
+ "rois": {
+  "front_door_purifier": {
+   "dark_px": 0,
+   "dark_frac": 0.0,
+   "cluster_px": 0,
+   "bbox_px": null,
+   "verdict": "CLEAN"
+  },
+  "control_floor": {
+   "dark_px": 0,
+   "dark_frac": 0.0,
+   "cluster_px": 0,
+   "bbox_px": null,
+   "verdict": "CLEAN"
+  }
+ },
+ "overall": "CLEAN"
+}

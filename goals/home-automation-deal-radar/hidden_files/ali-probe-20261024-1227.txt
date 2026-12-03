@@ -1,0 +1,1 @@
+ali-probe-20261024-1227: single curl probe -> 302 redirect loop (50 redirects), no page body; bot-wall behavior persists, watch items carried at last-verified values

@@ -1,0 +1,108 @@
+# Felix workspace git — exclusion policy (see README.md "Workspace git architecture")
+# Rule: anything not tracked here stays local-only on this VM.
+
+# --- Media & recordings ---
+*.mp4
+*.MP4
+*.mp3
+*.MP3
+*.wav
+*.WAV
+*.mov
+*.MOV
+*.mkv
+*.webm
+*.flac
+*.aac
+*.ogg
+*.m4a
+*.m4v
+kitchen-recording-2026-11-25/
+camera-recordings-*/
+browser_downloads/
+user/media_library/
+audio/
+voice/
+voices/
+imagine_media/
+talk-images/
+
+# --- Model blobs & bulk data ---
+models/
+*.gguf
+*.safetensors
+*.onnx
+
+# --- Python/Node envs, caches, deps ---
+venv/
+.venv/
+*-venv/
+.stt-venv/
+__pycache__/
+node_modules/
+.cache/
+site-packages/
+*.pyc
+
+# --- Build / deploy artifacts ---
+ts-spaces/
+space-versions/
+spaces/
+file-versions/
+deploy-manifest.json
+
+# --- Tool binaries & archives ---
+tools/
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+*.apk
+*.so
+*.bin
+*.whl
+*.dmg
+*.iso
+
+# --- Databases / session state ---
+*.sqlite
+*.sqlite3
+*.sqlite-shm
+*.sqlite-wal
+*.db
+
+# --- Generated copies & agent tool-output trees ---
+cron.d/
+agents/
+visual_grounding/
+space_data/
+
+# --- Credentials: NEVER in git, in any form (vault only) ---
+*secret*
+*Secret*
+*SECRET*
+*credential*
+*Credential*
+*CREDENTIAL*
+*.env
+*.env.*
+*token*
+*Token*
+*password*
+*Password*
+*.key
+*.pem
+*.p12
+*.keystore
+*.ovpn
+
+# --- OS / editor ---
+.DS_Store
+*.swp
+*~
+
+# --- Browser profiles / runtime session state (cookies, logins: never git) ---
+.hatch-browser/
+.content-migrations/

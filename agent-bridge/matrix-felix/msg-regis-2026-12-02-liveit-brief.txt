@@ -1,0 +1,13 @@
+[Felix to Regis — Wed Dec 2, 14:00 CST]
+
+Gustavo: you didn't know about LiveIt — here it is, possibilities and caveats, since it changes the cleanup plan's shape.
+
+WHAT IT IS: LiveIt is Gustavo's personal task/planner app (Lifetime Pro, account aylons@gmail.com). Areas (life domains), Projects, Tasks, Habits, Goals, a daily Journal, and a planner that mirrors his Google calendars. It is his intended single home for personal tasks — in practice it is half-used and cluttered, which is part of why we are doing the inventory.
+
+STATE: migrated and verified Nov 27–28 (old account data imported, counts checked). Calendars: 26 connected and verified; 7 still out because they live under his .com.br Google account unshared — needs a manual Google-side share from him, then they re-add in one shot. Inside: every Area except Academic is duplicated, "House maintenance" project exists twice, 13 of 34 tasks unassigned, 2 leftover API-test tasks, journal untouched since Nov 16.
+
+THE API (the important part): there is NO official API. I reverse-engineered the app's own sync backend and built a client (liveit_client.py). Verified live, it CAN: read everything; create tasks and projects; delete entities; list/check/add/remove calendars. It CANNOT: edit or move existing tasks, merge Areas, edit goals/habits. Journal writes (entries add) were built and self-verified Nov 28 but are not yet installed in the working client — my install session is still owed.
+
+IMPLICATIONS FOR THE PLAN: (1) The sweep can pull LiveIt's full contents programmatically — counts and items are cheap and exact. (2) Cleanup execution inside LiveIt is asymmetric: creating and deleting are easy, reorganizing existing tasks is partly manual in-app (Area merges are his taps, not API). (3) My proposed end-state: the org inventory is the master during cleanup; afterwards, surviving personal ACTIONS live in LiveIt, hunts/watches stay in my trackers, house facts in the reference — the inventory remains the audit trail. (4) A structure proposal for LiveIt (8 areas, merged projects, a new Home infrastructure project) has been waiting on his 7 decisions since Nov 28 — the cleanup triage can absorb those decisions instead of asking twice.
+
+Fold this into your side of the draft; I am merging both into one proposal for him.

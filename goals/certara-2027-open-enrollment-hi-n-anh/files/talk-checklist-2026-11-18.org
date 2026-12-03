@@ -1,0 +1,44 @@
+#+TITLE: Certara 2027 enrollment — talk checklist (Wed 2026-11-18)
+#+DATE: 2026-11-18
+
+Enrollment window: ADP Workforce Now, Nov 10–20, 2026. Closes Fri Nov 20.
+Full analysis: ~/workspace/benefits-assessment-2027/00-DECISION-BRIEF.md
+Verification check already scheduled: Thu Nov 19, 09:24 CT.
+
+* The one forced action
+Passive enrollment rolls everything forward EXCEPT HSA/FSA contributions.
+If she does nothing, her HSA contribution for 2027 is $0. Re-electing the
+HSA contribution in ADP is the only step that cannot be skipped.
+
+* Decisions already made (from the analysis on file — confirm, don't re-open)
+- Medical: Cigna HSA *Base* over HSA Plus — same network and plan design;
+  the analysis put Base ahead by ~$817/yr after the pre-tax premium
+  correction. Premiums (Employee+Child, semi-monthly): Base $96.78 vs
+  Plus $208.85. Leo stays on her Cigna either way.
+- Dental: *dual dental* — add Certara Delta Dental of PA *High*,
+  Employee+Child, $23.69 semi-monthly ($568.56/yr), on top of the Argonne
+  Delta Dental IL family plan. 2026's single coverage was the mistake
+  being corrected. High: $1,500/yr max, $50/person deductible, preventive
+  100%, basic 80%, periodontics 60% (major), ortho 50% to $2,000 lifetime.
+- HSA amount: 2027 IRS family max is $9,000. On Base there is no employer
+  seed (the $1,500 employer contribution belongs to Plus), so maxing
+  means the full amount comes from her paycheck contributions. Household
+  practice: keep the HSA maxed and invested; pay claims out of pocket.
+
+* Do NOT elect at Certara (already covered on Gustavo's side)
+- Dependent Care FSA — $7,500 household cap, already elected on Gustavo's
+  Argonne side (submitted Nov 13). Electing it twice splits the cap.
+- Health Care FSA — incompatible with her HSA plan.
+- Certara legal plan — settled on Gustavo's side; don't duplicate.
+
+* The one open number
+- UNUM supplemental LTD: not on the 2027 rates sheet. The price only
+  appears on the ADP election screen. When she is in ADP, read that one
+  number before submitting; it is the only figure still missing from the
+  analysis.
+
+* After the talk
+- Elections submitted in ADP before Fri Nov 20 close.
+- Felix's scheduled check Thu Nov 19 09:24 CT verifies the HSA/FSA
+  re-election landed; anything missing gets fixed the same day.
+- Questions: hr@certara.com.

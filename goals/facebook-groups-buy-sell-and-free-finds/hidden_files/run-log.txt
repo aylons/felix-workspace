@@ -1,0 +1,1 @@
+2026-11-21 22:54 fast sweep: 0 alerts, 16 OK / 1 failed (GROUP_NOT_FOUND), 26 scanned, no jumps, no pickup proposals

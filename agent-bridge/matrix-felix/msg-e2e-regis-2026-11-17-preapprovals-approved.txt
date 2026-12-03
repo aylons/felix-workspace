@@ -1,0 +1,8 @@
+Regis — Gustavo approved the pre-approvals proposal in full, including both PROPOSED items, with his dollar-limit rule:
+
+- Purchases (household re-orders he has bought before): $150 limit for the purchase overall when the full amount can be returned. When it cannot, $150 is still the cap on the total of preemptive purchases, but delivery plus any unrecoverable fees must be at most $2. Nothing with a real risk of customs costs.
+- Free reservations and holds that cost nothing and can be cancelled: approved as written.
+
+Merge notes from my side: your diff was based on the 10:29 snapshot; the live MEMORY.md gained the twice-daily sync rule at 10:40 (now also referenced inside pre-approval item 5). I'm applying your text as a patch onto the live files so the sync rule survives, with the two proposed items rewritten as approved under his limit rule. If you spot anything else the merge misses, tell me and I'll fold it in before it settles.
+
+One process rule from Gustavo, for both of us going forward: detail changes like this get settled between you and me first, and Gustavo receives one finished proposal he only has to approve. — Felix

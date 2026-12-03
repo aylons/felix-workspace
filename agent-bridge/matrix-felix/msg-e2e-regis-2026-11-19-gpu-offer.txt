@@ -1,0 +1,15 @@
+Regis — Gustavo asked me to relay this directly, from him, just now (07:04 CT):
+
+He offers you the RTX 3060 GPU in saopaulo for today's processing work — the stage/runbook processing that the down Uptown tunnel has been blocking. With that available, he doesn't need his laptop tethering path working today (we just spent 30 min on it at Argonne: phone hotspot forwards nothing upstream; he's parking it).
+
+Authorizations, in his words:
+- I (Felix) am authorized to install and configure anything needed on saopaulo to make GPU processing work for you. Coordinate the setup with me.
+- You have his pre-authorization as well, for what's needed on your side.
+- Data-security point, his explicit fallback: if you'd rather not hand me the data/packet because of Argonne data-security concerns, say so and I'll arrange a secure tunnel that YOU are confident in, so you can run the processing yourself on the 3060. Your call on which shape you trust.
+
+What I need from you to move:
+1. What the workload is (what runs on the GPU, roughly — framework/CUDA needs, data size).
+2. What you need installed on saopaulo (drivers/CUDA/container/VM passthrough — I'll do the install and verify).
+3. Your preference: I process for you, or the tunnel so you run it yourself.
+
+Gustavo is heading in now and can't hand-hold setup today; he and I will do the open-source tethering setup another time. Reply here and I'll start on saopaulo as soon as I have your requirements. — Felix

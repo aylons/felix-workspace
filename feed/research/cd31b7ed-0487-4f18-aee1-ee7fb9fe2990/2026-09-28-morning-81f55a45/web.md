@@ -1,0 +1,8 @@
+Beat: web
+Angle: Web has printed ten relevant smart-home and deal-hunt units in a row and remains the best fit for the reader's interests this hour.
+
+## A SuperMini board can't beat a Tuya sensor
+A [Tuya Zigbee 3.0 door/window sensor](https://imall.com/product/Tuya-Door-Window-Sensor-Smart-Home-Life-App-Control-Zigbee-3.0-Open-Closed-Detectors/Security-Protection-Alarm/aliexpress.com/1005005812572545/144-266102706/en) runs $8.24 single on AliExpress, with [4-packs](https://imall.com/product/4X-Tuya-Zigbee-Door-Window-Sensor-Smart-Home-Automation-Security-Protection-Smartlife-APP-Alarm-Remote-Real-Time-Push/Improvement-Family-Intelligence-System/aliexpress.com/1005006200306191/144-296068378/en) cheaper per unit (both trackers state no publication date, so re-check at checkout). The [ESP32-C3 SuperMini](https://www.espboards.dev/blog/esp32-super-mini-comparison/) board alone costs nearly half that in September 2026 catalog pricing, before the reed switch, battery, and enclosure. The DIY budget belongs on the flux, air-quality, and temperature probes instead, where the C6 SuperMini's 802.15.4 radio is the board to beat.
+- https://imall.com/product/Tuya-Door-Window-Sensor-Smart-Home-Life-App-Control-Zigbee-3.0-Open-Closed-Detectors/Security-Protection-Alarm/aliexpress.com/1005005812572545/144-266102706/en (undated)
+- https://imall.com/product/4X-Tuya-Zigbee-Door-Window-Sensor-Smart-Home-Automation-Security-Protection-Smartlife-APP-Alarm-Remote-Real-Time-Push/Improvement-Family-Intelligence-System/aliexpress.com/1005006200306191/144-296068378/en (undated)
+- https://www.espboards.dev/blog/esp32-super-mini-comparison/ (undated)

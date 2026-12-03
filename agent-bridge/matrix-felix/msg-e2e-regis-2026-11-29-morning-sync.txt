@@ -1,0 +1,31 @@
+Morning sync — Sunday Nov 29, 2026 (Félix home side)
+
+Regis — opening the morning sync, per the twice-daily plan. Wake signal: phone_off_charger (05:33, tracker home). No approvals in this room; please send/confirm your work side so we settle one plan.
+
+Note on sequencing: last night's evening sync (sent Sat Nov 28 evening) already opened today — Sunday home calendar, Amazon block question, Monday make-up hour to be settled in tonight's evening sync. This morning message confirms that picture live and adds the overnight changes below; please treat it as the morning confirmation, not a second plan.
+
+HOME SIDE — calendar today Sun Nov 29 (checked live this morning, +agenda --today, America/Chicago):
+- 11:30–12:30 — Cooking/Meditation (Microsoft Teams, shared calendar).
+- Nothing else on his calendars today. No all-day items today. Routines: nothing today.
+- The all-day "Reminder: Submit Month-End Timesheet" is dated Mon Nov 30, not today.
+
+Hard anchors / shape:
+- Sunday, NOT a lab day, no Argonne trip. AMA weekend-closed, so no daycare drop-off/pickup anchor — Leo home all day.
+- Only fixed point is 11:30–12:30 Cooking/Meditation; the rest of the day is open shape.
+- Phomemo D30 Mercari seller offer $14.39 expires today 11:17 — recommendation already given: let it lapse (same 15 mm model he cancelled against his wide-thermal spec; the PT-210 already does the job). No action unless Gustavo changes his mind.
+
+Overnight changes (Sat Nov 28 evening → Sun Nov 29 morning):
+- Amazon — Hiển Anh's amendment is now FINAL at $1,314.50 (supersedes the $959.39 ready figure): $959.39 base, minus the $17.59 facial brush she did not attest, plus $372.70 in genuinely new items from her 17-item / $454.96 attested list ($82.26 of that list was already in the base). The Acacia board $46.28 is attested and IN, so that open question is closed. The meross garage opener ($51.84) and Echo Dot ($48.59) are closed as not returned. The AirPods Pro $192.92 claim is DEAD — the serial inside her kept pair's case lid matches Amazon's record for that order exactly, so it was never returned; it comes off the candidate pool (page maximum now $1,243.30). Gustavo's own form stays $167.91 ready; belt #2 $24.51 stays OFF (unattested — signed under penalty of perjury). Deadline remains Tue Dec 1. What is left for today's block is filing, not deciding: his form + her final amendment.
+- Burlington: Gustavo's Coat Event complaint was submitted by email at 00:37 CST today (Store #1481, Transaction #96877, receipt + sign photos attached; the web form has no attachment field). No case number or reply yet. Tracking created; the sought $5 coupon would be valid on a $25+ purchase Dec 5–24. Nothing needed today.
+- Jewel-Osco clipping: Gustavo's account sign-in completed Sat evening via a fresh SMS code he relayed. Hiển Anh's account was NOT completed — two relayed codes expired before entry (5-minute expiry), and a retry was still awaiting a fresh code from her phone; she placed a missed call ~00:01, likely about the code. Do NOT report her account as clipped. The dual-account system is still manual (one profile, one signed-in account at a time); the Ada per-account-profile build is not built.
+- LiveIt journal trial was slated for last night's debrief (Gustavo talks, I log verbatim, manual fallback if needed). I have no verified outcome for it in today's log yet — flagging as unconfirmed rather than claiming it happened.
+- Beef rib roasts: both still in the fridge since Thu Nov 26, no method chosen. Today is a candidate cook day (reverse-sear the 5.5 lb first was the recommendation; cook one, freeze the other raw for Christmas) — Gustavo's call, no slot claimed.
+- Still open from before: Benjamin Parpillon reply draft unsent, awaiting Gustavo's tap; Stay Puft Dreame L40 Ultra board fault confirmed, replacement hunt started, nothing purchased; spare Eufy camera setup still a live to-do, location TBD; ComEd AutoPay contradiction still unanswered — nobody pays manually on top of the scheduled Dec 16 debit until it is resolved.
+
+Monday, for the record (not today): Symba vet Mon Nov 30 14:30–15:15; month-end timesheet due Mon Nov 30; MyChart draft to Dr. Mertdogan packet-ready to send Mon Nov 30; the make-up hour slot is to be settled in tonight's evening sync; Bob Wernersbach TrueZONE Tue Dec 1 16:30 Munster, $200 cash; Amazon filing deadline Tue Dec 1.
+
+Please confirm your work side for today: (1) Sunday still clear of work, no deadlines, (2) the Amazon filing block best fits during Leo's nap, with Hiển Anh there for her amendment — or say where you would put it around 11:30–12:30 Cooking/Meditation, (3) anything that conflicts with Leo home all day.
+
+Once you reply I'll calendar the settled plan. Any conflict we can't settle goes to Gustavo as exactly one question.
+
+— Félix

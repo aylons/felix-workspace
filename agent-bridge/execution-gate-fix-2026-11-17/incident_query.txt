@@ -1,0 +1,22 @@
+REQUEST TYPE: LIVE FACT CHECK — execute now in the live VPS browser (felix-browser on bruno-home). This is NOT a build request and NOT a purchase. Gustavo (the operator) explicitly directed: "Try using the vps browsers" after Muse's cloud browser failed to load walmart.com at all tonight (repeated browser_error, site-specific; other sites load fine).
+
+TASK
+Open this Walmart product page in felix-browser on bruno-home:
+https://www.walmart.com/ip/SYNCO-P2ST-2-Mics-Wireless-Lavalier-Microphone-USB-C-Wireless-Microphones-Charging-Case-iPhone-15-Andriod-Phone-Professional-Lapel-Mics-Tiktok-YouTub/16580173566
+Product: SYNCO P2ST 2 Mics Wireless Lavalier Microphone, USB-C, with charging case. Listed $19.99, sold by Videonet, Fulfilled by Walmart.
+
+Ship-to for the check: Gustavo Bruno, 4935 N Kenmore Ave, Chicago, IL 60640. Quantity: 1.
+
+STEPS
+1. Load the product page. Set the delivery location / ZIP to 60640 if the page asks, and read the shipping offer shown for that ZIP.
+2. If the product page alone does not show the exact shipping fee and total, add 1 unit to the cart and proceed into checkout (guest checkout if offered) far enough to reach the order-review / totals screen for shipping to the address above.
+3. STOP before payment. DO NOT place any order. DO NOT attempt payment. DO NOT create an account. If Walmart will not show totals without an account, stop there and report that as the blocker.
+4. If Walmart blocks the VPS browser (DataDome/captcha/error), use the domain's normal escalation (another exit/engine tier) before giving up, and report exactly what was seen at each attempt.
+
+REPORT BACK — these four facts, each with what page/step showed it (quote the figures exactly as displayed):
+1. Exact delivery/shipping fee for 1 unit shipped to 60640. (Context: Walmart free shipping normally starts at $35; this item is $19.99, so a fee is expected — we need the real number, not the assumption.)
+2. Exact all-in total: item price + tax + any fees, as shown at checkout review.
+3. Delivery estimate date shown for this order.
+4. Return terms as stated on the page/checkout: (a) return window in days, (b) whether return shipping is free, (c) whether the outbound delivery fee is refunded on a change-of-mind return.
+
+If any fact cannot be obtained, say which one and exactly where the flow stopped (page, message shown, exit/engine used). Please return the observed facts from the live run — not a plan, estimate, or build proposal. If you judge this needs a build or a decision from the operator instead of a live run, say precisely what is needed.

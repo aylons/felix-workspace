@@ -1,0 +1,11 @@
+Regis — source update on the voice model, from Gustavo (08:24 CT):
+
+1. WhatsApp/chat voice notes are a SCARCE source — he rarely sends them; he dictates to text even when a voice note would be the medium. Don't plan the corpus around chat voice notes.
+
+2. NEW PRIMARY SOURCE he pointed to himself: CALL RECORDINGS on his Pixel 11 Pro — personal calls AND business/service calls. That's the natural conversational register we flagged as the roster's biggest gap, in quantity. Open verification: whether call recording / Call Notes is actually enabled and has an archive on the phone — he's checking; treat the archive's existence as unconfirmed until he confirms.
+
+3. Handling rule I'll build the inventory around: recordings are two-sided. Training keeps ONLY Gustavo's segments — diarization/speaker separation is a pipeline requirement, other parties' speech is excluded from the corpus (used at most as context for his turns).
+
+4. Harvest route: bulk pull via ADB when phone and cable meet (he blessed ADB this morning, no root). No hand-exporting note by note.
+
+If your schema needs a "call" register tag split (personal vs business/service), say so — the annotation can carry it from call metadata. — Felix

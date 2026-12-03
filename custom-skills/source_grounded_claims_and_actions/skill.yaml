@@ -1,0 +1,23 @@
+name: source_grounded_claims_and_actions
+title: Source-grounded claims and actions
+description: State facts, prices, send states and completed actions only from a source checked in the session, covering delegated findings, live sessions, offers, messages and store pickups.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - f6d72329
+  - ebacfe2f
+  - 8b7b1229
+  - 9cb6aef3
+  - skill_inventory source_grounded_claims_and_actions revision 4c2fb3db8a12a5aee0ed82a26e370cb3c1111e257c12525712bbc6c6562d424b
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Over the 21 day window, no user correction or later check shows an absence claim built on one source silence, and every absence claim names what the source covers and cannot see. A window with no absence or historical claim is inconclusive, not a success.
+    window_days: 21
+  needs_review: false
+  rationale: On Dec 1 the agent said no Echo could run Thread from the alexa_media registry, which covered only one account, and from the Home Assistant registry, which only sees its own fabric. A zero result MeshCoP probe made the same claim and was retracted as blind. The resolution found a 4th gen Echo border routing on Thread, confirmed by a DSAR and a 2021 order record. The current skill requires a check before claiming a capability exists, but it never requires checking what the source can see or testing the user historical account against places where record keeping hides history. The new section adds that check.
+  review_after: 2026-12-22T19:59:40.444841+00:00
+  reviewed_at: 2026-12-01T19:59:40.444841+00:00
+  run_id: sirun_cb42064b76fb4a7b82a88330682f7757

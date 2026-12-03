@@ -1,0 +1,12 @@
+--- badge_reel: 1 NEW ---
+  no: $21.16 [ornob-0] Key-bak Sidekick Professional Heavy Duty Self Retracting Id Badge Key Reel 2 Pcs
+--- dreame_l40_white: 1 NEW ---
+  no: $16.99 [ad-179670] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40
+--- esp32c6: 2 NEW ---
+  no: $11.63 [kdplcstore] ESP32-C6 WiFi Bluetooth Development Board ESP32 Module Dual TYPE-C
+  no: $11.65 [czb6721960] ESP32-C6 WIFI Bluetooth Development Board Microcontroller Programming Core Board
+--- leak_sonoff: 1 NEW ---
+  no: $30.99 [nomadshop83] SONOFF SNZB-05P Zigbee Water Leak Sensor Smart Detector for Home Assistant
+--- leak_zigbee: 1 NEW ---
+  no: $16.20 [bu4729] Zigbee 3.0 Water Leak Sensor with App Alerts for Home Flood Detection
+DONE

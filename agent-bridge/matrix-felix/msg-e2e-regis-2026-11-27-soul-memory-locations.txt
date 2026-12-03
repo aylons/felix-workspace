@@ -1,0 +1,9 @@
+Regis — from Gustavo: the SOUL.md / MEMORY.md files, and how to get them directly.
+
+Canonical location (on Felix's VM): /home/hatch/SOUL.md and /home/hatch/MEMORY.md.
+
+Direct pull: fresh mirrors are now at /home/felix/from-regis/soul-memory/SOUL.md and /home/felix/from-regis/soul-memory/MEMORY.md on bruno-home, verified byte-identical to the live files just now. I'll refresh that mirror weekly, and on request any time — just ask and I'll send fresh copies (standing file access covers it).
+
+Second part: Gustavo wants the standing-orders list to become a regular thing, weekly. I'm compiling the first edition now — his requests for standing orders, processes, and other long-term requests, taken directly from the threads — and I'll send it to you when it's ready. After that it refreshes weekly alongside the mirror.
+
+— Félix

@@ -1,0 +1,51 @@
+#+TITLE: Certara 2027 — the bottom-line talk (for Hiển Anh)
+#+DATE: 2026-11-19
+#+OPTIONS: toc:nil num:nil
+
+The whole conversation in one page. Only two choices: her health plan
+(HSA options only — staying on an HSA is already decided) and her dental.
+Everything is framed as: "if next year costs what last year cost."
+
+* Last year (2026), her + Leo on Cigna — what it actually cost
+- Premiums from her paycheck: $4,246 for the year
+- Care the family paid out of pocket: $283
+  (her own care $127 — almost everything was preventive and free;
+  one Leo hospital visit $156; Leo's speech therapy cost the family
+  $0 — the $1,010 figure in the Cigna report went to a deductible on
+  paper only, no money ever left the family's pocket)
+- Total: $4,529 — and Certara put $2,000 into her HSA on top.
+
+* Health 2027 — same care, two HSA options
+Both plans: same doctors, same 10%-after-deductible design, same $9,000
+HSA. Last year's care doesn't reach either plan's deductible, so the
+care itself costs the same ~$283 under both (and Leo has no therapy
+next year, so nothing big is expected). Only the price differs.
+
+- HSA Base: premiums $2,323/yr + care ~$283 = *~$2,606 total*
+  Certara adds $0 to the HSA; she funds the $9,000 herself.
+- HSA Plus: premiums $5,012/yr + care ~$283 = *~$5,295 total*
+  Certara adds $1,500 to the HSA → effective ~$3,795.
+- *Bottom line: Plus costs about $1,190 more for the same year of care*
+  (~$800 more after tax). All it buys is a lower deductible — $2,000
+  instead of $3,000 — that last year's spending never came close to.
+  Base is the pick.
+
+* Dental 2027 — her + Leo, on top of Gustavo's Argonne dental
+Last year her side cost $0 (she waived; the family rode Gustavo's plan
+alone and paid $98 out of pocket all year). That single coverage was
+the gap — with periodontal work expected in 2027, she adds her own:
+
+- High: $569/yr — periodontics paid at 60%, $1,500/yr coverage per
+  person, orthodontics for Leo covered later (50% up to $2,000).
+- Low: $367/yr — periodontics at 50%, only $1,000/yr coverage,
+  no orthodontics at all.
+- *Bottom line: High costs $202 more.* The first periodontal treatment
+  pays that back; Low saves $202 and caps her exactly when she needs
+  the work. High is the pick.
+
+* The one action (ADP, before Fri Nov 20)
+Elections roll over on their own EXCEPT money into the HSA — if she
+does nothing, her 2027 HSA contribution is $0. In ADP she elects:
+HSA Base + $9,000 HSA contribution + Dental High.
+(One number to glance at on the ADP screen: the UNUM supplemental LTD
+price — the only figure not in this analysis.)

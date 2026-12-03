@@ -1,0 +1,86 @@
+{
+ "baseline": "/home/hatch/workspace/cat-poop-2026-11-23-evening/01-before-225415-clean.jpg",
+ "current": "/home/hatch/workspace/cat-poop-2026-11-23-evening/01-before-225415-clean.jpg",
+ "roi_set": "full_frame",
+ "frame": [
+  1000,
+  1800
+ ],
+ "global_median_shift": 0.0,
+ "rois": {
+  "gate_post": {
+   "dark_px": 0,
+   "dark_frac": 0.0,
+   "cluster_px": 0,
+   "bbox_px": null,
+   "verdict": "CLEAN"
+  },
+  "piano_pedals_right": {
+   "verdict": "HOLD",
+   "reason": "recent Frigate event overlaps ROI",
+   "events": [
+    {
+     "label": "dog",
+     "sub_label": null,
+     "start": 1795496003.347725,
+     "age_min": 1.6
+    },
+    {
+     "label": "dog",
+     "sub_label": "Symba",
+     "start": 1795495976.150746,
+     "age_min": 2.1
+    },
+    {
+     "label": "person",
+     "sub_label": "Symba",
+     "start": 1795495687.279612,
+     "age_min": 6.9
+    },
+    {
+     "label": "person",
+     "sub_label": null,
+     "start": 1795495463.015392,
+     "age_min": 10.6
+    },
+    {
+     "label": "person",
+     "sub_label": "Hien Anh",
+     "start": 1795495221.60921,
+     "age_min": 14.6
+    }
+   ]
+  },
+  "front_door_purifier": {
+   "verdict": "HOLD",
+   "reason": "recent Frigate event overlaps ROI",
+   "events": [
+    {
+     "label": "dog",
+     "sub_label": null,
+     "start": 1795496077.150212,
+     "age_min": 0.4
+    },
+    {
+     "label": "person",
+     "sub_label": null,
+     "start": 1795496030.951228,
+     "age_min": 1.2
+    },
+    {
+     "label": "dog",
+     "sub_label": "Hien-Anh",
+     "start": 1795495461.812978,
+     "age_min": 10.6
+    },
+    {
+     "label": "person",
+     "sub_label": null,
+     "start": 1795495459.814121,
+     "age_min": 10.7
+    }
+   ]
+  }
+ },
+ "overall": "CLEAN"
+}

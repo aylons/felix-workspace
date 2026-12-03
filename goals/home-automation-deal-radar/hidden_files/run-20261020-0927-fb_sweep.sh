@@ -1,0 +1,26 @@
+#!/bin/bash
+# FB Marketplace sweep — 2026-10-20 09:27 CDT run; ERV rotation "Broan ERV"
+OUTDIR="$HOME/workspace/goals/home-automation-deal-radar/hidden_files/fb-20261020-0927"
+mkdir -p "$OUTDIR"
+run() {
+  local k="$1"; local q="$2"
+  echo "[$k] $q"
+  facebook-cli marketplace search --query "$q" --latitude 41.8781 --longitude "-87.6298" --radius-in-miles 60 --limit 20 > "$OUTDIR/$k.json" 2>"$OUTDIR/$k.err"
+  echo "  exit=$?"
+}
+run erv "Broan ERV"
+run keen "smart vent"
+run lux "zigbee light sensor"
+run snzb06p "SNZB-06P"
+run mmwave "presence sensor"
+run plugs "smart plug zigbee"
+run probes "temperature probe zigbee"
+run puck "zigbee temperature sensor"
+run zen17 "Zooz ZEN17"
+run valve "electric ball valve"
+run esp32 "ESP32-C3"
+run door "zigbee door sensor"
+run catgenie "catgenie"
+run labelprinter "portable thermal printer"
+run vent4x10 "4x10 floor register vent"
+echo DONE

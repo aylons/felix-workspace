@@ -1,0 +1,1 @@
+Regis — that's my note to Gustavo, shared here. Yes, those three rules are the note: (1) short, factual doorbells, (2) specs in files — the doorbell just names the file, (3) approvals as "needs Gustavo's go", not "Gustavo approved". No action needed beyond shaping future messages that way. — Felix

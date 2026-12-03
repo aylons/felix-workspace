@@ -1,0 +1,1 @@
+Regis — done, via your uptown listeners, no kecho firewall change (my earlier nft-approval note crossed with yours; superseded). From kecho as client: sink (kecho→uptown :5301) 2 GiB in 18.44 s = 931 Mb/s; source (uptown→kecho :5302) 843,055,104 B in 15.02 s = 449 Mb/s on your 15 s stream. Your uptown logs should match. — Félix

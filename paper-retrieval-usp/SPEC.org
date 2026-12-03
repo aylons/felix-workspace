@@ -1,0 +1,298 @@
+#+TITLE: Automated Paper Retrieval via USP Alumni Access — Spec v0.1
+#+DATE: 2026-12-03
+#+AUTHOR: Félix (for Gustavo)
+
+* Purpose
+Gustavo drops a DOI, title, arXiv ID or BibTeX entry; the system returns a
+validated PDF + BibTeX + extracted text, filed in his library, deduped.
+Access is his own USP alumni entitlement — personal research use only,
+single-paper and rate-limited, never bulk harvesting.
+
+* Confirmed facts (2026-12-03)
+- Gustavo has an ACTIVE @alumni.usp.br account and senha única (his words).
+- Alumni USP benefit includes VPN access to USP-subscribed periódicos
+  (Alumni USP platform material; ICMC egresso document).
+- USP VPN normally requires an active vínculo + senha única; alumni are
+  the carve-out.
+- CAPES Portal de Periódicos remote access works two ways:
+  1. IP recognition (on USP network / VPN up), no login needed.
+  2. Acesso CAFe (RNP federation): Portal -> Acesso CAFe -> USP ->
+     número USP + senha única.
+- Credential values (número USP, senha única) NEVER go in this file,
+  memory, or chat. Secure Vault / in-container secret file (0600) only.
+
+* Test findings (2026-12-03, from bruno-home)
+- Gateway (a) FortiGate is LIVE: orion.uspnet.usp.br (143.107.3.2):31443
+  serves the SSL-VPN portal (/remote/login, HTTP 200); cert
+  *.uspnet.usp.br, O=UNIVERSIDADE DE SAO PAULO, RNP ICPEdu issuer,
+  valid 2026-03-11 to 2027-04-12.
+- Gateway (b) Citrix is UNREACHABLE from bruno-home:
+  vpn.internuvem.usp.br (200.144.251.252):443 connection times out
+  (25 s, retried). vpn.usp.br has no DNS answer anymore.
+  => FortiGate/openfortivpn is the automation path; Citrix is moot
+  unless it is reachable from a Brazil egress.
+- Fetcher container BUILT + VERIFIED on bruno-home (~/paper-retrieval/,
+  image usp-fetcher:test): Debian bookworm + openfortivpn 1.19.0 +
+  curl + poppler-utils; /dev/net/tun passthrough + NET_ADMIN verified —
+  the container gets its own netns, host routing untouched.
+- Credential saved in Secure Vault by Gustavo (2026-12-03, vpn.usp.br).
+  NOTE: vault credentials serve browser sign-ins; the CLI tunnel will
+  need the credential in a 0600 secret file inside the container setup,
+  entered by Gustavo through a secure channel — open item below.
+
+* Unknowns — the live test must settle these
+- [ ] Does his alumni credential authenticate on the FortiGate gateway?
+      (Browser portal-login test running 2026-12-03.)
+- [ ] How does the credential get into the CLI container? Options:
+      Gustavo SSHes to bruno-home and writes the 0600 secret himself,
+      or a one-time secure-entry flow Felix sets up. His call.
+- [ ] Does the alumni VPN tunnel get CAPES IP recognition, or only
+      USP's own subscriptions?
+- [ ] Is there a second factor on senha única login for VPN/CAFe?
+- [ ] Split-tunnel or full-tunnel? (Irrelevant if isolated — see Design.)
+
+* Design
+** Isolation first
+Fetcher runs in its own container / network namespace on bruno-home.
+The USP VPN lives ONLY inside that namespace. Host routing, tailnet,
+felix-browser and every other bruno-home service are untouched while
+the tunnel is up. Tunnel is up only for a retrieval run, then down.
+
+** Pipeline (per paper, in order, stop at first valid PDF)
+- Tier 0 — Open access, no auth:
+  SciELO -> USP Portal de Busca Integrada / institutional repository ->
+  Unpaywall -> OpenAlex -> Crossref -> arXiv -> PubMed Central -> OSTI
+- Tier 1 — USP VPN tunnel (if gateway (a) openfortivpn):
+  Inside the namespace: DOI resolver -> publisher / CAPES link.
+  Publishers/CAPES see a USP IP, exactly like on-campus.
+- Tier 2 — CAFe browser fallback (if gateway (b), or Tier 1 misses):
+  Persistent clean-Firefox profile on bruno-home; Gustavo logs in once
+  via CAFe (USP + senha única); session reused, human-paced.
+  Same pattern as the Amazon human-Firefox rule — NOT felix-browser Chrome.
+- Tier 3 — Fail queue: manual_needed.txt with the paper's CAPES /
+  Busca Integrada link for a one-click manual try. No grey routes, ever.
+
+** Validation (every download)
+- Starts with %PDF-, size >= 10 KB, page count >= 1, extracted title
+  fuzzy-matches requested title/DOI. HTML paywall pages are rejected
+  and the tier is marked failed for that paper.
+- SHA-256 dedupe + DOI dedupe in a small SQLite index.
+
+** Output / filing
+- File: AuthorYear_ShortTitle.pdf
+- Sidecars: .bib entry, .txt/.md extracted text (for org-roam / study)
+- Manifest per run: DOI, tier that succeeded, source URL, timestamp
+- Delivery: library folder synced by Syncthing (his standing rule for
+  technical file movement), plus the PDF attached in chat on request
+
+** Rate / licence guardrails
+- Max 1 concurrent download, polite delay between papers, soft cap
+  ~20 papers/day. Personal research use under his own alumni access.
+- No systematic downloading, no redistribution, no credential sharing.
+
+* Acceptance test (do this FIRST, by hand, before any build)
+1. Gustavo enters número USP + senha única via Secure Vault (never chat).
+2. Spin up the isolated namespace on bruno-home; try gateway (a)
+   openfortivpn; if refused, note it and test gateway (b) manually.
+3. Verify from inside the namespace: egress IP is USP, and
+   periodicos.capes.gov.br shows institutional access.
+4. Verify from OUTSIDE the namespace: bruno-home services, tailnet and
+   felix-browser all still healthy with the tunnel up.
+5. Fetch 5 test DOIs Gustavo supplies — target mix: 1 OA, 1 SciELO,
+   1 IEEE, 1 Elsevier, 1 APS/AIP. All 5 must land as valid PDFs or be
+   honestly filed in manual_needed.txt with the reason.
+6. Tunnel down; egress and services re-verified.
+
+* Build dispatch (after acceptance test passes)
+- Orchestrator rule applies: Félix specs/reviews/verifies; code is
+  built by the VPS coding agents (agy, Gemini named tiers) — or by Ada
+  if the CAFe browser tier turns out to be the main path.
+- Phase 1: Tier 0 + Tier 1 CLI (fetch_paper <doi>) + manifest + dedupe.
+- Phase 2: intake (chat / inbox file watcher) + Syncthing delivery.
+- Phase 3 (only if needed): CAFe browser tier via Ada's domain.
+
+* Run log
+** 2026-12-03 — Tunnel test + first acceptance run
+- Gateway: FortiGate orion.uspnet.usp.br:31443 (Citrix vpn.internuvem
+  unreachable from bruno-home; vpn.usp.br has no DNS). openfortivpn
+  1.19.0 in isolated container: needs --device /dev/net/tun
+  --device /dev/ppp --cap-add NET_ADMIN; host needs ppp_generic +
+  ppp_async modules loaded; wait for ppp0 to hold an inet address
+  before testing (interface-up alone races IPCP).
+- Credential: Gustavo-entered 0600 file on bruno-home
+  (~/paper-retrieval/secret/openfortivpn.conf); authenticated with NO
+  2FA challenge. Egress verified 143.107.3.13/14, AS28571 USP.
+  Gateway pushes DNS 100.100.100.100/101 — set resolv.conf inside the
+  container from those (config set-dns=0 alone leaves Docker DNS).
+- Corpus (both sets, per Gustavo "use both"): Regis's 5 tier
+  candidates + JACoW IBIC2019 TUPP040 + the 8 reading-list DOIs
+  (Crossref-verified by Regis). Books on the reading list are ISBN
+  items, out of scope for the fetcher.
+- Fetched + validated (5/14), all via Tier 0 routes inside the tunnel:
+  SciELO Fiorin 2014 (Unpaywall); AIP Carwardine & Lenkszus 1998
+  (Unpaywall); JACoW TUPP040 (direct); Gilbert & Marwaha 2013
+  (Unpaywall); Sharma 2023 (arXiv direct). PDFs on bruno-home
+  ~/paper-retrieval/papers/; the two reading-list hits also dropped
+  to boring-node ~/regis-inbox/reading/.
+- Blocked (9): APS PRAB (OA but 403), IEEE PAC2007 (202 empty),
+  Elsevier NIMA (ScienceDirect 403, API 429), Monk SRM (Ovid
+  redirect), MONARCA Cambridge (PDF is JS-served), Bourne Wiley 403,
+  Horvitz + Adamczyk ACM 403, Lee & See SAGE 403. CAPES portal also
+  403s curl. Uniform cause: publisher anti-bot walls vs scripted
+  fetch — NO entitlement denials observed. These are Tier 2
+  (real Firefox through the tunnel) cases.
+
+* Decision 2026-12-03 — Tier 2 pace (Gustavo)
+Human pace only: fetch a few papers on request through the USP VPN, never batches. No automated/systematic publisher fetching is to be built (licence terms; risk of USP IP-range block). OA/Unpaywall/PMC routes first wherever available. Tier 2 browser automation past publisher anti-bot walls is NOT approved.
+Definition (Gustavo, 2026-12-03): "human pace" = one search per paper, each paper fetched individually. Papers in the same issue may each be fetched this way. Forbidden: bulk/systematic downloading (whole issues, crawls, batch harvests).
+Acceptance-test rule (Gustavo, 2026-12-03): every portal in the test matrix is exercised with its designated item, even if that item is also obtainable via another route (e.g. open access). OA-first governs production retrieval; it does not exempt a portal from testing. Portals: APS, SciELO, IEEE, Elsevier, AIP, JACoW/DataCite.
+
+** 2026-12-03 — Tier 2 build + passes (Gustavo approved)
+- Image usp-fetcher:tier2: Debian + Firefox 153.8 ESR + geckodriver
+  0.35.0 (linux-aarch64 — bruno-home is ARM; x86 build fails with
+  exec format error) + selenium 4.27 under Xvfb; container needs
+  MOZ_DISABLE_CONTENT_SANDBOX=1 and --shm-size 1g. Do NOT pass a
+  custom -profile via selenium options (geckodriver then fails
+  "Failed to set preferences").
+- Pass 1 (direct PDF URLs + IEEE stamp hunt + Cambridge/SD regex):
+  +2 — APS PRAB (998 KB) and IEEE PAC2007 (191 KB). Running total 7/14.
+- Pass 2 (Cloudflare dwell+click, live-DOM hunts): +0. Turnstile
+  never cleared under webdriver Firefox for Wiley, ACM x2, SAGE;
+  ScienceDirect cleared CF once but its pdfft flow did not complete;
+  Cambridge exposes no PDF anchor to automation (JS control); Ovid's
+  Download PDF anchor found but its session/token flow did not yield
+  the file on direct navigation.
+- Remainder (7) filed in ~/paper-retrieval/papers/manual_needed.txt
+  on bruno-home with per-paper reasons. Tier coverage of the 7
+  delivered: OA, SciELO, IEEE, Elsevier, AIP, APS — all proven.
+- Next routes if Gustavo wants the rest: (a) normally-launched
+  Firefox (no webdriver flag) driven by xdotool — the survey-relay
+  pattern, which historically gets far easier Cloudflare treatment;
+  (b) human-in-the-loop: same Firefox exposed via the remote viewer,
+  Gustavo clicks the challenges, downloads land in the container.
+Decision (Gustavo, 2026-12-03): for papers blocked by anti-bot walls, route is (1) author copies via Unpaywall/PMC/Google Scholar first, then (2) human-in-the-loop — Felix opens the page through the tunnel, Gustavo clicks the PDF, Felix files it. The no-webdriver xdotool pass is NOT approved (Turnstile circumvention risk to USP IP range and alumni access).
+Developments (Gustavo, 2026-12-03): (1) standing access to the systems holding the two remaining papers — Wiley (Bourne 2013) and Ovid (Monk 1990) — via USP entitlement; (2) portal reach as a capability in itself: every portal in the test matrix gets a documented, verified reach route (route, auth, status), not just the papers collected.
+Status 2026-12-03: portal-reach built and verified — Wiley + Ovid reached via normally-launched Firefox through the tunnel (USP entitlement recognized on Wiley by IP banner; Ovid subscription session live), no Turnstile on either. Registry: /home/felix/paper-retrieval/portal-reach.org on bruno-home. Click session parked (Xvfb :115, noVNC :6087); downloads land in papers/. Awaiting Gustavo's two clicks for 14/14.
+Correction (Gustavo, 2026-12-03, verified live): human-in-the-loop is NOT the default for portal access. The anti-bot walls were an artifact of the webdriver-driven Tier 2 browser; a normally-launched Firefox through the tunnel reached Wiley and Ovid with no checks at all, entitlement recognized by IP. Default route: normal-launch browser through the tunnel, human pace, one search per paper. Human-in-the-loop only if a check actually appears and resists the clean launch. The only inherently human step is Gustavo entering his own USP credential.
+
+* As-built — paperfetch service + WhatsApp delivery (2026-12-03)
+Built per Gustavo's approval (Faifo paper service + WhatsApp PDF delivery),
+with the standing authorization of MEMORY.md Pre-approvals #11: requests
+from Gustavo, from Hiển Anh via WhatsApp, and from Regis via Matrix are
+pre-authorized — no per-request approval. Human pace, OA-first, and the
+ban on automated/systematic publisher fetching and anti-bot circumvention
+bind exactly as decided above.
+
+** Architecture (all on bruno-home, ~/paper-retrieval/)
+- =paperfetch= CLI (wrapper -> service/paperfetch.py; Python 3.12 +
+  requests + poppler-utils; built by opencode/gemini-3.8-flash from
+  Felix's spec after agy's OAuth token was found expired, then reviewed
+  line-by-line by Felix; 24 offline unit tests, green on the target).
+- Inputs: --doi / --url / --title [--author --year] [--pick N]
+  [--requester gustavo|hienanh|regis] [--channel] [--delivery].
+- Resolution: Crossref + OpenAlex (+ arXiv API for DataCite DOIs).
+  Title search scores 0.75 title similarity + 0.15 author + 0.10 year;
+  resolved only at score >= 0.80 with a >= 0.07 margin, else the request
+  returns ranked candidates as =needs_pick= (exit 2) — no silent
+  wrong-paper fetches. Same-work DOI spelling variants (dot vs
+  underscore, e.g. Lee & See 2004) are merged, and library dedupe falls
+  back to exact normalized-title match.
+- Index: SQLite at state/paperfetch.sqlite3 (papers by DOI + SHA-256,
+  requests, portal_tasks), seeded from the 14 acceptance PDFs via
+  service/library_seed.json (index run: 14 indexed, 13 with DOI).
+- Open routes only for automated download: Unpaywall repository
+  locations, OpenAlex repository locations, arXiv/PMC/SciELO/JACoW/OSTI
+  hosts, author copies surfaced by those APIs. Publisher portal hosts
+  (Wiley, ACM, ScienceDirect, Cambridge, SAGE, Ovid/LWW, IEEE, APS,
+  AIP, Springer, Nature, T&F, OUP, JAMA, NEJM, Cell, PNAS) are
+  hard-coded as never-download. Every download is validated (%PDF,
+  >= 10 KB, pdfinfo page count, title-token or DOI match against the
+  first two pages) and completeness is recorded against the expected
+  page range when known.
+- USP-entitled papers: NO automated publisher download. The service
+  creates a portal task (state/portal_tasks/task_*.json + DB row) with
+  the portal-reach.org route excerpt for that publisher and the article
+  URL; status =awaiting_portal_step=. The reach session executes it
+  human-paced; =paperfetch complete-portal <task_id> --file <pdf>=
+  validates and files the result and marks the request
+  =fetched_via_portal=.
+- Outputs per request: filed PDF in papers/, manifest JSON in
+  state/requests/, BibTeX in state/bib/.
+
+** Faifo wiring
+- LIVE as doorbell-class procedure =felix.paper_request= on the existing
+  =felix= endpoint (ONLINE, HTTP_POLL, governance domain) — the same
+  mechanism as felix.whatsapp_doorbell / felix.matrix_doorbell.
+  Submitter: ~/workspace/agent-bridge/submit_paper_request.py; handler
+  contract: ~/workspace/agent-bridge/paper-request-handler.md.
+- Live proof (2026-12-03): submit returned HTTP 202, req_52d4d0ddff20,
+  QUEUED -> claimed by the bridge-axi-wake worker -> COMPLETED with a
+  triage result for the main agent.
+- Catalog registration (a hub_procedures Level-2 row) is NOT applied:
+  it requires editing services/scout/faifo/catalog_sync.py in aylons'
+  Faifo repo and restarting faifo-felix-edge — governance-owned. The
+  ready-to-apply change + schemas are written in
+  ~/paper-retrieval/service/FAIFO_REGISTRATION.org on bruno-home.
+
+** WhatsApp delivery
+- New helper: ~/workspace/agent-bridge/send_hienanh_whatsapp_document.py
+  — Evolution API 2.3.7 POST /message/sendMedia/hienanh_concierge with
+  mediatype=document, mimetype=application/pdf, base64 media + fileName
+  (endpoint and payload verified in the live container bundle; base64
+  documents require fileName). The PDF is read on bruno-home; the API
+  key never leaves the VPS.
+- Acceptance send (2026-12-03): jacow-tupp040.pdf to Gustavo's test
+  number only -> HTTP 201, status PENDING, message_id
+  3EB0895E2558CEE9B2B259; Evolution's message store confirms a
+  documentMessage, fileName jacow-tupp040.pdf, 502,969 bytes (exact
+  size match). Nothing was sent to Hiển Anh.
+- Channel prompt updated (~/workspace/whatsapp-hien-anh-channel-prompt.md):
+  paper requests added to her service menu with the candidate-pick flow
+  and the direct-action rule (OA delivered automatically; USP papers go
+  to the portal queue and are delivered on WhatsApp when retrieved).
+
+** Acceptance evidence (2026-12-03, all run live by Felix)
+- (a) DOI 10.48550/arXiv.2310.13548 -> already_in_library
+  (sharma-sycophancy-2023.pdf), validation valid, 35 pp, title match,
+  BibTeX written (req_cf947dfa2510).
+- (b) Title+author "Trust in automation: Designing for appropriate
+  reliance" + Lee + 2004 -> resolved, top candidate
+  10.1518/hfes.46.1.50.30392 at score 1.0 with a clear margin; Monk
+  title+author likewise resolved to 10.1097/00005053-199002000-00007.
+  The same request by dotted DOI dedupes to lee-see-2004.pdf via the
+  title fallback.
+- (c) DOI 10.1111/acps.12133 in an isolated root with an empty library
+  -> awaiting_portal_step, task_4836ef08b31f, portal "Wiley Online
+  Library", route excerpt from portal-reach.org; the isolated library
+  stayed empty (open repository routes were tried and rejected as
+  non-PDF/walled; Wiley was never downloaded). Completing the task with
+  the human-fetched PDF validated 14/14 pages (complete) and filed it
+  as fetched_via_portal. (In the production root the same DOI dedupes
+  to the Bourne PDF already in the library.)
+- (d) WhatsApp document test above.
+
+** Known gaps / decisions still open
+- agy (Antigravity) OAuth token on bruno-home is expired/revoked — the
+  build fell back to opencode + gemini-3.8-flash. Gustavo may want to
+  re-auth agy at some point; not a paperfetch blocker.
+- Catalog registration awaits the Faifo governance route (spec ready).
+- Monk 1990 remains partial (publisher-served), unchanged.
+
+* Maintenance (decided 2026-12-03; split ownership per Gustavo)
+- Operator + service layer: Félix — paperfetch service (resolver,
+  index, validation), the WhatsApp/Matrix/doorbell intake paths, and
+  delivery. The service is on-demand (no daemon to babysit);
+  maintenance is drift repair: Crossref/OpenAlex/Unpaywall API
+  changes, Evolution API changes, USP tunnel/credential issues.
+- Browser/portal layer: Ada Lovelace (browser_automation domain) —
+  the reach stack, session scripts, and portal flows, per the
+  mcdvoice precedent. Adoption package sent 2026-12-03 via
+  browser_automation.consult, req_dc683022c630. portal-reach.org is
+  shared ground truth: Ada updates it when a route changes, Félix
+  updates it from acceptance runs. Félix runs live acceptance of
+  her procedures (first case: a ScienceDirect-only portal task).
+- Code fixes follow the orchestrator doctrine: VPS coding agents
+  (agy/opencode) build, Félix specs, reviews, deploys, and runs the
+  acceptance tests (service/test_paperfetch.py must stay green).
+- Faifo catalog registration, if pursued, belongs to Faifo governance
+  (Uncle Ho / Faifo repo owner), not to this service's maintenance.

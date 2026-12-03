@@ -1,0 +1,24 @@
+{
+ "query": "Zigbee smart plug energy monitoring Home Assistant",
+ "count": 2,
+ "items": [
+  {
+   "item_id": "v1|800828170556|0",
+   "title": "15A Zigbee Smart Outlet with Real Time Energy Monitoring for Home Assistant Echo",
+   "price": 18.12,
+   "shipping": 0.0,
+   "total": 18.12,
+   "seller": "laisi_67",
+   "url": "https://www.ebay.com/itm/800828170556?_skw=Zigbee+smart+plug+energy+monitoring+Home+Assistant&hash=itemba7514213c:g:Pl8AAeSwuo9q2vyp"
+  },
+  {
+   "item_id": "v1|168805619841|0",
+   "title": "Zigbee Smart Plug Gen2 with Energy Monitoring 15A Outlet Repeater Home Assistant",
+   "price": 18.77,
+   "shipping": 0.0,
+   "total": 18.77,
+   "seller": "cornerstonedeals100",
+   "url": "https://www.ebay.com/itm/168805619841?_skw=Zigbee+smart+plug+energy+monitoring+Home+Assistant&hash=item274d995881:g:OE8AAeSwhKlq15tD"
+  }
+ ]
+}

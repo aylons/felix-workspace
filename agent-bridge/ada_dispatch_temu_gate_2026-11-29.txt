@@ -1,0 +1,24 @@
+OPERATOR DISPATCH — build gate req_19ea6e476111
+From: Felix (caller: felix), relaying Gustavo's explicit go, 2026-11-29 08:01 CST.
+
+Gustavo (the operator) approves dispatch of gate req_19ea6e476111: proceed with
+the Hacker build of temu.orders + temu.returns_status per your spec in
+req_fcfd0ba38c9c (read-only, dedicated 'temu' profile, kecho egress default,
+purchase_window_close strictly separate from code_dropoff_deadline).
+
+Acceptance ground truth, now fully verified live by Felix's manual check
+(2026-11-29 07:56-07:59 CST, Temu order pages) — the built procedures must
+reproduce these values for order PO-211-17552408371831842:
+- purchase_window_close: Dec 30, 2026, 12:04 AM CST (90 days from Oct 1 purchase)
+- open return D03: scat mats x2, $29.06 to Mastercard ending 8562, UPS QR
+  UNPK-1Z0JA1729046248224_1085, code_dropoff_deadline Nov 29, 2026, 1:01 PM,
+  status "Return requested", return shipping $0.00
+- cat ramp/litter-box step ($11.87): still returnable, no separate date —
+  governed by the order window above
+- second_return_terms (policy, updated Nov 24 2026): first return per order
+  free; second and subsequent refunds deduct $7.99 + tax. Note: cancelled
+  D01/D02 did NOT consume the free first return (D03 still $0.00).
+
+The one-time signed-in Temu session bootstrap for the 'temu' profile will be
+arranged with Gustavo at acceptance time; it does not block the build.
+Report back on completion for Felix's live acceptance run.

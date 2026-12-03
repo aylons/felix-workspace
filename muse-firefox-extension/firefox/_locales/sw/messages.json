@@ -1,0 +1,506 @@
+{
+  "actionAllowMicrophone": {
+    "message": "Ruhusu kinasa sauti",
+    "description": "Button on the microphone page that makes Chrome ask the user for microphone permission."
+  },
+  "actionBack": {
+    "message": "Rudi",
+    "description": "Button: the tour's previous step."
+  },
+  "actionDisconnect": {
+    "message": "Tenganisha",
+    "description": "Button in the popup after the user cancelled Chrome's debugging bar with no task in progress: takes the tab the user is viewing back from the assistant. The tab stays open."
+  },
+  "actionKeepConnected": {
+    "message": "Endelea kuunganishwa",
+    "description": "Default button in the popup after the user cancelled Chrome's debugging bar with no task in progress: the assistant stays connected to the tab the user is viewing."
+  },
+  "actionKeepWorking": {
+    "message": "Endelea kufanya kazi",
+    "description": "Default button in the popup after the user cancelled Chrome's debugging bar: the assistant attaches again and its tasks continue."
+  },
+  "actionNext": {
+    "message": "Inayofuata",
+    "description": "Button: the tour's next step."
+  },
+  "actionOpenSiteSettings": {
+    "message": "Fungua mipangilio ya tovuti",
+    "description": "Button on the microphone page that opens Chrome's settings for the extension, where the user can allow the microphone."
+  },
+  "actionReload": {
+    "message": "Pakia upya",
+    "description": "Button that loads the conversation in the side panel again."
+  },
+  "actionSignIn": {
+    "message": "Ingia",
+    "description": "Button: opens Muse to sign in."
+  },
+  "actionStartChatting": {
+    "message": "Anza kupiga soga",
+    "description": "Button: ends the tour and shows the chat with the user's AI assistant."
+  },
+  "actionStopTask": {
+    "message": "Sitisha kazi",
+    "description": "Button in the popup after the user cancelled Chrome's debugging bar, when one task is in progress: stops it and closes its tabs."
+  },
+  "actionStopTasks": {
+    "message": "Komesha kazi $COUNT$",
+    "description": "Button in the popup after the user cancelled Chrome's debugging bar, when several tasks are in progress: stops them and closes their tabs. The placeholder is the number of tasks.",
+    "placeholders": {
+      "COUNT": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "actionTryAgain": {
+    "message": "Jaribu tena",
+    "description": "Button: retries setup."
+  },
+  "actionTurnOn": {
+    "message": "Washa",
+    "description": "Button: turns Muse back on for this browser."
+  },
+  "browserNameWithOs": {
+    "message": "$BROWSER$ kwenye $OS$",
+    "description": "Name of this browser in Muse's device lists, including its operating system. Keep the browser and OS product names unchanged.",
+    "placeholders": {
+      "BROWSER": {
+        "content": "$1",
+        "example": "Chrome"
+      },
+      "OS": {
+        "content": "$2",
+        "example": "macOS"
+      }
+    }
+  },
+  "commandAskMuse": {
+    "message": "Uliza Muse kuhusu ukurasa huu, au jibu kwenye kichupo ambacho anafanyia kazi",
+    "description": "Keyboard shortcut's description on Chrome's extension shortcuts page: opens the side panel with the current tab attached to a message to Muse, the user's AI assistant, or with a reply started in a tab Muse is working in."
+  },
+  "confirmCancelBody": {
+    "message": "Chrome huonyesha upau huo wakati $NAME$ anafanya kazi kwenye vichupo vyake, na kuuficha pindi $NAME$ anapokamilisha.",
+    "description": "Body of the popup after the user cancelled Chrome's debugging bar: why the bar shows, and that it goes away by itself. The placeholder is the assistant's name.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Ava"
+      }
+    }
+  },
+  "confirmCancelTitle": {
+    "message": "Ungependa kuendelea kufanya $NAME$ ifanye kazi?",
+    "description": "Heading of the small popup shown after the user cancelled Chrome's \"Muse started debugging this browser\" bar while their AI assistant, called by its name, was working in its tabs.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Ava"
+      }
+    }
+  },
+  "confirmDisconnectBody": {
+    "message": "Chrome huonyesha upau huo unapotazama kichupo ambacho $NAME$ imeunganishwa, na kuuficha unapobadili kwenda kichupo kingine.",
+    "description": "Body of the popup after the user cancelled Chrome's debugging bar with no task in progress: why the bar shows, and that it goes away by itself. The placeholder is the assistant's name.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Ava"
+      }
+    }
+  },
+  "confirmDisconnectTitle": {
+    "message": "Ungependa kuendelea kuunganisha $NAME$ kwenye kichupo hiki?",
+    "description": "Heading of the small popup shown after the user cancelled Chrome's \"Muse started debugging this browser\" bar while no task was in progress and they were viewing a tab their AI assistant, called by its name, is connected to.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Ava"
+      }
+    }
+  },
+  "extensionDescription": {
+    "message": "Wakala wako wa kibinafsi wa AI katika Chrome. Kukabidhi kazi, kuondoa kazi nyingi kutoka kwa sahani yako, na kuendelea kudhibiti.",
+    "description": "Short description of the extension shown on the Chrome extensions page and the Chrome Web Store."
+  },
+  "extensionName": {
+    "message": "Muse kutoka Meta",
+    "description": "Extension name shown in the Chrome toolbar, the extensions page, Chrome's debugging bar and the Chrome Web Store."
+  },
+  "extensionNameDev": {
+    "message": "Muse (Dev)",
+    "description": "Extension name for internal development builds, shown in the Chrome toolbar and extensions page."
+  },
+  "menuAskMuse": {
+    "message": "Muulize $NAME$ kuhusu ukurasa huu",
+    "description": "Item in a web page's right-click menu: opens the side panel with the page's tab attached to the user's next message to their AI assistant, called by its name.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Nova"
+      }
+    }
+  },
+  "menuOpenMuse": {
+    "message": "Fungua Muse kwenye kichupo",
+    "description": "Item in the side panel's menu that opens Muse, the user's AI assistant, in a full browser tab."
+  },
+  "menuReplyToMuse": {
+    "message": "Mjibu $NAME$",
+    "description": "Item in the right-click menu of a page the user's AI assistant, called by its name, is working in or finished in: opens the side panel with a reply to that task started.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Nova"
+      }
+    }
+  },
+  "menuUseBrowser": {
+    "message": "Tumia kivinjari hiki",
+    "description": "Switch in the side panel's menu and checkbox in the toolbar button's menu: lets Muse, the user's AI assistant, open and work in tabs in this browser."
+  },
+  "menuUseBrowserDetail": {
+    "message": "$NAME$ inaweza kuvinjari kwa niaba yako katika kichupo chake cha kikundi.",
+    "description": "Explains the Use this browser switch: the user's AI assistant, called by its name, can browse in this browser, in a tab group of its own.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Nova"
+      }
+    }
+  },
+  "microphoneBlockedBody": {
+    "message": "Chrome inazuia maikrofoni kwa Muse. Iruhusu katika mipangilio ya tovuti ya Muse, kisha ujaribu tena kwenye paneli ya kando.",
+    "description": "Shown on the microphone page when the user has blocked the microphone for the extension, so Chrome will not ask again."
+  },
+  "microphoneBody": {
+    "message": "Muse hutumia kinasa sauti chako kwa simu za sauti na imla kwenye paneli ya kando. Chrome huuliza mara moja.",
+    "description": "Explains, on the microphone page, why Muse needs the microphone; Chrome then shows its own permission prompt."
+  },
+  "microphoneDocumentTitle": {
+    "message": "Kinasa sauti cha Muse",
+    "description": "Browser tab title of the extension page requesting microphone permission."
+  },
+  "microphoneTitle": {
+    "message": "Ruhusu Muse itumie maikrofoni yako",
+    "description": "Heading of the page that asks the user to allow the microphone for voice calls with Muse, the user's AI assistant, in the browser's side panel."
+  },
+  "noticeUnreachableBody": {
+    "message": "Kagua muunganisho wako, kisha ujaribu tena.",
+    "description": "Body when no Muse server answered."
+  },
+  "noticeUnreachableBodyDev": {
+    "message": "Anzisha Hatch web kwenye localhost:3000, kisha ujaribu tena.",
+    "description": "Development builds: body when local Hatch web is not running."
+  },
+  "panelBarBrowserFailed": {
+    "message": "$NAME$ haiwezi kutumia kivinjari hiki",
+    "description": "Status at the top of the browser's side panel when the extension's browser support failed to start, so the user's AI assistant, called by its name, cannot work in this browser. Shown beside a Try again button.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Nova"
+      }
+    }
+  },
+  "panelBarReady": {
+    "message": "$NAME$ anaweza kutumia kivinjari hiki",
+    "description": "Status at the top of the browser's side panel: the user's AI assistant, called by its name, may open and work in tabs in this browser.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Nova"
+      }
+    }
+  },
+  "panelBarWorking": {
+    "message": "$NAME$ inafanya kazi katika vichupo $COUNT$",
+    "description": "Status at the top of the browser's side panel while the user's AI assistant, called by its name, is working in several tabs of this browser.",
+    "placeholders": {
+      "COUNT": {
+        "content": "$2",
+        "example": "3"
+      },
+      "NAME": {
+        "content": "$1",
+        "example": "Nova"
+      }
+    }
+  },
+  "panelBarWorkingOne": {
+    "message": "$NAME$ anafanya kazi katika kichupo 1",
+    "description": "Status at the top of the browser's side panel while the user's AI assistant, called by its name, is working in one tab of this browser.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Nova"
+      }
+    }
+  },
+  "panelConnecting": {
+    "message": "Inaunganishwa kwenye $NAME$…",
+    "description": "Shown under the user's AI assistant's avatar in the browser's side panel while the conversation is still loading after a few seconds.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Nova"
+      }
+    }
+  },
+  "panelFrameTitle": {
+    "message": "Soga ya Muse",
+    "description": "Accessible name of the area of the side panel that shows the conversation with Muse, the user's AI assistant."
+  },
+  "panelLoadStalled": {
+    "message": "Muse inachukua muda kufunguka.",
+    "description": "Shown under the user's AI assistant's avatar in the browser's side panel when the conversation has not finished loading after several seconds, above a Reload button."
+  },
+  "panelMenu": {
+    "message": "Zaidi",
+    "description": "Accessible name of the button at the top right of the browser's side panel that opens a menu of extension options."
+  },
+  "panelSignedOutBody": {
+    "message": "Ingia kwenye Muse ili kupiga soga hapa, kando ya ukurasa wowote.",
+    "description": "Shown in the side panel when nobody is signed in to Muse, the user's AI assistant, above a Sign in button."
+  },
+  "productName": {
+    "message": "Muse",
+    "description": "Product name, used in the side panel in place of the user's Muse's name when it has none yet."
+  },
+  "statusConnecting": {
+    "message": "Inaunganisha...",
+    "description": "Status: connecting to the user's Muse."
+  },
+  "statusDisconnected": {
+    "message": "Matumizi ya kivinjari yamelemazwa",
+    "description": "Status: the user turned off Muse's use of this browser."
+  },
+  "statusError": {
+    "message": "Haikuweza kuunganishwa",
+    "description": "Status: connecting failed."
+  },
+  "statusSettingUp": {
+    "message": "Inasanidi...",
+    "description": "Status: pairing this browser with the user's Muse account."
+  },
+  "statusSignedOut": {
+    "message": "Umeondoka",
+    "description": "Status: nobody is signed in to Muse in this browser."
+  },
+  "takeoverCancel": {
+    "message": "Ghairi",
+    "description": "Button that keeps the assistant connected to the tab."
+  },
+  "takeoverClose": {
+    "message": "Tenganisha $NAME$ kwenye kichupo hiki",
+    "description": "Label of the × in the tab's top bar, which lets the user take the tab back from the assistant. The placeholder is the assistant's name.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Ava"
+      }
+    }
+  },
+  "takeoverConfirmDisconnect": {
+    "message": "Ungependa kutenganisha $NAME$ na kichupo hiki?",
+    "description": "Asked in the tab's top bar after the user pressed the ×, when the assistant can carry on without this tab or has already finished. The placeholder is the assistant's name.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Ava"
+      }
+    }
+  },
+  "takeoverConfirmStop": {
+    "message": "Ungependa kusitisha $NAME$ na kutenganisha kwenye kichupo hiki?",
+    "description": "Asked in the tab's top bar after the user pressed the ×, when this is the last tab of a task the assistant is still working on, so disconnecting also stops the task. The placeholder is the assistant's name.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Ava"
+      }
+    }
+  },
+  "takeoverCouldntFinish": {
+    "message": "$NAME$ hakuweza kukamilisha",
+    "description": "Top bar of a tab the assistant still holds after its task failed. The placeholder is the assistant's name.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Ava"
+      }
+    }
+  },
+  "takeoverDisconnect": {
+    "message": "Tenganisha",
+    "description": "Button that confirms taking the tab back from the assistant. The tab stays open."
+  },
+  "takeoverDone": {
+    "message": "Imekamilika",
+    "description": "Button in the top bar that hands the tab back to the assistant so it continues the task."
+  },
+  "takeoverDoneLabel": {
+    "message": "Rudisha udhibiti kwa $NAME$",
+    "description": "Accessible label of the Done button. The placeholder is the assistant's name.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Ava"
+      }
+    }
+  },
+  "takeoverFailed": {
+    "message": "Imeshindwa kuchukua udhibiti. Jaribu tena.",
+    "description": "Shown briefly in the tab's top bar when taking control from the assistant failed."
+  },
+  "takeoverFinished": {
+    "message": "$NAME$ amekamilisha",
+    "description": "Top bar of a tab the assistant still holds after finishing its task, so it can continue there. The placeholder is the assistant's name.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Ava"
+      }
+    }
+  },
+  "takeoverHint": {
+    "message": "Bofya ili kudhibiti",
+    "description": "Pill under the pointer in a tab the assistant is using. Clicking anywhere in the tab pauses the assistant and gives the user the tab."
+  },
+  "takeoverInControl": {
+    "message": "Unadhibiti mambo",
+    "description": "Top bar of a tab the user took over from the assistant."
+  },
+  "takeoverNeedsYou": {
+    "message": "Inahitaji msaada wako",
+    "description": "Shown next to the assistant's name when it is waiting for the user to take over, for example to sign in."
+  },
+  "takeoverPaused": {
+    "message": "$NAME$ imesitishwa",
+    "description": "Next to \"You're in control\" while the user drives a tab. The placeholder is the assistant's name.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Ava"
+      }
+    }
+  },
+  "takeoverReclaimed": {
+    "message": "$NAME$ amerejesha udhibiti",
+    "description": "Shown briefly when the assistant resumed on its own while the user had control, for example after a long pause. The placeholder is the assistant's name.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Ava"
+      }
+    }
+  },
+  "takeoverResuming": {
+    "message": "Inaendelea...",
+    "description": "Shown in the tab's top bar after the user pressed Done, until the assistant continues."
+  },
+  "takeoverShared": {
+    "message": "Imeshirikiwa na $NAME$",
+    "description": "Top bar of a browser tab the user gave the assistant, before it starts working there; the user can keep using the page. The placeholder is the assistant's name.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Ava"
+      }
+    }
+  },
+  "takeoverStopped": {
+    "message": "$NAME$ kimesitishwa",
+    "description": "Top bar of a tab the assistant still holds after its task was stopped. The placeholder is the assistant's name.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Ava"
+      }
+    }
+  },
+  "takeoverWorking": {
+    "message": "Inafanya kazi...",
+    "description": "Shown next to the assistant's name in a tab it controls, before it says what it is doing."
+  },
+  "welcomeBrowseBody": {
+    "message": "Vichupo vya Muse vitafunguka katika kikundi chake. Muse itafanya kazi katika kivinjari chako cha Chrome kwa kutumia akaunti ambazo tayari umeingia.",
+    "description": "Body of the second tour step. 'Group' is a Chrome tab group. It is required legal disclosure: translate the meaning exactly. 'Muse' is the product name; keep it as is."
+  },
+  "welcomeBrowseFootnote": {
+    "message": "Muse anapotumia Chrome, kivinjari na tovuti ambazo Muse hutembelea zinaweza kukusanya maelezo. Ondoka kwenye akaunti zozote ambazo hutaki Muse itumie. $LEARN_MORE$.",
+    "description": "Fine print under the second tour step, above its buttons. LEARN_MORE is a link; move it as the language needs. It is required legal disclosure: translate the meaning exactly. 'Muse' is the product name; keep it as is.",
+    "placeholders": {
+      "LEARN_MORE": {
+        "content": "$1",
+        "example": "Learn more"
+      }
+    }
+  },
+  "welcomeBrowseTitle": {
+    "message": "Muse inaweza kuvinjari kwa niaba yako moja kwa moja kwenye Chrome yako",
+    "description": "Title of the second tour step: Muse can open and use tabs in the user's own Chrome browser, with their accounts and sign-ins. 'Muse' is the product name; keep it as is."
+  },
+  "welcomeHello": {
+    "message": "Hujambo, mimi ni $NAME$",
+    "description": "Shown once in the browser's side panel under the avatar of the user's AI assistant right after they sign in, in its voice, before a short tour.",
+    "placeholders": {
+      "NAME": {
+        "content": "$1",
+        "example": "Nova"
+      }
+    }
+  },
+  "welcomeLearnMoreLink": {
+    "message": "Pata maelezo zaidi",
+    "description": "Link in the tour's fine print to the help article about how Muse browses the web."
+  },
+  "welcomeProgress": {
+    "message": "Hatua $STEP$ kati ya $COUNT$",
+    "description": "Read by screen readers for the tour's progress dots.",
+    "placeholders": {
+      "COUNT": {
+        "content": "$2",
+        "example": "3"
+      },
+      "STEP": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "welcomeSettingsLink": {
+    "message": "Mipangilio",
+    "description": "Link in the tour's fine print to where the user decides whether their interactions with Muse can be used to improve AI at Meta."
+  },
+  "welcomeSidebarBody": {
+    "message": "Piga soga na Muse kwenye ukurasa wowote unaofungua.",
+    "description": "Body of the first tour step, under its title."
+  },
+  "welcomeSidebarFootnote": {
+    "message": "Maelezo yanayotumika kwa kazi zako ni sehemu ya mwingiliano wako na Muse, ambayo tunaweza kutumia kuboresha AI kutoka Meta. Unaweza kudhibiti hii kwenye $SETTINGS$. $LEARN_MORE$.",
+    "description": "Fine print under the first tour step, above its buttons. SETTINGS and LEARN_MORE are links; move them as the language needs. It is required legal disclosure: translate the meaning exactly. 'Muse' is the product name; keep it as is.",
+    "placeholders": {
+      "LEARN_MORE": {
+        "content": "$2",
+        "example": "Learn more"
+      },
+      "SETTINGS": {
+        "content": "$1",
+        "example": "Settings"
+      }
+    }
+  },
+  "welcomeSidebarTitle": {
+    "message": "Muse inaishi kwenye upau upande huu",
+    "description": "Title of the first step of a short tour in Chrome's side panel. 'Muse' is the product name; keep it as is."
+  },
+  "welcomeTakeBackBody": {
+    "message": "Unaweza kutazama, kusitisha na kuchukua usukani, au kusimamisha shughuli ya Muse kwenye kivinjari wakati wowote. Buruta kichupo kutoka kwenye kikundi cha Muse ili kuchukua usukani.",
+    "description": "Body of the third tour step. 'Group' is a Chrome tab group. It is required legal disclosure: translate the meaning exactly. 'Muse' is the product name; keep it as is."
+  },
+  "welcomeTakeBackTitle": {
+    "message": "Chukua usukani wakati wowote",
+    "description": "Title of the third tour step: the user can take control from Muse at any time."
+  }
+}

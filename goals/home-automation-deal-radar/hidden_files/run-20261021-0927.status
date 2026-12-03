@@ -1,0 +1,11 @@
+status=completed
+fb_legs=15/15 ok, ERV rotation "Fantech ERV" (0 results)
+new_ids=6, all noise (cat food, diaper genie, 2x touch lamps, condo for sale, manual ball valve lot)
+seen_count=138
+qualifiers=0
+ebay_webindex=noise only (no CatGenie 120 units; no residential ERV)
+aliexpress_probe=single probe -> bot-wall (302 login/sync_cookie redirect loop); watch carried at last-verified values
+swappa=skipped (already ran 2026-10-21 00:27, once-per-day)
+mercar_offerup=skipped (already ran 2026-10-21 00:27, once-per-day)
+reported=no, staying silent per mode rules
+next_erv_rotation="heat recovery ventilator"

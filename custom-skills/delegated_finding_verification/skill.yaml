@@ -1,0 +1,19 @@
+name: delegated_finding_verification
+title: Verify delegated findings
+description: Verify findings from delegated agents against the live source before relaying them to the user, with correction feedback to the originating agent.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: retired
+  evidence_handles:
+  - skill_inventory delegated_finding_verification revision bacd0b98431af6060d93ece233b29238463166d6d697722ba548cc0d4861829d
+  measurement:
+    proxy_metric_id: learned_skill_active_count
+    success_criterion: Within 7 days, delegated_finding_verification is absent from active skill discovery and the merged source_grounded_claims_and_actions skill is active in its place.
+    window_days: 7
+  needs_review: false
+  rationale: Superseded by the merged source_grounded_claims_and_actions skill in the same batch, which carries its delegated finding triage, live source check, price stack, correction feedback routing and verified relay rules. Retiring it removes it from active discovery while preserving its method in the merged file.
+  review_after: 2026-11-13T19:59:39.569583+00:00
+  reviewed_at: 2026-11-06T19:59:39.569583+00:00
+  run_id: sirun_6faef0747106432ba43623c6a7eecb02

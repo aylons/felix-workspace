@@ -1,0 +1,19 @@
+name: pickup_order_reconciliation
+title: Reconcile store pickups
+description: Reconcile every slip, page and item of a store pickup against the physical load before declaring any pickup complete.
+category: Shopping
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: retired
+  evidence_handles:
+  - skill_inventory pickup_order_reconciliation revision 7d31e5a21d5db4c8a09bd6025b1fe66fe027b9ee869267b69e1d5696a6162a49
+  measurement:
+    proxy_metric_id: learned_skill_active_count
+    success_criterion: Within 7 days, pickup_order_reconciliation is absent from active skill discovery and the merged source_grounded_claims_and_actions skill is active in its place.
+    window_days: 7
+  needs_review: false
+  rationale: Superseded by the merged source_grounded_claims_and_actions skill in the same batch, which carries its slip enumeration, page counting, physical load matching, gate pass non-evidence and held conclusion rules. Retiring it removes it from active discovery while preserving its method in the merged file.
+  review_after: 2026-11-13T19:59:39.569583+00:00
+  reviewed_at: 2026-11-06T19:59:39.569583+00:00
+  run_id: sirun_6faef0747106432ba43623c6a7eecb02

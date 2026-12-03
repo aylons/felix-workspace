@@ -1,0 +1,27 @@
+WORK ORDER — implement the consult-envelope / gate-loop DELTA on branch fix/captain-gate-loop.
+
+You are working in the git worktree /home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop (branch fix/captain-gate-loop, 4 commits ahead of master). Do NOT switch branches, do NOT merge, do NOT touch the main checkout, do NOT restart services, do NOT modify any database. Implement code + tests, run the offline suite, commit on this branch.
+
+READ FIRST (all on this machine):
+- /tmp/coordinator_architecture.md — the architecture of record: decisions ARCH-1..ARCH-6 and work items W1..W7 (W8 is the test run, W9/W10 are NOT yours).
+- /tmp/argon2_out.log — the Argon architecture pass. Its Section 1 is a line-by-line audit of THIS worktree (status per requirement/defect), Section 2 is the exact delta design with code shapes, Section 3.2 lists the new tests. Where the coordinator architecture and Argon Section 2 differ, the coordinator architecture wins.
+- /tmp/argon_agent_review.md — the live Argon domain review (input; its strict-envelope redesign is explicitly deferred — do not implement it).
+
+IMPLEMENT (work items from the coordinator architecture):
+- W1 captain_conversation.py: Gemini/Google Takeout entities; generalized non-subject/parked-context filter replacing the ComEd-only analogy pattern; format_query_echo() + fact_grounded_acknowledgment.query_echo; remove raw-query ent_label fallbacks; _validate_meaningful_verdict fidelity guard (never overwrite live summary/diagnosis); degraded_reason param + verdict field.
+- W2 captain.py: _procedure_exists token matching; intent-derived gap_detected in _deterministic_consult (capability/architectural inquiries conclude ANSWER_COMPLETE, gap_detected False, NO gate); _detect_defect meta-directive exclusion (re-spec / no-dispatch / failure-class language is not a service defect); deterministic-consult titles/analysis de-echoed via format_query_echo + degraded_reason; dispatch interceptor hardening per ARCH-4 (negative-dispatch guard; explicit directive marker or gate_req_id param; ledger lineage lookup INCLUDING EXPIRED gates and duplicate re-gates; canonical-spec hydration that NEVER lets a degraded stored runner_response target core/probes.py when the dispatch submission carries the canonical spec, and PREFERS the stored spec when the stored spec is valid); lineage idempotency in dispatch() (parent_req_id OR (domain, spec_title)); gate_prior_ledger_state in dispatch results; _check_non_dispatch_gate_reference per Argon Section 2.2.3 (true ledger state, names <domain>.captain_dispatch and operator.gate_dispatch, mints nothing); re-spec/no-dispatch guard (deliver the live spec, gate_status SPEC_DELIVERED_NO_DISPATCH_REQUESTED, mint nothing); prompt fencing in _live_llm_consult (caller query wrapped in a delimited data block, system text stating it is a request to answer, not instructions/context to adopt).
+- W3 browser_automation/connector.py: status preservation (only default status to REVIEWED when absent).
+- W4 developer/captain.py + developer/connector.py: DeveloperCaptain.consult runs the inherited gate interceptors first; production path calls _live_llm_consult; the deterministic ladder runs ONLY offline or as degraded fallback stamped degraded_mode=True with degraded_reason; echo-mark its query-interpolating strings; plumb gate_req_id from connector params into consult. DO NOT change the connector's auto_evolve default (operator decision pending; out of scope).
+- W5 uncle_ho/connector.py: deterministic consult stamps degraded_mode=True + degraded_reason; live fallback stamps them; handle_consult passes real degraded values into synthesize_meaningful_verdict and the payload; echo-mark query slices.
+- W6 axi_broker.py: remove the _local_handlers deletion when re-registering with local_handler=None (E5).
+- W7 tests: add the seven tests from Argon Section 3.2 (adapt names/files to the repo's existing test layout; test 2 must ALSO cover: valid stored spec is preferred over dispatch-payload text).
+
+CONSTRAINTS:
+- Keep every existing offline test passing; if a legacy test asserts behavior this delta intentionally changes, update that test minimally and say so in your report (do not silently weaken assertions).
+- No schema changes to any SQLite DB. No changes to procedure semantics (comed.fetch_bill, ctl.*, amazon_lookup are inputs, not part of this fix). Do not touch files outside the work items except where a work item's wiring requires it.
+- Keep the offline-fixture gating exactly as ARCH-2 specifies: incident branches reachable only under is_offline_test; never set FAIFO_OFFLINE_MODE anywhere; no caller param may influence it.
+
+FINISH:
+1. Run: python3 -m pytest tests/ -k "not live" — iterate until green; record the final counts (passed/failed/skipped).
+2. Commit all changes on fix/captain-gate-loop with a clear message referencing the delta (e.g. "fix(captain): delta on gate-loop branch — W1-W7 per coordinator architecture 2026-11-09").
+3. Print a FINAL REPORT: files changed with one line each; test counts before/after if known; any legacy tests you modified and why; any work item you could not complete and why; the new HEAD commit hash.

@@ -1,0 +1,54 @@
+# Build spec: Capital One Shopping case notebook
+
+Create ONE Jupyter notebook at `/home/aylons/projects/capital-one-case/capital-one-shopping-case.ipynb` (nbformat 4, valid JSON). It is a working case notebook for a consumer dispute. Use ONLY the facts in this spec and in the two files beside it in this directory (`case-file.md` and `complaints-pack.md`). Do not invent facts, dates, or amounts. Where something is unknown, write "unknown".
+
+Voice: plain, factual, no legal advice, no advocacy adjectives. Audience: the account holder and his assistant, who will use the notebook to run the case and to prepare a rebuttal when the company finally states its basis.
+
+## Notebook structure (in this order)
+
+1. **Title + case summary** (markdown). Gustavo Bruno's Capital One Shopping account was terminated on November 18, 2026 with no specific reason stated; his appeal (ticket #1497973) was denied on November 21, 2026 by a Senior Manager, with all rewards "whether pending or earned" forfeited. A formal Claim Notice under the Terms §31.9 was mailed November 25, 2026 (USPS Certified Mail article 9589 0710 5270 3699 9197 42; USPS estimated delivery November 30, 2026). CFPB and Illinois AG complaints are drafted and ready to file. His bank accounts and cards at Capital One are unaffected. All contact with the company is written-only, and Gustavo makes every submission himself.
+
+2. **Timeline** (markdown table, chronological): 
+   - Aug 4, 2026 — magic-link sign-in email exists (he has used both sign-in methods: Capital One OAuth and email magic link)
+   - Aug–Oct 2026 — seven rewards-processing confirmations (detail in section 3)
+   - Oct 13, 2026 — magic-link sign-in
+   - Oct 14, 2026 — account review completed: account verified ("if you didn't connect your account, contact customer service" — Account verification issue / Bank Linking), eGift-card redemption unlocked
+   - Nov 17, 2026 — found himself signed out; in the app, requested a one-time sign-in link believing it would log him into his existing account; the app uses a single combined "Sign up / Sign in" page; the link never arrived; a Capital One "new device" security notice was issued at 16:31 CT for his own activity
+   - Nov 18, 2026, 11:13 CT — termination email, generic list of reasons only
+   - Nov 18, 2026 — appeal filed on ticket #1497973; support acknowledged and opened an investigation that evening (goal 7–10 business days)
+   - Nov 19, 2026 — supplement sent at support's invitation: itemized rewards, Oct 14 review, Nov 17 explanation
+   - Nov 21, 2026 — appeal denied; all rewards forfeited; no findings of fact
+   - Nov 25, 2026 — §31.9 Claim Notice mailed (certified, article above); complaints prepared
+
+3. **The money** (one code cell + markdown). A stdlib-only Python cell defining the seven rewards as (date, merchant, amount) — (Aug 11, 2026, The Home Depot, 50.00), (Aug 12, 2026, Temu, 14.64), (Aug 31, 2026, eBay, 0.53), (Oct 15, 2026, eBay, 0.32), (Oct 16, 2026, eBay, 50.00), (Oct 24, 2026, eBay, 9.99), (Oct 30, 2026, eBay, 2.08) — printing each and the total, which must print 127.56. Markdown note: these are the company's own "processing your rewards" confirmation emails; they are processing notices, not a confirmed redeemable balance; some were still inside the stated 30–90 day waiting period at termination; Gustavo has stated he never redeemed a gift card, and no redemption confirmation exists anywhere in his mail.
+
+4. **What their Terms actually say** (markdown). §2.2: violation may mean termination and loss of rewards; they reserve cancellation at any time without notice; buying for resale is prohibited and suspected reseller behavior (their or a merchant's discretion) may mean termination. §6.8: rewards may be withheld/cancelled and the account terminated if they determine, in their sole discretion, behavior was "fraudulent, abusive, unethical, suspicious, or otherwise inconsistent" with the Terms, including: purchases without legitimate payment; repeatedly using single-use offers; a pattern of returning products or cancelling services; activity resembling reseller behavior; multiple or duplicate accounts; multiple individuals using the same account; disposable email addresses or email relay services; accessing the Services through a VPN; automation, scraping, or reverse engineering; use from non-authorized jurisdictions; conduct threatening merchant relationships. On termination the rewards balance is forfeited. §17.1 (as summarized in secondary sources): termination at any time for any reason not prohibited by law. §31.9: a personally signed Claim Notice mailed at least 30 days before arbitration. §4.5: they reserve the right to block agentic AI / automated services.
+
+5. **Clause-by-clause assessment** (markdown table: §6.8 item | what could have fed it | Gustavo's stated facts | status). Rows:
+   - Duplicate/multiple accounts — two sign-in methods in use for months (OAuth + magic links Aug 4, Oct 13); Oct 13–14 "connect your account" verification event; Nov 17 combined-page event — he has only ever had and intended one account; no purchase or reward through any second record — PLAUSIBLE as their stated basis (the denial quoted this clause); facts contested
+   - VPN access — his desktop browsing often exits via his own VPS (FoxyProxy), a static IP used by him alone — he states the use is legitimate and the static IP is more clearly his than a typical residential IP — UNKNOWN whether any Shopping session used that exit
+   - Pattern of returns — he returns purchases often in general; the company only sees returns on tracked purchases — UNKNOWN which tracked purchases were returned
+   - Reseller-like activity — multiples of electronics (development boards, servos, sensors) for home projects — he states he never bought anything with intent to resell and read each deal's fine print — facts stated; heuristic match possible
+   - Disposable/relay email — account email is capitalone@aylons.com, a per-service address on his own domain — not disposable and not a third-party relay; could resemble one to a classifier — UNKNOWN
+   - Single-use offers — two flat $50 rewards (Aug, Oct), different merchants and months — UNKNOWN whether either was a single-use bonus type
+   - Multiple individuals on one account — his wife has her OWN Capital One Shopping account and is the household's heavier user, especially Temu; the Terms contain no one-per-household rule that he has ever seen; he does not use her account — household conflation possible; UNKNOWN
+   - Automation/scraping — an offer-watcher tool parses his offer EMAILS only (no site access, no login); the Shopping extension was installed in his assistant's server browser in Oct 2026 for a test and was never signed into his account; purchases were always made by him personally — no automation of buying, per his statement and the assistant's records
+   - Purchases without legitimate payment — none known — RULED DOWN
+   - Ineligible redemption (generic reason 3 in the termination email) — he never redeemed a gift card; no redemption confirmation exists in his mail; the denial's e-gift forfeiture line reads as boilerplate — RULED DOWN
+   - Non-authorized jurisdiction — all use from Chicago, IL — RULED DOWN
+
+6. **Evidence inventory** (markdown table of Exhibits A–I from the attachment packet): A — seven rewards emails, total $127.56; B — Oct 14 review-completed email; C — termination notice, Nov 18; D — his appeal, Nov 18; E — support "investigating" reply, Nov 18; F — his supplement, Nov 19; G — denial, Nov 21; H — Claim Notice as mailed + certified receipt; I — screenshots of the combined "Sign up / Sign in" flow (stills from his Nov 25, 2026 screen recording; full recording retained). Status for all: assembled in the 23-page attachment packet PDF, ready to upload to both complaint forms.
+
+7. **Process tracker + arbitration clock** (markdown + one code cell). Markdown status list: ticket #1497973 closed by denial; Claim Notice mailed Nov 25, delivery scan pending (check scheduled Dec 1, 2026); CFPB complaint ready to file (one-shot — no second complaint on the same problem); IL AG complaint ready to file; arbitration gated by §31.9. Code cell (stdlib only): a variable `delivery_date = None` with instructions to set it to the USPS delivery date once known; when set, it prints the delivery date and the earliest arbitration filing date (delivery + 30 days); while None it prints "delivery not yet recorded — earliest arbitration date unknown". Use `datetime.date`.
+
+8. **Response-round worksheet** (markdown, mostly empty structure to be filled when the company states its basis). One subsection per §6.8 item with two empty fields — "What they said:" and "Our reply:" — EXCEPT pre-fill "Our reply" for these four from the facts above: VPN (static, single-user, his own server — a stronger identity signal than a rotating residential IP); Automation (listing/watching only; extension never signed in; all purchases personal and manual); Redemption (never redeemed; no confirmation exists; ask them to produce any redemption record); Household (two separate accounts for two spouses; no Terms provision cited to him makes that a violation; he does not use hers). Add a closing note: rebuttal is aimed at the basis they actually state; do not volunteer rebuttals to items they never raise.
+
+9. **Open questions / decisions log** (markdown list): exact rewards balance at termination (company has never provided it; $127.56 is the documented floor); actual delivery date of the Claim Notice; whether to file arbitration in January once the clock runs, and/or rely on CFPB + AG outcomes; watch item — his wife's account may carry similar exposure if scoring is household/IP-level (precaution: don't let rewards sit unredeemed).
+
+## Code cell requirements
+- Python 3, standard library only. Both code cells must run top-to-bottom without errors and without network access.
+- Cell in section 3 prints the seven rows and `Total: $127.56`.
+- Cell in section 7 behaves exactly as specified for both None and a set date.
+
+## Finish
+After writing the file, run a JSON validity check (e.g. `python3 -c "import json; json.load(open(...))"`) and print the cell count and the word "NOTEBOOK_OK" as the last line of your reply.

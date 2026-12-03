@@ -1,0 +1,95 @@
+eBay leg — home-automation deal radar — 2026-10-11 ~06:30 CDT
+Run type: web-search index only (no item-page fetches attempted; item pages
+are 403/bot-mitigated from Felix's VM — diagnosed, not re-proved).
+Queries: 12 site-scoped ebay.com searches across all 10 spec targets + ERV
+rotation "Fantech ERV" + Zooz ZEN17.
+
+(a) NEW QUALIFIERS: NONE.
+Every hit was either a known false positive, over cap, wrong spec, or an
+already-reported/superseded item:
+
+- Keen Home Smart Vent: no buyable Keen listings. POWERSCALE B410 4x10
+  register booster $49.99 (327088896428) — not Keen, not Zigbee. Decorative
+  4x12 vent covers (236783518301) — cover only. Decorative floor registers
+  (389459155129). All rejected.
+- TS0601 0-100k lux sensor: zero buyable hits (LED controllers, scene
+  switches, light meters — keyword noise).
+- Zigbee DS18B20 probe >=1m: bare wired probes only
+  ($2.51 w/ $7.84 ship — 397463954620; $2.22 free ship — 364903334227),
+  no Zigbee radio. Excluded.
+- TS0201 / SNZB-02D puck: SONOFF SNZB-02D Zigbee LCD (295591711626)
+  indexed at $59.99 — way over $7 cap. SNZB-02DR2 AirGuard $14.99
+  (406469732477) — over cap. SNZB-02P $12.99 (298446968779) — over cap.
+- mmWave: SONOFF SNZB-06P singles from px-smarthome $20.99/ea (shop index,
+  same family as reported 296606508772) — under $22 spec cap but above the
+  ~$12.14 Wenzhi M100 benchmark; SNZB-06P plan superseded by Wenzhi M100
+  hunt, already reported 2026-09-26 — NOT re-reported. Official-store
+  listing 406125834553 indexed but no live price visible. ZY-M100-S: no
+  buyable Zigbee listings (Abode/Ring PIR, Aqara FP2 WiFi $59.99, Inovelli
+  $110 ended). coolo 24GHz listing did not surface this run.
+- Plugs (15A US monitoring): S31 Lite variants all WiFi + "NO Power
+  Monitoring" (406686349204, 406686395059 $9.99/ea, 297535075320) —
+  rejected per protocol filter + prior S31 Lite correction. SONOFF
+  S40ZBTPB Lite Zigbee $12.99 (406595578407) — on/off-only, no energy
+  monitoring. Sercomm/SZ-ESW02 on/off-only lots. No 3RSP02028BZ or TS011F
+  under cap. Dead 4-packs: 146261711152 ($54.75 OutOfStock),
+  358202711086 ($54.59, seller away until Jun 03 2026, Hanoi Vietnam).
+- Ball valve 1/2" NPT auto-return NC: Atlantic SS 292940254723 $74.95
+  free ship (Centereach NY) — over $35 cap, unchanged. NEW rejected:
+  brass T-type 3-way 220VAC 156690864861 $31.45 — wrong voltage (220VAC),
+  no auto-return, wrong porting for spec. DN10 3/8" brass multi-line
+  387605978245 $38.99 — wrong size + over cap. Manual/PEX ball valves —
+  excluded.
+- ESP32-C3 + MAX485: eletechsup 376537132138 still $17.53 InStock —
+  over $8 cap, unchanged. No cheaper set.
+- Zooz ZEN17: no buyable ZEN17 listings (Ring Z-Wave base stations
+  $25-35 used, RF relays, GE Z-Wave switches — nothing qualifying).
+- ERV rotation "Fantech ERV": ended $379.99 unbranded China 220-240V
+  wall mini-ERV (375557167096) + $189.99 ship — ended + wrong voltage.
+  Fantech SC110-130-150H is a bath fan (306510013309). Fantech dryer
+  boosters $65-451 — not ERVs. Nothing at new<=$300 / used<=$150.
+  NEXT RUN ROTATES TO: "heat recovery ventilator".
+
+(b) WATCH-ITEM STATUS
+- 272602802091 (U.S. Solid USS-MSV00007, SS304, $38.68/Best Offer):
+  absent from index this run — ~60th consecutive unverifiable run.
+  Carried at $38.68/Best Offer (over $35 cap).
+- 146261711152 (unbranded Zigbee plug 4-pack w/ energy monitoring):
+  CONFIRMED STILL DEAD — $54.75, OutOfStock. Unchanged.
+- 358202711086 (Vietnam variant plug 4-pack): $54.59, seller away —
+  dead. Unchanged.
+- 204869049610 (coolo Tuya 24GHz mmWave, $15.99-$18.04 BIN): absent
+  from index this run — kept as lead only, model unconfirmed as
+  ZY-M100-S, listing admits motion-only variants. Not reportable.
+- 397219654094 (SKOPOS): absent this run; prior snapshot confirmed it
+  is a WiFi LD2450+ESP32-C3 unit — not a Zigbee target. No change.
+- 397024377278 (Akamatis): absent — DELISTED. Unchanged.
+- 292940254723 (Atlantic SS auto-return NC valve): $74.95 free ship —
+  over $35 cap. Unchanged.
+- 376537132138 (eletechsup ESP32-C3 SuperMini + RS485 relay combo):
+  $17.53 InStock — over $8 cap. Unchanged.
+
+(c) One-paragraph seen-list summary (to append as
+"appended_20261011_0627_ebay"):
+No qualifiers on eBay (web-search index, 12 queries: 9 target sweeps +
+2 relay/ERV-rotation queries; item pages still 403-blocked, no
+item-page fetches attempted). Watch: 272602802091 (USS-MSV00007) absent
+~60th consecutive run — carried at $38.68/Best Offer (over $35 cap);
+146261711152 CONFIRMED STILL DEAD ($54.75 OutOfStock);
+358202711086 $54.59 seller-away dead; coolo lead 204869049610 absent —
+kept as lead, not reportable; SKOPOS 397219654094 absent (WiFi unit,
+not a target); Akamatis 397024377278 stays DELISTED; Atlantic SS valve
+292940254723 $74.95 over cap; eletechsup 376537132138 $17.53 over cap.
+Sweeps: Keen vents — no buyable listings (POWERSCALE booster FP only);
+TS0601 lux — zero buyable hits; probes — bare cables only; pucks —
+SNZB-02D indexed $59.99, SNZB-02P $12.99, both over $7 cap; mmWave —
+SNZB-06P $20.99/ea superseded/not re-reported, ZY-M100-S absent;
+plugs — only known non-qualifiers (S31 Lite WiFi no-monitoring,
+S40ZBTPB Lite on/off-only); valve — Atlantic over cap + rejected
+220VAC 3-way $31.45 / 3/8" $38.99; ESP32 set — eletechsup over cap;
+ZEN17 — no buyable listings. ERV rotation 'Fantech ERV': ended
+$379.99 China 220V mini-ERV + bath fans + dryer boosters — nothing
+qualifying; next run rotates to 'heat recovery ventilator'. No passive
+steals.
+
+Mode: read-only. No seller contact, no purchases. No item-page fetches.

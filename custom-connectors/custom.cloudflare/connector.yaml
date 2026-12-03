@@ -1,0 +1,6 @@
+id: "custom.cloudflare"
+title: "Cloudflare"
+description: "Read Cloudflare zones, DNS records and zone settings through its registered API. Writes belong to the cloud-ops script tokens on bruno-home, not this connector."
+include_in_prompt: true
+require_auth: true
+aliases: ["Cloudflare API"]

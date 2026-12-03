@@ -1,0 +1,50 @@
+[
+ {
+  "condition": "Used (fair)",
+  "creation_date": "2026-10-09T14:22:21-07:00",
+  "description": "Dell / Broadcom BCM5719 quad-port gigabit Ethernet network card. Pulled from a working server, clean and in great shape.\n\nSpecs:\n\u2022 Chipset: Broadcom BCM5719 (BCM95719A1904G)\n\u2022 Dell P/N: 0YGCV4\n\u2022 4 x RJ45 1GbE ports (10/100/1000)\n\u2022 PCIe x4 (works in x4, x8, or x16 slots)\n\u2022 Low-profile bracket installed\n\nGreat for:\n\u2022 pfSense / OPNsense / router builds\n\u2022 Proxmox, ESXi, TrueNAS, unRAID homelabs\n\u2022 Link aggregation, VLANs, multi-WAN\n\nDriver support built into Linux (tg3), FreeBSD (bge), Windows, and VMware.\n\nCash or Venmo. Local pickup. Message me if it's listed \u2014 it's available.",
+  "distance": "26 mi",
+  "image_url": {
+   "withheld": "signed photo URL, withheld because a copied one breaks. To show it, pass the file from --out <file> to shopping.resolve_results; rerun with --out if you had none. Do not read that file or write an image link."
+  },
+  "listing_created_at": {
+   "user_local": "2026-10-09T16:22:21.000-05:00",
+   "user_timezone": "America/Chicago",
+   "utc": "2026-10-09T21:22:21.000Z"
+  },
+  "listing_id": "1422501662611796",
+  "listing_status": "Available",
+  "location": "Hanover Park, IL",
+  "mileage": null,
+  "price": "$15",
+  "product_url": "https://www.facebook.com/marketplace/item/1422501662611796",
+  "seller_id": "100000117575673",
+  "title": "Dell Broadcom BCM5719 4-Port Gigabit PCIe NIC \u2013 YGCV4 \u2013 Low Profile",
+  "transmission": null,
+  "year": null
+ },
+ {
+  "condition": "Used (good)",
+  "creation_date": "2026-10-09T14:54:38-07:00",
+  "description": "Two Bejavr M.2 NVMe to PCIe x4 adapter cards (VER 5.0). They let you put an M.2 NVMe SSD into a regular PCIe slot on a desktop. They\u2019re handy for adding storage when your motherboard is out of M.2 slots, or for older boards that don\u2019t have one at all.\n\nOne card comes with an aluminum heatsink. It\u2019s included free and doesn\u2019t change the price.\n\nSpecs (from the box):\n\nInternal interface: PCIe x4. Works in x4, x8 and x16 slots.\nExternal interface: M.2 M-Key\nMax bandwidth: 64 Gbps on PCIe 4.0, 32 Gbps on PCIe 3.0\nPCIe compatibility: 4.0, 3.0 and 2.0\nM.2 compatibility: PCIe NVMe SSDs and PCIe AHCI SSDs\nSSD sizes: 2230, 2242, 2260 and 2280\nHeatsink (on one card): 3.78\" x 0.87\" x 0.12\"\nBrackets: full-height and low-profile included for each card\nOS: Windows 11/10/8, Windows Server 2012 R2, Linux, Fedora, SUSE, Ubuntu and Red Hat. Windows 7 and Server 2008 R2 need an extra driver.\nIncluded: 2 adapter cards, 4 brackets (2 full-height and 2 low-profile), the heatsink, and a small screwdriver. The original box is also included.\n\nThey don\u2019t work with SATA M.2 (B-key) drives. The SSD has to be NVMe.",
+  "distance": "26 mi",
+  "image_url": {
+   "withheld": "signed photo URL, withheld because a copied one breaks. To show it, pass the file from --out <file> to shopping.resolve_results; rerun with --out if you had none. Do not read that file or write an image link."
+  },
+  "listing_created_at": {
+   "user_local": "2026-10-09T16:54:38.000-05:00",
+   "user_timezone": "America/Chicago",
+   "utc": "2026-10-09T21:54:38.000Z"
+  },
+  "listing_id": "1782101006164002",
+  "listing_status": "Available",
+  "location": "Hanover Park, IL",
+  "mileage": null,
+  "price": "$10",
+  "product_url": "https://www.facebook.com/marketplace/item/1782101006164002",
+  "seller_id": "100000117575673",
+  "title": "2x M.2 NVMe to PCIe x4 Adapter Cards (Low and Full Profile) \u2013 $10 for both",
+  "transmission": null,
+  "year": null
+ }
+]

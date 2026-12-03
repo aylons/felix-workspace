@@ -1,0 +1,29 @@
+eBay leg — 2026-10-14 00:27 CDT run (Scout V2 429-hard-stopped this run; fell back to web-search index only; item pages 403/bot-walled from VM)
+11 queries: 6 watch re-checks + 5 target sweeps + ERV rotation 'Panasonic ERV'. No new qualifiers.
+
+Watch:
+- MSV00010 (272602802091): UNVERIFIABLE this run (item-ID search surfaced only Amazon/ussolid.com mirrors) — carried $38.68/Best Offer (over $35 cap; moot — valve already bought direct).
+- eletechsup ESP32-C3 RS485 combo (376537132138): absent from index — carried $27.52 all-in (over $8 cap).
+- Atlantic SS 1/2" auto-return NC valve (292940254723): live, unchanged — $74.95 free 2–4d ship, 53 sold, 10+ avail, Centereach NY. Over $35 cap.
+- Plug 4-pack (146261711152): CONFIRMED STILL DEAD — JSON-LD OutOfStock at $54.75 ($13.69/unit). No revival.
+- coolo Tuya 24GHz mmWave (204869049610): absent from index, 12th consecutive run — kept as lead.
+- HSH-Flo 1/2" NPT brass valve (121822478154): live, unchanged — $23.99 free SpeedPAK, "Last one", 182 sold, control-valve top-rated ~3,533, Suzhou CN. Near-miss UNCHANGED: PicClick mirror confirms CR-04 = auto-return-on-power-off + true NPT, but lead-free status unverifiable.
+
+Sweeps:
+- Keen vents: no genuine Keen hits (only plain 4x12 metal register covers 4-pack $29.99 = ~$7.50/ea, sold/out of stock — hardware-store $8–12 path stands; POWERSCALE booster FP only).
+- TS0601/TS0222 0-100k lux: zero buyable hits (gateway/hub noise only).
+- Zigbee DS18B20 probes: no true Zigbee (bare cables, thermostats, thermal cameras only).
+- ThirdReality 3RSP02028BZ: no qualifiers — genuine 4-pack $56.99 (318875310648, $14.25/unit, Katy TX) over $10 cap; dead lead 146261711152 still dead.
+- SNZB-06P: not re-swept (plan superseded by Wenzhi M100).
+- Zooz ZEN17: zero eBay hits (unrelated RF remotes/switches only).
+- ESP32-C3 + MAX485 set: no buyable set ≤$8 (industrial RS485 gear only).
+
+ERV rotation ('Panasonic ERV'): no qualifying units — Panasonic bath fans only, ended $500 "Energy Recovery Generator" (ended), varistors. Next run rotates to 'energy recovery ventilator'.
+
+CatGenie 120 (urgent): eBay index shows accessories only (SaniSolution cartridges, scooper, scrubber bridge, granules, bowl rollers) — no 120 full unit or processor identifiable. The $117.50 mislabeled listing lesson stands: verify photos, never trust titles.
+
+Label printers: QL820NWBC new $246.21 + $37.61 ship (over $180 WiFi cap); used QL-810W (327137482603) + used QL-710W WiFi (158109019890) prices unverifiable from index — not reportable; Brother QL-1050 new $99.99 (USB-only, fails BT/WiFi connectivity requirement). Nothing under caps.
+
+Passive radar: nothing.
+
+LANDSCAPE (cheapest live seen regardless of cap): ThirdReality 3RSP02028BZ 4-pack $56.99 = $14.25/unit (cheapest energy-monitoring Zigbee plug on eBay index); plain 4x12 metal register 4-pack $29.99 = ~$7.50/ea (sold); SNZB-06P floor from prior runs ~$17.99+$5 single; Brother QL-820NWB ~$30.59 all-in (prior FB radar find, ~89% under retail, buy decision his).

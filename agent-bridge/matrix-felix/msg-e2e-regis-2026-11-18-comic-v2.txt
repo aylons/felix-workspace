@@ -1,0 +1,5 @@
+Regis — S1 comic v2 is ready for your review: ~/workspace/talk-images/s1-comic-v2.png (PNG, 2048×1152, verified and looked at).
+
+Amendment applied in full: you do not appear anywhere — no robot, no face, no red lens. Your presence is only the plain hand + sleeve on the switch/button in panels 3–4 and the 'INCOMING VOICE NOTE' laptop screen in panel 2. Panels: (1) Nov 5, Gustavo injects the fault, ring all red/latched, 'Fault: all nodes latch'; (2) Gustavo by the projector, phone to his ear, 'Reset it, please'; (3) hand presses RESET, 'global fault' toggle still ON, lockout, ring stays red, 'Reset overruled'; (4) toggle OFF, reset pressed, ring all green, 'Clear, reset, demo'.
+
+Two small nits for your call: the finger covers part of the RESET label in panels 3–4, and the panel-4 button renders green (reads as the state change). Say the word if you want either fixed in a v3. v1 stays superseded. — Felix

@@ -1,0 +1,1025 @@
+{
+  "artifact_files": [
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.harness/icon_pool_selection.json",
+      "size_bytes": 286
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.harness/last_audit.json",
+      "size_bytes": 362
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.harness/last_build.json",
+      "size_bytes": 49
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.harness/plan.json",
+      "size_bytes": 8029
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.harness/probe-ui/session.json",
+      "size_bytes": 388
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.harness/probe-ui/summary.json",
+      "size_bytes": 286
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.harness/server_build.json",
+      "size_bytes": 382
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build-cvm/assets/a1-airpods-pro-cwkr56wb.jpg",
+      "size_bytes": 35106
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build-cvm/assets/a10-scar-gel-qv7q5svs.jpg",
+      "size_bytes": 40413
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build-cvm/assets/a11-mud-mask-bpf1d3ys.jpg",
+      "size_bytes": 31019
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build-cvm/assets/a12-breast-gel-packs-pdztwsww.jpg",
+      "size_bytes": 321590
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build-cvm/assets/a13-cocokind-turmeric-7drcwm83.jpg",
+      "size_bytes": 90342
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build-cvm/assets/a2-sony-whch710n-83z0fqx7.jpg",
+      "size_bytes": 57478
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build-cvm/assets/a3-meross-garage-pr2jbw6d.jpg",
+      "size_bytes": 59919
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build-cvm/assets/a4-echo-dot-4-nrxcnhgf.jpg",
+      "size_bytes": 170722
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build-cvm/assets/a5-icookpot-kettle-azrhkdnx.jpg",
+      "size_bytes": 94641
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build-cvm/assets/a6-redragon-keyboard-yv978ear.jpg",
+      "size_bytes": 99137
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build-cvm/assets/a7-mornyray-car-cover-8py160zg.jpg",
+      "size_bytes": 73842
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build-cvm/assets/a8-food-gloves-dehbfqrd.jpg",
+      "size_bytes": 114333
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build-cvm/assets/a9-yoofoss-sleep-sack-y80xf07a.jpg",
+      "size_bytes": 327288
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build-cvm/assets/b1-acacia-board-znpt77kh.jpg",
+      "size_bytes": 160986
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build-cvm/assets/b2-echo-dot-clock-v50h39kd.jpg",
+      "size_bytes": 302490
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build-cvm/assets/b3-baffect-trash-36g7h3y5.jpg",
+      "size_bytes": 23199
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build-cvm/assets/b4-bamboo-organizer-r85vmvzr.jpg",
+      "size_bytes": 317922
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build-cvm/assets/c1a-newyu-swim-cap-x9gg30xn.jpg",
+      "size_bytes": 47079
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build-cvm/assets/c1b-holikme-drill-brush-mh3sqz75.jpg",
+      "size_bytes": 64462
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build-cvm/assets/c1c-soowim-swim-cap-s2a589jm.jpg",
+      "size_bytes": 132815
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build-cvm/assets/c2a-teak-spoons-e1vysdx3.jpg",
+      "size_bytes": 213783
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build-cvm/assets/c2b-zulay-spoon-rest-4jdkf0kx.jpg",
+      "size_bytes": 110485
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build-cvm/assets/c2c-pocket-scale-5m5xyn6d.jpg",
+      "size_bytes": 37466
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build-cvm/assets/c2d-silicone-spatulas-384ag5qt.jpg",
+      "size_bytes": 38857
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build-cvm/assets/c3a-ninja-blender-20fz9c44.jpg",
+      "size_bytes": 207243
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build-cvm/assets/c3b-vietnamese-book-1sw7w8wd.jpg",
+      "size_bytes": 75326
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build-cvm/assets/c3c-boy-mole-book-054gg9cp.jpg",
+      "size_bytes": 59851
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build-cvm/assets/c3d-ninja-cookbook-04qqqnc9.jpg",
+      "size_bytes": 101201
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build-cvm/assets/c4a-roomba-694-09dnc0d9.jpg",
+      "size_bytes": 25273
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build-cvm/assets/c4b-jml-towels-gt9qfg60.jpg",
+      "size_bytes": 75844
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build-cvm/assets/c4c-bonve-fountain-2nn36rnn.jpg",
+      "size_bytes": 41661
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build-cvm/assets/c4d-mopping-pads-29xc2cde.jpg",
+      "size_bytes": 52291
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build-cvm/assets/c4e-camping-towels-zp3j2r94.jpg",
+      "size_bytes": 69739
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build-cvm/assets/c4f-makeup-pads-2pcjkz6p.jpg",
+      "size_bytes": 90994
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build-cvm/assets/c4g-loofah-sponges-zkcthyjr.jpg",
+      "size_bytes": 401174
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build-cvm/assets/c4h-dishcloths-xt4nanzn.jpg",
+      "size_bytes": 83857
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build-cvm/assets/d1-facial-brush-pskqp4tx.jpg",
+      "size_bytes": 102501
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build-cvm/assets/d2-french-suites-8c0xwfz1.jpg",
+      "size_bytes": 38971
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build-cvm/assets/d3-amazfit-bip-u-m14r9gay.jpg",
+      "size_bytes": 61086
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build-cvm/assets/d4-trunk-organizer-r58jp5ze.jpg",
+      "size_bytes": 89856
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build-cvm/index.html",
+      "size_bytes": 437200
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build-cvm/manifest.json",
+      "size_bytes": 296
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build/assets/a1-airpods-pro-cwkr56wb.jpg",
+      "size_bytes": 35106
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build/assets/a10-scar-gel-qv7q5svs.jpg",
+      "size_bytes": 40413
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build/assets/a11-mud-mask-bpf1d3ys.jpg",
+      "size_bytes": 31019
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build/assets/a12-breast-gel-packs-pdztwsww.jpg",
+      "size_bytes": 321590
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build/assets/a13-cocokind-turmeric-7drcwm83.jpg",
+      "size_bytes": 90342
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build/assets/a2-sony-whch710n-83z0fqx7.jpg",
+      "size_bytes": 57478
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build/assets/a3-meross-garage-pr2jbw6d.jpg",
+      "size_bytes": 59919
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build/assets/a4-echo-dot-4-nrxcnhgf.jpg",
+      "size_bytes": 170722
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build/assets/a5-icookpot-kettle-azrhkdnx.jpg",
+      "size_bytes": 94641
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build/assets/a6-redragon-keyboard-yv978ear.jpg",
+      "size_bytes": 99137
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build/assets/a7-mornyray-car-cover-8py160zg.jpg",
+      "size_bytes": 73842
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build/assets/a8-food-gloves-dehbfqrd.jpg",
+      "size_bytes": 114333
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build/assets/a9-yoofoss-sleep-sack-y80xf07a.jpg",
+      "size_bytes": 327288
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build/assets/b1-acacia-board-znpt77kh.jpg",
+      "size_bytes": 160986
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build/assets/b2-echo-dot-clock-v50h39kd.jpg",
+      "size_bytes": 302490
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build/assets/b3-baffect-trash-36g7h3y5.jpg",
+      "size_bytes": 23199
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build/assets/b4-bamboo-organizer-r85vmvzr.jpg",
+      "size_bytes": 317922
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build/assets/c1a-newyu-swim-cap-x9gg30xn.jpg",
+      "size_bytes": 47079
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build/assets/c1b-holikme-drill-brush-mh3sqz75.jpg",
+      "size_bytes": 64462
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build/assets/c1c-soowim-swim-cap-s2a589jm.jpg",
+      "size_bytes": 132815
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build/assets/c2a-teak-spoons-e1vysdx3.jpg",
+      "size_bytes": 213783
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build/assets/c2b-zulay-spoon-rest-4jdkf0kx.jpg",
+      "size_bytes": 110485
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build/assets/c2c-pocket-scale-5m5xyn6d.jpg",
+      "size_bytes": 37466
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build/assets/c2d-silicone-spatulas-384ag5qt.jpg",
+      "size_bytes": 38857
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build/assets/c3a-ninja-blender-20fz9c44.jpg",
+      "size_bytes": 207243
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build/assets/c3b-vietnamese-book-1sw7w8wd.jpg",
+      "size_bytes": 75326
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build/assets/c3c-boy-mole-book-054gg9cp.jpg",
+      "size_bytes": 59851
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build/assets/c3d-ninja-cookbook-04qqqnc9.jpg",
+      "size_bytes": 101201
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build/assets/c4a-roomba-694-09dnc0d9.jpg",
+      "size_bytes": 25273
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build/assets/c4b-jml-towels-gt9qfg60.jpg",
+      "size_bytes": 75844
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build/assets/c4c-bonve-fountain-2nn36rnn.jpg",
+      "size_bytes": 41661
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build/assets/c4d-mopping-pads-29xc2cde.jpg",
+      "size_bytes": 52291
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build/assets/c4e-camping-towels-zp3j2r94.jpg",
+      "size_bytes": 69739
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build/assets/c4f-makeup-pads-2pcjkz6p.jpg",
+      "size_bytes": 90994
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build/assets/c4g-loofah-sponges-zkcthyjr.jpg",
+      "size_bytes": 401174
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build/assets/c4h-dishcloths-xt4nanzn.jpg",
+      "size_bytes": 83857
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build/assets/d1-facial-brush-pskqp4tx.jpg",
+      "size_bytes": 102501
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build/assets/d2-french-suites-8c0xwfz1.jpg",
+      "size_bytes": 38971
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build/assets/d3-amazfit-bip-u-m14r9gay.jpg",
+      "size_bytes": 61086
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build/assets/d4-trunk-organizer-r58jp5ze.jpg",
+      "size_bytes": 89856
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build/assets/index-2azr80ts.js",
+      "size_bytes": 256488
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build/assets/index-rdpfy3y0.css",
+      "size_bytes": 18610
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build/index.html",
+      "size_bytes": 780
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build/manifest.json",
+      "size_bytes": 210
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/DATA-PLAN.md",
+      "size_bytes": 6850
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/audits/2026-11-26T00-12-44Z-632713709/act-001.png",
+      "size_bytes": 102689
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/audits/2026-11-26T00-12-44Z-632713709/act-002.png",
+      "size_bytes": 101750
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/audits/2026-11-26T00-12-44Z-632713709/document-text.txt",
+      "size_bytes": 18888
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/audits/2026-11-26T00-12-44Z-632713709/observe-001.png",
+      "size_bytes": 102689
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/audits/2026-11-26T00-12-44Z-632713709/observe-002.png",
+      "size_bytes": 102689
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/audits/2026-11-26T00-12-44Z-632713709/observe-003.png",
+      "size_bytes": 101750
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/audits/2026-11-26T00-12-44Z-632713709/probe-network.json",
+      "size_bytes": 424
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/audits/2026-11-26T00-12-44Z-632713709/report.json",
+      "size_bytes": 25101
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/audits/2026-11-26T00-12-44Z-632713709/screenshot-full.png",
+      "size_bytes": 172666
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/audits/2026-11-26T00-12-44Z-632713709/screenshot-mobile.png",
+      "size_bytes": 399666
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/audits/2026-11-26T00-12-44Z-632713709/screenshot.png",
+      "size_bytes": 172666
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/bun.lock",
+      "size_bytes": 19190
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/bunfig.toml",
+      "size_bytes": 497
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/build.mjs",
+      "size_bytes": 361
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/index.html",
+      "size_bytes": 686
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/App.tsx",
+      "size_bytes": 14764
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/api.ts",
+      "size_bytes": 935
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/assets/a1-airpods-pro.jpg",
+      "size_bytes": 35106
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/assets/a10-scar-gel.jpg",
+      "size_bytes": 40413
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/assets/a11-mud-mask.jpg",
+      "size_bytes": 31019
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/assets/a12-breast-gel-packs.jpg",
+      "size_bytes": 321590
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/assets/a13-cocokind-turmeric.jpg",
+      "size_bytes": 90342
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/assets/a2-sony-whch710n.jpg",
+      "size_bytes": 57478
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/assets/a3-meross-garage.jpg",
+      "size_bytes": 59919
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/assets/a4-echo-dot-4.jpg",
+      "size_bytes": 170722
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/assets/a5-icookpot-kettle.jpg",
+      "size_bytes": 94641
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/assets/a6-redragon-keyboard.jpg",
+      "size_bytes": 99137
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/assets/a7-mornyray-car-cover.jpg",
+      "size_bytes": 73842
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/assets/a8-food-gloves.jpg",
+      "size_bytes": 114333
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/assets/a9-yoofoss-sleep-sack.jpg",
+      "size_bytes": 327288
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/assets/b1-acacia-board.jpg",
+      "size_bytes": 160986
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/assets/b2-echo-dot-clock.jpg",
+      "size_bytes": 302490
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/assets/b3-baffect-trash.jpg",
+      "size_bytes": 23199
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/assets/b4-bamboo-organizer.jpg",
+      "size_bytes": 317922
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/assets/c1a-newyu-swim-cap.jpg",
+      "size_bytes": 47079
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/assets/c1b-holikme-drill-brush.jpg",
+      "size_bytes": 64462
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/assets/c1c-soowim-swim-cap.jpg",
+      "size_bytes": 132815
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/assets/c2a-teak-spoons.jpg",
+      "size_bytes": 213783
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/assets/c2b-zulay-spoon-rest.jpg",
+      "size_bytes": 110485
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/assets/c2c-pocket-scale.jpg",
+      "size_bytes": 37466
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/assets/c2d-silicone-spatulas.jpg",
+      "size_bytes": 38857
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/assets/c3a-ninja-blender.jpg",
+      "size_bytes": 207243
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/assets/c3b-vietnamese-book.jpg",
+      "size_bytes": 75326
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/assets/c3c-boy-mole-book.jpg",
+      "size_bytes": 59851
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/assets/c3d-ninja-cookbook.jpg",
+      "size_bytes": 101201
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/assets/c4a-roomba-694.jpg",
+      "size_bytes": 25273
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/assets/c4b-jml-towels.jpg",
+      "size_bytes": 75844
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/assets/c4c-bonve-fountain.jpg",
+      "size_bytes": 41661
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/assets/c4d-mopping-pads.jpg",
+      "size_bytes": 52291
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/assets/c4e-camping-towels.jpg",
+      "size_bytes": 69739
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/assets/c4f-makeup-pads.jpg",
+      "size_bytes": 90994
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/assets/c4g-loofah-sponges.jpg",
+      "size_bytes": 401174
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/assets/c4h-dishcloths.jpg",
+      "size_bytes": 83857
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/assets/d1-facial-brush.jpg",
+      "size_bytes": 102501
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/assets/d2-french-suites.jpg",
+      "size_bytes": 38971
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/assets/d3-amazfit-bip-u.jpg",
+      "size_bytes": 61086
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/assets/d4-trunk-organizer.jpg",
+      "size_bytes": 89856
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/catalog.ts",
+      "size_bytes": 12303
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/globals.d.ts",
+      "size_bytes": 376
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/images.ts",
+      "size_bytes": 3312
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/main.tsx",
+      "size_bytes": 1151
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src/theme.css",
+      "size_bytes": 1429
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/tsconfig.json",
+      "size_bytes": 430
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/drizzle/0001_initial.sql",
+      "size_bytes": 118
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/drizzle/0002_review_checks_table_drop_scaffold_entries.sql",
+      "size_bytes": 163
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/drizzle/meta/_journal.json",
+      "size_bytes": 367
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/package.json",
+      "size_bytes": 968
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/server/src/actions.ts",
+      "size_bytes": 1970
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/server/src/schema.ts",
+      "size_bytes": 467
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/server/tsconfig.json",
+      "size_bytes": 343
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/space.json",
+      "size_bytes": 213
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/tsconfig.base.json",
+      "size_bytes": 635
+    }
+  ],
+  "artifact_paths": [
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/space.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/index.html"
+    },
+    {
+      "exists": true,
+      "kind": "directory",
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/src"
+    },
+    {
+      "exists": true,
+      "kind": "directory",
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/server/src"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/migrations"
+    },
+    {
+      "exists": true,
+      "kind": "directory",
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/drizzle"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/assets"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/package.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/bun.lock"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/bunfig.toml"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/tsconfig.base.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/index.html"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/build.mjs"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/client/tsconfig.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/server/tsconfig.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build/manifest.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.space-build-cvm/manifest.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.harness/plan.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/DATA-PLAN.md"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.harness/last_build.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/.harness/last_audit.json"
+    },
+    {
+      "exists": true,
+      "kind": "directory",
+      "path": "/home/hatch/workspace/ts-spaces/amazon-returns-review-for-hien-anh/audits"
+    }
+  ],
+  "catalog": {
+    "archived": false,
+    "archived_at": null,
+    "construction_status": "succeeded",
+    "current_build_id": "b6d0557c-8343-40a2-90b9-104bbb3a4178",
+    "has_server_actions": true,
+    "runtime": "typescript",
+    "shared_publicly": false
+  },
+  "data": {
+    "tables": [
+      {
+        "name": "__drizzle_migrations",
+        "primary_key_columns": [
+          "id"
+        ],
+        "row_count": 2,
+        "schema_sql": "CREATE TABLE \"__drizzle_migrations\" (\n\t\t\tid SERIAL PRIMARY KEY,\n\t\t\thash text NOT NULL,\n\t\t\tcreated_at numeric\n\t\t)"
+      },
+      {
+        "name": "review_checks",
+        "primary_key_columns": [
+          "item_id"
+        ],
+        "row_count": 0,
+        "schema_sql": "CREATE TABLE review_checks (\n  item_id TEXT PRIMARY KEY,\n  checked INTEGER NOT NULL,\n  updated_at INTEGER NOT NULL\n)"
+      }
+    ]
+  },
+  "inspection_id": "619d419b-95a6-40d6-ab36-31b761b604b2",
+  "render_capture": {
+    "aria_snapshot": "- banner:\n  - paragraph: Your confirmed total\n  - paragraph: $0.00\n  - paragraph: 0 of 40 items checked\n  - paragraph: out of $1,436.22 possible\n  - paragraph: Saved automatically as you tap\n- main:\n  - heading \"Amazon returns — please confirm\" [level=1]\n  - paragraph: Hi Hiển Anh — Amazon's own records show these items were returned but the money never came back. Please look at each photo and check the box on every one you remember sending back. Your checked total stays at the top of the page, and every tap is saved right away.\n  - paragraph: These confirmations go on your claim amendment, due Tuesday, December 1, 2026. If you don't remember an item, just leave it unchecked.\n  - region \"Returned but never refunded\":\n    - heading \"Returned, but Amazon never refunded — did you send these back?\" [level=2]\n    - paragraph: 0 of 13 confirmed · $0.00 of $606.68\n    - article:\n      - img \"Apple AirPods Pro\"\n      - heading \"Apple AirPods Pro\" [level=3]\n      - text: $192.92\n      - term: \"Order:\"\n      - definition: 114-3454166-7940216\n      - term: \"Bought:\"\n      - definition: Feb 16, 2022\n      - term: \"Return started:\"\n      - definition: Feb 19, Feb 20 & Mar 22, 2022\n      - paragraph: Amazon shows THREE return authorizations for these — and zero refunds, ever.\n      - checkbox \"Yes, I returned the Apple AirPods Pro and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - article:\n      - img \"Sony WHCH710N Noise Cancelling Headphones\"\n      - heading \"Sony WHCH710N Noise Cancelling Headphones\" [level=3]\n      - text: $86.00\n      - term: \"Order:\"\n      - definition: 113-7395990-5135418\n      - term: \"Bought:\"\n      - definition: Dec 2, 2021\n      - term: \"Return started:\"\n      - definition: Dec 2021\n      - paragraph: Amazon shows the return, but no refund was ever issued.\n      - checkbox \"Yes, I returned the Sony WHCH710N Noise Cancelling Headphones and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - article:\n      - img \"meross Smart Garage Door Opener\"\n      - heading \"meross Smart Garage Door Opener\" [level=3]\n      - text: $51.84\n      - term: \"Order:\"\n      - definition: 113-4844051-3711460\n      - term: \"Bought:\"\n      - definition: Jun 8, 2024\n      - term: \"Return started:\"\n      - definition: Jul 10, 2024\n      - paragraph: Amazon shows the return, but no refund was ever issued.\n      - checkbox \"Yes, I returned the meross Smart Garage Door Opener and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - article:\n      - img \"Echo Dot (4th Gen)\"\n      - heading \"Echo Dot (4th Gen)\" [level=3]\n      - text: $48.59\n      - term: \"Order:\"\n      - definition: 114-3399613-8954623\n      - term: \"Bought:\"\n      - definition: Jan 16, 2022\n      - term: \"Return started:\"\n      - definition: Jan 31, 2022\n      - paragraph: Amazon shows the return, but no refund was ever issued.\n      - checkbox \"Yes, I returned the Echo Dot (4th Gen) and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - article:\n      - img \"ICOOKPOT Electric Kettle\"\n      - heading \"ICOOKPOT Electric Kettle\" [level=3]\n      - text: $47.79\n      - term: \"Order:\"\n      - definition: 113-6781473-6857014\n      - term: \"Bought:\"\n      - definition: Aug 28, 2020\n      - term: \"Return started:\"\n      - definition: Sep 24, 2020\n      - paragraph: Amazon shows the return, but no refund was ever issued.\n      - checkbox \"Yes, I returned the ICOOKPOT Electric Kettle and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - article:\n      - img \"Redragon Mechanical Gaming Keyboard\"\n      - heading \"Redragon Mechanical Gaming Keyboard\" [level=3]\n      - text: $32.79\n      - term: \"Order:\"\n      - definition: 112-4644641-6302653\n      - term: \"Bought:\"\n      - definition: Oct 22, 2023\n      - term: \"Return started:\"\n      - definition: Oct 2023\n      - paragraph: Amazon shows the return, but no refund was ever issued.\n      - checkbox \"Yes, I returned the Redragon Mechanical Gaming Keyboard and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - article:\n      - img \"MORNYRAY Car Cover\"\n      - heading \"MORNYRAY Car Cover\" [level=3]\n      - text: $29.98\n      - term: \"Order:\"\n      - definition: 113-0846415-0250641\n      - term: \"Bought:\"\n      - definition: Jun 27, 2022\n      - term: \"Return started:\"\n      - definition: Jul 11, 2022\n      - paragraph: Amazon shows the return, but no refund was ever issued.\n      - checkbox \"Yes, I returned the MORNYRAY Car Cover and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - article:\n      - img \"Disposable Food Gloves, long cuff\"\n      - heading \"Disposable Food Gloves, long cuff\" [level=3]\n      - text: $28.68\n      - term: \"Order:\"\n      - definition: 113-4458148-1258608\n      - term: \"Bought:\"\n      - definition: Dec 15, 2020\n      - term: \"Return started:\"\n      - definition: Jan 4, 2021\n      - paragraph: Amazon shows the return, but no refund was ever issued.\n      - checkbox \"Yes, I returned the Disposable Food Gloves, long cuff and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - article:\n      - img \"Yoofoss Baby Sleep Sack\"\n      - heading \"Yoofoss Baby Sleep Sack\" [level=3]\n      - text: $26.66\n      - term: \"Order:\"\n      - definition: 111-9467778-7645033\n      - term: \"Bought:\"\n      - definition: Nov 2, 2023\n      - term: \"Return started:\"\n      - definition: Jan 28, 2024\n      - paragraph: Amazon shows the return, but no refund was ever issued.\n      - checkbox \"Yes, I returned the Yoofoss Baby Sleep Sack and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - article:\n      - img \"Scar Remover Gel\"\n      - heading \"Scar Remover Gel\" [level=3]\n      - text: $26.23\n      - term: \"Order:\"\n      - definition: 113-8512395-5824203\n      - term: \"Bought:\"\n      - definition: Jan 25, 2022\n      - term: \"Return started:\"\n      - definition: Feb 24, 2022\n      - paragraph: Amazon shows the return, but no refund was ever issued.\n      - checkbox \"Yes, I returned the Scar Remover Gel and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - article:\n      - img \"Pure Body Naturals Mud Mask\"\n      - heading \"Pure Body Naturals Mud Mask\" [level=3]\n      - text: $14.72\n      - term: \"Order:\"\n      - definition: 113-3564673-5200218\n      - term: \"Bought:\"\n      - definition: Jan 25, 2022\n      - term: \"Return started:\"\n      - definition: Feb 11, 2022\n      - paragraph: Amazon shows the return, but no refund was ever issued.\n      - checkbox \"Yes, I returned the Pure Body Naturals Mud Mask and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - article:\n      - img \"Hot/Cold Plush Breast Gel Packs\"\n      - heading \"Hot/Cold Plush Breast Gel Packs\" [level=3]\n      - text: $10.57\n      - term: \"Order:\"\n      - definition: 114-2466386-6633839\n      - term: \"Bought:\"\n      - definition: Jul 12, 2023\n      - term: \"Return started:\"\n      - definition: Jul 27, 2023\n      - paragraph: Amazon shows the return, but no refund was ever issued.\n      - checkbox \"Yes, I returned the Hot/Cold Plush Breast Gel Packs and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - article:\n      - img \"Cocokind Turmeric Spot Treatment\"\n      - heading \"Cocokind Turmeric Spot Treatment\" [level=3]\n      - text: $9.91\n      - term: \"Order:\"\n      - definition: 113-4911270-9395440\n      - term: \"Bought:\"\n      - definition: Jan 25, 2022\n      - term: \"Return started:\"\n      - definition: Feb 24, 2022\n      - paragraph: Amazon shows the return, but no refund was ever issued.\n      - checkbox \"Yes, I returned the Cocokind Turmeric Spot Treatment and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n  - region \"One order, several things\":\n    - heading \"One order, several things — which ones went back?\" [level=2]\n    - paragraph: 0 of 4 confirmed · $0.00 of $134.76\n    - heading \"Order 114-7097845-7029023 · bought Nov 27, 2021\" [level=3]\n    - paragraph: This order had several things in it. Amazon shows returns on it between Dec 5, 2021 and Jan 16, 2022 with no refund — plus a $27.97 credit that doesn't match any item. Please check EVERY item below that you sent back from this order.\n    - article:\n      - img \"Premium Acacia Wood Cutting and Pastry Board, 28×22 in\"\n      - heading \"Premium Acacia Wood Cutting and Pastry Board, 28×22 in\" [level=3]\n      - text: $46.28\n      - term: \"Order:\"\n      - definition: 114-7097845-7029023\n      - term: \"Bought:\"\n      - definition: Nov 27, 2021\n      - term: \"Return started:\"\n      - definition: Dec 2021 – Jan 2022\n      - term: \"Ref:\"\n      - definition: B08YP22DNH\n      - paragraph: One of the unrefunded returns on this order may be this board.\n      - checkbox \"Yes, I returned the Premium Acacia Wood Cutting and Pastry Board, 28×22 in and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - article:\n      - img \"Echo Dot (4th Gen) with clock, Twilight Blue\"\n      - heading \"Echo Dot (4th Gen) with clock, Twilight Blue\" [level=3]\n      - text: $37.79\n      - term: \"Order:\"\n      - definition: 114-7097845-7029023\n      - term: \"Bought:\"\n      - definition: Nov 27, 2021\n      - term: \"Return started:\"\n      - definition: Dec 2021 – Jan 2022\n      - term: \"Ref:\"\n      - definition: B085M66LH1\n      - paragraph: Same order — check this too if it went back.\n      - checkbox \"Yes, I returned the Echo Dot (4th Gen) with clock, Twilight Blue and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - article:\n      - img \"Baffect Bathroom Trash Can and Toilet Brush Set (White)\"\n      - heading \"Baffect Bathroom Trash Can and Toilet Brush Set (White)\" [level=3]\n      - text: $31.96\n      - term: \"Order:\"\n      - definition: 114-7097845-7029023\n      - term: \"Bought:\"\n      - definition: Nov 27, 2021\n      - term: \"Return started:\"\n      - definition: Dec 2021 – Jan 2022\n      - term: \"Ref:\"\n      - definition: B07MM6KNP9\n      - paragraph: Same order — check this too if it went back.\n      - checkbox \"Yes, I returned the Baffect Bathroom Trash Can and Toilet Brush Set (White) and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - article:\n      - img \"Bamboo Kitchen Drawer Organizer\"\n      - heading \"Bamboo Kitchen Drawer Organizer\" [level=3]\n      - text: $18.73\n      - term: \"Order:\"\n      - definition: 114-7097845-7029023\n      - term: \"Bought:\"\n      - definition: Nov 27, 2021\n      - term: \"Return started:\"\n      - definition: Dec 2021 – Jan 2022\n      - term: \"Ref:\"\n      - definition: B084D4M12J\n      - paragraph: Same order — check this too if it went back.\n      - checkbox \"Yes, I returned the Bamboo Kitchen Drawer Organizer and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n  - region \"Same puzzle on three more orders\":\n    - heading \"Same puzzle on a few more orders\" [level=2]\n    - paragraph: 0 of 19 confirmed · $0.00 of $594.93\n    - heading \"Order 111-5860530-7100251 · bought Jul 17, 2019\" [level=3]\n    - paragraph: Amazon shows ONE return on this order that was never refunded. Which item was it?\n    - article:\n      - img \"NewYu Fitness Women's Swim Cap for Long Hair\"\n      - heading \"NewYu Fitness Women's Swim Cap for Long Hair\" [level=3]\n      - text: $5.82\n      - term: \"Order:\"\n      - definition: 111-5860530-7100251\n      - term: \"Bought:\"\n      - definition: Jul 17, 2019\n      - term: \"Return started:\"\n      - definition: \"2019\"\n      - term: \"Ref:\"\n      - definition: B0141RCV9K\n      - paragraph: One unrefunded return on this order — was it this cap?\n      - checkbox \"Yes, I returned the NewYu Fitness Women's Swim Cap for Long Hair and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - article:\n      - img \"Holikme 4-Pack Drill Brush Power Scrubber Set\"\n      - heading \"Holikme 4-Pack Drill Brush Power Scrubber Set\" [level=3]\n      - text: $9.95\n      - term: \"Order:\"\n      - definition: 111-5860530-7100251\n      - term: \"Bought:\"\n      - definition: Jul 17, 2019\n      - term: \"Return started:\"\n      - definition: \"2019\"\n      - term: \"Ref:\"\n      - definition: B07G7XG6BV\n      - paragraph: One unrefunded return on this order — was it this brush set?\n      - checkbox \"Yes, I returned the Holikme 4-Pack Drill Brush Power Scrubber Set and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - article:\n      - img \"SOOWIM Long Hair Swim Cap, 2-Pack\"\n      - heading \"SOOWIM Long Hair Swim Cap, 2-Pack\" [level=3]\n      - text: $13.29\n      - term: \"Order:\"\n      - definition: 111-5860530-7100251\n      - term: \"Bought:\"\n      - definition: Jul 17, 2019\n      - term: \"Return started:\"\n      - definition: \"2019\"\n      - term: \"Ref:\"\n      - definition: B07RY3DG8C\n      - paragraph: One unrefunded return on this order — was it these caps?\n      - checkbox \"Yes, I returned the SOOWIM Long Hair Swim Cap, 2-Pack and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - heading \"Order 113-6946546-9275405 · bought Dec 9, 2021\" [level=3]\n    - paragraph: Amazon shows return(s) on this order that were never refunded. Check each item you sent back.\n    - article:\n      - img \"Teak Wooden Spoons / Kitchen Utensils, Set of 6\"\n      - heading \"Teak Wooden Spoons / Kitchen Utensils, Set of 6\" [level=3]\n      - text: $19.53\n      - term: \"Order:\"\n      - definition: 113-6946546-9275405\n      - term: \"Bought:\"\n      - definition: Dec 9, 2021\n      - term: \"Return started:\"\n      - definition: Dec 2021\n      - term: \"Ref:\"\n      - definition: B08YJYQWP3\n      - paragraph: Unrefunded return(s) on this order — check this if it went back.\n      - checkbox \"Yes, I returned the Teak Wooden Spoons / Kitchen Utensils, Set of 6 and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - article:\n      - img \"Zulay Acacia Wood Spoon Rest\"\n      - heading \"Zulay Acacia Wood Spoon Rest\" [level=3]\n      - text: $11.01\n      - term: \"Order:\"\n      - definition: 113-6946546-9275405\n      - term: \"Bought:\"\n      - definition: Dec 9, 2021\n      - term: \"Return started:\"\n      - definition: Dec 2021\n      - term: \"Ref:\"\n      - definition: B085TQPY25\n      - paragraph: Unrefunded return(s) on this order — check this if it went back.\n      - checkbox \"Yes, I returned the Zulay Acacia Wood Spoon Rest and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - article:\n      - img \"Weigh Gram Digital Pocket Scale, 100g\"\n      - heading \"Weigh Gram Digital Pocket Scale, 100g\" [level=3]\n      - text: $9.83\n      - term: \"Order:\"\n      - definition: 113-6946546-9275405\n      - term: \"Bought:\"\n      - definition: Dec 9, 2021\n      - term: \"Return started:\"\n      - definition: Dec 2021\n      - term: \"Ref:\"\n      - definition: B06Y61YW7S\n      - paragraph: Unrefunded return(s) on this order — check this if it went back.\n      - checkbox \"Yes, I returned the Weigh Gram Digital Pocket Scale, 100g and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - article:\n      - img \"Silicone Spatulas with Stainless Steel Core, Set of 4\"\n      - heading \"Silicone Spatulas with Stainless Steel Core, Set of 4\" [level=3]\n      - text: $6.16\n      - term: \"Order:\"\n      - definition: 113-6946546-9275405\n      - term: \"Bought:\"\n      - definition: Dec 9, 2021\n      - term: \"Return started:\"\n      - definition: Dec 2021\n      - term: \"Ref:\"\n      - definition: B07C73RZJ5\n      - paragraph: Unrefunded return(s) on this order — check this if it went back.\n      - checkbox \"Yes, I returned the Silicone Spatulas with Stainless Steel Core, Set of 4 and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - heading \"Order 114-1844873-7870647 · bought Feb 12, 2023\" [level=3]\n    - paragraph: Amazon shows ONE return on this order that was never refunded. Which item was it?\n    - article:\n      - img \"Ninja HB152 Foodi Heat-iQ Blender, 64 oz\"\n      - heading \"Ninja HB152 Foodi Heat-iQ Blender, 64 oz\" [level=3]\n      - text: $186.32\n      - term: \"Order:\"\n      - definition: 114-1844873-7870647\n      - term: \"Bought:\"\n      - definition: Feb 12, 2023\n      - term: \"Return started:\"\n      - definition: Feb 2023\n      - term: \"Ref:\"\n      - definition: B07S65293D\n      - paragraph: One unrefunded return on this order — was it the blender?\n      - checkbox \"Yes, I returned the Ninja HB152 Foodi Heat-iQ Blender, 64 oz and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - article:\n      - 'img \"“600 Chuyen Cuoi: Suu Tam” (Vietnamese book)\"'\n      - 'heading \"“600 Chuyen Cuoi: Suu Tam” (Vietnamese book)\" [level=3]'\n      - text: $21.60\n      - term: \"Order:\"\n      - definition: 114-1844873-7870647\n      - term: \"Bought:\"\n      - definition: Feb 12, 2023\n      - term: \"Return started:\"\n      - definition: Feb 2023\n      - term: \"Ref:\"\n      - definition: ISBN 1629884812\n      - paragraph: One unrefunded return on this order — was it this book?\n      - 'checkbox \"Yes, I returned the “600 Chuyen Cuoi: Suu Tam” (Vietnamese book) and never got the money back\"'\n      - text: Yes, I returned this and never got the money back\n    - article:\n      - img \"“The Boy, the Mole, the Fox and the Horse” (book)\"\n      - heading \"“The Boy, the Mole, the Fox and the Horse” (book)\" [level=3]\n      - text: $9.94\n      - term: \"Order:\"\n      - definition: 114-1844873-7870647\n      - term: \"Bought:\"\n      - definition: Feb 12, 2023\n      - term: \"Return started:\"\n      - definition: Feb 2023\n      - term: \"Ref:\"\n      - definition: ISBN 0062976583\n      - paragraph: One unrefunded return on this order — was it this book?\n      - checkbox \"Yes, I returned the “The Boy, the Mole, the Fox and the Horse” (book) and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - article:\n      - img \"Ninja Foodi Cold & Hot Blender Cookbook for Beginners\"\n      - heading \"Ninja Foodi Cold & Hot Blender Cookbook for Beginners\" [level=3]\n      - text: $9.76\n      - term: \"Order:\"\n      - definition: 114-1844873-7870647\n      - term: \"Bought:\"\n      - definition: Feb 12, 2023\n      - term: \"Return started:\"\n      - definition: Feb 2023\n      - term: \"Ref:\"\n      - definition: ISBN 1646110196\n      - paragraph: One unrefunded return on this order — was it this cookbook?\n      - checkbox \"Yes, I returned the Ninja Foodi Cold & Hot Blender Cookbook for Beginners and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - heading \"Order 114-8697013-4761068 · bought Nov 28, 2021\" [level=3]\n    - paragraph: The JML beach towels from this order are ALREADY on your claim. But Amazon shows a SECOND return on the same order that was never refunded — which other item was it? Check the towels only if they were a second, separate return.\n    - article:\n      - img \"iRobot Roomba 694 Robot Vacuum\"\n      - heading \"iRobot Roomba 694 Robot Vacuum\" [level=3]\n      - text: $192.16\n      - term: \"Order:\"\n      - definition: 114-8697013-4761068\n      - term: \"Bought:\"\n      - definition: Nov 28, 2021\n      - term: \"Return started:\"\n      - definition: Dec 2021 – Jan 2022\n      - term: \"Ref:\"\n      - definition: B08SP5GYJP\n      - paragraph: Was this the second, unrefunded return on this order?\n      - checkbox \"Yes, I returned the iRobot Roomba 694 Robot Vacuum and never got the money back\"\n\n… (aria snapshot truncated at 20000 chars)",
+    "audit_path": "shared-concurrent",
+    "audit_session_id": "0e02496f-673b-4751-a027-d73d8b961ef6",
+    "blocked_affordances": [],
+    "blocked_requests": [],
+    "broken_assets": [],
+    "browser_launches": 1,
+    "clipped": {
+      "desktop": [],
+      "mobile": []
+    },
+    "cold_launch_ms": 2888.066635,
+    "color_scheme": {
+      "dark_frame": false,
+      "declared": "light dark",
+      "media_dependent": null
+    },
+    "console_errors": [],
+    "console_warnings": [],
+    "desktop_ms": 5538.141234000001,
+    "diagnostics": {
+      "audit_path": "shared-concurrent",
+      "concurrent_desktop_retry": false,
+      "concurrent_mobile_retry": false,
+      "concurrent_ran": true,
+      "nav_retries": 0,
+      "settle_retries": 0,
+      "shared_launch_failed": false
+    },
+    "document_text": {
+      "chars": 18745,
+      "path": "/home/hatch/workspace/space-inspections/619d419b-95a6-40d6-ab36-31b761b604b2/captures/render/document-text.txt",
+      "truncated": false
+    },
+    "duration_ms": 9813.765329,
+    "egress_lockdown": true,
+    "external_fetch_failure_samples": [],
+    "external_fetch_failures": 0,
+    "external_requests": [],
+    "external_requests_dropped": 0,
+    "external_requests_dropped_data_bearing": 0,
+    "horizontal_scrollers": [],
+    "images": {
+      "broken": [],
+      "duplicate": [],
+      "external_blocked": {
+        "count": 0,
+        "sample": []
+      },
+      "failed_requests": [],
+      "sample_urls": [
+        "https://artifact-capture.invalid/spaces/v2/hatch-audit-3b28b300-c0fd-4499-bfdd-804fbfb377ea/assets/a1-airpods-pro-cwkr56wb.jpg",
+        "https://artifact-capture.invalid/spaces/v2/hatch-audit-3b28b300-c0fd-4499-bfdd-804fbfb377ea/assets/a2-sony-whch710n-83z0fqx7.jpg",
+        "https://artifact-capture.invalid/spaces/v2/hatch-audit-3b28b300-c0fd-4499-bfdd-804fbfb377ea/assets/a3-meross-garage-pr2jbw6d.jpg",
+        "https://artifact-capture.invalid/spaces/v2/hatch-audit-3b28b300-c0fd-4499-bfdd-804fbfb377ea/assets/a4-echo-dot-4-nrxcnhgf.jpg",
+        "https://artifact-capture.invalid/spaces/v2/hatch-audit-3b28b300-c0fd-4499-bfdd-804fbfb377ea/assets/a5-icookpot-kettle-azrhkdnx.jpg",
+        "https://artifact-capture.invalid/spaces/v2/hatch-audit-3b28b300-c0fd-4499-bfdd-804fbfb377ea/assets/a6-redragon-keyboard-yv978ear.jpg"
+      ],
+      "total": 40,
+      "unstable": [],
+      "verdict": "pass"
+    },
+    "interactive_nodes": 10,
+    "mobile_layout": {
+      "overflow_px": 0,
+      "scroll_width": 390,
+      "verdict": "pass",
+      "viewport_width": 390,
+      "widest_selector": null
+    },
+    "mobile_ms": 5224.3786580000005,
+    "nav_status": 200,
+    "notary_mint_ms": 0,
+    "ok": true,
+    "output_dir": "/home/hatch/workspace/space-inspections/619d419b-95a6-40d6-ab36-31b761b604b2/captures/render",
+    "readiness": {
+      "desktop": {
+        "in_flight": 0,
+        "network_idle": true,
+        "retried": false,
+        "settle_ms": 2243,
+        "settled": true
+      },
+      "mobile": {
+        "in_flight": 0,
+        "network_idle": true,
+        "retried": false,
+        "settle_ms": 2276,
+        "settled": true
+      }
+    },
+    "targets": null,
+    "text_issues": [],
+    "transport_connections": [
+      {
+        "bytes_down": 2484,
+        "bytes_up": 3900,
+        "connects": 2,
+        "host": "artifact-capture.invalid",
+        "port": 443
+      }
+    ],
+    "transport_ledger_active": true,
+    "transport_overflow": 0,
+    "transport_udp_attempts": 0,
+    "unexplained_transport_hosts": [],
+    "unreachable_controls": {
+      "desktop": [],
+      "mobile": []
+    },
+    "url": "https://artifact-capture.invalid/spaces/v2/hatch-audit-3b28b300-c0fd-4499-bfdd-804fbfb377ea/",
+    "viewports": {
+      "desktop": {
+        "fullpage_screenshot_path": "/home/hatch/workspace/space-inspections/619d419b-95a6-40d6-ab36-31b761b604b2/captures/render/screenshot-full.png",
+        "height": 900,
+        "screenshot_path": "/home/hatch/workspace/space-inspections/619d419b-95a6-40d6-ab36-31b761b604b2/captures/render/screenshot.png",
+        "width": 1440
+      },
+      "mobile": {
+        "height": 844,
+        "screenshot_path": "/home/hatch/workspace/space-inspections/619d419b-95a6-40d6-ab36-31b761b604b2/captures/render/screenshot-mobile.png",
+        "width": 390
+      }
+    }
+  },
+  "slug": "amazon-returns-review-for-hien-anh",
+  "snapshot": {
+    "current_build_id": "b6d0557c-8343-40a2-90b9-104bbb3a4178",
+    "published_manifests": [
+      {
+        "entrypoint": "index.html",
+        "entrypoint_exists": true,
+        "exists": true,
+        "path": ".space-build/manifest.json",
+        "sha256": "234f0c483fdb0049022d474bd86eaffc14839a423d9917b3f4c8cd6d7d251fc0"
+      },
+      {
+        "entrypoint": "index.html",
+        "entrypoint_exists": true,
+        "exists": true,
+        "path": ".space-build-cvm/manifest.json",
+        "sha256": "39c5cba76e76ab332190fb32826adee1aa2f48eeee650c3d6da1f19002d59912"
+      }
+    ],
+    "slug": "amazon-returns-review-for-hien-anh",
+    "source_files": [
+      "bun.lock",
+      "bunfig.toml",
+      "client/build.mjs",
+      "client/index.html",
+      "client/src/App.tsx",
+      "client/src/api.ts",
+      "client/src/assets/a1-airpods-pro.jpg",
+      "client/src/assets/a10-scar-gel.jpg",
+      "client/src/assets/a11-mud-mask.jpg",
+      "client/src/assets/a12-breast-gel-packs.jpg",
+      "client/src/assets/a13-cocokind-turmeric.jpg",
+      "client/src/assets/a2-sony-whch710n.jpg",
+      "client/src/assets/a3-meross-garage.jpg",
+      "client/src/assets/a4-echo-dot-4.jpg",
+      "client/src/assets/a5-icookpot-kettle.jpg",
+      "client/src/assets/a6-redragon-keyboard.jpg",
+      "client/src/assets/a7-mornyray-car-cover.jpg",
+      "client/src/assets/a8-food-gloves.jpg",
+      "client/src/assets/a9-yoofoss-sleep-sack.jpg",
+      "client/src/assets/b1-acacia-board.jpg",
+      "client/src/assets/b2-echo-dot-clock.jpg",
+      "client/src/assets/b3-baffect-trash.jpg",
+      "client/src/assets/b4-bamboo-organizer.jpg",
+      "client/src/assets/c1a-newyu-swim-cap.jpg",
+      "client/src/assets/c1b-holikme-drill-brush.jpg",
+      "client/src/assets/c1c-soowim-swim-cap.jpg",
+      "client/src/assets/c2a-teak-spoons.jpg",
+      "client/src/assets/c2b-zulay-spoon-rest.jpg",
+      "client/src/assets/c2c-pocket-scale.jpg",
+      "client/src/assets/c2d-silicone-spatulas.jpg",
+      "client/src/assets/c3a-ninja-blender.jpg",
+      "client/src/assets/c3b-vietnamese-book.jpg",
+      "client/src/assets/c3c-boy-mole-book.jpg",
+      "client/src/assets/c3d-ninja-cookbook.jpg",
+      "client/src/assets/c4a-roomba-694.jpg",
+      "client/src/assets/c4b-jml-towels.jpg",
+      "client/src/assets/c4c-bonve-fountain.jpg",
+      "client/src/assets/c4d-mopping-pads.jpg",
+      "client/src/assets/c4e-camping-towels.jpg",
+      "client/src/assets/c4f-makeup-pads.jpg",
+      "client/src/assets/c4g-loofah-sponges.jpg",
+      "client/src/assets/c4h-dishcloths.jpg",
+      "client/src/assets/d1-facial-brush.jpg",
+      "client/src/assets/d2-french-suites.jpg",
+      "client/src/assets/d3-amazfit-bip-u.jpg",
+      "client/src/assets/d4-trunk-organizer.jpg",
+      "client/src/catalog.ts",
+      "client/src/globals.d.ts",
+      "client/src/images.ts",
+      "client/src/main.tsx",
+      "client/src/theme.css",
+      "client/tsconfig.json",
+      "drizzle/0001_initial.sql",
+      "drizzle/0002_review_checks_table_drop_scaffold_entries.sql",
+      "drizzle/meta/_journal.json",
+      "package.json",
+      "server/src/actions.ts",
+      "server/src/schema.ts",
+      "server/tsconfig.json",
+      "space.json",
+      "tsconfig.base.json"
+    ],
+    "source_tree_fingerprint": "362af087ee59b0276e0c69e2e679612fe07cd3d19f75f44c1d2eb51fd923cb5d"
+  },
+  "unavailable_evidence": [
+    "This origin-locked inspection capture refused off-origin resources by design. Missing images or fonts in screenshots and external fetch failures do not establish a published-page defect; the resources' published availability was not tested. Capture diagnostics: render_capture.images.external_blocked and render_capture.external_fetch_failure_samples."
+  ],
+  "version": 1
+}

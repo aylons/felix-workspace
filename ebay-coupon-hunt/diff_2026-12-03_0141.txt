@@ -1,0 +1,12 @@
+--- dreame_l40_white: 1 NEW ---
+  no: $11.99 [nj_wholesale_usa] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40 Ultra/L
+--- dreame_x40_white: 2 NEW ---
+  no: $11.99 [nj_wholesale_usa] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40 Ultra/L
+  no: $14.00 [texanit] 6 Pc Replacement Mop Pads Compatible with Dreame X50/L40/X40/X30/L20/L40S Ultra/
+--- dreame_x50_white: 1 NEW ---
+  no: $11.99 [nj_wholesale_usa] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40 Ultra/L
+--- mmwave_sonoff: 1 NEW ---
+  no: $27.99 [exitby50] SONOFF Zigbee Human Presence Sensor, SNZB-06P Zigbee Smart Motion Detector wi...
+--- plug_thirdreality: 1 NEW ---
+  no: $19.88 [danpreobra89] THIRDREALITY Zigbee Smart Plug with Smart Outlet, Zigbee Hub
+DONE

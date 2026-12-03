@@ -1,0 +1,25 @@
+#!/bin/bash
+# FB Marketplace sweep — set A, ERV rotation "Panasonic ERV" (2026-10-07 21:27 CDT run)
+OUTDIR="$HOME/workspace/goals/home-automation-deal-radar/hidden_files/fb-20261007-2127"
+mkdir -p "$OUTDIR"
+declare -A queries=(
+  [erv]="Panasonic ERV"
+  [keen]="Keen Home Smart Vent"
+  [lux]="Tuya Zigbee illuminance"
+  [snzb06p]="SNZB-06P"
+  [mmwave]="mmWave Zigbee"
+  [plugs]="Zigbee power monitoring plug 15A US"
+  [probes]="Zigbee DS18B20 probe"
+  [puck]="Tuya temp/humidity Zigbee"
+  [zen17]="Zooz ZEN17"
+  [valve]="1/2 motorized ball valve NPT"
+  [esp32]="ESP32-C3"
+  [door]="Zigbee door window sensor"
+)
+for k in erv keen lux snzb06p mmwave plugs probes puck zen17 valve esp32 door; do
+  q="${queries[$k]}"
+  echo "== $k: $q"
+  facebook-cli marketplace search --query "$q" --latitude 41.8781 --longitude="-87.6298" --radius-in-miles 60 --limit 20 > "$OUTDIR/$k.json" 2>"$OUTDIR/$k.err"
+  echo "  exit=$?"
+done
+echo DONE

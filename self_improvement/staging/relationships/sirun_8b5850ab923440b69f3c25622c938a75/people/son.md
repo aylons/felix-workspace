@@ -1,0 +1,37 @@
+---
+display_name: Leo
+first_name: Leo
+summary: Gustavo's young son, Leo; sick as of 2026-10-01 — everything on hold until he recovers — and Musicologie withdrew him from his Oct 10 Saturday Junior class (2026-10-01), unconfirmed whether that was expected.
+---
+
+# Leo
+
+## Facts
+- Gustavo's young son — the label is Gustavo's own (memory://md:memory/2026-09-25.md:28).
+- His name is Leo: on 2026-09-27 Gustavo said the plastic welder gun he is buying on Temu is "for Leo's toys" (window message 3ee4a2cb-5d85-4c1e-978b-09f9cdde0474), and the home-automation spec names "Leo's room" as one of three upstairs register locations in the house (memory://md:MEMORY.md:44).
+- Described as a baby in the pickup logistics (~/memory/people/junhui-luo.md: "with his wife and baby in the car").
+- On 2026-09-24 Gustavo planned dinner at Umi with his wife and son after the Glenview screen pickup (memory://md:memory/2026-09-24.md:112); Umi is UMI Hot Pot Sushi & Seafood Buffet in Niles, next to the Hyper Kidz Niles kids' playground (memory://md:memory/2026-09-25.md:161).
+- Leo attends American Montessori Academy.
+- On 2026-10-01 the school announced it is dropping Montessori Compass: classroom photos should be downloaded within the next week; going forward classroom photos come through Kangarootime instead (window message:assistant-msg-4a4de0f6-468d-f4ea-3274-6476262a131b).
+- On 2026-10-01 Gustavo emailed the school's Jena about Leo's late arrival while sick; she replied that the school keeps a strict 9am cutoff and that for special circumstances she'd rather be called through admin (773-293-6460) than emailed (window message:assistant-msg-2ee6244e-242d-d8d7-69dd-fbffb7d21f1c).
+- Sick as of 2026-10-01: Gustavo paused the thermostat-pickup message to Carmen Huff, writing "Can't send yet because lo is still sick" (message:a8fb9a80-0e6e-4891-ac96-25a201f15f10, "lo" read as Leo, Gustavo's shorthand for his young son) — the Gurnee trip is on hold while he is unwell.
+- On 2026-10-01 Gustavo decided to hold everything until Leo is better and he knows what to do (message:93a806f6-daf2-4541-9b1f-3de102118323, 2026-10-01T14:57:43Z) — the Gurnee thermostat pickup, the holding message to Carmen, and the fallback plan are all on pause pending his recovery.
+- Leo takes a Saturday Junior music class at Musicologie, with a teacher named Indira. On 2026-10-01 Musicologie emailed (4:50 PM CDT) saying Leo had been withdrawn from the Saturday Junior class on Oct 10 at 9:30 AM, and to contact the studio if that wasn't expected; Felix flagged it to Gustavo that evening and asked whether it was expected — no reply yet (conversation message:assistant-msg-42cbcc8f-9d10-e810-df3b-ab9e1dfb08fc, 2026-10-02T00:17:15Z).
+
+## History
+- 2026-09-24: Gustavo planned a post-pickup family dinner at Umi with his wife and son.
+- 2026-09-25: the pickup plan had the baby riding along in the Honda Fit to Glenview for the projector-screen pickup.
+- 2026-09-27: Gustavo said the cordless plastic welder gun he is buying on Temu is for Leo's toys — the first time his name came up in the record.
+- 2026-10-01: Leo is sick; Gustavo held the Gurnee thermostat pickup trip for this reason, and later that day decided to hold everything (the pickup, the holding message to Carmen, and the fallback plan) until Leo is better and he knows what to do. The same day, Gustavo emailed Jena at Leo's school about a late arrival (9am cutoff; call admin 773-293-6460 for special circumstances), and the school announced it is dropping Montessori Compass for Kangarootime.
+- 2026-10-01: Musicologie emailed that Leo was withdrawn from his Oct 10 9:30 AM Saturday Junior class with Indira; Felix surfaced it to Gustavo that evening to ask whether it was expected — unanswered as of the window close.
+
+## The relationship
+- Gustavo's young child; the everyday shape of the relationship is family routine — dinners together, and coming along on errands like the Glenview pickup, which the plan had him riding along for.
+
+## In common
+- Family life and the household in Uptown, Chicago.
+
+## Open threads
+- [ ] Musicologie withdrawal: confirm whether Leo's withdrawal from the Oct 10 9:30 AM Saturday Junior class was expected (by Gustavo or his wife); contact the studio if it wasn't. Flagged 2026-10-01 evening; no reply yet.
+
+## Strengthening

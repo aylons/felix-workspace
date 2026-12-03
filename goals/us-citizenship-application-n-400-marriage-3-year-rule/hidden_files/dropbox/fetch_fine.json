@@ -1,0 +1,1 @@
+{"ok":true,"result":{"content":[{"text":"[INVALID_ARGUMENT] File is too large (6776941 bytes). Maximum supported size is 5MB (5242880 bytes). (reason: FILE_TOO_LARGE)","type":"text"}],"isError":true},"tool_name":"fetch"}

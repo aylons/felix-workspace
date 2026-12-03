@@ -1,0 +1,125 @@
+{
+  "ok": true,
+  "url": "https://artifact-capture.invalid/spaces/v2/hatch-audit-3b28b300-c0fd-4499-bfdd-804fbfb377ea/",
+  "duration_ms": 9813.765329,
+  "output_dir": "/home/hatch/workspace/space-inspections/619d419b-95a6-40d6-ab36-31b761b604b2/captures/render",
+  "nav_status": 200,
+  "viewports": {
+    "desktop": {
+      "width": 1440,
+      "height": 900,
+      "screenshot_path": "/home/hatch/workspace/space-inspections/619d419b-95a6-40d6-ab36-31b761b604b2/captures/render/screenshot.png",
+      "fullpage_screenshot_path": "/home/hatch/workspace/space-inspections/619d419b-95a6-40d6-ab36-31b761b604b2/captures/render/screenshot-full.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "screenshot_path": "/home/hatch/workspace/space-inspections/619d419b-95a6-40d6-ab36-31b761b604b2/captures/render/screenshot-mobile.png"
+    }
+  },
+  "targets": null,
+  "mobile_layout": {
+    "viewport_width": 390,
+    "scroll_width": 390,
+    "overflow_px": 0,
+    "widest_selector": null,
+    "verdict": "pass"
+  },
+  "horizontal_scrollers": [],
+  "unreachable_controls": {
+    "desktop": [],
+    "mobile": []
+  },
+  "clipped": {
+    "desktop": [],
+    "mobile": []
+  },
+  "images": {
+    "total": 40,
+    "broken": [],
+    "duplicate": [],
+    "unstable": [],
+    "failed_requests": [],
+    "external_blocked": {
+      "count": 0,
+      "sample": []
+    },
+    "sample_urls": [
+      "https://artifact-capture.invalid/spaces/v2/hatch-audit-3b28b300-c0fd-4499-bfdd-804fbfb377ea/assets/a1-airpods-pro-cwkr56wb.jpg",
+      "https://artifact-capture.invalid/spaces/v2/hatch-audit-3b28b300-c0fd-4499-bfdd-804fbfb377ea/assets/a2-sony-whch710n-83z0fqx7.jpg",
+      "https://artifact-capture.invalid/spaces/v2/hatch-audit-3b28b300-c0fd-4499-bfdd-804fbfb377ea/assets/a3-meross-garage-pr2jbw6d.jpg",
+      "https://artifact-capture.invalid/spaces/v2/hatch-audit-3b28b300-c0fd-4499-bfdd-804fbfb377ea/assets/a4-echo-dot-4-nrxcnhgf.jpg",
+      "https://artifact-capture.invalid/spaces/v2/hatch-audit-3b28b300-c0fd-4499-bfdd-804fbfb377ea/assets/a5-icookpot-kettle-azrhkdnx.jpg",
+      "https://artifact-capture.invalid/spaces/v2/hatch-audit-3b28b300-c0fd-4499-bfdd-804fbfb377ea/assets/a6-redragon-keyboard-yv978ear.jpg"
+    ],
+    "verdict": "pass"
+  },
+  "text_issues": [],
+  "console_errors": [],
+  "console_warnings": [],
+  "external_fetch_failures": 0,
+  "external_fetch_failure_samples": [],
+  "blocked_requests": [],
+  "external_requests": [],
+  "external_requests_dropped": 0,
+  "external_requests_dropped_data_bearing": 0,
+  "transport_ledger_active": true,
+  "egress_lockdown": true,
+  "transport_connections": [
+    {
+      "host": "artifact-capture.invalid",
+      "port": 443,
+      "connects": 2,
+      "bytes_up": 3900,
+      "bytes_down": 2484
+    }
+  ],
+  "transport_udp_attempts": 0,
+  "transport_overflow": 0,
+  "unexplained_transport_hosts": [],
+  "broken_assets": [],
+  "blocked_affordances": [],
+  "interactive_nodes": 10,
+  "aria_snapshot": "- banner:\n  - paragraph: Your confirmed total\n  - paragraph: $0.00\n  - paragraph: 0 of 40 items checked\n  - paragraph: out of $1,436.22 possible\n  - paragraph: Saved automatically as you tap\n- main:\n  - heading \"Amazon returns — please confirm\" [level=1]\n  - paragraph: Hi Hiển Anh — Amazon's own records show these items were returned but the money never came back. Please look at each photo and check the box on every one you remember sending back. Your checked total stays at the top of the page, and every tap is saved right away.\n  - paragraph: These confirmations go on your claim amendment, due Tuesday, December 1, 2026. If you don't remember an item, just leave it unchecked.\n  - region \"Returned but never refunded\":\n    - heading \"Returned, but Amazon never refunded — did you send these back?\" [level=2]\n    - paragraph: 0 of 13 confirmed · $0.00 of $606.68\n    - article:\n      - img \"Apple AirPods Pro\"\n      - heading \"Apple AirPods Pro\" [level=3]\n      - text: $192.92\n      - term: \"Order:\"\n      - definition: 114-3454166-7940216\n      - term: \"Bought:\"\n      - definition: Feb 16, 2022\n      - term: \"Return started:\"\n      - definition: Feb 19, Feb 20 & Mar 22, 2022\n      - paragraph: Amazon shows THREE return authorizations for these — and zero refunds, ever.\n      - checkbox \"Yes, I returned the Apple AirPods Pro and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - article:\n      - img \"Sony WHCH710N Noise Cancelling Headphones\"\n      - heading \"Sony WHCH710N Noise Cancelling Headphones\" [level=3]\n      - text: $86.00\n      - term: \"Order:\"\n      - definition: 113-7395990-5135418\n      - term: \"Bought:\"\n      - definition: Dec 2, 2021\n      - term: \"Return started:\"\n      - definition: Dec 2021\n      - paragraph: Amazon shows the return, but no refund was ever issued.\n      - checkbox \"Yes, I returned the Sony WHCH710N Noise Cancelling Headphones and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - article:\n      - img \"meross Smart Garage Door Opener\"\n      - heading \"meross Smart Garage Door Opener\" [level=3]\n      - text: $51.84\n      - term: \"Order:\"\n      - definition: 113-4844051-3711460\n      - term: \"Bought:\"\n      - definition: Jun 8, 2024\n      - term: \"Return started:\"\n      - definition: Jul 10, 2024\n      - paragraph: Amazon shows the return, but no refund was ever issued.\n      - checkbox \"Yes, I returned the meross Smart Garage Door Opener and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - article:\n      - img \"Echo Dot (4th Gen)\"\n      - heading \"Echo Dot (4th Gen)\" [level=3]\n      - text: $48.59\n      - term: \"Order:\"\n      - definition: 114-3399613-8954623\n      - term: \"Bought:\"\n      - definition: Jan 16, 2022\n      - term: \"Return started:\"\n      - definition: Jan 31, 2022\n      - paragraph: Amazon shows the return, but no refund was ever issued.\n      - checkbox \"Yes, I returned the Echo Dot (4th Gen) and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - article:\n      - img \"ICOOKPOT Electric Kettle\"\n      - heading \"ICOOKPOT Electric Kettle\" [level=3]\n      - text: $47.79\n      - term: \"Order:\"\n      - definition: 113-6781473-6857014\n      - term: \"Bought:\"\n      - definition: Aug 28, 2020\n      - term: \"Return started:\"\n      - definition: Sep 24, 2020\n      - paragraph: Amazon shows the return, but no refund was ever issued.\n      - checkbox \"Yes, I returned the ICOOKPOT Electric Kettle and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - article:\n      - img \"Redragon Mechanical Gaming Keyboard\"\n      - heading \"Redragon Mechanical Gaming Keyboard\" [level=3]\n      - text: $32.79\n      - term: \"Order:\"\n      - definition: 112-4644641-6302653\n      - term: \"Bought:\"\n      - definition: Oct 22, 2023\n      - term: \"Return started:\"\n      - definition: Oct 2023\n      - paragraph: Amazon shows the return, but no refund was ever issued.\n      - checkbox \"Yes, I returned the Redragon Mechanical Gaming Keyboard and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - article:\n      - img \"MORNYRAY Car Cover\"\n      - heading \"MORNYRAY Car Cover\" [level=3]\n      - text: $29.98\n      - term: \"Order:\"\n      - definition: 113-0846415-0250641\n      - term: \"Bought:\"\n      - definition: Jun 27, 2022\n      - term: \"Return started:\"\n      - definition: Jul 11, 2022\n      - paragraph: Amazon shows the return, but no refund was ever issued.\n      - checkbox \"Yes, I returned the MORNYRAY Car Cover and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - article:\n      - img \"Disposable Food Gloves, long cuff\"\n      - heading \"Disposable Food Gloves, long cuff\" [level=3]\n      - text: $28.68\n      - term: \"Order:\"\n      - definition: 113-4458148-1258608\n      - term: \"Bought:\"\n      - definition: Dec 15, 2020\n      - term: \"Return started:\"\n      - definition: Jan 4, 2021\n      - paragraph: Amazon shows the return, but no refund was ever issued.\n      - checkbox \"Yes, I returned the Disposable Food Gloves, long cuff and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - article:\n      - img \"Yoofoss Baby Sleep Sack\"\n      - heading \"Yoofoss Baby Sleep Sack\" [level=3]\n      - text: $26.66\n      - term: \"Order:\"\n      - definition: 111-9467778-7645033\n      - term: \"Bought:\"\n      - definition: Nov 2, 2023\n      - term: \"Return started:\"\n      - definition: Jan 28, 2024\n      - paragraph: Amazon shows the return, but no refund was ever issued.\n      - checkbox \"Yes, I returned the Yoofoss Baby Sleep Sack and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - article:\n      - img \"Scar Remover Gel\"\n      - heading \"Scar Remover Gel\" [level=3]\n      - text: $26.23\n      - term: \"Order:\"\n      - definition: 113-8512395-5824203\n      - term: \"Bought:\"\n      - definition: Jan 25, 2022\n      - term: \"Return started:\"\n      - definition: Feb 24, 2022\n      - paragraph: Amazon shows the return, but no refund was ever issued.\n      - checkbox \"Yes, I returned the Scar Remover Gel and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - article:\n      - img \"Pure Body Naturals Mud Mask\"\n      - heading \"Pure Body Naturals Mud Mask\" [level=3]\n      - text: $14.72\n      - term: \"Order:\"\n      - definition: 113-3564673-5200218\n      - term: \"Bought:\"\n      - definition: Jan 25, 2022\n      - term: \"Return started:\"\n      - definition: Feb 11, 2022\n      - paragraph: Amazon shows the return, but no refund was ever issued.\n      - checkbox \"Yes, I returned the Pure Body Naturals Mud Mask and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - article:\n      - img \"Hot/Cold Plush Breast Gel Packs\"\n      - heading \"Hot/Cold Plush Breast Gel Packs\" [level=3]\n      - text: $10.57\n      - term: \"Order:\"\n      - definition: 114-2466386-6633839\n      - term: \"Bought:\"\n      - definition: Jul 12, 2023\n      - term: \"Return started:\"\n      - definition: Jul 27, 2023\n      - paragraph: Amazon shows the return, but no refund was ever issued.\n      - checkbox \"Yes, I returned the Hot/Cold Plush Breast Gel Packs and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - article:\n      - img \"Cocokind Turmeric Spot Treatment\"\n      - heading \"Cocokind Turmeric Spot Treatment\" [level=3]\n      - text: $9.91\n      - term: \"Order:\"\n      - definition: 113-4911270-9395440\n      - term: \"Bought:\"\n      - definition: Jan 25, 2022\n      - term: \"Return started:\"\n      - definition: Feb 24, 2022\n      - paragraph: Amazon shows the return, but no refund was ever issued.\n      - checkbox \"Yes, I returned the Cocokind Turmeric Spot Treatment and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n  - region \"One order, several things\":\n    - heading \"One order, several things — which ones went back?\" [level=2]\n    - paragraph: 0 of 4 confirmed · $0.00 of $134.76\n    - heading \"Order 114-7097845-7029023 · bought Nov 27, 2021\" [level=3]\n    - paragraph: This order had several things in it. Amazon shows returns on it between Dec 5, 2021 and Jan 16, 2022 with no refund — plus a $27.97 credit that doesn't match any item. Please check EVERY item below that you sent back from this order.\n    - article:\n      - img \"Premium Acacia Wood Cutting and Pastry Board, 28×22 in\"\n      - heading \"Premium Acacia Wood Cutting and Pastry Board, 28×22 in\" [level=3]\n      - text: $46.28\n      - term: \"Order:\"\n      - definition: 114-7097845-7029023\n      - term: \"Bought:\"\n      - definition: Nov 27, 2021\n      - term: \"Return started:\"\n      - definition: Dec 2021 – Jan 2022\n      - term: \"Ref:\"\n      - definition: B08YP22DNH\n      - paragraph: One of the unrefunded returns on this order may be this board.\n      - checkbox \"Yes, I returned the Premium Acacia Wood Cutting and Pastry Board, 28×22 in and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - article:\n      - img \"Echo Dot (4th Gen) with clock, Twilight Blue\"\n      - heading \"Echo Dot (4th Gen) with clock, Twilight Blue\" [level=3]\n      - text: $37.79\n      - term: \"Order:\"\n      - definition: 114-7097845-7029023\n      - term: \"Bought:\"\n      - definition: Nov 27, 2021\n      - term: \"Return started:\"\n      - definition: Dec 2021 – Jan 2022\n      - term: \"Ref:\"\n      - definition: B085M66LH1\n      - paragraph: Same order — check this too if it went back.\n      - checkbox \"Yes, I returned the Echo Dot (4th Gen) with clock, Twilight Blue and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - article:\n      - img \"Baffect Bathroom Trash Can and Toilet Brush Set (White)\"\n      - heading \"Baffect Bathroom Trash Can and Toilet Brush Set (White)\" [level=3]\n      - text: $31.96\n      - term: \"Order:\"\n      - definition: 114-7097845-7029023\n      - term: \"Bought:\"\n      - definition: Nov 27, 2021\n      - term: \"Return started:\"\n      - definition: Dec 2021 – Jan 2022\n      - term: \"Ref:\"\n      - definition: B07MM6KNP9\n      - paragraph: Same order — check this too if it went back.\n      - checkbox \"Yes, I returned the Baffect Bathroom Trash Can and Toilet Brush Set (White) and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - article:\n      - img \"Bamboo Kitchen Drawer Organizer\"\n      - heading \"Bamboo Kitchen Drawer Organizer\" [level=3]\n      - text: $18.73\n      - term: \"Order:\"\n      - definition: 114-7097845-7029023\n      - term: \"Bought:\"\n      - definition: Nov 27, 2021\n      - term: \"Return started:\"\n      - definition: Dec 2021 – Jan 2022\n      - term: \"Ref:\"\n      - definition: B084D4M12J\n      - paragraph: Same order — check this too if it went back.\n      - checkbox \"Yes, I returned the Bamboo Kitchen Drawer Organizer and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n  - region \"Same puzzle on three more orders\":\n    - heading \"Same puzzle on a few more orders\" [level=2]\n    - paragraph: 0 of 19 confirmed · $0.00 of $594.93\n    - heading \"Order 111-5860530-7100251 · bought Jul 17, 2019\" [level=3]\n    - paragraph: Amazon shows ONE return on this order that was never refunded. Which item was it?\n    - article:\n      - img \"NewYu Fitness Women's Swim Cap for Long Hair\"\n      - heading \"NewYu Fitness Women's Swim Cap for Long Hair\" [level=3]\n      - text: $5.82\n      - term: \"Order:\"\n      - definition: 111-5860530-7100251\n      - term: \"Bought:\"\n      - definition: Jul 17, 2019\n      - term: \"Return started:\"\n      - definition: \"2019\"\n      - term: \"Ref:\"\n      - definition: B0141RCV9K\n      - paragraph: One unrefunded return on this order — was it this cap?\n      - checkbox \"Yes, I returned the NewYu Fitness Women's Swim Cap for Long Hair and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - article:\n      - img \"Holikme 4-Pack Drill Brush Power Scrubber Set\"\n      - heading \"Holikme 4-Pack Drill Brush Power Scrubber Set\" [level=3]\n      - text: $9.95\n      - term: \"Order:\"\n      - definition: 111-5860530-7100251\n      - term: \"Bought:\"\n      - definition: Jul 17, 2019\n      - term: \"Return started:\"\n      - definition: \"2019\"\n      - term: \"Ref:\"\n      - definition: B07G7XG6BV\n      - paragraph: One unrefunded return on this order — was it this brush set?\n      - checkbox \"Yes, I returned the Holikme 4-Pack Drill Brush Power Scrubber Set and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - article:\n      - img \"SOOWIM Long Hair Swim Cap, 2-Pack\"\n      - heading \"SOOWIM Long Hair Swim Cap, 2-Pack\" [level=3]\n      - text: $13.29\n      - term: \"Order:\"\n      - definition: 111-5860530-7100251\n      - term: \"Bought:\"\n      - definition: Jul 17, 2019\n      - term: \"Return started:\"\n      - definition: \"2019\"\n      - term: \"Ref:\"\n      - definition: B07RY3DG8C\n      - paragraph: One unrefunded return on this order — was it these caps?\n      - checkbox \"Yes, I returned the SOOWIM Long Hair Swim Cap, 2-Pack and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - heading \"Order 113-6946546-9275405 · bought Dec 9, 2021\" [level=3]\n    - paragraph: Amazon shows return(s) on this order that were never refunded. Check each item you sent back.\n    - article:\n      - img \"Teak Wooden Spoons / Kitchen Utensils, Set of 6\"\n      - heading \"Teak Wooden Spoons / Kitchen Utensils, Set of 6\" [level=3]\n      - text: $19.53\n      - term: \"Order:\"\n      - definition: 113-6946546-9275405\n      - term: \"Bought:\"\n      - definition: Dec 9, 2021\n      - term: \"Return started:\"\n      - definition: Dec 2021\n      - term: \"Ref:\"\n      - definition: B08YJYQWP3\n      - paragraph: Unrefunded return(s) on this order — check this if it went back.\n      - checkbox \"Yes, I returned the Teak Wooden Spoons / Kitchen Utensils, Set of 6 and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - article:\n      - img \"Zulay Acacia Wood Spoon Rest\"\n      - heading \"Zulay Acacia Wood Spoon Rest\" [level=3]\n      - text: $11.01\n      - term: \"Order:\"\n      - definition: 113-6946546-9275405\n      - term: \"Bought:\"\n      - definition: Dec 9, 2021\n      - term: \"Return started:\"\n      - definition: Dec 2021\n      - term: \"Ref:\"\n      - definition: B085TQPY25\n      - paragraph: Unrefunded return(s) on this order — check this if it went back.\n      - checkbox \"Yes, I returned the Zulay Acacia Wood Spoon Rest and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - article:\n      - img \"Weigh Gram Digital Pocket Scale, 100g\"\n      - heading \"Weigh Gram Digital Pocket Scale, 100g\" [level=3]\n      - text: $9.83\n      - term: \"Order:\"\n      - definition: 113-6946546-9275405\n      - term: \"Bought:\"\n      - definition: Dec 9, 2021\n      - term: \"Return started:\"\n      - definition: Dec 2021\n      - term: \"Ref:\"\n      - definition: B06Y61YW7S\n      - paragraph: Unrefunded return(s) on this order — check this if it went back.\n      - checkbox \"Yes, I returned the Weigh Gram Digital Pocket Scale, 100g and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - article:\n      - img \"Silicone Spatulas with Stainless Steel Core, Set of 4\"\n      - heading \"Silicone Spatulas with Stainless Steel Core, Set of 4\" [level=3]\n      - text: $6.16\n      - term: \"Order:\"\n      - definition: 113-6946546-9275405\n      - term: \"Bought:\"\n      - definition: Dec 9, 2021\n      - term: \"Return started:\"\n      - definition: Dec 2021\n      - term: \"Ref:\"\n      - definition: B07C73RZJ5\n      - paragraph: Unrefunded return(s) on this order — check this if it went back.\n      - checkbox \"Yes, I returned the Silicone Spatulas with Stainless Steel Core, Set of 4 and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - heading \"Order 114-1844873-7870647 · bought Feb 12, 2023\" [level=3]\n    - paragraph: Amazon shows ONE return on this order that was never refunded. Which item was it?\n    - article:\n      - img \"Ninja HB152 Foodi Heat-iQ Blender, 64 oz\"\n      - heading \"Ninja HB152 Foodi Heat-iQ Blender, 64 oz\" [level=3]\n      - text: $186.32\n      - term: \"Order:\"\n      - definition: 114-1844873-7870647\n      - term: \"Bought:\"\n      - definition: Feb 12, 2023\n      - term: \"Return started:\"\n      - definition: Feb 2023\n      - term: \"Ref:\"\n      - definition: B07S65293D\n      - paragraph: One unrefunded return on this order — was it the blender?\n      - checkbox \"Yes, I returned the Ninja HB152 Foodi Heat-iQ Blender, 64 oz and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - article:\n      - 'img \"“600 Chuyen Cuoi: Suu Tam” (Vietnamese book)\"'\n      - 'heading \"“600 Chuyen Cuoi: Suu Tam” (Vietnamese book)\" [level=3]'\n      - text: $21.60\n      - term: \"Order:\"\n      - definition: 114-1844873-7870647\n      - term: \"Bought:\"\n      - definition: Feb 12, 2023\n      - term: \"Return started:\"\n      - definition: Feb 2023\n      - term: \"Ref:\"\n      - definition: ISBN 1629884812\n      - paragraph: One unrefunded return on this order — was it this book?\n      - 'checkbox \"Yes, I returned the “600 Chuyen Cuoi: Suu Tam” (Vietnamese book) and never got the money back\"'\n      - text: Yes, I returned this and never got the money back\n    - article:\n      - img \"“The Boy, the Mole, the Fox and the Horse” (book)\"\n      - heading \"“The Boy, the Mole, the Fox and the Horse” (book)\" [level=3]\n      - text: $9.94\n      - term: \"Order:\"\n      - definition: 114-1844873-7870647\n      - term: \"Bought:\"\n      - definition: Feb 12, 2023\n      - term: \"Return started:\"\n      - definition: Feb 2023\n      - term: \"Ref:\"\n      - definition: ISBN 0062976583\n      - paragraph: One unrefunded return on this order — was it this book?\n      - checkbox \"Yes, I returned the “The Boy, the Mole, the Fox and the Horse” (book) and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - article:\n      - img \"Ninja Foodi Cold & Hot Blender Cookbook for Beginners\"\n      - heading \"Ninja Foodi Cold & Hot Blender Cookbook for Beginners\" [level=3]\n      - text: $9.76\n      - term: \"Order:\"\n      - definition: 114-1844873-7870647\n      - term: \"Bought:\"\n      - definition: Feb 12, 2023\n      - term: \"Return started:\"\n      - definition: Feb 2023\n      - term: \"Ref:\"\n      - definition: ISBN 1646110196\n      - paragraph: One unrefunded return on this order — was it this cookbook?\n      - checkbox \"Yes, I returned the Ninja Foodi Cold & Hot Blender Cookbook for Beginners and never got the money back\"\n      - text: Yes, I returned this and never got the money back\n    - heading \"Order 114-8697013-4761068 · bought Nov 28, 2021\" [level=3]\n    - paragraph: The JML beach towels from this order are ALREADY on your claim. But Amazon shows a SECOND return on the same order that was never refunded — which other item was it? Check the towels only if they were a second, separate return.\n    - article:\n      - img \"iRobot Roomba 694 Robot Vacuum\"\n      - heading \"iRobot Roomba 694 Robot Vacuum\" [level=3]\n      - text: $192.16\n      - term: \"Order:\"\n      - definition: 114-8697013-4761068\n      - term: \"Bought:\"\n      - definition: Nov 28, 2021\n      - term: \"Return started:\"\n      - definition: Dec 2021 – Jan 2022\n      - term: \"Ref:\"\n      - definition: B08SP5GYJP\n      - paragraph: Was this the second, unrefunded return on this order?\n      - checkbox \"Yes, I returned the iRobot Roomba 694 Robot Vacuum and never got the money back\"\n\n… (aria snapshot truncated at 20000 chars)",
+  "document_text": {
+    "path": "/home/hatch/workspace/space-inspections/619d419b-95a6-40d6-ab36-31b761b604b2/captures/render/document-text.txt",
+    "chars": 18745,
+    "truncated": false
+  },
+  "audit_session_id": "0e02496f-673b-4751-a027-d73d8b961ef6",
+  "readiness": {
+    "desktop": {
+      "settled": true,
+      "settle_ms": 2243,
+      "in_flight": 0,
+      "network_idle": true,
+      "retried": false
+    },
+    "mobile": {
+      "settled": true,
+      "settle_ms": 2276,
+      "in_flight": 0,
+      "network_idle": true,
+      "retried": false
+    }
+  },
+  "color_scheme": {
+    "declared": "light dark",
+    "media_dependent": null,
+    "dark_frame": false
+  },
+  "mobile_ms": 5224.3786580000005,
+  "cold_launch_ms": 2888.066635,
+  "desktop_ms": 5538.141234000001,
+  "browser_launches": 1,
+  "audit_path": "shared-concurrent",
+  "diagnostics": {
+    "audit_path": "shared-concurrent",
+    "concurrent_ran": true,
+    "concurrent_desktop_retry": false,
+    "concurrent_mobile_retry": false,
+    "shared_launch_failed": false,
+    "nav_retries": 0,
+    "settle_retries": 0
+  }
+}

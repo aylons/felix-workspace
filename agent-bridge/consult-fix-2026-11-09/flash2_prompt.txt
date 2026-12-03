@@ -1,0 +1,32 @@
+You are running on Gustavo Bruno's VPS (bruno-home) as a diagnostic agent in the Faifo repo (/home/aylons/projects/faifo, master @ 446b2e7). READ-ONLY ASSESSMENT ONLY: do not modify code, configs, services, or data. Do not read or print secret values (tokens, API keys, OAuth files) — file paths and the fact that a config references a secret are fine, values are not. Read-only sqlite3 queries against data/faifo_hub.db are allowed.
+
+CONTEXT: You (Flash) produced a diagnostic assessment on 2026-11-08 (saved at /tmp/ada-flash-assessment.txt on this machine), and Argon turned it into a design spec (Felix-side copy at /tmp/argon_spec_2026-11-08.md) identifying SEVEN defects:
+D1 hardcoded incident elif branches in synthesize_meaningful_verdict (services/scout/faifo/captain_conversation.py ~L735-L880) overwriting live LLM output;
+D2 the ComEd substring trap (same file ~L801);
+D3 static RE_KNOWN_ENTITIES whitelist missing FQDNs/dotted procedures/req ids;
+D4 FAIFO_CAPTAIN_MODEL_DEFAULT = litellm/groq-speed prepended in the captain cascade (services/scout/core/llm_fallback.py);
+D5 degraded_mode falsely False when _deterministic_consult runs (services/scout/faifo/captain.py), plus browser_automation connector overwriting res["status"]="REVIEWED";
+D6 OpenCode CLI fallback stalling on opaque aliases with uncaught TimeoutExpired (captain.py ~L617-L642);
+D7 the gate-loop compound defect (consult is blind to existing gates; browser_automation has no captain_dispatch procedure; in-memory broker._completion_hooks across processes; no dispatcher poller / AXIWorkerRelay running; broker TTL override ignoring default_ttl_sec).
+
+Felix (the caller agent) has since written a NEW problem spec with FRESH evidence, at /tmp/felix_consult_fix_spec_2026-11-09.md — READ IT FIRST. Its evidence items 2-5 postdate your earlier assessment. Requirements are labeled R1-R6; acceptance tests A1-A5.
+
+YOUR JOB — a CONFIRM + EXTEND assessment against CURRENT master code:
+
+A. VERIFY D1-D7 against the current tree. For each: still present? Cite CURRENT file paths + line numbers (re-derive them; do not trust the old spec's line numbers). Note any that were partially fixed since 2026-11-08.
+
+B. NEW EVIDENCE — trace these in code AND in data/faifo_hub.db (hub_requests rows; read-only):
+   B1. req_9a624855a025 (2026-11-09 ~14:35 CST), the answer to Felix's Gemini-history re-spec directive req_0b93cd1bb28b: the answer is the AMAZON template (amazon_lookup, ASIN B096X6SG13) although the query's topic is Gemini chat history via a signed-in browser profile. Identify exactly which branch/rule produced the Amazon content and why it matched (check whether the query merely MENTIONS Amazon — the parked builds — in a non-subject context; check whether _live_llm_consult ran, timed out, or was never reached; check the result_json of both requests in the db).
+   B2. Gate rows req_55096087f607 and req_b647c3bf8b6b: current state in hub_requests, who created them, parent linkage, and whether anything ever polled/claimed them.
+   B3. operator.gate_dispatch / operator.gate_deploy: confirm they are registered, by whom, with what default_ttl_sec, and what code path settles them when Gustavo taps a Telegram card vs when a follow-up consult merely TALKS about dispatching. Is there any code that turns consult prose into a gate state transition today?
+   B4. req_cfde8bd362e3 ("Repair browser_automation.service") minted by the Gemini answer: what rule created a gate with that title from a re-spec directive that explicitly said NOT a dispatch?
+
+C. SHARED VS PER-DOMAIN: enumerate every captain domain (browser_automation, developer/bancada, scout, uncle_ho, argon, hoankiem, mcdvoice, router, operator) and state for each: does it use the shared DomainCaptain (services/scout/faifo/captain.py) + synthesize_meaningful_verdict, or its own consult handler? Which connectors wrap/overwrite captain results (status overwrites, recommended_procedure injection, template substitution)? Note that faifo-argon-worker is a separate service — does Argon's consult path share the defect code or not (Felix's evidence says Argon consults have been returning real content — explain why)?
+
+D. SERVING TOPOLOGY: which running process serves the consult handlers (faifo-felix-edge :8472? others?), and confirm with process/journal evidence whether dispatcher.start_background_poller or AXIWorkerRelay run ANYWHERE on this host today. If gates are unpolled, say so plainly.
+
+E. ADDITIONAL DEFECTS: anything beyond D1-D7 that would break Felix's acceptance tests A1-A5 (read them in the spec) — e.g. echo handling (R4: quoted query text indistinguishable from captain output), response assembly order, catalog sync overwriting registrations.
+
+F. RANKED DEFECT TABLE: id, title, file:lines (current), evidence (req id / db state / log line), which of Felix's requirements R1-R6 each defect violates, and a one-line fix surface (what a fix must touch — options only, DO NOT design the full fix and DO NOT implement anything).
+
+OUTPUT: structured markdown with sections A-F matching the above. Be specific and evidence-bound: cite file paths, line numbers, req ids, db states, short log excerpts (redact secrets). Where you cannot verify something, say so explicitly instead of speculating.

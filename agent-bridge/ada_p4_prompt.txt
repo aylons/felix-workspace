@@ -1,0 +1,24 @@
+You are implementing code in the faifo repository. Work ONLY in this directory: /home/aylons/projects/faifo/.worktrees/fix-ada-phase2-grounding (branch fix/ada-phase2-grounding). Do not touch the main checkout at /home/aylons/projects/faifo.
+
+CONTEXT: Priorities 1, 2, and 3 of the same spec are already implemented in this worktree (grounding wiring, verdict semantics, 70 s budget + timeout retune + fallback reconciliation) and their tests pass. Do NOT redo them. This worktree also includes Phase 3 (commit 66e6c82, intent precedence) — preserve its behavior; tests/test_consult_intent.py must keep passing.
+
+TASK: Implement Priority 4 ONLY of the specification file /home/aylons/tmp/ada-phase2-fix-spec-2026-11-27.md — the section titled "Priority 4 — Observability (Key-Source INFO, Per-Attempt Latency, Payload Telemetry)". Follow that section exactly: the problem verified in code & edge journal, the exact files and functions to change, and the acceptance criteria. Background is in /home/aylons/tmp/ada-phase2-assessment-2026-11-27.md — read both files first, and read the Priority 1/2/3 code already in this worktree so your telemetry composes with it (especially the grounding_health dict from Priority 1, the verdict payload from Priority 2, and the budget/telemetry hooks from Priority 3 — do not duplicate or contradict them).
+
+Summary of Priority 4 (the spec section is authoritative where they differ):
+1. services/scout/faifo/captain.py — key-source INFO logging: add module-level _KEY_SOURCE_LOGGED dict; in resolve_captain_api_key, log "Captain %s: LiteLLM key source=%s" at INFO exactly once per domain per process (never log the key or any substring of it); keep the existing logger.debug at the per-request site. Per-attempt & winning-model telemetry in _live_llm_consult: record an attempts list (model, transport, status, latency_ms per attempt); on a winning attempt emit ONE structured INFO log line in the spec's exact format; on total exhaustion emit a WARNING with total_ms, budget_sec, budget_exhausted, attempts; attach "_consult_telemetry" to the returned dict. Consult-level timing in DomainCaptain.consult: consult_t0 at entry, hoankiem_recall_ms around the recall block, pop/copy _consult_telemetry, build consult_telemetry with total_latency_ms, hoankiem_recall_ms, grounding_status; add consult_latency_ms + consult_telemetry to res_payload; emit a completion INFO log in the spec's format.
+2. services/developer/captain.py — DeveloperCaptain.consult: same latency/telemetry propagation (consult_latency_ms, hoankiem_recall_ms, _consult_telemetry, consult_latency_ms + consult_telemetry in res).
+3. services/scout/faifo/captain_conversation.py — MEANINGFUL_CONSULT_VERDICT_SCHEMA: document the optional consult_latency_ms and consult_telemetry properties so Level-2 schema validation accepts them cleanly.
+4. tests/test_captain_key_resolution.py — clear cap._KEY_SOURCE_LOGGED in the _clean_env fixture; add a caplog test at logging.INFO asserting the key-source line is logged exactly once across two cached calls and the secret key string never appears in any log record.
+
+HARD CONSTRAINTS:
+- Modify ONLY the files listed in Priority 4 (plus the test file named above). Do not touch any other service, file, model list, LiteLLM key, or config.
+- Do NOT commit anything. Do NOT run git add, git commit, or git push.
+- NEVER log API key values, headers, or partial key prefixes at any log level. No model-family changes, no key rotations.
+- Do NOT dispatch anything, do NOT restart any service, do NOT touch the live edge on :8472.
+
+VERIFICATION (run in this worktree when the code is written):
+- python3 -m pytest tests/test_captain_key_resolution.py tests/test_llm_fallback.py -v
+- Also run python3 -m pytest tests/test_captain_grounding.py tests/test_captain_meaningful_response.py tests/test_consult_intent.py -q to confirm no regressions (use the verdict test file name that actually exists in the worktree).
+- If any test fails, diagnose, fix, and re-run until green. The live edge-journal and broker-payload verifications from the spec's acceptance criteria are intentionally NOT run here (they need the deployed restart — a later step).
+
+FINISH by printing a concise summary: files changed (with one line each on what changed), the full pytest output for the key-resolution + fallback suites, and anything in the spec you could not implement as written and why.

@@ -1,0 +1,174 @@
+#+TITLE: FreshTomato Hack Plan — Netgear R6400 + Asus RT-N66U
+#+DATE: 2026-11-25
+#+AUTHOR: Félix for Gustavo
+
+* Goal / end state
+NOT a replacement for kecho. kecho stays the house edge router.
+- R6400 (ARM, AC1750, gigabit) = primary lab/bench router + backup AP.
+  Fast enough to route the lab, run VLANs, WireGuard/OpenVPN at usable
+  speeds, and iperf/bandwidth monitoring.
+- RT-N66U (MIPS, N900, gigabit) = sacrificial / isolated second node:
+  dedicated IoT-test AP or wireless bridge, cold spare if it underperforms.
+  Slow CPU (600 MHz single-core) — no heavy VPN, no main-router duty.
+- Both on FreshTomato 2026.5 (2026-11-08, latest at plan date — re-verify
+  at download time and verify the published checksums before flashing).
+
+* Hard rules
+- Wired only for flashing. Laptop Wi-Fi OFF, one Ethernet cable,
+  nothing in the WAN port, no other LAN cables.
+- Never interrupt power during a flash. Bench PSU / UPS, not a loose brick.
+- Do NOT restore an old config backup across models, versions, or a
+  stock->Tomato move. Reconfigure by hand every time.
+- Erase NVRAM (thorough) after every first flash. Most "haunted router"
+  bugs are leftover NVRAM.
+- Wrong file = brick risk. R6400 vs R6400v2 files are different.
+  RT-N66U B1 is MIPS — never flash an ARM (K26ARM) or RT-AC66U build.
+
+* Inventory / identification (do first, ~10 min)
+** R6400
+- [ ] Confirm revision: label says "R6400" with no v2 = v1. If it says
+      R6400v2 anywhere, STOP and use the v2 files instead.
+- [ ] PSU: 12 V, 2.5 A, centre-positive. Label it "R6400 12V" in tape.
+- [ ] Stock test: factory reset, log in at 192.168.1.1, test all 4 LAN +
+      WAN ports, 2.4 GHz and 5 GHz radios, USB 3.0 (front) / 2.0 (rear).
+- [ ] Record: stock firmware version, MACs, serial (photo already taken).
+- [ ] Download and keep the Netgear stock firmware for this revision +
+      the FreshTomato "back-to-stock" file for this revision. Rollback
+      kit lives on the laptop before you start, not after something fails.
+** RT-N66U
+- [ ] Confirm: H/W Ver. B1 on the label (photo: B1, F/W 3.0.0.3.112).
+      This is the MIPS B1: 600 MHz x1, 32 MB flash, 256 MB RAM.
+      NOTE: RT-N66U C1 (a.k.a. B2) is a completely different ARM unit —
+      that is NOT what you have.
+- [ ] PSU: 19 V, 1.58 A. Label it "N66U 19V" — do not swap with the
+      R6400 brick or the Packard Bell brick.
+- [ ] Stock test as above. Check for hot-running / reboots — N66Us of
+      this age often have tired capacitors / dried thermal pads.
+- [ ] Download and keep the Asus stock .trx for RT-N66U (Ver. B1).
+
+* Files to download (freshtomato.org/downloads, verify SHA256)
+** R6400 — FreshTomato ARM, 2026.5
+- [ ] Initial flash (from stock only): freshtomato-R6400-2026.5-initial.chk
+      (use the R6400v2-named file ONLY if the unit is a v2)
+- [ ] Full build: freshtomato-R6400-K26ARM-2026.5-AIO-128K.trx
+      (AIO = all features: VPN, USB, BT, etc.)
+- [ ] Rollback: back-to-stock file for the same revision
+** RT-N66U — FreshTomato MIPS, 2026.5
+- [ ] Build family: K26RT-N (SDK5.110) — recommended first choice for
+      this unit for driver stability/range. K26RT-AC is the alternative
+      branch; do not mix-and-match upgrades between branches without a
+      full NVRAM erase.
+- [ ] File pattern: freshtomato-K26USB_RT-N5x-MIPSR2-2026.5-AIO-64K.trx
+      The "64K" matters — this unit needs the 64K NVRAM build.
+      Confirm the exact filename in the 2026.5 MIPS download folder
+      at download time; if AIO does not fit / is not offered for RT-N,
+      use the Mega-VPN 64K build instead — do not force an oversize image.
+- [ ] Rollback: Asus stock .trx (via CFE recovery, below)
+
+* Session 1 — Flash the R6400 (~45 min, do this one first)
+1. [ ] Laptop static IP: 192.168.1.10 / 255.255.255.0, gateway 192.168.1.1.
+2. [ ] Factory-reset the R6400 in stock GUI, reboot, log back in.
+3. [ ] Advanced > Administration > Router Update: upload the *initial*
+       .chk file. Wait a full 5 min after it claims success.
+4. [ ] Log in to FreshTomato at 192.168.1.1 (root / admin on first boot).
+5. [ ] Administration > Configuration: Erase all data in NVRAM (thorough).
+       Reboot, log back in.
+6. [ ] Administration > Upgrade: upload the AIO .trx, tick
+       "After flashing, erase all data in NVRAM". Wait 5 min.
+7. [ ] Set admin user/password, then do the baseline config (below).
+8. [ ] Administration > Configuration: download a config backup of the
+       known-good baseline. Name it with model + date.
+Recovery if it bricks: Netgear TFTP/NMRP recovery (nmrpflash) with the
+stock .chk — router in recovery answers at 192.168.1.1 on power-up with
+reset held. This model is very hard to permanently brick if you used
+the correct revision's files.
+
+* Session 2 — Flash the RT-N66U (~60-90 min, flashes are slow)
+Preferred route = CFE recovery, not the stock web GUI (stock Asus GUI
+often rejects third-party .trx).
+1. [ ] Laptop static IP: 192.168.1.10 / 255.255.255.0. Everything
+       unplugged from the N66U except power + LAN1 to the laptop.
+2. [ ] Hold Reset, plug in power, keep holding until the power LED
+       blinks slowly = CFE recovery / miniWeb mode.
+3. [ ] Browse to 192.168.1.1 — Asus CFE miniWeb server. First use
+       "Clear NVRAM" on that page, then reboot back into recovery.
+4. [ ] Upload the K26RT-N 64K .trx via miniWeb. Then WAIT — 10-20 min
+       is normal on this hardware, the page may claim failure. Do not
+       power-cycle early.
+5. [ ] When it stops rebooting, browse to 192.168.1.1 for Tomato
+       (admin / admin or root / admin). If no GUI after 25 min, power
+       off, hold WPS, power on, hold 30 s, release = NVRAM clear, retry.
+6. [ ] Administration > Configuration: thorough NVRAM erase, reboot,
+       then baseline config (below), then a dated config backup.
+Recovery: CFE miniWeb is in the bootloader, so repeat step 2 and upload
+the Asus stock .trx the same way. Serial console (3.3 V TTL, header on
+the board) is the last resort — you have the gear, but you should not
+need it if the file family (K26RT-N, 64K, MIPS) is right.
+
+* Baseline config — both routers, by hand
+- [ ] Admin password; web admin = HTTPS, LAN only; WAN web admin OFF.
+- [ ] SSH on, LAN only, key auth if you will use it; Telnet OFF.
+- [ ] Time zone America/Chicago, NTP on.
+- [ ] Hostnames: r6400-lab, n66u-lab. Static management IPs OUTSIDE any
+      DHCP pool — pick after confirming kecho's current LAN range;
+      do not assume a subnet (see Open decision).
+- [ ] UPnP OFF (turn on per-device, deliberately, only if a test needs it).
+- [ ] Radios: country = US, leave TX power at default, WPA2-AES only
+      (no TKIP, no WPS — WPS OFF on both).
+- [ ] Enable bandwidth + IP traffic monitoring to USB stick (R6400) —
+      do not log to NVRAM, it wears flash and bloats NVRAM.
+- [ ] Check Status page: NVRAM usage comfortably < 80%, CPU temp sane
+      (R6400 < ~75 C idle, N66U is a known warm unit — ventilate it).
+
+* Target topology (after both are flashed and soaked)
+        RCN modem — kecho (house edge, unchanged)
+                        |
+                   house LAN / Deco APs (unchanged)
+                        |
+                   R6400-lab  (WAN port = uplink to house LAN)
+                   |- LAN/VLAN 10: bench/lab trusted
+                   |- LAN/VLAN 20: IoT test — internet OK, no route to house LAN
+                   |- SSID lab-5g / lab-2g (test SSIDs, not the house SSIDs)
+                   |
+                   N66U (pick ONE role)
+                     a) IoT-test AP wired back to R6400 VLAN 20, or
+                     b) 5 GHz Wireless Ethernet Bridge for a bench that
+                        has no drop, or
+                     c) flashed, configured, boxed as cold spare.
+  In FreshTomato: Advanced > VLAN to tag the ports, Basic > Network to
+  add the extra LAN bridges (br1, br2) with their own DHCP scopes, then
+  Advanced > Virtual Wireless if an SSID must live on a non-default bridge.
+  Firewall between bridges is default-deny in Tomato once a bridge has
+  no route added — verify by test, do not assume (see Acceptance).
+
+* Acceptance tests (both routers, before they earn a job)
+- [ ] iperf3 through each box wired: R6400 should route gigabit LAN-LAN;
+      WAN-LAN with CTF (Advanced > Miscellaneous, CTF on) near gigabit,
+      expect a big drop with CTF off / QoS on — note the number.
+- [ ] Wi-Fi throughput at 3 m, same room: record 2.4 and 5 GHz for both.
+      Expect roughly: R6400 5 GHz AC >> N66U 5 GHz N. If not, investigate
+      before deploying.
+- [ ] VLAN isolation proof: a client on IoT VLAN 20 can ping the internet
+      and its gateway, and CANNOT ping kecho, Home Assistant, saopaulo,
+      or a VLAN 10 client. And the reverse, except for rules you added.
+- [ ] Reboot persistence: pull power 30 s, everything (SSIDs, VLANs,
+      DHCP reservations) comes back with no intervention.
+- [ ] 24 h soak on the bench with a ping logger + a streaming client.
+      No reboots, no Wi-Fi drops, temps stable.
+- [ ] Rollback drill (R6400 only, optional but recommended): flash
+      back-to-stock, confirm it boots stock, then re-flash Tomato.
+      Do it now while the stakes are zero, not during an outage.
+
+* Open decision (needs Gustavo, before integration — not before flashing)
+- Lab addressing: which subnet / VLAN IDs may the lab use so they never
+  collide with kecho's LAN, the Deco range, or the tailnet routes?
+  Flashing and bench config can proceed on 192.168.1.x in isolation;
+  integration waits for this answer.
+
+* Time / risk summary
+- Total bench time: ~2-2.5 h split across two sessions + 24 h soak.
+- Spend: $0, assuming both PSUs are present and working.
+- Biggest risks, in order: (1) wrong R6400 revision file, (2) wrong
+  N66U family (ARM/AC build on a MIPS B1), (3) impatient power-cycle
+  during the slow N66U flash, (4) NVRAM cruft from skipping the erase.
+  All four are checklist items above, not luck.

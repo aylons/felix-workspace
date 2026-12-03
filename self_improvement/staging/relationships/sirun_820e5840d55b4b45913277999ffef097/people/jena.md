@@ -1,0 +1,40 @@
+---
+display_name: Jena
+first_name: Jena
+last_name: Hirschy
+summary: Leo's Meadow classroom teacher at AMA — grocery list landed Fri 2026-10-23, due Mon 2026-10-26 (nut-free, sesame-free, store-bought only); conference signup for first two weeks of November.
+---
+
+# Jena
+
+## Facts
+- Staff at American Montessori Academy, Leo's school: Jena Hirschy is Leo's Meadow classroom teacher (her Oct 1 "Meadow bulletin"; she posted the conference signup sheet next to the Meadow classroom door; parent-teacher conferences run during her prep period — memory://md:memory/2026-10-10.md:278, window conversation, message:assistant-msg-bf8769d9-1f37-0575-98bf-d9d74db91243). She is also Gustavo's admin contact at the school (memory://md:MEMORY.md).
+- On 2026-10-01 she replied to Gustavo's email about Leo's late arrival while Leo is sick: the school keeps a strict 9am cutoff, and for special circumstances she would rather be called through admin (773-293-6460) than emailed. She hopes Leo is feeling better and can join tomorrow.
+- 2026-10-05: Jena is the one who emails the daycare grocery list for the whole class (window conversation, message:d2531e26-8eaa-4e2a-850a-34781c3ad9a8).
+- 2026-10-05: Gustavo settled the flow around her list. Bulk items go to Aldi or Jewel-Osco ("Vasco" was a voice-transcription mangling of Jewel-Osco); unfamiliar or odd items go via Walmart or Amazon delivery since there is no Walmart near home; Costco rarely works for this because the package sizes are too big (window conversation, message:4c1c86f0-e7d2-4e2a-850a-34781c3ad9a8; memory://md:MEMORY.md).
+- 2026-10-05: a daily Gmail watch (cron daycare-grocery-list-watch) now looks for her email, and when it lands Gustavo wants the distilled brief — each brand-name item identified in plain words, its Aldi equivalent with Aldi's brand name, a Walmart price check on the odd ones, and flags for anything with no good Aldi/Jewel-Osco match — delivered before he reads her original email (window conversation, message:4a7825ea-8924-4602-830f-bc12ee57f340, message:assistant-msg-9719781a-293b-4b5a-8914-c4fe1406c597; memory://md:MEMORY.md).
+- 2026-10-10: her Oct 1 "Meadow bulletin" was ruled out as a grocery list, but it revealed the rotation: lists are emailed the FRIDAY BEFORE the family's duty day, and Leo's day is 10/26, so the next list email should arrive Fri 2026-10-23 (memory/2026-10-10.md#L278).
+- 2026-10-16: Jena posted the parent-teacher conference signup sheet next to the Meadow classroom door. Conferences run the first two weeks of November — 30-minute afternoon slots during her prep period. Optional: if Gustavo skips, she will email him an update; early signup spots go first at Friday pickup (window conversation, message:assistant-msg-bf8769d9-1f37-0575-98bf-d9d74db91243).
+- 2026-10-23, 08:25 CDT: the daycare grocery-list watch found no match — checked Gmail for amaschools.com grocery/snack queries (3d and 7d windows) plus a broad grocery/"shopping list"/"snack list" 14d sweep; the only school email was her Oct 16 "Quick Meadow Reminders" (snack-allergy reminder, family photos, conference sign-up). Confirmed her address: jena@amaschools.com (mail is BCC'd, so search by sender + content, not recipient). Watch continues; overdue threshold 2026-11-02 not yet reached (memory://md:memory/2026-10-23.md — flush addendum).
+- 2026-10-23 (late morning): the grocery list LANDED — her email "Leo's Grocery List Due Monday, 10/26", due Mon 2026-10-26. Hard rules: nut-free, sesame-free, store-bought only (nothing homemade — sealed commercial packaging with a printed ingredient/allergen label; don't repackage; keep the boxes). Items: 1/2 gal 2% milk; family-size Plain Cheerios (brand named); bag of oranges; bunch of 6–8 bananas; bag of apples; bag of baby cucumbers; 8 oz block (not slices/shreds) mild cheddar; box of Ritz-style crackers (generic ok); box of graham crackers; bouquet of inexpensive thornless flowers. Distilled brief delivered to Gustavo before the grocery run (window conversation, message:7918bb52-42f8-4443-afa1-e18fde733549).
+- 2026-10-23 (afternoon): Gustavo had Felix check her exact list wording word for word. Cheerios is the ONLY item she named by brand ("1 Family sized box of Plain Cheerios"); the crackers line is her own "Ritz style" wording, so the Savoritz generic needs no permission, and everything else is generic wording (milk, produce, cheddar, flowers, graham crackers). Gustavo planned to ask her before 3:00 PM (when she leaves) whether generic toasted-oat cereal is acceptable for the Cheerios line — Gustavo's own words: "If there is any item that's the name brand but it's cheaper generic, let me know and I'll talk to Jena before 3:00 p.m. That's when she leaves." (window conversation, message:361446f4-752f-4b9b-b6eb-1abf27b29313; assistant check message:assistant-msg-75a0ee62-13e5-4a83-912a-ec2ec1625063).
+
+## History
+- 2026-10-01: replied to Gustavo's late-arrival email about Leo (window conversation, assistant-msg-2ee6244e-242d-d8d7-69dd-fbffb7d21f1c).
+- 2026-10-05: identified as the sender of the daycare grocery lists; grocery-list flow defined with Gustavo — daily Gmail watch activated for her next list, distilled brief delivered before he reads the original email (window conversation, message:4c1c86f0-e7d2-4e2a-850a-34781c3ad9a8).
+- 2026-10-10: grocery rotation pinned down from the Oct 1 Meadow bulletin — the list email arrives the Friday before the duty day; Leo's duty day is 10/26, so the next list email is expected Fri 2026-10-23 (memory/2026-10-10.md#L278). Also noted there: she is Leo's Meadow classroom teacher (the roster had her as school admin — she holds both roles).
+- 2026-10-16: posted the parent-teacher conference signup sheet next to the Meadow classroom door — conferences run the first two weeks of November, 30-min afternoon slots during her prep period; optional, she will email an update if Gustavo skips (window conversation, message:assistant-msg-bf8769d9-1f37-0575-98bf-d9d74db91243).
+- 2026-10-23: the morning Gmail watch found no grocery list (08:25 CDT sweep empty), but the list email landed late that morning — "Leo's Grocery List Due Monday, 10/26" with nut-free/sesame-free/store-bought-only rules; Gustavo got the distilled Aldi/Walmart/Jewel brief before the grocery run.
+
+## The relationship
+- Thin and transactional: a school staff member Gustavo contacted by email about his son. The user has named no relationship, so none is stated.
+
+## In common
+- Leo's schooling at American Montessori Academy.
+
+## Open threads
+- [x] Daycare grocery list (2026-10-23): landed late morning — "Leo's Grocery List Due Monday, 10/26" (nut-free, sesame-free, store-bought only); distilled brief delivered. Grocery run ahead (see son.md).
+- [ ] Cheerios generic question (2026-10-23): Gustavo to ask Jena before 3:00 PM (when she leaves) whether generic toasted-oat cereal is acceptable for the "Plain Cheerios" line — the only item she named by brand; her wording otherwise is generic ("Ritz style") (message:361446f4-752f-4b9b-b6eb-1abf27b29313).
+- [ ] Parent-teacher conference signup (2026-10-16): sheet is posted next to the Meadow classroom door; conferences run the first two weeks of November, 30-minute afternoon slots during her prep period. Grab a slot at Friday pickup today if Gustavo wants one — early spots go first. Optional; if he skips, Jena will email an update.
+
+## Strengthening

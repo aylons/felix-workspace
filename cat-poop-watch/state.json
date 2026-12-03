@@ -1,0 +1,27 @@
+{
+ "armed_at": "2026-11-30T06:46:22-06:00",
+ "rois": {
+  "front_door_purifier": {
+   "alerted": false,
+   "consecutive": 0,
+   "first_seen": null,
+   "last_seen": null,
+   "last_verdict": "CLEAN"
+  },
+  "gate_post": {
+   "alerted": false,
+   "consecutive": 0,
+   "first_seen": null,
+   "last_seen": null,
+   "last_verdict": "CLEAN"
+  },
+  "piano_pedals_right": {
+   "alerted": false,
+   "consecutive": 0,
+   "first_seen": null,
+   "last_seen": null,
+   "last_verdict": "CLEAN"
+  }
+ },
+ "updated": "2026-11-30T07:32:11-06:00"
+}

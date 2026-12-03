@@ -1,0 +1,41 @@
+---
+display_name: "S Ams S"
+summary: "Facebook Marketplace buyer for Gustavo's Pixel Watch 3; on Nov 13 she asked for the address, Gustavo had Felix send his full address for the $95 evening pickup, doorbell meet."
+---
+
+# S Ams S
+
+## Facts
+- Facebook Marketplace buyer interested in Gustavo's Pixel Watch 3 (memory/2026-11-12.md#L344).
+- Described in the 2026-11-12 marketplace watch as a student asking for a lower price, who said they could pick up tomorrow, Friday Nov 13 (memory/2026-11-12.md#L336).
+- Gustavo directed a reply that $95 is the best / lowest he can do on the watch (memory/2026-11-12.md#L344).
+- On 2026-11-12 at 11:27 AM they replied, "When and where can I pick up?" — the $95 price was accepted and they were asking for pickup logistics (message:assistant-msg-8ba80ad7-d0ef-995e-2960-113f1e37ba17).
+- On 2026-11-12 at 21:02 they replied "I am pickup rn" / "I am near uptown" — they wanted to pick up that night, not tomorrow evening as Gustavo had proposed (message:assistant-msg-425cb672-2d61-aafb-4cc7-ffbccfe9240f).
+- On 2026-11-13 Gustavo directed the message "Say I'm sorry, I was not available then" (message:edb2ae80-8690-4465-95dc-dbe7c1152d5b), and it was sent to S Ams S and confirmed delivered to the thread (message:assistant-msg-427a4f09-6339-4dd9-9e4d-328112355801).
+- On 2026-11-12 at 10:52 PM they replied "I'll see you tmrw then" — accepting the Friday Nov 13 evening pickup near Argyle (message:assistant-msg-e8bc8baf-8730-ee8d-e79b-b5bcdd5f053b).
+- No exact time for the Nov 13 evening pickup was ever set (message:assistant-msg-e8bc8baf-8730-ee8d-e79b-b5bcdd5f053b).
+- On 2026-11-13 at 4:59 PM S Ams S asked for the address so she could text when she arrived; there was still no reply from Gustavo at that check, and nothing newer from her (message:assistant-msg-1d34c580-e4f0-87b0-d4db-639481d941b3).
+- On 2026-11-13 Gustavo directed Felix to send his full address and tell her to come to the door and ring the bell, overruling the cross-streets default (message:9fe7db26-bb45-4194-bb7f-818b1568db42; message:a602087d-06e7-41b2-8a99-c7a7ab378c9a).
+- Felix sent that exact message on 2026-11-13: S Ams S now has Gustavo's full address, the come-to-the-door-and-ring-the-bell instruction, and the $95 price confirmed for that evening (message:assistant-msg-15331196-9117-4f20-a443-594e046a98f6; message:assistant-msg-5c39c1fc-ba60-4f1a-89d4-e30aa0af6b72).
+- Last spoke: 2026-11-13 at 4:59 PM, when S Ams S asked for the address; Felix sent Gustavo's full address and the doorbell instruction that same evening (message:assistant-msg-1d34c580-e4f0-87b0-d4db-639481d941b3; message:assistant-msg-5c39c1fc-ba60-4f1a-89d4-e30aa0af6b72).
+
+## History
+- 2026-11-12: The marketplace watch flagged a new urgent item from S Ams S about the Pixel Watch 3 — a lower-price ask with a possible Friday Nov 13 pickup (memory/2026-11-12.md#L336).
+- 2026-11-12: A first attempt to send the $95 reply was not sent — the connector approval was declined, and Gustavo clarified the decline was deliberate because the approval presentation carried internal conversation into the send context (memory/2026-11-12.md#L394).
+- 2026-11-12: After Gustavo explained a full service restart may have caused the garbled approval presentation, he explicitly chose to send the $95 reply now and repeated the instruction in text; Felix sent the $95 lowest-price reply via Messenger and the connector confirmed receipt, with no additional text sent (memory/2026-11-12.md#L413; message:assistant-msg-6ececa68-8bb9-449c-a4c6-862a8817de79).
+- 2026-11-12 08:42 CST: The marketplace watch closed the S Ams S Pixel Watch item, recording that Gustavo had replied at 08:13 CST with the $95 lowest price (memory/2026-11-12.md, marketplace-watch entry 2026-11-12 08:42 CST).
+- 2026-11-12 11:27 AM: S Ams S replied, "When and where can I pick up?" — so the $95 was accepted and they just needed logistics; they had said tomorrow, Friday Nov 13, works for them. A draft logistics-only reply was prepared; no sent confirmation is shown in the window evidence (message:assistant-msg-8ba80ad7-d0ef-995e-2960-113f1e37ba17).
+- 2026-11-12 21:02: S Ams S replied "I am pickup rn" / "I am near uptown", wanting to pick up that night rather than the proposed tomorrow evening (message:assistant-msg-425cb672-2d61-aafb-4cc7-ffbccfe9240f).
+- 2026-11-12 22:52: S Ams S replied "I'll see you tmrw then", confirming the Nov 13 evening pickup near Argyle (message:assistant-msg-e8bc8baf-8730-ee8d-e79b-b5bcdd5f053b).
+- 2026-11-13: Gustavo's message "I'm sorry, I was not available then" was sent to S Ams S and confirmed delivered; Felix noted the proposed tomorrow-evening pickup near Argyle station is now tonight, Nov 13, and that any reply would be flagged (message:edb2ae80-8690-4465-95dc-dbe7c1152d5b; message:assistant-msg-427a4f09-6339-4dd9-9e4d-328112355801).
+- 2026-11-13 16:59: S Ams S asked for the address so she could text on arrival. Gustavo directed Felix to send his full address with a come-to-the-door-and-ring-the-bell instruction, and Felix sent that exact message, confirming $95 for that evening (message:assistant-msg-1d34c580-e4f0-87b0-d4db-639481d941b3; message:9fe7db26-bb45-4194-bb7f-818b1568db42; message:assistant-msg-5c39c1fc-ba60-4f1a-89d4-e30aa0af6b72).
+
+## The relationship
+- Purely a transactional Marketplace contact; the user has named no relationship, so none is stated. Contact has run through Facebook Messenger on the Pixel Watch 3 listing.
+
+## In common
+
+## Open threads
+- [ ] Pixel Watch 3 sale to S Ams S: the $95 price was accepted on 2026-11-12, they confirmed on 2026-11-12 at 10:52 PM for the evening of Nov 13, Gustavo apologised on 2026-11-13 for not being available the previous night, and on 2026-11-13 Felix sent his full address with the doorbell instruction for that evening's pickup — awaiting her arrival-time reply (message:assistant-msg-e8bc8baf-8730-ee8d-e79b-b5bcdd5f053b; message:assistant-msg-5c39c1fc-ba60-4f1a-89d4-e30aa0af6b72).
+
+## Strengthening

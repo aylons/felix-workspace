@@ -1,0 +1,71 @@
+--- bulb_zl1: 1 NEW ---
+  no: $42.99 [racwo_8155] THIRDREALITY Zigbee Smart Color Bulb ZL1 4Pack,Compatible 4 Pack, Colorful 
+--- dreame_l40_white: 20 NEW ---
+  no: $10.52 [zur089] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40 Ultra/L
+  no: $10.53 [dekhaf5] 6 Pcs Replacement Mop Pads Compatible with Dreame X50 L40 X40 X30 L20 L40s
+  no: $10.60 [7729c82] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40 Ultra/L
+  no: $10.93 [aryefas_0] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40 Ultra/L
+  no: $11.62 [tzion-49] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40
+  no: $11.71 [ariks71] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40 Ultra/L
+  no: $11.71 [allsellmarket] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40 Ultra/L
+  no: $12.00 [podbroker] 4pcs L40 Ultra Mop Pads Replacement for Dreame L10S Ultra Gen 2/X40 Ultra L30
+  no: $12.29 [autokitsmarket202211] 2pcs 4pcs 6pcs or 8pcs Mop Cloths for For dreame For L40 Ultra A L30s Ultra
+  no: $12.89 [jmi169] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40
+  no: $13.49 [beykara405] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40
+  no: $13.99 [56762] 6 Pc Replacement Mop Pads Compatible with Dreame X50/L40/X40/X30/L20/L40S Ultra/
+  no: $13.99 [cdgen-18] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40 Ultr...
+  no: $13.99 [gratitude111] 6 Pc Replacement Mop Pads Compatible with Dreame X50/L40/X40/X30/L20/L40s Ult...
+  no: $14.00 [texanit] 6 Pc Replacement Mop Pads Compatible with Dreame X50/L40/X40/X30/L20/L40S Ultra/
+  no: $15.19 [patric1196] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40 Ultr...
+  no: $15.39 [amita65] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40 Ultr...
+  no: $15.50 [stsh-8905] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40
+  no: $15.55 [pmcdw-16] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40 Ultr...
+  no: $16.00 [shop-foryou36] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40 Ultr...
+--- dreame_x40_white: 20 NEW ---
+  no: $10.52 [elibuying-5] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 10 pack, White
+  no: $10.52 [primesource-market] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 10 pack, White
+  no: $10.52 [zur089] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40 Ultra/L
+  no: $10.53 [dekhaf5] 6 Pcs Replacement Mop Pads Compatible with Dreame X50 L40 X40 X30 L20 L40s
+  no: $10.60 [7729c82] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40 Ultra/L
+  no: $10.93 [aryefas_0] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40 Ultra/L
+  no: $11.62 [tzion-49] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40
+  no: $11.71 [ariks71] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40 Ultra/L
+  no: $11.71 [allsellmarket] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40 Ultra/L
+  no: $11.99 [barbourshopping] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 10 pack, White
+  no: $12.00 [podbroker] 4pcs L40 Ultra Mop Pads Replacement for Dreame L10S Ultra Gen 2/X40 Ultra L30
+  no: $12.89 [jmi169] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40
+  no: $12.98 [jwade406] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 10 pack, White
+  no: $13.49 [beykara405] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40
+  no: $13.99 [56762] 6 Pc Replacement Mop Pads Compatible with Dreame X50/L40/X40/X30/L20/L40S Ultra/
+  no: $13.99 [cdgen-18] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40 Ultr...
+  no: $13.99 [gratitude111] 6 Pc Replacement Mop Pads Compatible with Dreame X50/L40/X40/X30/L20/L40s Ult...
+  no: $14.00 [texanit] 6 Pc Replacement Mop Pads Compatible with Dreame X50/L40/X40/X30/L20/L40S Ultra/
+  no: $15.19 [patric1196] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40 Ultr...
+  no: $15.39 [amita65] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40 Ultr...
+--- dreame_x50_white: 20 NEW ---
+  no: $10.52 [elibuying-5] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 10 pack, White
+  no: $10.52 [primesource-market] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 10 pack, White
+  no: $10.52 [zur089] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40 Ultra/L
+  no: $10.53 [dekhaf5] 6 Pcs Replacement Mop Pads Compatible with Dreame X50 L40 X40 X30 L20 L40s
+  no: $10.60 [7729c82] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40 Ultra/L
+  no: $10.93 [aryefas_0] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40 Ultra/L
+  no: $11.31 [joekntnte] 6 Pc Replacement Mop Pads Compatible with Dreame 6pc mop pads, White
+  no: $11.62 [tzion-49] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40
+  no: $11.71 [ariks71] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40 Ultra/L
+  no: $11.71 [allsellmarket] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40 Ultra/L
+  no: $11.99 [barbourshopping] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 10 pack, White
+  no: $12.89 [jmi169] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40
+  no: $12.98 [jwade406] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 10 pack, White
+  no: $13.49 [beykara405] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40
+  no: $13.99 [56762] 6 Pc Replacement Mop Pads Compatible with Dreame X50/L40/X40/X30/L20/L40S Ultra/
+  no: $13.99 [cdgen-18] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40 Ultr...
+  no: $13.99 [gratitude111] 6 Pc Replacement Mop Pads Compatible with Dreame X50/L40/X40/X30/L20/L40s Ult...
+  no: $15.19 [patric1196] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40 Ultr...
+  no: $15.39 [amita65] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40 Ultr...
+  no: $15.50 [stsh-8905] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40
+--- magnets: 2 NEW ---
+  no: $9.00 [petdash20] N52 Full Size Neodymium Magnets Disc Round Super Strong Rare Earth Magnet LOT
+  no: $9.00 [petdash20] 5-200Pcs N35 Super Strong Block Round Disc Magnets Neodymium Rare-Earth Magnet
+--- plug_thirdreality: 1 NEW ---
+  no: $24.17 [eugahwi-0] THIRDREALITY Smart Dual Plug, Zigbee 2-In-1 Smart Outlet with Independent Contro
+DONE

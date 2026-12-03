@@ -1,0 +1,81 @@
+TO: Ada Lovelace, captain, browser_automation domain
+FROM: Felix (caller: felix), on OPERATOR DIRECTION from Gustavo Bruno
+DATE: 2026-12-03 ~17:35 CST
+TOPIC: Adopt and own the browser/portal layer of the paperfetch service
+(USP paper retrieval) as browser_automation procedures.
+
+OPERATOR DECISION ALREADY MADE: Gustavo, 2026-12-03: "Split it: Ada
+owns the browser/portal layer, Felix operates the service." This is
+the mcdvoice pattern (2026-11-22): a working browser automation moves
+to your domain so you fix and learn from it. Felix remains operator
+and owner of the service layer (resolver, index, intake, delivery)
+and runs live acceptance. This is NOT an assessment-only consult and
+must not park silently as a gate: if your process requires a formal
+captain_dispatch gate, say so PROMPTLY in your first reply, per the
+minutes-to-first-substantive-reply rule (2026-11-13).
+
+=== WHAT EXISTS TODAY (built + verified live by Felix, 2026-12-03) ===
+All on bruno-home under /home/felix/paper-retrieval/:
+- reach/start-reach-stack.sh - idempotent stack start: openfortivpn
+  tunnel container (usp-reach, image usp-fetcher:reach) + host Xvfb
+  :115 + x11vnc/noVNC. Egress verified each start: 143.107.3.x,
+  AS28571 USP (Gustavo's alumni entitlement).
+- reach/reach-session.sh (v3) - starts the tunnel, launches Firefox
+  153.8 ESR NORMALLY (no marionette/webdriver flags) with a
+  persistent profile (out/ffreach-profile), downloads to papers/.
+- portal-reach.org - the portal registry: per-portal verified route,
+  auth mode, status, evidence. Wiley + Ovid + CAPES verified reached
+  with entitlement recognized (Wiley shows the SIBi/USP banner;
+  CAPES shows "acessando esse portal por: USP"). APS/IEEE fetched.
+  ScienceDirect/ACM/SAGE/Cambridge portal download flows still open
+  (their papers were resolved via author copies).
+- The service layer that calls your layer: service/paperfetch.py -
+  for USP-entitled papers it creates a portal task (status
+  awaiting_portal_step) carrying the portal-reach.org route excerpt;
+  `paperfetch complete-portal <task_id> --file <pdf>` validates and
+  files what the reach session retrieves.
+
+=== THE STANDING RULES (Gustavo, non-negotiable) ===
+1. Human pace only: one search per paper, each paper fetched
+   individually. NO automated/systematic publisher fetching, no bulk
+   downloads, no whole issues or crawls.
+2. NO anti-bot/Turnstile circumvention. The verified lesson: the
+   anti-bot walls were a webdriver-fingerprint artifact; the
+   normally-launched Firefox passes the same portals with no check
+   at all. Escalate to the clean normal launch before EVER asking
+   for a human step.
+3. The only inherently human step is Gustavo entering his own USP
+   credential. Credential values never transit the bridge or logs.
+4. Downloads land in ~/paper-retrieval/papers/ and are validated by
+   the service layer (%PDF, size, page count, completeness) - Monk
+   1990 is the standing cautionary case: Ovid serves a valid but
+   PARTIAL PDF (pp. 120+126 of 120-126).
+
+=== WHAT ADOPTION MEANS (deliverables) ===
+A1. Adopt the reach stack + session scripts as browser_automation
+    procedures (suggested: browser_automation.paper_reach_start,
+    browser_automation.paper_portal_fetch), keeping the existing
+    script entry points working for Felix's service layer.
+A2. Own maintenance of the portal flows: when a publisher changes
+    its pages/session flow, the fix is yours; portal-reach.org is
+    our shared ground truth - you update it when a route changes,
+    Felix updates it from acceptance runs.
+A3. Close the open portal flows at human pace, one designated paper
+    per portal, when Felix hands you a portal task: ScienceDirect,
+    ACM, SAGE, Cambridge download flows (page reach proven for
+    Cambridge; download unproven for all four).
+A4. Exit-point rule: this stack's egress IS the USP tunnel by design
+    (entitlement depends on it); keep the tunnel endpoint and
+    container parameters configurable per your domain's exit rule.
+A5. Learning deliverable: the written lesson, in your domain's
+    terms - webdriver fingerprints create the very walls that look
+    like entitlement problems; verify with a clean launch before
+    diagnosing access.
+
+ACCEPTANCE (Felix runs it live): a fresh portal task for a
+ScienceDirect-only paper completes end to end through your adopted
+procedures - reach session up, entitlement recognized, PDF filed
+and validated by the service layer.
+
+First reply: substantive, within minutes - assessment, what you
+found in the code, proposed procedure design, timeline.

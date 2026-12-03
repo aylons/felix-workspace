@@ -1,0 +1,1 @@
+HTTP 500: {"call_id":"call_485bbadfd8e94cec","action":"scout.ebay.search_listings","status":"FAILED","error":"EBAY_APP_ID and EBAY_CERT_ID must be set","duration_ms":1.7750263214111328}

@@ -1,0 +1,9 @@
+run: 20261020-1227
+scheduled_for_local: Tue 2026-10-20 12:27:39 CDT
+fb_sweep: 15 queries via run-20261020-1227-fb_sweep.sh -> hidden_files/fb-20261020-1227/ (8 new IDs, all classified reject noise; erv/esp32/snzb06p/mmwave/puck/zen17 buckets returned 0 results)
+ebay_leg: web-index fallback, Keen/CatGenie/Panasonic rotation — no Keen Home Zigbee vents (booster-fan noise + plain registers only); CatGenie results all Caterpillar-equipment noise; Panasonic results all FV-0511VF1 bath exhaust fans, no ERV units. Nothing qualifying.
+aliexpress_probe: product page shell HTTP 200 (78KB) but per-item price/title data absent from shell (API-gated as diagnosed); second fetch returned empty — did not burn further attempts per single-probe rule. Watch items carried at last-verified values.
+mercari_offerup_leg: SKIPPED — already ran today (00:27 run; once/day rule)
+swappa_leg: SKIPPED — already ran today (00:27 run; once/day rule)
+seen_list: 1780 -> 1788 (backup ha-radar-seen.json.bak-20261020-1227)
+reportable: none

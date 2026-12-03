@@ -1,0 +1,26 @@
+#!/bin/bash
+OUTDIR="$HOME/workspace/goals/home-automation-deal-radar/hidden_files/fb-20261110-0254"
+mkdir -p "$OUTDIR"
+run() {
+  local k="$1"; local q="$2"
+  echo "[$k] $q"
+  /opt/hatch/bin/facebook-cli marketplace search --query "$q" --latitude 41.8781 --longitude "-87.6298" --radius-in-miles 60 --limit 20 > "$OUTDIR/$k.json" 2>"$OUTDIR/$k.err"
+  echo "  exit=$?"
+}
+run erv "Panasonic ERV"
+run keen "Keen Home Smart Vent"
+run flairvent "Flair Smart Vent"
+run vent4x10 "4x10 floor register"
+run catgenie "catgenie 120"
+run lux "zigbee illuminance sensor"
+run probes "zigbee temperature probe"
+run puck "SNZB-02D"
+run snzb06p "SNZB-06P"
+run mmwave "mmwave presence sensor"
+run plugs "zigbee plug energy monitoring"
+run valve "motorized ball valve"
+run esp32 "ESP32 SuperMini"
+run zen17 "Zooz ZEN17 relay"
+run labelprinter "bluetooth label printer"
+run zoneboard "zone control board HVAC"
+echo DONE

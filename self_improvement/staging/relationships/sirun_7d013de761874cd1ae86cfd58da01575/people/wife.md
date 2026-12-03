@@ -1,0 +1,98 @@
+---
+display_name: Hiển Anh Bruno
+first_name: Hiển Anh
+last_name: Bruno
+summary: Gustavo's wife; she offered and confirmed the Wednesday Nov 18 dry run for Friday's presentation, prefers daily shorter talks, and her Nov 18 mammogram is preventive, no payment due.
+---
+
+# Wife
+
+## Facts
+- Gustavo's wife — his label (memory/2026-09-25.md#L28). CORRECTED 2026-10-23: given name is two words, **Hiển Anh** (documents drop diacritics).
+- Standing rule (2026-10-02): use her zero-tax eBay account; sign-ins gated by 2FA to her phone. Exception 2026-10-14: Apple TV 4K + T6 Pro on HIS account.
+- Her expectations drive buys: projector screen drops by voice (2026-09-27); bathroom lights off for cat at night; Redragon TKL noise — silent switches ordered 2026-10-04; Apple TV HA-integrated with iPhone. (CORRECTED 2026-10-18): she carries her phone — BLE arrival/departure reliable; front-door auto-unlock.
+- 2026-10-16: she bought a Pixel Watch 3 (41mm LTE) below Swappa's ~$140 mint level; a shipping mix-up left a spare he's reselling. Only her eBay login saved, his not (2026-10-26).
+- She doesn't like pizza (2026-10-22, off family meal lists), sun (Lake Geneva trail weighted to shade), or falafel (2026-10-31, message:f4db38f4).
+- 2026-11-16 (Gustavo, voice call): she doesn't like chicken breast or pork chops — don't plan grocery buys around either. Flowers: loves carnations (esp. mini/spray carnations — small, tight buds that open slowly and last ~2 weeks) and mums; does NOT like roses (they wilt too fast). Prefers younger/smaller blooms that last longer, and the household is frugal about flowers.
+- 2026-10-23: Chewy is her domain — hands off entirely (message:379b504c); she runs the cat-supply account and its autoship cancel/reopen discount strategy.
+- 2026-10-27: household does not like candles (message:c0071f55). She gave Gustavo a Breville Barista Express as his birthday gift this year; he loves it (message:d868412e). Gustavo stated she is 5 ft tall (message:caf439fa); height recorded 2026-11-11 as 1.52 m (MEMORY.md).
+- 2026-10-28: her calendar (hienanh@aylons.com.br, read-only) excluded from his availability decisions except joint plans (message:8cd63858). Her phone is +1 309-825-7262 (Oz/McCormick records re-check under her name).
+- 2026-10-28: employer Certara (work email ha.bruno@certara.com); TicketsAtWork.com is her discount platform. 2026-11-09: she does NOT use a VPN for work.
+- CORRECTED 2026-11-11 (Gustavo): "my wife's discount from employer is different - it is lifemart" (message:733e8531-c23f-4ba5-8a76-f3946f7924d4). Hers is LifeMart via Certara; Gustavo's is TicketsAtWork via Argonne. Jan 2, 2026 TicketsAtWork order #116609743 ($25 Papa John's) under her name is unresolved; his statement governs. LifeMart prices pending her Certara OTP login (MEMORY.md).
+- 2026-10-28: she doesn't want to hear about his HA; HA purchases route through his accounts, nothing on hers.
+- 2026-10-30: for Halloween Oct 31 afternoon, "HA wants to walk and stay outside" (message:18386bf8). 2026-11-03: cake/cookie tools are her domain (message:2f1488c3).
+- Heart to Heart (2026-11-02, Gustavo relays her answers): Nov 2026 — no medical conditions/treatment; pregnancy in next 3 months strongly disagree — "AND THIS WILL NOT CHANGE", roll forward; not trying; contraception = Gustavo's vasectomy. Feelings down/anxious several days, happy more than half; stress high/very high, main source the relationship; somewhat agree she felt trapped by parenting.
+- 2026-11-10: Accelerant — other studies YES, contact EMAIL ONLY (accelerant-ha@aylons.com); referral screening and panel registration SUBMITTED, Navigator screened her out (MEMORY.md). She texted suspecting indoor cats got Aldi cans kept for outdoor cats, incl. a double-feeding that day (YJ ~08:30, her ~10:30); suspicion only.
+- Job search (2026-11-11, MEMORY.md): screening-only — no applications unless she is desperate; VP/Senior Director at biotech/startups, Director at big pharma; strongly favors remote; BioA ahead of CMC.
+- Compensation baseline, per her March 2026 Certara Statement (MEMORY.md, 2026-11-11): base $213,643 (Jan 1, 2026) plus 2025 bonus $50,225; promoted to Director, CMC & BioA Oct 1, 2025, Senior Director case live, December 2026 calibration pending.
+- Benefits (2026-11-11): 2026 Certara election is Cigna HSA PPO Plus for her + Leo, HSA funded $6,750/yr by her (message:d5dd764a-bf35-4a77-a7b2-3f2063f33b67; MEMORY.md). HSA instruction (Gustavo): "I manage this, and I would be very upset if she didn't max" (message:4a734d83-5d9a-451a-8799-f44e40f3777a); investing is parked. HSA Base vs Plus: Base beats Plus by ≈$817/yr after tax, OPEN pending couple's call to Nov 20 (MEMORY.md). Cross-enrollment rejected 2026-11-11.
+- She uses Northwestern Medicine heavily; OB/GYN at Prentice Women's Hospital (Gustavo, 2026-11-11, message:96961ba3-211a-4f24-b78a-9eff35606edc); 2026 Cigna claims include Northwestern Memorial (Feb/Mar 2026, plan paid, $0 patient) (MEMORY.md). No vision (waived VSP); life insurance 2× salary (~$428k) company-paid; Certara matches 50% of first 6%.
+- Her 401(k) (2026-11-11): $24,158 of the $24,500 2026 limit by Oct 30 — without a true-up ~$900 of match is lost; she should ask HR and pace 2027 to land in December.
+- Dental (2026-11-11, Gustavo): "we want to have both dental insurances" — she will likely need periodontal work (message:7afe69ca-bab0-4051-be7a-e0807214ba70). 2026 Certara dental waived; for 2027 she adds Certara Delta Dental (Employee Only, High $12.85 vs Low $9.75/paycheck; High pays only with real major/periodontal work; threshold ~$3,900) (MEMORY.md).
+- Screening mammogram: Wed Nov 18, 2026, 2:00 PM CST at NM Radiology, Prentice Pavilion, 250 E Superior St, 4th Floor. She asked Gustavo to check the prepay amount (2026-11-13, message:e95a0228-ea63-4cd8-8375-0e9a05ea83b5). RESOLVED 2026-11-16: Cigna confirmed it is preventive — no payment expected, no prepay due; the $902.30 item is closed (memory/2026-11-16.md#L1254; MEMORY.md).
+- Baths (2026-11-13, Gustavo): both she and Gustavo are new to baths; she wants bubbles but did not like a bath bomb.
+- Shared home office: her desk is in the same office as Gustavo's, about 2–3 m from his (MEMORY.md); isolating noise from his desk to hers became very urgent 2026-11-13 (message:fa12ea85-54eb-4328-94d9-6631bf5248b9). Update 2026-11-14: desks no longer face each other — Gustavo moved a desk (message:3564ca52-65ea-4345-814f-7d9d4c4df28f). Ceiling ~2.4 m. Sketch (2026-11-15): her desk at the southern end of the west wall, projecting perpendicular.
+- Office budget (2026-11-15, Gustavo): monthly budget for office stuff, OK for whole-house too; amount/source not recorded; unspent is waste (message:70ee9296-1e1d-4339-82f8-a5d2d427bb43; MEMORY.md).
+- Anniversary: November 19
+- 2026-11-17 (Gustavo): she prefers daily shorter talks with Gustavo over one weekly longer talk (message:78626b4d-ebaa-4319-a439-b6003cd88356; MEMORY.md). Gustavo removed the scheduled 45-minute relationship talk from the calendar because of that preference, freeing the slot used for the Wednesday dry run, and said he wants to rethink the cadence.
+- Early in their relationship she bought Gustavo a Hugo Boss blazer outfit including blue Hugo Boss pants — he said she bought them "in our first few months together" and that he wore the pants at their ceremony (message:ff407690-a621-4899-90d7-d6b6f3249e13; message:fb466e22-de21-4b7d-a30d-9e697c817d43).
+- Photo review for the Nov 19 anniversary dress code (2026-11-17, message:assistant-msg-704f0cb2-f47f-4070-9e82-ffa51c4a4bd4): no outfit in Google Photos definitely passes The Hand & The Eye's strict cocktail code as-is; closest are a dark navy tiered knee-length dress and a multicolour swirl knee-length dress, both sleeveless and fixable with a sleeved cover-up.
+
+## History
+- 2026-10-14: upset about the housework backlog → low-visibility fortnight began (message:ebd528c7).
+- 2026-10-22: marriage under strain — Gustavo, on missing his Sunday consulate vote for the Lake Geneva overnight: "but if that's what I need to save my marriage, I will" (message:0ce2daf5).
+- 2026-10-27: she pressed him on Felix's sales and the basement cleanout (message:bc586e3e). She proposed the family Shrek Halloween costume (message:caf439fa), replacing Wizard of Oz.
+- 2026-11-01: mudroom build day — she woke up wanting to help outdoors; Gustavo set her role as support (Leo care, food), not build labor (message:99696f97).
+- 2026-11-02: copied on the email to Jena about Leo's late arrival Nov 3; that evening she offered to take care of Leo after piano class while he worked on the mudroom (message:b77a30ca).
+- 2026-11-06: Nov 14 AMC booking rebooked to seats E4–E6, confirmation 0120341017 (MEMORY.md).
+- 2026-11-11: her Heart to Heart survey (due Nov 14) was submitted — Gustavo confirmed the rolled-forward answers with "same" (message:28e1ce07-d113-4124-ab49-aca927a6026a). Gustavo corrected her discount platform to LifeMart (see Facts) and decided the family wants both dental plans for 2027 (message:733e8531-c23f-4ba5-8a76-f3946f7924d4).
+- 2026-11-11 evening: benefits review resolved Leo's therapy, rejected cross-enrollment, adopted HSA Base as lean pending couple's call; Regis confirmed $817.31/yr for Base, Astra set dental threshold ~$3,900, 401(k) match at risk (MEMORY.md). Gustavo said he is going through "a huge marriage crisis" and his wife "refuses therapy, but she needs so much" (message:5c460d50-dc08-4c8a-9e5c-b14f1a7e8033); he set a Nov 12 search for his own therapist.
+- 2026-11-12 evening: provisional Workday enrollment — "Submitted provisional until I talk to my wife" (message:da8d6f19-07a7-46a2-ad71-d3d858a4f0d7); Delta Dental comparison completed for their conversation (MEMORY.md).
+- 2026-11-13: Gustavo said the benefits decisions needed that day were already made with his wife (message:0d45867b-e36d-4702-9cc2-217ad68e49c0); sitting cancelled. He placed the NM call himself about her mammogram prepay, Felix live-coaching by text (message:e80a9f4a-fa6a-4083-b11b-232abcf4e168); NM directed him to Financial Counseling.
+- 2026-11-13 evening: desk-to-desk noise isolation became very urgent (message:fa12ea85-54eb-4328-94d9-6631bf5248b9); Gustavo rejected the freestanding screens — "All ugly" (message:793cde74-c1ae-4f69-a5e0-300af29ae988) — and pivoted to a sliding acrylic wall; no purchase yet.
+- 2026-11-14: family outing — Cat in the Hat at AMC River East 21 (10:00 AM, seats E4–E6). After the film Gustavo said lunch would be decided together with his wife (message:4d4e24d2-cf56-4a22-85ae-6fba0f3f20af), with a Waterfall Glen stroll planned while Leo slept (message:f282370a-4e47-4f93-9460-eca76d2124a9).
+- 2026-11-15 night: Gustavo booked The Hand & The Eye for their anniversary — Thu Nov 19, 7:30 PM, 2 guests, $477 charged, reservation #33LGEP44TBUZ, non-refundable, $75 food-and-drink credit per ticket; venue is 21+, so Leo cannot attend (message:74ef8e5d-dc12-42f1-8d03-1211cb4af767; message:assistant-msg-f0e19201-a0dc-ec49-2de1-b14a7a196264).
+- 2026-11-16 ~13:57 CT: the mammogram prepay was resolved — after the Cigna call Gustavo reported it is all sorted out: the screening is preventive, no payment expected, no prepay, and no NM follow-up call is needed from Felix (memory/2026-11-16.md#L1254; memory/2026-11-16.md#L1514).
+- 2026-11-16 15:04 CST: Gustavo decided he will sort out the Leo sitter for the Thu Nov 19 anniversary booking himself; Felix is out of the hunt unless asked again (memory/2026-11-16.md#L1374; MEMORY.md).
+- 2026-11-16: touch base at 15:00 — mammogram news shared; Certara enrollment talk moved to Wednesday; ate out together (message:assistant-msg-8af0b45d-f9ee-47dd-9197-2a7d24f0a477).
+- 2026-11-17: Gustavo named her audience for Wednesday's dry run for Friday's presentation (message:a3f47638-63ff-4b70-9073-8c13f7b61ee3).
+- 2026-11-17: Gustavo reported she offered the Wednesday dry run and is good for Wednesday (message:78626b4d-ebaa-4319-a439-b6003cd88356; message:63a0f8e0-673e-4f0f-bbb1-8d0f44fa6f98). It moved from Thu Nov 19, 15:00–16:00 in her Busy block to Wed Nov 18, 15:45–16:30, in the slot freed by removing the relationship talk (message:assistant-msg-f3cc0512-5009-4bf7-9a7a-03a4905e0b74). Regis's rework put it after the mammogram at 60 minutes including feedback, timing still for Gustavo to settle with her (message:assistant-msg-d02e8da4-33e6-c216-4392-a954388ff65f).
+- 2026-11-17: Google Photos review found no definitely-passing anniversary outfit as-is; either borderline dress above plus a sleeved cover-up would pass (message:assistant-msg-704f0cb2-f47f-4070-9e82-ffa51c4a4bd4).
+
+## The relationship
+- Wife, as Gustavo names her. Dinners together, a young son, shared deal-hunt logistics. She is the home setup's acceptance test: her projector voice command drove the screen-controller buy; the clean-install rule exists because spouse approval is a real constraint. Hard constraints: weather station VETOED 2026-10-13; three 2026-10-19 gates (valve parked, books paused, shelf returned).
+- He is putting the relationship ahead of his own commitments — see 2026-10-22 History. Drafting for her, he told Felix: write in Felix's own voice — "Don't pretend you're me" (2026-10-23, message:de7081cb). "Make my wife proud" (2026-10-27) — her deal standards are his bar.
+- On 2026-11-11 Gustavo called the strain "a huge marriage crisis" and said she refuses therapy while, in his view, needing it — he is pursuing individual therapy for himself instead (message:5c460d50-dc08-4c8a-9e5c-b14f1a7e8033).
+- They share a home office (see Facts).
+- Communication pattern shown 2026-11-17: she prefers daily shorter talks over one weekly longer talk, and Gustavo removed the weekly 45-minute relationship talk from the calendar in response; he wants to rethink that cadence (message:78626b4d-ebaa-4319-a439-b6003cd88356).
+
+## In common
+- Family life and the household in Uptown, Chicago.
+
+## Open threads
+- [x] Her screening and panel registration: SUBMITTED 2026-11-10 (MEMORY.md). Her Heart to Heart survey (due Nov 14): submitted 2026-11-11 after Gustavo confirmed "same" for the rolled-forward answers (message:28e1ce07-d113-4124-ab49-aca927a6026a).
+- [ ] Benefits / 2027 elections (2026-11-11; updated 2026-11-16): Gustavo's FINAL Argonne elections SUBMITTED 2026-11-13 (MEMORY.md). Settled: no HCFSA, cross-enrollment rejected, Leo no therapy in 2027, both dental plans in principle. Open: her Certara elections to Nov 20 (dental tier — High needs couple's nod, gates are periodontics classification and her periodontist's estimate; HSA Base vs Plus — Base lean $817.31/yr), UNUM LTD unresolved (MEMORY.md).
+- [x] Mammogram prepay correction (2026-11-13): mammogram Wed Nov 18, 2026, 2:00 PM CST at NM Radiology, Prentice Pavilion; MyNM showed $902.30 due, assessed as $0 preventive under Cigna. RESOLVED 2026-11-16 ~13:57 CT: Cigna confirmed preventive — no payment expected, no prepay, item closed, no NM follow-up needed (memory/2026-11-16.md#L1254; MEMORY.md).
+- [ ] Desk-to-desk noise isolation (2026-11-13; updated 2026-11-14): very urgent with his voice-AI work (message:fa12ea85-54eb-4328-94d9-6631bf5248b9). Screens rejected as ugly (message:793cde74-c1ae-4f69-a5e0-300af29ae988); approach is his sliding acrylic wall, no purchase yet. Nov 14: he moved a desk so desks no longer face each other (message:3564ca52-65ea-4345-814f-7d9d4c4df28f); ceiling ~2.4 m — details in MEMORY.md.
+- [ ] Her 401(k) true-up (2026-11-11): at $24,158 of the $24,500 2026 limit by Oct 30, she should ask Certara HR about a match true-up (~$900 at risk) and pace her 2027 percentage to land on the limit in December (message:assistant-msg-3ccf4a19-8f22-4b19-b58b-dba5a30645f9; MEMORY.md).
+- [ ] Job-search screening service for her (2026-11-11, MEMORY.md): screening-only daily top-3 reports with a company-quality gate and feedback loop; infra built, waiting on an end-to-end smoke test (goal:goal_3bb2b132d711).
+- [ ] SSH admin access to her Mac (2026-11-09): Gustavo wants LAN SSH for household admin/AI; Kecho scan found no Mac, Remote Login UNVERIFIED. Pending: her Mac's username + hostname/IP.
+- [ ] Projector voice automation/cabling: 'turn on the projector' drops the screen (motor confirmed 2026-10-01, 433 MHz RF, no remote). Plan: pair spare 433 remote to X096, teach Tuya bridge; extend power (~3m).
+- [ ] CURSOR C5 resale (her elliptical; $50 → $35 on 2026-10-17, no buyer): Craigslist, Nextdoor, OfferUp, Facebook live; eBay stalled on her 2FA; Mercari gated on his ID.
+- [ ] Pixel Watch 3 spare resale (2026-10-24): charger + stand + four bands; factory reset before handoff. UPDATED 2026-11-02: $100 (message:1f10f058); Facebook/Nextdoor $100, Mercari $110, OfferUp awaiting login; Craigslist, Swappa, eBay open.
+- [ ] Wife's Temu $2-off trick (2026-10-08): her coupon avoids shipping — method unknown.
+- [x] Weather station (VETOED 2026-10-13; CLOSED 2026-10-22): Ecowitt WS90+GW2000, eBay $160.55 (order 01-15349-73392).
+- [ ] Low-visibility fortnight (2026-10-14): minimize visibly new automation, heating excepted. EXTENDED 2026-10-28: purchases low-profile via his accounts.
+- [ ] Wife's next iPhone (2026-10-16): wants a genuine upgrade over her 13, insists on SMALL — no current model qualifies.
+- [x] Purge-valve purchase: RESOLVED 2026-10-28: bought 4× USS-MSV00007 on his OWN eBay, $62.58; nothing on her account.
+- [ ] Monsieur Madame book hunt (2026-10-19): PAUSED at her call until the lot arrives; she decides next buys after inspecting (message:beaea334).
+- [x] Family Shrek Halloween costumes: SUPERSEDED 2026-10-28: she settled on a Christmas-tree costume; Leo in lion costume.
+- [x] Family movie: AMC River East 21, Sat Nov 14, Cat in the Hat, rebooked to E4–E6, confirmation 0120341017.
+- [ ] Haunt outing together (2026-10-30): Gustavo wanted a haunt with his wife before Leo's 5:00 PM pickup; a babysitter is needed as any haunt is too scary for Leo.
+- [ ] Anniversary night, Thu Nov 19, 2026: The Hand & The Eye, 7:30 PM, reservation #33LGEP44TBUZ (see History). Open: Hiển Anh's name still needs adding to the reservation — parked at "not yet" (MEMORY.md). UPDATED 2026-11-17: the Leo sitter is SOLVED — YJ will look after Leo (~19:00–23:00); Gustavo is no longer sorting it himself (MEMORY.md).
+- [ ] Anniversary outfit for her (2026-11-17): dress-code talk is now standalone (no longer carrying a dry-run ask); from the Photos review, either borderline dress needs a sleeved cover-up to pass, and her outfit should be decided Wed night, not Thu afternoon (message:assistant-msg-704f0cb2-f47f-4070-9e82-ffa51c4a4bd4; message:assistant-msg-7d4b6edd-e373-49d1-837e-638a3fcf87bd).
+- [ ] Relationship-talk cadence rethink (2026-11-17): she prefers daily shorter talks over one weekly longer talk; Gustavo removed the weekly talk and wants to rethink the cadence — parked, not a Thursday task (message:78626b4d-ebaa-4319-a439-b6003cd88356; message:assistant-msg-f3cc0512-5009-4bf7-9a7a-03a4905e0b74).
+- [x] Dry run Thu Nov 19, 15:00–16:00 in her Busy block: SUPERSEDED 2026-11-17 — she offered Wednesday instead and Gustavo confirmed she is good for Wednesday; no Thursday ask is needed (message:78626b4d-ebaa-4319-a439-b6003cd88356; message:63a0f8e0-673e-4f0f-bbb1-8d0f44fa6f98).
+- [ ] Dry run Wed Nov 18 for Friday's presentation, her as audience: CONFIRMED 2026-11-17 for 15:45–16:30 in the freed relationship-talk slot, Leo-free; Regis's rework describes it as 60 minutes including feedback after the mammogram, with exact timing for Gustavo to settle with her (message:assistant-msg-f3cc0512-5009-4bf7-9a7a-03a4905e0b74; message:assistant-msg-d02e8da4-33e6-c216-4392-a954388ff65f).
+
+## Strengthening

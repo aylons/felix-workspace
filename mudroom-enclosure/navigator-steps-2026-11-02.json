@@ -1,0 +1,658 @@
+[
+  {
+    "step": 1,
+    "evening": "Evening 1 / Block 3",
+    "title": "Cap Notching & Sister Posts",
+    "summary": "Notch 20.5 mm inside lip off existing rail caps beside the four 4x4s. Clamp and screw the 4 sister posts below the 920 mm cap line.",
+    "why": "Existing 4x4 railing posts terminate at 920 mm. Rather than demolishing the sturdy railing, sistering 2x4 posts converts them into full-height structural columns (2140 mm front, 2419 mm rear) capable of carrying the roof beam and resisting 115 mph wind loads. Notching the caps allows the sister posts to sit flush against the 4x4 faces without an air gap.",
+    "prep_work": [
+      "Cut 2x front sister posts (2140 mm) and 2x rear sister posts (2419 mm) from PT 2x4s.",
+      "Coat all cut end-grain with CopperCoat / PT wood preservative and let dry.",
+      "Inspect existing 4x4 posts and clear debris or proud nails along mounting faces.",
+      "Stage 2x bar/trigger clamps, 48\" spirit level, and oscillating multi-tool with fresh wood blade.",
+      "Open Bag 1: 24x 5/16\" x 4\" SPAX structural screws + 5/16\" hex driver bit."
+    ],
+    "technique_tips": [
+      "Rest the oscillating saw blade flat against the 4x4 face to use it as a natural flush guide; avoid gouging the main post.",
+      "Clamp tightly with two bar clamps before driving screws; pre-clamping prevents the sister post from wandering under impact torque.",
+      "Stagger screws 1 to 1.5 inches left and right of the 2x4 centerline to prevent splitting along the grain."
+    ],
+    "video_links": [
+      {
+        "title": "How to Use an Oscillating Multi-Tool for Flush Cuts",
+        "channel": "Essential Craftsman",
+        "url": "https://www.youtube.com/results?search_query=essential+craftsman+oscillating+multi+tool+flush+cut",
+        "relevance": "Watch how to control blade angle for clean wood notching without tear-out."
+      },
+      {
+        "title": "Sistering Wood Framing & Structural Screws",
+        "channel": "This Old House",
+        "url": "https://www.youtube.com/results?search_query=this+old+house+how+to+sister+posts",
+        "relevance": "Demonstrates proper clamping and driving structural lags into treated lumber."
+      }
+    ],
+    "fasteners": [
+      "24x 5/16\" x 4\" Structural Screws (6 per post)",
+      "1x Can PT End-Cut Preservative (CopperCoat)"
+    ],
+    "parts": [
+      {
+        "id": "FP-North",
+        "stock": "2x4 #1",
+        "dim": "2140",
+        "role": "Front-Right Sister Post (Brick)"
+      },
+      {
+        "id": "FP-South",
+        "stock": "2x4 #2",
+        "dim": "2140",
+        "role": "Front-Left Sister Post (Hinge)"
+      },
+      {
+        "id": "RP-North",
+        "stock": "2x4 #3",
+        "dim": "2419",
+        "role": "Rear-Right Sister (Trim Eve 3)"
+      },
+      {
+        "id": "RP-South",
+        "stock": "2x4 #4",
+        "dim": "2419",
+        "role": "Rear-Left Sister (Trim Eve 3)"
+      }
+    ]
+  },
+  {
+    "step": 2,
+    "evening": "Evening 2 / Block 4",
+    "title": "Standoff Wall Ledger (LG)",
+    "summary": "Drill eight 1\" holes in vinyl siding in reverse. Insert 22 mm EMT standoff sleeves with fender washers + QUAD Max sealant, and lag 2x6 ledger into solid house rim joist in two staggered rows.",
+    "why": "Fastening a ledger directly over vinyl siding crushes the vinyl and traps moisture. The 22 mm EMT conduit sleeves act as solid metal compression standoffs: the lag screws compress the ledger tightly against the steel sleeves (which bottom out against the house sheathing/rim joist), leaving the vinyl siding floating and uncrushed. Two staggered rows (40 mm vertical offset) distribute shear load and prevent splitting both the 2x6 ledger and the house rim joist.",
+    "prep_work": [
+      "Cut eight 22 mm sleeves from 1/2\" EMT conduit stick using pipe cutter or hacksaw; deburr both ends.",
+      "Pre-drill 8x 5/16\" lag clearance holes in 2x6 ledger (1760 mm) in garage in two staggered rows: z=2375 mm at x=200, 1240 mm; z=2335 mm at x=520, 1560 mm.",
+      "Verify house rim joist solid backing with stud finder.",
+      "Stage OSI QUAD Max sealant in caulking gun.",
+      "Open Bag 2: 8x 5/16\" x 5\" structural lags, 16x 1-1/4\" fender washers, 8x EMT sleeves."
+    ],
+    "technique_tips": [
+      "Run the 1\" spade bit IN REVERSE: the back of the cutting spur friction-melts a clean circular hole through vinyl without chipping or catching brittle siding.",
+      "Pump QUAD Max into the hole BEFORE sliding the EMT sleeve in, and ring the outside so water cannot migrate behind the siding.",
+      "Drive the two outer lags first, re-verify bubble level, then drive the center six lags."
+    ],
+    "video_links": [
+      {
+        "title": "Drilling Vinyl Siding with Reverse Spade Bit",
+        "channel": "Carpentry Techniques",
+        "url": "https://www.youtube.com/results?search_query=drill+vinyl+siding+reverse+spade+bit",
+        "relevance": "See how running a spade bit in reverse prevents cracking vinyl siding."
+      },
+      {
+        "title": "Attaching a Ledger Board Over Siding with Standoffs",
+        "channel": "Fine Homebuilding",
+        "url": "https://www.youtube.com/results?search_query=fine+homebuilding+attaching+ledger+board+siding",
+        "relevance": "Explains how standoff sleeves prevent crushing siding and seal out water."
+      }
+    ],
+    "fasteners": [
+      "8x 5/16\" x 5\" Structural Screws (Two staggered rows)",
+      "8x 22 mm EMT Conduit Sleeves",
+      "16x 5/16\" x 1-1/4\" Fender Washers",
+      "OSI QUAD Max Exterior Sealant"
+    ],
+    "parts": [
+      {
+        "id": "LG",
+        "stock": "2x6 #2",
+        "dim": "1760",
+        "role": "House Wall Ledger (z=2285-2425)"
+      }
+    ]
+  },
+  {
+    "step": 3,
+    "evening": "Evening 2 / Block 4",
+    "title": "Front Support Beam (BM) & Center Post (P5)",
+    "summary": "Mount front beam BM at z=2140 mm on front sister posts. Set divider post P5 at x=771-809 mm from FP-South outer face (leaving 695 mm clear doorway). Drive 1 vertical 5/16\"x4\" screw down through BM into P5 and anchor base with 2x MPA1-TZ angles.",
+    "why": "The front beam carries half of the roof gravity and snow load. Post P5 divides the front opening into two functional zones: the left side becomes a 695 mm net clear walk-through (measured from FP-South outer face) for the door, while the right side becomes a rigid framed shear bay to resist lateral racking.",
+    "prep_work": [
+      "Cut Front Beam (1760 mm, 2x6) and Center Post P5 (2140 mm, 2x4); treat cuts with CopperCoat.",
+      "Mark post P5 footprint on patio threshold at x=771-809 mm from FP-South outer face; measure to FP-South to confirm 695 mm clear door opening.",
+      "Clamp temporary 2x4 support cleats to front sister posts to support beam during lifting.",
+      "Open Bag 3: 4x MPA1-TZ framing angles, 32x #9 x 1-3/8\" structural screws, 1x 5/16\" x 4\" screw."
+    ],
+    "technique_tips": [
+      "Use temporary cleats on the post faces so the beam can rest securely while YJ steadies the ladder.",
+      "Plumb post P5 in two directions (face-to-face and edge-to-edge) with a 48\" level before driving the base angle screws.",
+      "Drive one 5/16\" x 4\" screw down through the top of the beam into P5 end-grain for a positive tie."
+    ],
+    "video_links": [
+      {
+        "title": "How to Plumb and Brace Vertical Wood Posts",
+        "channel": "Essential Craftsman",
+        "url": "https://www.youtube.com/results?search_query=essential+craftsman+plumb+and+brace+posts",
+        "relevance": "Technique for leveling, plumbing, and bracing posts before driving permanent fasteners."
+      },
+      {
+        "title": "Installing Simpson Strong-Tie Framing Angles",
+        "channel": "Simpson Strong-Tie",
+        "url": "https://www.youtube.com/results?search_query=simpson+strong+tie+framing+angles+installation",
+        "relevance": "Proper screw driving into connector holes without stripping wood."
+      }
+    ],
+    "fasteners": [
+      "4x MPA1-TZ / A35Z Framing Angles",
+      "32x #9 x 1-3/8\" LumberLok Screws",
+      "1x 5/16\" x 4\" Screw (Top BM -> P5)",
+      "8x #9 x 3\" Deck Screws"
+    ],
+    "parts": [
+      {
+        "id": "BM",
+        "stock": "2x6 #1",
+        "dim": "1760",
+        "role": "Front Support Beam (top z=2140)"
+      },
+      {
+        "id": "P5",
+        "stock": "2x4 #5",
+        "dim": "2140",
+        "role": "Center Door Post (x=771-809)"
+      }
+    ]
+  },
+  {
+    "step": 4,
+    "evening": "Evening 3 / Block 5",
+    "title": "Sloped 2x4 Rafters (RF-1..4)",
+    "summary": "Set the four 1496 mm rafters across LG and BM at 14.22 deg slope (325 mm overhang past front beam). Fasten with 8x MiTek RT7A-TZ hurricane ties, then trim rear sister posts flush to rafter undersides.",
+    "why": "Sloped rafters establish the roof drainage plane away from the house wall. Lightweight corrugated roofs act like sails under gusting winds; Simpson H2.5A hurricane ties provide positive mechanical uplift resistance anchored directly into the ledger and front beam.",
+    "prep_work": [
+      "Cut Rafter 1 to 1496 mm with 14.22 deg cuts per cut-station sheet.",
+      "Dry-fit Rafter 1 between ledger and front beam; check flush bearing and 325 mm overhang past front beam.",
+      "Use Rafter 1 as template to mark and cut Rafters 2, 3, 4; coat cut ends with CopperCoat.",
+      "Mark rafter layout marks across ledger and beam at x=108, 622, 1136, 1650 mm.",
+      "Open Bag 4: 8x MiTek RT7A-TZ hurricane ties + 80x #9 x 1-3/8\" connector screws."
+    ],
+    "technique_tips": [
+      "NEVER mass-cut all four rafters before dry-fitting Rafter 1; field framing is rarely perfectly square.",
+      "Position MiTek RT7A-TZ ties so flange wraps rafter edge and all 10 connector screws drive flush into framing without splitting."
+    ],
+    "video_links": [
+      {
+        "title": "Cutting and Framing Lean-To Shed Rafters",
+        "channel": "Larry Haun / Fine Homebuilding",
+        "url": "https://www.youtube.com/results?search_query=larry+haun+cutting+roof+rafters",
+        "relevance": "Master carpenter Larry Haun demonstrates single-pitch rafter layout and seat cuts."
+      },
+      {
+        "title": "How to Install Simpson H2.5A Hurricane Ties",
+        "channel": "Simpson Strong-Tie",
+        "url": "https://www.youtube.com/results?search_query=simpson+strong+tie+h2.5a+installation",
+        "relevance": "Shows exact connector placement and proper fastener schedule."
+      }
+    ],
+    "fasteners": [
+      "8x MiTek RT7A-TZ Hurricane Ties",
+      "80x #9 x 1-3/8\" LumberLok Connector Screws"
+    ],
+    "parts": [
+      {
+        "id": "RF-1",
+        "stock": "2x4 #6",
+        "dim": "1496",
+        "role": "North End Rafter (over brick edge)"
+      },
+      {
+        "id": "RF-2",
+        "stock": "2x4 #7",
+        "dim": "1496",
+        "role": "Mid-North Rafter (460 mm OC)"
+      },
+      {
+        "id": "RF-3",
+        "stock": "2x4 #8",
+        "dim": "1496",
+        "role": "Mid-South Rafter (920 mm OC)"
+      },
+      {
+        "id": "RF-4",
+        "stock": "2x4 #9",
+        "dim": "1496",
+        "role": "South End Rafter (doorway header)"
+      }
+    ]
+  },
+  {
+    "step": 5,
+    "evening": "Evening 3 / Block 7",
+    "title": "Side Struts, Mid-Blocking & ENG-7 Diagonal Brace",
+    "summary": "Install horizontal 2x4 blocking at z=920 mm between posts and fit ENG-7 diagonal brace across the front right bay.",
+    "why": "Mid-blocking cuts the unbraced length of the 2x4 sister posts in half, doubling their resistance against wind-buckling. The diagonal brace creates a rigid triangulated bay on the non-doorway side, stopping lateral racking before wall claddings are attached.",
+    "prep_work": [
+      "Measure exact inside post-to-post spacing at z=920 mm height.",
+      "Cut 2x4 blocking pieces to snug friction-fit lengths.",
+      "Cut ENG-7 diagonal brace with mitered corner ends; coat with CopperCoat.",
+      "Open Bag 5: 16x #9 x 3\" exterior coated wood screws."
+    ],
+    "technique_tips": [
+      "Stagger blocking by 1.5 inches if you prefer driving straight screws through the post faces rather than toenailing.",
+      "Check that posts remain plumb as screws are drawn tight."
+    ],
+    "video_links": [
+      {
+        "title": "Installing Mid-Span Blocking and Wall Bracing",
+        "channel": "Fine Homebuilding",
+        "url": "https://www.youtube.com/results?search_query=fine+homebuilding+wall+blocking+bracing",
+        "relevance": "Explains why mid-height blocking stops post twist and wall racking."
+      }
+    ],
+    "fasteners": [
+      "16x #9 x 3\" Coated Exterior Deck Screws"
+    ],
+    "parts": [
+      {
+        "id": "STRUT-N",
+        "stock": "2x4 #10",
+        "dim": "636",
+        "role": "North Wall Mid-Strut (z=920)"
+      },
+      {
+        "id": "STRUT-S",
+        "stock": "2x4 #11",
+        "dim": "636",
+        "role": "South Wall Mid-Strut (z=920)"
+      },
+      {
+        "id": "BRACE-ENG7",
+        "stock": "2x4 #12",
+        "dim": "1180",
+        "role": "North-Front Diagonal Racking Brace"
+      }
+    ]
+  },
+  {
+    "step": 6,
+    "evening": "Evening 3 / Block 5",
+    "title": "Roof Purlins (PU-1..4)",
+    "summary": "Fasten the four 1x4 purlins flat across the rafters at sloped marks 30, 500, 970, and 1430 mm using two screws per rafter crossing (32 screws total).",
+    "why": "Corrugated panels cannot span lengthwise between rafters without sagging under snow loads. Perpendicular purlins provide continuous horizontal nailers every 18 inches, supporting foam closure strips and creating a rigid roofing grid.",
+    "prep_work": [
+      "Cut 4x purlins to 1860 mm; coat cut ends with CopperCoat.",
+      "Mark sloped purlin marks across rafters at 30, 500, 970, and 1430 mm from ledger end.",
+      "Sight down each purlin edge to identify natural wood crown; mark crowns UP.",
+      "Open Bag 6: 32x #8 x 2\" exterior screws."
+    ],
+    "technique_tips": [
+      "Always install purlins with the crown facing UP; gravity and roof load will flatten the board rather than exaggerating a sag.",
+      "Drive two screws at each rafter intersection to prevent purlin cup."
+    ],
+    "video_links": [
+      {
+        "title": "Framing Roof Purlins for Corrugated Sheets",
+        "channel": "Carpentry Advisor",
+        "url": "https://www.youtube.com/results?search_query=how+to+install+roof+purlins+corrugated+roof",
+        "relevance": "Shows purlin layout, crown-up orientation, and fastener spacing."
+      }
+    ],
+    "fasteners": [
+      "32x #8 x 2\" SPAX Exterior Screws (2 per crossing x 16 crossings = 32 screws)"
+    ],
+    "parts": [
+      {
+        "id": "PU-1",
+        "stock": "2x4 #13",
+        "dim": "1860",
+        "role": "Ridge Purlin (closest to house ledger)"
+      },
+      {
+        "id": "PU-2",
+        "stock": "2x4 #14",
+        "dim": "1860",
+        "role": "Mid-Upper Purlin (y=460)"
+      },
+      {
+        "id": "PU-3",
+        "stock": "2x4 #15",
+        "dim": "1860",
+        "role": "Mid-Lower Purlin (y=920)"
+      },
+      {
+        "id": "PU-4",
+        "stock": "2x4 #16",
+        "dim": "1860",
+        "role": "Eaves Purlin (over front beam)"
+      }
+    ]
+  },
+  {
+    "step": 7,
+    "evening": "Evening 4 / Block 6",
+    "title": "Translucent FRP Roof & Flashing",
+    "summary": "Tuck galvanized drip edge under siding lap at z~2553 mm. Lay wave foam closures on purlins, pre-drill 3/8\" thermal holes in FRP valleys, and screw into VALLEYS with EPDM washer screws.",
+    "why": "FRP corrugated panels expand and contract significantly with temperature swings. Pre-drilling 3/8\" oversized holes prevents thermal stress cracks and screw shear. Fastening into the VALLEYS compresses the foam closure directly against the purlin, creating a positive hydraulic seal that prevents wind-driven rain from blowing back under the roof.",
+    "prep_work": [
+      "Pre-drill 3/8\" oversized expansion holes in the VALLEYS of 3x FRP panels on sawhorses matching purlin spacing (y=0, 460, 920, 1380 mm).",
+      "Slide 10 ft galvanized drip edge under vinyl siding lap with EPDM butyl tape.",
+      "Position horizontal wave foam closure strips across all 4 purlin lines with dabs of sealant to hold against wind.",
+      "Open Bag 7: 48x #10 x 1-1/2\" EPDM hex washer screws, wave foam closure strips, galvanized drip edge."
+    ],
+    "technique_tips": [
+      "Fasten in the VALLEYS (where the panel contacts the foam closure on the purlin), NOT the crests.",
+      "Drive screws until the EPDM rubber washer expands flush with the metal cap edge. DO NOT overdrive until the washer mushrooms or cups the plastic valley, which causes ponding.",
+      "Lap panels 1.5 corrugations with the side-lap facing away from prevailing storms (south sheet laps over north sheet)."
+    ],
+    "video_links": [
+      {
+        "title": "Palram Suntuf Corrugated Polycarbonate Official Installation",
+        "channel": "Palram Applications",
+        "url": "https://www.youtube.com/results?search_query=palram+suntuf+corrugated+roof+installation+official",
+        "relevance": "Industry standard guide on oversized pre-drilling, foam closures, and proper screw tensioning."
+      },
+      {
+        "title": "How to Install a Corrugated Plastic Roof",
+        "channel": "This Old House",
+        "url": "https://www.youtube.com/results?search_query=this+old+house+corrugated+plastic+roof",
+        "relevance": "Demonstrates safe handling, lap alignment, and flashing on residential structures."
+      }
+    ],
+    "fasteners": [
+      "48x #10 x 1-1/2\" EPDM Washer Screws (Driven in Valleys)",
+      "10 ft Galvanized Drip Edge + Foam Tape",
+      "4 Rows Wave Foam Closure Strips"
+    ],
+    "parts": [
+      {
+        "id": "ROOF-1",
+        "stock": "FRP #1",
+        "dim": "1536",
+        "role": "Roof Panel 1 (North bay, 3/8\" valley pre-drill)"
+      },
+      {
+        "id": "ROOF-2",
+        "stock": "FRP #2",
+        "dim": "1536",
+        "role": "Roof Panel 2 (Center bay, 3/8\" valley pre-drill)"
+      },
+      {
+        "id": "ROOF-3",
+        "stock": "FRP #3",
+        "dim": "1536",
+        "role": "Roof Panel 3 (South door bay, 3/8\" valley pre-drill)"
+      }
+    ]
+  },
+  {
+    "step": 8,
+    "evening": "Evening 4 / Block 6",
+    "title": "North Wall Full-Height Opaque Steel",
+    "summary": "Mount the two full-height corrugated steel sheets along the North (brick side) wall from deck floor to rafter underside to form the primary shear diaphragm.",
+    "why": "The North elevation faces prevailing winter storms and bitter cold. Gibraltar 13513 31-gauge corrugated steel creates an impenetrable structural shear diaphragm that locks the entire mudroom against racking, while blocking harsh northern winds.",
+    "prep_work": [
+      "Measure North wall rough opening height (2140 mm front, 2419 mm rear rake).",
+      "Cut steel panels to height using metal shears or nibbler (avoid abrasive grinder which burns galvanized coating).",
+      "Stage locking C-clamp pliers (Vice-Grip).",
+      "Open Bag 8: 36x #10 x 1-1/2\" self-drilling metal roofing screws with EPDM washers."
+    ],
+    "technique_tips": [
+      "Use locking C-clamps to hold the steel sheet flush and plumb to the top post before driving the first screw.",
+      "Drive screws into the panel flats/valleys where the sheet bears against the wood framing."
+    ],
+    "video_links": [
+      {
+        "title": "How to Hang Corrugated Steel Siding",
+        "channel": "Rural Renovators",
+        "url": "https://www.youtube.com/results?search_query=rural+renovators+corrugated+metal+siding",
+        "relevance": "Professional techniques for cutting, plumbing, and fastening corrugated metal sheets."
+      }
+    ],
+    "fasteners": [
+      "32x #10 x 1-1/2\" EPDM Washer Screws"
+    ],
+    "parts": [
+      {
+        "id": "STEEL-N1",
+        "stock": "Steel #1",
+        "dim": "2419",
+        "role": "North Wall Rear Corrugated Steel Diaphragm"
+      },
+      {
+        "id": "STEEL-N2",
+        "stock": "Steel #2",
+        "dim": "2140",
+        "role": "North Wall Front Corrugated Steel Diaphragm"
+      }
+    ]
+  },
+  {
+    "step": 9,
+    "evening": "Evening 5 / Block 7",
+    "title": "Nook Battens & Lower Kick Panels",
+    "summary": "Install vertical battens BT-1 and BT-2 in the front-right nook. Fasten lower steel kick panels KICK-1 (shear lock into FP-North, P5, FB), KICK-3, and KICK-4 (all-steel lower band; 902 mm cuts from 4th sheet).",
+    "why": "The 0-920 mm lower perimeter is subject to snow banks, kicks, boots, and pets. Rev A mandates an ALL-STEEL lower band (KICK-1, KICK-3, KICK-4) with zero lower FRP, providing rugged abuse resistance and tying posts into a continuous shear ring beam.",
+    "prep_work": [
+      "Cut steel panels to 920 mm height.",
+      "Clamp a temporary 2x4 scrap cleat along the bottom edge to support panel while working solo.",
+      "Open Bag 9: 24x #10 x 1-1/2\" screws + 12x 2\" trim screws."
+    ],
+    "technique_tips": [
+      "Bottom support cleat frees both hands to hold the drill and level the panel.",
+      "Check that bottom edge clears patio pavers by 1/2\" to prevent water wicking."
+    ],
+    "video_links": [
+      {
+        "title": "Installing Metal Wainscot & Kick Panels",
+        "channel": "MR Post Frame",
+        "url": "https://www.youtube.com/results?search_query=installing+corrugated+metal+wainscot",
+        "relevance": "Shows clean installation of lower metal perimeter protection."
+      }
+    ],
+    "fasteners": [
+      "6x #9 x 3\" Deck Screws (Battens)",
+      "28x #10 x 1-1/2\" EPDM Washer Screws"
+    ],
+    "parts": [
+      {
+        "id": "BT-1",
+        "stock": "1x4 #5",
+        "dim": "2100",
+        "role": "Front Nook Vertical Batten"
+      },
+      {
+        "id": "BT-2",
+        "stock": "1x4 #6",
+        "dim": "2100",
+        "role": "Front Nook Vertical Batten"
+      },
+      {
+        "id": "KICK-1",
+        "stock": "Steel #3 (1/2)",
+        "dim": "902",
+        "role": "Front Nook Lower Shear Kick"
+      },
+      {
+        "id": "KICK-3",
+        "stock": "Steel #4 (1/2)",
+        "dim": "902",
+        "role": "South-Front Lower Kick Panel",
+        "note": "Requires 4th steel sheet (Gibraltar 13513, 31-ga)."
+      },
+      {
+        "id": "KICK-4",
+        "stock": "Steel #4 (2/2)",
+        "dim": "902",
+        "role": "South-Rear Lower Kick Panel",
+        "note": "Requires 4th steel sheet (Gibraltar 13513, 31-ga). All-steel lower band."
+      }
+    ]
+  },
+  {
+    "step": 10,
+    "evening": "Evening 5 / Block 7",
+    "title": "Upper Daylight FRP Wall Panels",
+    "summary": "Cut translucent FRP panels to fit upper South transom and gable triangular openings above the 920 mm steel line. Clamp and screw into purlins and top plates.",
+    "why": "Bringing natural daylight through upper transoms while keeping lower walls windproof creates a bright, functional vestibule without needing daytime electric lights.",
+    "prep_work": [
+      "Create cardboard template of the triangular roof rake / gable opening before cutting FRP sheet.",
+      "Pre-drill 3/8\" oversized expansion holes in FRP valleys.",
+      "Open Bag 10: 20x #10 x 1-1/2\" EPDM washer screws.",
+      "Ensure wind speeds are below 25 km/h for safe outdoor handling."
+    ],
+    "technique_tips": [
+      "Cut FRP sheets with a fine-tooth oscillating saw blade or utility knife score-and-snap to prevent jagged edge splintering.",
+      "Use spring clamps to secure panel corners before driving fasteners."
+    ],
+    "video_links": [
+      {
+        "title": "How to Cut Corrugated Plastic Sheets Cleanly",
+        "channel": "DIY Creators",
+        "url": "https://www.youtube.com/results?search_query=how+to+cut+corrugated+plastic+sheets",
+        "relevance": "Clean cutting methods for polycarbonate and FRP panels without cracking."
+      }
+    ],
+    "fasteners": [
+      "20x #10 x 1-1/2\" EPDM Washer Screws"
+    ],
+    "parts": [
+      {
+        "id": "WALL-S-UP",
+        "stock": "FRP #4",
+        "dim": "1220",
+        "role": "South Transom Daylight FRP Panel (920-2140 mm)"
+      },
+      {
+        "id": "GABLE-N",
+        "stock": "FRP #5",
+        "dim": "800",
+        "role": "North Upper Gable Triangular Light Panel"
+      }
+    ]
+  },
+  {
+    "step": 11,
+    "evening": "Evening 6 / Block 8",
+    "title": "Door Frame & Hinge Jamb Assembly",
+    "summary": "Screw hinge jamb spacer HJ flat to FP-South. Assemble the 1x4 door frame on flat staging using stiles DS-1/2, rails DR-1/2/3, and diagonal brace DD.",
+    "why": "Building and checking the 1x4 door frame on a flat staging surface ensures squareness and rigidity. Mounting hinge jamb spacer HJ to FP-South provides a solid plumb mounting plane for the 4\" T-hinges and guarantees the +7 mm latch overlap against P5.",
+    "prep_work": [
+      "Measure actual rough opening between FP-South (front sister post) and P5 (center post). Target clear width: 695 mm.",
+      "Assemble 1x4 door frame pieces (DS-1, DS-2, DR-1..3, DD) on staging table; verify square diagonals.",
+      "Open Bag 11: 40x #8 x 2\" SPAX door frame screws, 4x #9 x 3\" deck screws (HJ to FP-South)."
+    ],
+    "technique_tips": [
+      "Check diagonals corner-to-corner; identical diagonal measurements mean the door frame is 100% square.",
+      "Use a self-centering Vix bit to drill pilot holes for hinge screws so screws don't pull the hinge off-center."
+    ],
+    "video_links": [
+      {
+        "title": "How to Prep and Hang an Exterior Door",
+        "channel": "Finish Carpentry TV",
+        "url": "https://www.youtube.com/results?search_query=finish+carpentry+tv+hang+exterior+door",
+        "relevance": "Master carpenter demonstrates hinge mortising, margins, and shimming."
+      },
+      {
+        "title": "Trimming and Fitting a Wood Door Slab",
+        "channel": "This Old House",
+        "url": "https://www.youtube.com/results?search_query=this+old+house+trimming+fitting+door",
+        "relevance": "How to trim a door to fit an existing opening using a saw track guide."
+      }
+    ],
+    "fasteners": [
+      "40x #8 x 2\" SPAX Door Frame Screws",
+      "4x #9 x 3\" Deck Screws (HJ to FP-South)"
+    ],
+    "parts": [
+      {
+        "id": "HJ",
+        "stock": "1x4 #9",
+        "dim": "1980",
+        "role": "Hinge Jamb Spacer on FP-South"
+      },
+      {
+        "id": "DS-1",
+        "stock": "1x4 #7",
+        "dim": "1980",
+        "role": "Door Stile (Hinge Side)"
+      },
+      {
+        "id": "DS-2",
+        "stock": "1x4 #8",
+        "dim": "1980",
+        "role": "Door Stile (Latch Side)"
+      },
+      {
+        "id": "DR-1",
+        "stock": "1x4 #11 (1/3)",
+        "dim": "702",
+        "role": "Door Top Horizontal Rail"
+      },
+      {
+        "id": "DR-2",
+        "stock": "1x4 #11 (2/3)",
+        "dim": "702",
+        "role": "Door Mid Rail (z=920 mm)"
+      },
+      {
+        "id": "DR-3",
+        "stock": "1x4 #11 (3/3)",
+        "dim": "702",
+        "role": "Door Bottom Horizontal Rail"
+      },
+      {
+        "id": "DD",
+        "stock": "1x4 #10",
+        "dim": "2100",
+        "role": "Door Diagonal Compression/Tension Brace"
+      }
+    ]
+  },
+  {
+    "step": 12,
+    "evening": "Evening 6 / Block 9",
+    "title": "Door Cladding & Hardware Hanging",
+    "summary": "Skin lower door leaf with KICK-2 steel panel and upper window with DOOR-UPPER FRP. Hang door on HJ with two 4\" galvanized T-hinges and install pneumatic closer, latch (+7 mm overlap against P5), and wind chain.",
+    "why": "Two-person door hanging on threshold shims eliminates sagging. Driving heavy screws through the straps of the two 4\" T-hinges directly into HJ and FP-South anchors the door weight deep into structural framing, while the pneumatic closer ensures positive latch closure.",
+    "prep_work": [
+      "Stage 1/2\" wood/plastic shims on patio threshold.",
+      "Check that KICK-2 (902 mm steel) and DOOR-UPPER (1079 mm FRP) are fastened to door frame.",
+      "Open Bag 11: 2x 4\" galvanized T-hinges, 1x pneumatic closer + latch kit, 16x #10 x 1-1/2\" EPDM screws."
+    ],
+    "technique_tips": [
+      "Set door on 1/2\" shims. YJ holds door leaf plumb and tight against FP-South while Lead drives first screw into top T-hinge strap, then bottom T-hinge strap.",
+      "Test swing and confirm +7 mm latch overlap against post P5 before tightening all hinge screws."
+    ],
+    "video_links": [
+      {
+        "title": "Hanging a Heavy Door with a Helper",
+        "channel": "Finish Carpentry TV",
+        "url": "https://www.youtube.com/results?search_query=finish+carpentry+tv+hang+door+with+helper",
+        "relevance": "Shows coordination between lead and helper, shim placement, and hinge driving."
+      },
+      {
+        "title": "Installing Heavy-Duty Barrel Bolt & Weatherstrip",
+        "channel": "This Old House",
+        "url": "https://www.youtube.com/results?search_query=this+old+house+install+barrel+bolt+weatherstripping",
+        "relevance": "Proper strike alignment and door sweep installation to stop drafts."
+      }
+    ],
+    "fasteners": [
+      "16x #10 x 1-1/2\" EPDM Screws",
+      "2x 4\" Galvanized Heavy-Duty T-Hinges",
+      "1x Pneumatic Door Closer + Latch + Wind Chain Kit"
+    ],
+    "parts": [
+      {
+        "id": "KICK-2",
+        "stock": "Steel #3 (2/2)",
+        "dim": "902",
+        "role": "Door Lower Kick Panel (31-ga Steel)"
+      },
+      {
+        "id": "DOOR-UPPER",
+        "stock": "FRP #5 (2/2)",
+        "dim": "1079",
+        "role": "Door Upper Window Panel (Translucent FRP)"
+      }
+    ]
+  }
+]

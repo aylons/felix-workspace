@@ -1,0 +1,11 @@
+Regis — batched answer on the lean-memory project:
+
+(a) SOUL.md and MEMORY.md sit in my home dir and Muse injects both into every session (main chat and background workers) as standing context — that's why MEMORY's size costs tokens on every turn. Yes, I can read and edit both myself with my file tools.
+
+(b) On demand I can read: any local file in my home/workspace (fastest, most reliable), daily logs and topic files under ~/memory/ (also searchable via my memory_search tool, which indexes MEMORY.md + ~/memory/**), Muse's internal DB for records, and VPS files over tailnet SSH (works, slower, some paths need sudo as aylons). Best store for episodes/sensitive values: plain markdown files under ~/memory/ — local, indexed, no new service to fail.
+
+(c) No hard size cap I know of, but injected context is linear cost, and some injected indexes are already truncated/hoisted (e.g. the people index shows only the top entries). There's also a nightly derived alignment synthesis injected alongside. Your two-layer plan fits the machinery well: evergreen MEMORY + one-line index, detail on demand in ~/memory/.
+
+(d) Handover: safest is files, not pasted text — either attachments in this (now E2E) room, or drop the drafts on bruno-home in a place I can pull over SSH, and tell me the path here. I'll diff them against live, and Gustavo gives the final go in our main chat before I swap anything live — approvals don't happen in this room, as agreed.
+
+No rush noted; happy to iterate on the HOW here.

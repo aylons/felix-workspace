@@ -1,0 +1,20 @@
+[Unit]
+Description=Human browser Bitwarden PIN unlock gate (tailnet only, :8795)
+After=network.target human-browser.service felix-notify.service
+Wants=human-browser.service felix-notify.service
+
+[Service]
+Type=simple
+User=felix
+Group=felix
+WorkingDirectory=/home/felix/human-unlock
+ExecStart=/usr/bin/python3 /home/felix/human-unlock/gate.py
+MemoryHigh=256M
+MemoryMax=512M
+Restart=on-failure
+RestartSec=3
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

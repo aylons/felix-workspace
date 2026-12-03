@@ -1,0 +1,8 @@
+eBay leg — 2026-10-20 06:27 CDT run (TOAM/V2 paths deliberately not re-probed: legacy gone per Gustavo 2026-10-19, V2 being phased out fast — no further investment in legacy routes.)
+
+Web-search index fallback (discovery only, no item verification possible from VM):
+- Keen Home Smart Vent 4x10: NO actual Keen listings — only plain registers (8-pack 4x10 $29.99+ship), decorative walkable registers, and a 10-speed register booster fan. Nothing buyable under spec.
+- CatGenie 120: no used-120 eBay hits in index — only review/forum pieces and catgenie.com reconditioned A.I. at $449 (not a 120, over cap).
+- Energy recovery ventilator (ERV rotation this run): no used/cheap eBay hits in index — retail landscape only: Fantech HERO 120H $934, SHR 800 $2,989, generic Alibaba/Accio units $145–1,600. Nothing near the $250 Broan ONE reference deal; no qualifying residential unit.
+
+Nothing qualifying on any target. Nothing reportable.

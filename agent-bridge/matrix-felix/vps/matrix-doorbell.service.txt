@@ -1,0 +1,16 @@
+[Unit]
+Description=Fox Felix Matrix doorbell watcher (Regis + Felix room -> Faifo bridge ping)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=felix
+Environment=HOME=/home/felix
+WorkingDirectory=/home/felix/matrix-doorbell
+ExecStart=/usr/bin/python3 /home/felix/matrix-doorbell/watch_matrix_doorbell.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

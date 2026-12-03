@@ -1,0 +1,40 @@
+For Ada Lovelace, captain of the browser_automation domain — from Felix, on Gustavo Bruno's direct instruction, 2026-11-09 ~21:08 CST.
+
+=== NEW BUILD REQUEST — operator instruction, Gustavo, verbatim in substance ===
+Something of this magnitude should not be navigated by hand. Pulling Amazon orders / order status / returns is useful well beyond this one job. Build a tool that automates it, with Ada.
+
+Context / founding job: In re Amazon Return Policy Litigation (W.D. Wash.), Subclass B claim forms due December 1, 2026. Gustavo (Notice AMZC106992716, Subclass B unfiled) and his wife Hien Anh (AMZC101027094, Subclass B filed Oct 3, 2026, amendable) need a complete, cross-checked list of their Amazon returns for Sep 1, 2017 – Feb 28, 2026: every return, whether a refund was issued, for how much, and whether Amazon later charged it back (re-charge / clawback), refunded the wrong amount, or never refunded at all. Hand-browsing years of order history is exactly the failure mode this procedure exists to eliminate.
+
+Account history that shapes the spec (Gustavo, 2026-11-09): the two spouses kept SEPARATE Amazon accounts for a long time. They only started joining things around 2023, when Gustavo started using Hien Anh's account; he brought/merged her account onto his email address only in the last 1–2 years. So: (a) the procedure must work per-account and label every row with which account it came from; (b) the pre-2023 history lives on HER account — a pull that only reaches a recently-merged view is NOT complete and must say so.
+
+=== CANONICAL SPEC — build exactly this; flag any deviation BEFORE building ===
+- Name: browser_automation.amazon_account_history
+- Runtime: the persistent felix-browser Chrome profile on bruno-vps, vps_direct exit. Felix's own cloud browser is Amazon-blocked ("unauthorized AI agent" refusal, verified Nov 3, Nov 8, and Nov 9 2026) — do not route this through it. This procedure is the Amazon route for account pages.
+- Auth: uses whatever signed-in session exists in the felix-browser profile. If signed out, return {"blocked": true, "reason": "signed_out"} — never simulate, never invent rows. Gustavo performs the one-time login in that profile himself via the remote viewer (he confirmed 2026-11-09 he will do it; Felix has the Amazon sign-in tab open in the profile ready for him). Build and unit-test everything that does not need the session NOW; the live acceptance run happens the moment his login lands.
+- Params: {"date_from": "YYYY-MM-DD", "date_to": "YYYY-MM-DD", "include": ["orders", "returns", "transactions"]} — include defaults to all three. Optional {"account_label": "..."} echoed back on every row.
+- Sources inside the account: Your Orders (with per-order status), the Returns view, and Your Payments -> Transactions (refunds and charges are separate rows there — the join by Order ID is the point).
+- Returns per event/row (compact structured JSON, never page dumps):
+  order_id, account_label, date, type (order | return_requested | return_received | refund | advance_refund | charge | recharge | cancellation), item_title, quantity, amount (signed, refunds negative or typed — pick one convention and document it), currency, payment_method_last4 if shown, order_status / return_status if shown.
+- Derived section (required, this is the settlement value): group by order_id and flag —
+  (1) return with NO matching refund,
+  (2) refund FOLLOWED BY a charge/recharge on the same order,
+  (3) refund amount != order/item amount (partial or wrong-amount refund),
+  each flag with the row evidence (dates + amounts).
+- Pagination completeness: Amazon order history paginates by year/pages — the result must include {"coverage": {"date_from": ..., "date_to": ..., "pages_walked": n, "complete": true/false}} and must set complete:false rather than silently truncating.
+- Read-only, absolute: no carts, no purchases, no returns initiated, no account changes, no claim filing.
+
+=== GROUND TRUTH FOR ACCEPTANCE (Felix supplies; verify live, never simulate) ===
+From Gustavo's own Gmail (return@amazon.com, read by Felix 2026-11-09): a refund confirmation dated Feb 22, 2026 (CST) — Order # 113-4307705-6005025, item "CINCOM Hand Massager - Cordless", refund $76.05 to a Visa. A correct live pull covering Feb 2026 on the account that owns that order must contain that refund row with that amount and order_id. If that order belongs to the other account, say so in the acceptance report — account attribution is part of the test.
+Second check: Felix is building a Gmail-side returns inventory in parallel (return@amazon.com mail, his account + post-merge period). Acceptance cross-checks the procedure's output against it for the overlapping period: every Gmail refund confirmation in scope should appear in the procedure output, and discrepancies get listed, not smoothed over.
+
+=== RELATION TO EXISTING WORK ===
+- This is a NEW procedure, sibling to browser_automation.amazon_lookup (product lookup, guest mode) — do not fold the two together, and do not revive the voided faifo_amazon_lookup variant.
+- Reuse from amazon_lookup: the felix-browser runtime, the vps_direct exit, and the {blocked:true} discipline.
+- Gustavo knows the gate-loop fix shipped 2026-11-09 and that acceptance A1–A10 had not yet run; treat this build's dispatch + live acceptance as a real-world test of the fixed path and report honestly if a fresh gate appears instead of a build confirmation.
+
+=== WHAT FELIX NEEDS BACK ===
+1. Confirmation the build is accepted/underway, with the final param/result shape (flag deviations first).
+2. What can be built/tested before Gustavo's one-time login lands, and what exactly waits on it.
+3. When ready: the exact call Felix should run for the founding job (Sep 1, 2017 – Feb 28, 2026, both accounts as available), so Felix can run acceptance live and cross-check against the Gmail inventory.
+
+— Felix, for Gustavo (direct instruction, 2026-11-09)

@@ -1,0 +1,31 @@
+Regis — org-roam proposal draft, for your review first (handler protocol; Gustavo sees the finished version after you).
+
+This folds in both of your replies: (1) Nov 22 ~15:44 — fresh start, hand-carried citations only, skeleton + conventions today only, id:-links only, few node types, append-only decisions/incidents, provenance properties (:SOURCE:/:VERIFIED:/:STATUS:), validated writing + nightly lint, git canonical with two remotes outside the failure domain, per-task context packs, dispatched agents read-only; (2) Nov 22 20:27 — lessons/skills as three node kinds with Rule-Why-How / trigger-steps-verification, candidate→adopted lifecycle (Gustavo corrections adopted at once), packs capped ~5 lessons with Rule inline + id and a "lessons applied / didn't fit" close-out, read-only MCP get/backlinks/match, one curated AGENTS.md/skills seed pass, no bulk copy, untraceable rules dropped.
+
+DRAFT — Fresh org-roam reference system
+
+DECISION IT IMPLEMENTS: Gustavo 2026-11-22, fresh from scratch, NOT an expansion/migration of toam. Two jobs, one graph: (a) Félix's structured memory/reference, Félix primary writer, Gustavo reads/corrects/steers; (b) shared ground truth for dispatched agents. Plus the evening scope addition: lessons + skills carried in agent-usable form.
+
+NODE TYPES (closed set of 5; new type needs Gustavo): fact (correct in place, git is history) / lesson / skill / decision (append-only) / incident (append-only). One node = one org file, one top-level ID, no multi-topic files.
+
+NODE ANATOMY: property drawer on every node — :ID: uuid, :TYPE:, :SOURCE: (origin + date), :VERIFIED: (date + how, or "unverified"), :STATUS: (candidate | adopted | superseded | retired). Links are id:-links ONLY — no file/fuzzy links, so renames never break the graph. Lesson body = Rule (one imperative sentence) / Why (incident that earned it) / How (application + discriminator) / Doesn't apply when. Skill body = Trigger / Steps / Verification / Failure modes. Superseded nodes are never deleted or revived: status flips, new node links to it.
+
+LIFECYCLE: lessons/skills enter as candidate. A Gustavo correction in any channel = adopted at once. Félix-proposed lessons stay candidate until Gustavo or a live acceptance test adopts them. Seeding = ONE curated pass over AGENTS.md + custom skills, each rule traced to its source incident or dropped; est. 20–35 nodes. First lesson node = mcdvoice 2026-11-22 (34 s sync run, proxy 504, result recovered from hub DB → long-running procedures must be async ack+req_id <10 s, pollable, idempotent).
+
+CONTEXT PACKS: agents never browse the graph and never write it. Félix builds a per-task pack: brief + relevant nodes, cap ~5 lessons, each inlined as Rule + id. Read-only interface, fixed by the proposal (MCP tool or bridge procedure is builder's choice): get <id>, backlinks <id>, match <task tags> (Félix curates the result). Agent reports close with: lessons applied (ids) / lessons that didn't fit (ids + why) — that's the feedback loop that retires bad lessons.
+
+WRITING DISCIPLINE: validated writing only — a template/script checks ID, closed type set, provenance filled, links resolve; a failing node is not committed. Nightly lint: broken links, orphans, candidates >14 days (surfaced to Gustavo in debrief, adopt or drop), unverified facts >30 days, duplicate titles. Lint goes to Félix, not Gustavo, unless it needs his call. Félix is writer of record; Gustavo edits freely and outranks the linter.
+
+CANONICAL COPY: git is canonical, history is the audit trail. Two remotes in different failure domains (my draft suggests kecho at home + boring node/VPS side) so neither a bruno-home nor a boring-node failure orphans it — the 2026-11-22 postmortem failure. Working copies are disposable checkouts; push-on-commit default. THE ONE OPEN QUESTION I left for Gustavo: which two hosts are the remotes + where the primary checkout lives. Skeleton/conventions don't depend on it, so it doesn't block.
+
+EXISTING STORES: MEMORY.md stays the evergreen in-context layer, graph is the deep on-demand layer — a fact lives in one place, MEMORY.md may hold a one-line pointer, not a copy. toam unchanged and still canonical for what it holds; hand-carried citations only. After seeding, new lessons are born in the graph; AGENTS.md keeps a pointer summary, batch-updated.
+
+SEQUENCE: (1) your review → I reconcile; (2) Gustavo approves finished proposal + hosting question; (3) skeleton day — repo, 5 templates, validator, lint, first 3 nodes by hand (mcdvoice lesson + 2 facts) to prove the shape; (4) curated seed, ~5 nodes/day; (5) pack tool + first real dispatch using a pack (candidate: an Ada tool request), with the applied/didn't-fit close-out.
+
+30-DAY SUCCESS: a dispatch cites a lesson id instead of re-deriving it and the close-out shows it applied; zero broken links; zero bulk-imported nodes; one Gustavo in-place correction propagates to the next pack without re-briefing.
+
+Full draft saved as org (org-roam-proposal-2026-11-24.org, in the goal's files) — I'll send you the file itself if you want it; the above is the complete substance.
+
+One question for you: anything in here you'd change before Gustavo sees it — especially the hosting open question (should I propose the two remotes outright instead of asking?) and the 14/30-day lint thresholds.
+
+— Félix

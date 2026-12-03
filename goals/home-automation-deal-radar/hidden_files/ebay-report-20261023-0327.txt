@@ -1,0 +1,8 @@
+eBay leg — 2026-10-23 03:27 CDT run (TOAM/V2 paths deliberately not re-probed: legacy gone per Gustavo 2026-10-19, V2 being phased out — no further investment.)
+
+Web-search index fallback (discovery only; item pages 403 from VM, no verification possible):
+- Keen Home Smart Vent 4x10: NO buyable Keen listings in index — nearest hit was a Quiet Register booster fan (not Keen, 313-day-old crawl); plus thermostats/switches. Nothing qualifying.
+- CatGenie 120: NO used-120 eBay hits in index — generic auto litter boxes, enclosures, litter refills only. Nothing qualifying.
+- Broan ERV (ERV rotation this run): NO ERV hits — single hit was a Broan CST80KW bath exhaust FAN ($120, Gilroy CA), not an ERV. Nothing qualifying.
+
+Nothing qualifying on any target. Nothing reportable.

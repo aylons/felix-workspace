@@ -1,0 +1,9 @@
+16:31:03 session 198fe3d3-999f-4bd7-9cfb-ca9f1d79f21b started
+16:31:03 dump: url=about:blank title= els=0 err=None
+16:31:19 cmd: {'op': 'goto', 'url': 'https://surveys.accelerantresearch.com/s3/92bfc698d466', 'settle': 6}
+16:31:25 dump: url=https://surveys.accelerantresearch.com/s3/92bfc698d466 title=Accelerant Research Survey els=19 err=None
+16:31:41 cmd: {'op': 'click', 'i': 18, 'settle': 6}
+16:31:47 dump: url=https://surveys.accelerantresearch.com/s3/92bfc698d466 title=Accelerant Research Survey els=15 err=None
+16:31:59 cmd: {'op': 'eval', 'script': 'return JSON.stringify({iframes:[...document.querySelectorAll("iframe")].map(f=>({src:(f.src||"").slice(0,120),title:f.title||""})), scripts:[...document.querySelectorAll("script")].map(s=>s.src||"").filter(s=>/recaptcha|gstatic|captcha/i.test(s)).slice(0,5), bodyHasRecaptcha:/recaptcha/i.test(document.body.innerHTML)});', 'settle': 1}
+16:31:59 eval result: {"iframes":[{"src":"https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LevkosUAAAAAIXZ5HD7_yT7ArH03t4wFPPFlrAO&co=aHR0cHM6Ly9zdXJ2ZXlzLmFj","title":"reCAPTCHA"},{"src":"","title":""},{"src":"https://www.google.com/recaptcha/api2/bframe?hl=en&v=0lEGiwO4Qwx5R9ArxUy0mBpf&k=6LevkosUAAAAAIXZ5HD7_yT7ArH03t4wFPPFlrAO","title":"recaptcha challenge expires in two minutes"}],"scripts":["https://www.gstatic.com/recaptcha/releases/0lEGiwO4Qwx5R9ArxUy0mBpf/recaptcha__en.js","https://www.google.com/recaptch
+16:32:00 dump: url=https://surveys.accelerantresearch.com/s3/92bfc698d466 title=Accelerant Research Survey els=15 err=None

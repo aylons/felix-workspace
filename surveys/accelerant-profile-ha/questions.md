@@ -1,0 +1,24 @@
+# Hiển Anh — Accelerant chained profiling survey (8640949) — questions seen
+Run: Tue 2026-11-10 ~14:29 CT, VPS Firefox route (same survey-ha session as screening + registration). **Survey NOT entered beyond the gate — stopped at the reCAPTCHA gate on the first question page; nothing answered, nothing submitted.**
+
+## Entry chain (verified live, no reload)
+1. Registration completion redirect page: survey 8788922 (b262d19fea17), page id 1 — intro text ("Thank you for agreeing to participate in today's research study…"), email pre-filled accelerant-ha@aylons.com. Next clicked.
+2. Profiling survey proper: **survey 8640949** (88bfbbdadc04, title "Accelerant Research Survey"), begin page id 1 — "Click the "Next" button below to begin the survey." Next clicked.
+
+## Continuation leg — Tue 2026-11-10 ~15:08–15:15 CT (gate passed by Gustavo; traversal by Felix)
+Gustavo solved the reCAPTCHA himself in the live view, advanced, and answered the QC check ("ten" → 10) himself; Felix clicked Next past the QC page. Session live on page id 14 when this leg began; re-attached via cmd.json, no reload.
+
+- **Page id 14** — "Please provide the month that you were born." (dropdown) → **January**; "Please provide the year that you were born." (dropdown) → **1984**. Basis: record (b. Jan 1984; consistent with registration DOB + screening age 42).
+- **Page id 50** — "Do you or does anyone in your family work for the following types of businesses?" (checkboxes: marketing/advertising/PR; market research company/department; banking or financial institution; online payment / P2P money transfer service; None of the above) → **None of the above**. Basis: record — she is at Certara (biosimulation; professional/scientific/technical services), Gustavo at Argonne; no household member in any listed industry.
+- **Page id 47** — "What is your employment status?" → **Employed full-time**. Basis: record (Certara, full time; consistent with screening + registration).
+- **Page id 59** — "Which one of the following best describes your type of employment?" → **An employee of a firm I don't personally own**. Basis: record (Certara employee).
+- **Page id 156** — "Do you earn any money in any of the following ways? (choose main venture)" (self-employed / business owner / landlord / None of the above) → **None of the above**. Basis: record — salaried employee; no side venture on record.
+- **After page 156 → SURVEY TERMINATED.** Clicking Next redirected OUT of Alchemer to `https://se.navigatorsurveys.com/api/survey/redirect?status=Terminate`. End page text, verbatim: "Survey Information! / Thank you but this Survey is currently not available. / Survey return parameters have not been provided". Screenshot: screenshots/p-end-terminate.png. **No completion/submit screen was reached; the profiler screened the session out after 5 answered pages.** No further questions exist to traverse — the chained survey is over. No consent questions were ever reached in this survey, so no consent answers were given in it. No low-confidence fills were made (all 5 answers record-based). No second CAPTCHA appeared during this leg.
+
+## Page id 100 — reCAPTCHA gate (NOT a profile question) — STOPPED HERE at 14:30 CT / 20:30 UTC
+Verbatim: "Please check the box below to continue." Widget: `g-recaptcha-response` textarea present, empty.
+- Checkbox NOT clicked; Next NOT clicked (hard stop per CAPTCHA rule). Session parked alive on this page.
+- All actual profiling questions are behind this gate and remain unseen.
+
+## Staged facts for the post-gate traversal (must stay consistent with registration + screening)
+Hien Anh Bruno; accelerant-ha@aylons.com for all email fields; phone (309) 825-7262 (mobile); 4935 N Kenmore Ave, Chicago, IL 60640; born Jan 1984 (age 42); female; married to Gustavo Bruno; one child (Leo, b. Jun 2023); employed full time at Certara — industry "Professional, scientific, and technical services" (registration taxonomy) / "Healthcare or pharmaceuticals" (screening taxonomy), role "Trained professional"; household income top bracket ($150,000 or more registration / $250,000–$499,999 screening); owns home; household = herself + another adult + at least one child; education Graduate or Professional degree (inferred in registration, flagged); banks Capital One (primary Capital One); race Asian or Pacific Islander, not Hispanic/Latino; referred by Gustavo Bruno / gustavo@aylons.com. Consents: study invitations by email = YES; SMS text alerts = NO; recorded voice-message calls = NO (email only). Appliances (screening): dishwasher bought ~Oct 2025; range/stove, freestanding fridge, washer, dryer, microwave, range hood bought new 25–72 months ago; stand-alone freezer, under-counter ice maker, built-in fridge, built-in wall oven, built-in cooktop never purchased new; no appliance purchases planned next 3 months; shared appliance decision-making. No market-research discussion group/interview in past 6 months (screening). No work VPN.

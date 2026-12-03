@@ -1,0 +1,46 @@
+{
+  "check_date_local": "2026-11-24",
+  "scheduled_for": "2026-11-24T09:24:00-06:00",
+  "query": {
+    "time_usage_started": "2026-11-01T00:00:00.000Z",
+    "time_usage_ended_requested": "2026-11-25T00:00:00.000Z",
+    "granularity": "MONTHLY",
+    "query_type": "COST+USAGE",
+    "group_by": [
+      "service"
+    ]
+  },
+  "result_total_cost_usd": 0.0,
+  "cost_breakdown": [
+    {
+      "service": "Compute",
+      "computed_amount": 0.0
+    },
+    {
+      "service": "Block Storage",
+      "computed_amount": 0.0
+    },
+    {
+      "service": "Object Storage",
+      "computed_amount": 0.0
+    },
+    {
+      "service": "Virtual Cloud Network",
+      "computed_amount": 0.0
+    },
+    {
+      "service": "Telemetry",
+      "computed_amount": 0.0
+    }
+  ],
+  "usage_compute": {
+    "ocpu_hours": 1397.6825,
+    "gb_hours": 8386.0975,
+    "pct_halved_ocpu": 93.18,
+    "pct_halved_gb": 93.18,
+    "pct_full_ocpu": 46.59,
+    "pct_full_gb": 46.59,
+    "crossed_halved_both": false
+  },
+  "note": "All services $0.00. Quantities up from 1301.68 OCPU-h / 7810.10 GB-h on Nov 23 to 1397.68 / 8386.10, at 93.18% of both halved buckets (1500 / 9000), not yet crossed. No verdict, no message to Gustavo per corrected logic. Data may lag 24-48h."
+}

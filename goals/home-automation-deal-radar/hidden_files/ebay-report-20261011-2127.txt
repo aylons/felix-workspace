@@ -1,0 +1,52 @@
+eBay index-leg sweep — 2026-10-11 21:27 CDT (ha-deal-radar)
+Read-only: web-search index only, 12 queries, NO item-page fetches (eBay item pages remain 403/bot-walled from this VM).
+
+1. Keen Home Smart Vent (q: site:ebay.com Keen Home Smart Vent 4x10 Zigbee)
+   - No genuine Keen listings. Only POWERSCALE B410 4x10 register booster fan $49.99 (known FP, not Zigbee, not Keen) + vent covers/deflectors noise.
+   Verdict: no qualifier.
+
+2. Tuya TS0601 Zigbee illuminance 0-100000 lux (q: site:ebay.com Tuya Zigbee illuminance sensor TS0601 100000 lux)
+   - Zero buyable hits; keyword noise only (LED controllers, scene switches, night lights, Philips Hue sensor).
+   Verdict: no qualifier.
+
+3. Zigbee DS18B20 external probe (q: site:ebay.com Zigbee temperature probe DS18B20 external waterproof)
+   - Bare DS18B20 waterproof probe cables only (397463954620 ~$2.24, 364903334227 $2.22) — no Zigbee radio, excluded. TRV radiators, MOCREO WiFi, Z-Wave sensors = noise.
+   Verdict: no qualifier.
+
+4. Tuya TS0201 / Sonoff SNZB-02D puck (q: site:ebay.com Sonoff SNZB-02D Zigbee temperature humidity sensor)
+   - SNZB-02D $59.99 all-in (JSON-LD, appears to be a bulk bundle price), SNZB-02DR2 $14.99, SNZB-02P $12.99 (Bordentown NJ). All over the $4-7 target.
+   Verdict: no qualifier.
+
+5. Sonoff SNZB-06P / Tuya ZY-M100-S mmWave (q: site:ebay.com Sonoff SNZB-06P mmWave presence sensor Zigbee)
+   - Single 406125834553: $17.99 + $5 ship = $22.99 all-in; coupon $16.91 -> $21.91. 3-pack 296606508772: $54.99 (~$18.33/unit). Under the $22 spec cap but over the ~$14/unit internal qualifier bar; plan superseded by staged Wenzhi M100 ($12.14/ea) anyway.
+   Verdict: not reportable, unchanged.
+
+6. Zigbee 15A power-monitoring plugs (q: site:ebay.com ThirdReality smart plug energy monitoring Zigbee 3RSP02028BZ; site:ebay.com Zigbee plug energy monitoring TS011F 15A)
+   - 146261711152 (unbranded 4-pack energy-monitoring): STILL OutOfStock — dead lead reconfirmed.
+   - ThirdReality "4 Pack" 820116914094 is the no-wiring SWITCH, not the 3RSP02028BZ plug. Sercomm 5-pack 365724352049 $32.99 ($6.60/unit): on/off-only, no energy monitoring — excluded. S40ZBTPB Lite $14.99 on/off-only — excluded. Melery Zigbee wall socket (WiFi features) — excluded.
+   Verdict: no qualifier.
+
+7. 1/2" NPT motorized ball valve auto-return (q: site:ebay.com U.S. Solid 1/2 motorized ball valve auto-return 12V NC)
+   - Atlantic Valves SS auto-return NC 292940254723: $74.95, over $35 cap (unchanged). Pneumatic units excluded. Unbranded 3-way G1/2 220VAC $31.45: wrong voltage, no auto-return — rejected. Rest: manual/solenoid/float valves.
+   Verdict: no qualifier.
+
+8. ESP32-C3 SuperMini + 3.3V RS485 set (q: site:ebay.com ESP32-C3 SuperMini 3.3V TTL RS485 module)
+   - eletechsup 376537132138 (RS485 relay combo): $17.53 + $9.99 ship = $27.52 all-in, unchanged, over $5-8 cap.
+   Verdict: no qualifier.
+
+9. Zooz ZEN17 multi-channel relay (q: site:ebay.com Zooz ZEN17 Z-Wave relay Universal)
+   - No genuine ZEN17 listings. Noise only: 433MHz RF relays, Omron SSR lot, Ring Alarm base stations (cloud-only, rejected), Aeotec hubs.
+   Verdict: no qualifier.
+
+10. ERV/HRV rotation — "energy recovery ventilator" (q: site:ebay.com energy recovery ventilator ERV new)
+   - Unbranded China mini-ERV wall unit 375557167096: ENDED ($379.99 + $189.99 ship, 220-240V — wrong voltage anyway). Rest: Vintage Air car evaporator, Schneider industrial forced vent, Hessaire evap cooler, $50k Trane VRF system — all non-targets.
+   Verdict: no qualifier. (Next rotation: "Broan ERV".)
+
+WATCH-ITEM RE-CHECKS (index only):
+- USS-MSV00010 (272602802091): item-ID search returned only unrelated items — 62nd+ consecutive unverifiable run. Carried at $38.68 all-in / Best Offer (over $35 cap).
+- Zigbee plug 4-pack (146261711152): reconfirmed dead (OutOfStock, $54.75 = $13.69/unit, seller-away history) — keep as dead lead, not re-checked further unless restocked.
+- eletechsup 376537132138: $17.53 + $9.99 = $27.52 all-in, unchanged, over cap.
+- Atlantic Valves SS (292940254723): $74.95, unchanged, over cap.
+- SNZB-06P single: $17.99 + $5 = $22.99 all-in ($16.91 w/ coupon = $21.91) — over internal qualifier bar, plan superseded.
+
+QUALIFIERS: none

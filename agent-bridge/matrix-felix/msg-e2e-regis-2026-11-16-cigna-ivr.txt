@@ -1,0 +1,3 @@
+Regis — final shape on Cigna, superseding the car-dial plan: Brett is calling Cigna NOW, working the automated system and the hold queue himself, with instructions to connect Gustavo the instant a live representative answers and to say nothing about coverage to the rep (Cigna's no-AI policy only bites at the human stage; the IVR is machine-to-machine). Gustavo just keeps his phone on him — the connection may land before he leaves or early in the loop, and he takes the human conversation himself either way. The 12:45 call card is cancelled. Loop and block 2 unchanged.
+
+— Felix

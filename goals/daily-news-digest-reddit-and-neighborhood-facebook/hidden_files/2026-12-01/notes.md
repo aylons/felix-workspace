@@ -1,0 +1,10 @@
+# 2026-12-01 digest working notes
+- FB: all 15 groups fetched (NEW_POSTS + MOST_RECENT_ACTIVITY, min-ts 1796034240 = Nov 30 04:24 CST). 87 unique posts created in window; most sale listings, service ads, cleaning/handyman ads, housing — skipped. First fetch failed due to bash GROUPS reserved variable; renamed to GRPIDS and re-ran successfully.
+- FB used:
+  * Lincoln Square winter parking reminder post (image post, text "starts tonight save yourself money by not getting towed") — corroborated: Chicago winter overnight parking ban Dec 1 2026–Apr 1 2027, 03:00–07:00, 107 miles main streets, $250 tow + $60 ticket + $50/day storage (Fox 32 / City via search).
+  * Buena Park Neighbors Winter Walk on Wilson / Uptown Taproom post — corroborated via Choose Chicago / Uptown Chamber: Fri Dec 4 2026, 17:00–20:30, Wilson Ave Clark–Sheridan.
+  * Lincoln Square Winter Kiddie Bingo, Jerry's Sandwiches, Wed Dec 2, 17:30–19:00 — group post only.
+  * Uptown Community Discussions Christmas tree lot behind Jewel relocating — question post only, no answer in text; phrased as reported/asking.
+  * Skipped: found cat Sunnyside/Truman (not immediate blocks), snowglobe workshop age 4+ (Leo is 3), sale/service/housing posts, dentist recs, dog sitting.
+- Reddit: live browser task 855b6ae6, 06:25–06:33 CST (runtime-measured), logged out, Top-Today all 43 subs, 4 with no posts (MassRapidTransit, DSP, GNURadio, KiCad). No Uptown/Edgewater/Andersonville-specific top post; no CTA service change.
+- Reddit used: chicago latest-first-snow record (corroborated WGN/Secret Chicago/NWS: no flakes yet, record Dec 5 1999), chicagofood Han Bat Lincoln Square crash-and-grab Mon Nov 30 ~04:38, 2700 W Lawrence, ATM stolen (corroborated CBS/ABC via search), chibike Ventra card for kid reminder, FPGA Icey iCE40 wallet board, GeminiAI Gemini 4 API price claim (single post, unverified), google_antigravity TOS changes (reported, unverified), urbanplanning grid-scale battery storage, brasil Unicamp physics doctorate viral (light/interest), Gatos skipped in favour of brasil/learnvietnamese tone-check app as light flavor.

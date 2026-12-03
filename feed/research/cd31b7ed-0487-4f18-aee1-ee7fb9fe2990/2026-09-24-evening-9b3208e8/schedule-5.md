@@ -1,0 +1,8 @@
+Beat: schedule
+Angle: Evening look-ahead on Google Calendar for Friday 2026-09-25: check for the planned Glenview pickup window for the $60 Homegear 110" screen, flag any conflicts, and note timing implications for a round trip from Uptown Chicago (4935 N Kenmore Ave). File only what's on the calendar and what conflicts.
+
+## Finding 1
+No Glenview pickup window is on the calendar for Friday 2026-09-25. A calendar read (agenda across all visible calendars, run the evening of Thursday 2026-09-24) shows no event for the planned pickup of the $60 Homegear 110-inch motorized screen from Junhui Luo: the pickup exists only as a pending arrangement awaiting the seller's reply on the screen's condition, with no time blocked on the calendar. If the seller confirms, a window still needs to be set, and it will have to fit around a heavily booked Friday.
+
+## Finding 2
+Friday 2026-09-25 is fully booked from 9:00 am through 1:30 pm, leaving no daytime slot for a Glenview pickup round trip. The calendar shows, all times America/Chicago: "Certara & Airfield Medicines, Follow on Meeting" 9:00–10:00 am (Microsoft Teams), "Diagnostics regular meeting" 10:30–11:30 am (#401 B2100-T), "Cooking/Meditation" 11:30 am–12:30 pm (Microsoft Teams), then a dentist appointment at American Dental Associates, 1610 W Fullerton Ave, 12:30–1:30 pm (entered on two calendars). There is also an all-day reminder to submit the weekly timesheet. Nothing is scheduled after 1:30 pm, so a Friday evening pickup is the feasible window once the seller confirms; any daytime run would collide with the morning meetings or the dentist appointment. Glenview is a drive north of Uptown Chicago, so the round trip needs a clear block of evening time.

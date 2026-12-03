@@ -1,0 +1,100 @@
+plug_thirdreality: NO REQ ID stdout=HTTP 504 <html>
+<head><title>504 Gateway Time-out</title></head>
+<body>
+<center><h1>504 Gateway Time-out</h1></center>
+<hr><center>nginx/1.24.0 (Ubuntu)</center>
+</body>
+</html>
+
+
+plug_sonoff: NO REQ ID stdout=HTTP 504 <html>
+<head><title>504 Gateway Time-out</title></head>
+<body>
+<center><h1>504 Gateway Time-out</h1></center>
+<hr><center>nginx/1.24.0 (Ubuntu)</center>
+</body>
+</html>
+
+
+plug_ikea: NO REQ ID stdout=HTTP 504 <html>
+<head><title>504 Gateway Time-out</title></head>
+<body>
+<center><h1>504 Gateway Time-out</h1></center>
+<hr><center>nginx/1.24.0 (Ubuntu)</center>
+</body>
+</html>
+
+
+plug_generic: NO REQ ID stdout=HTTP 504 <html>
+<head><title>504 Gateway Time-out</title></head>
+<body>
+<center><h1>504 Gateway Time-out</h1></center>
+<hr><center>nginx/1.24.0 (Ubuntu)</center>
+</body>
+</html>
+
+
+mmwave_sonoff: NO REQ ID stdout=
+mmwave_tuya: NO REQ ID stdout=HTTP 504 <html>
+<head><title>504 Gateway Time-out</title></head>
+<body>
+<center><h1>504 Gateway Time-out</h1></center>
+<hr><center>nginx/1.24.0 (Ubuntu)</center>
+</body>
+</html>
+
+
+lux_zigbee: NO REQ ID stdout=HTTP 504 <html>
+<head><title>504 Gateway Time-out</title></head>
+<body>
+<center><h1>504 Gateway Time-out</h1></center>
+<hr><center>nginx/1.24.0 (Ubuntu)</center>
+</body>
+</html>
+
+
+lux_ts0222: NO REQ ID stdout=HTTP 500 {"ok": false, "error": "cannot rollback - no transaction is active", "message": "cannot rollback - no transaction is active"}
+
+leak_zigbee: NO REQ ID stdout=HTTP 500 {"ok": false, "error": "cannot rollback - no transaction is active", "message": "cannot rollback - no transaction is active"}
+
+leak_sonoff: ERROR [Errno 2] No such file or directory: '/tmp/full_leak_sonoff.json'
+bulb_zl1: NO REQ ID stdout=HTTP 200
+
+bulb_zigbee_e26: NO REQ ID stdout=HTTP 200
+
+smoke_zcombo: ERROR [Errno 2] No such file or directory: '/tmp/full_smoke_zcombo.json'
+== smoke_zwave (Z-Wave smoke CO detector First Alert) count=6 ==
+  $27.95+$6.99=$34.94 [dustyshelf413] First Alert 1046778 Smoke & CO Detector Hardwired Voice & Location Alerts | v1|880059930905|0
+  $34.96+$0.00=$34.96 [adhadeals] First Alert 1046778 Smoke & CO Detector Hardwired Voice & Location Alerts | v1|206715852471|0
+  $38.00+$0.00=$38.00 [48bobby55] CO and smoke detector 10 year warranty for us First Alert | v1|237146206064|0
+  $48.99+$0.00=$48.99 [diddlydealsllc] SMCO100 Battery-Operated 2-in-1 Smoke CO Alarm | v1|168799022721|0
+  $19.99+$0.00=$19.99 [chenami-968] First Alert CO400 Carbon Monoxide Alarm Battery Detector 9V Battery Included | v1|374431147712|0
+  $80.00+$0.00=$80.00 [moongoddess_33] First Alert Smoke & CO Detector 2-Pack 10-Year Battery Voice Alerts White | v1|158158309976|0
+== keen_vent (Keen Home Smart Vent 4x10) count=1 ==
+  $69.99+$0.00=$69.99 [wolverinevsx23] KEEN HOME SMART VENT 4" x 10" WHITE SMARTPHONE CONTROLLED WIRELESS NEW NOB*READ* | v1|377657193563|0
+nic_i350t2: NO REQ ID stdout=HTTP 200
+
+nic_i350t4: ERROR [Errno 2] No such file or directory: '/tmp/full_nic_i350t4.json'
+nic_i226: NO REQ ID stdout=
+esp32c3: NO REQ ID stdout=HTTP 200
+
+esp32c6: NO REQ ID stdout=HTTP 200
+
+microswitch: NO REQ ID stdout=
+microswitch_gl: ERROR [Errno 2] No such file or directory: '/tmp/full_microswitch_gl.json'
+reed: NO REQ ID stdout=HTTP 200
+
+== secolarm (Seco-Larm SM-4103 recessed magnetic contact) count=0 ==
+magnets: NO REQ ID stdout=HTTP 200
+
+badge_reel: ERROR [Errno 2] No such file or directory: '/tmp/full_badge_reel.json'
+badge_reel2: NO REQ ID stdout=HTTP 200
+
+== monsieur (Monsieur Madame livres francais lot Hachette) count=0 ==
+== monsieur2 (Mr Men Little Miss French books lot) count=1 ==
+  $25.00+$0.00=$25.00 [prekko596] Lot 5 Mr. Men Little Miss Books Roger Hargreaves Unique + London + French | v1|277531855739|0
+catgenie: NO REQ ID stdout=HTTP 200
+
+dji_micmini: NO REQ ID stdout=HTTP 200
+
+DONE

@@ -1,0 +1,8 @@
+# ha-deal-radar 06:27 CDT run (job ha-deal-radar)
+- FB (14 queries, ERV rotation "Panasonic ERV" -> 0 results): all 14 legs OK; 43 results, seen-list 161 -> 171; the 10 net-new IDs were all junk (cat food, litter genie pail, diaper genies, touch lamp, Camry, Keen shoes, ignition coil, meat thermometers, manual ball valves). Triage noise map same as usual: keen=shoes, catgenie=diaper genies/litter genies/snowmobiles, door=touch lamps+Camry, plugs=Kasa EP25 WiFi 4-pack (excluded: WiFi, spec needs Zigbee)+coil pack, probes=meat/microwave/vintage, valve=manual ball valves, SNZB-03P motion @ $5.50 is PIR-only (excluded).
+- eBay web-index fallback: "Panasonic ERV" -> no used ERV listings (retail $900-1,478 only); "CatGenie 120" -> no used 120 (catgenie.com reconditioned A.I. $449, excluded model). Nothing qualifying.
+- AliExpress: SINGLE probe this run got a CLEAN 200 (no punish/secdata wall — first clean render in weeks). 11 cards parsed, all title+price verified server-side. Wide-range lux: "Tuya Zigbee Solar Ambient Light Sensor 0-83,000 Lux IP65" $32.56 (near-miss: 83k < 100k spec, over $12 cap — not qualifying). Probe: MORAYELEC 202WZ 5M TUYA Zigbee immersion probe $152.08 (industrial, over $10 cap — not qualifying). Watch values otherwise carried at last-verified (plug $9.41, SP3485 $1.88, ESP32-C3 $3.70, puck $5.41, MAX485 $1.22, probe $9.54).
+- Mercari/OfferUp + Swappa legs: SKIPPED — both already ran today (00:39 and 00:33; once-per-day cap, per ~/memory/2026-10-22.md).
+- No qualifiers; stayed silent.
+- Next ERV rotation: "energy recovery ventilator".
+- NOTE: AliExpress bot-wall may be intermittently down; keep single-probe rule (verify one category per run, carry the rest).

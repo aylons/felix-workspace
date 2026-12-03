@@ -1,0 +1,18 @@
+#+TITLE: cloud-ops documentation index
+
+* Design and rules
+- [[file:design.org][Design (approved 2026-11-17, decisions a–g)]]
+- AGENTS.md in the repo root — the hard rules, read first.
+
+* Inventories (live-verified 2026-11-17)
+- [[file:oci-inventory.org][OCI: tenancy, VCN, subnet, security list, instance]]
+- [[file:cloudflare-inventory.org][Cloudflare: account, zones, DNS, SSL, registration]]
+
+* Procedures
+- add-service — see skills/cloud-ops/SKILL.md in the repo root.
+
+* Audit
+- Audit entries and run logs: /var/log/cloud-ops/ on bruno-home
+  (root-written, world-readable), backed up to
+  dropbox:cloud-ops/logs/ immediately after every write,
+  retained indefinitely.

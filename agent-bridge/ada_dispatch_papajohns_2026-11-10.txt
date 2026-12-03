@@ -1,0 +1,7 @@
+OPERATOR DISPATCH — browser_automation Papa Johns declarative ordering build.
+
+Params: {"gate_req_id": "req_e481725aec57", "consult_req_id": "req_7073f11255c1"}
+
+Dispatch gate req_e481725aec57 (parent consult req_7073f11255c1; Ada's on-topic spec answer req_d8e1daec2bc5, intent BUILD_SPECIFICATION, degraded_mode=false). Build per that spec: services/browser_automation/adapters/papajohns.py plus procedures browser_automation.papajohns_prepare_order, browser_automation.papajohns_place_order, browser_automation.papajohns_order_status under schema papajohns.order/v1, with the QA suite at tests/services/browser_automation/test_papajohns.py. The operator (Gustavo) approved this dispatch on 2026-11-10.
+
+Expected on completion: the three procedures registered and discoverable, the test suite passing, and prepare-only acceptance evidence returned (prepare an order without placing it). This dispatch references the existing gate only — it must not mint a new gate.

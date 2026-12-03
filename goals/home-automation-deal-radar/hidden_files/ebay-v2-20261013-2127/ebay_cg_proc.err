@@ -1,0 +1,1 @@
+HTTP 500: {"call_id":"call_0a081033fb47f3f2","action":"scout.ebay.search_listings","status":"FAILED","error":"HTTP 429: Too many requests.","duration_ms":185.47296524047852}

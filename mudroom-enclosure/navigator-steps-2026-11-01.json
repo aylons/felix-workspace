@@ -1,0 +1,153 @@
+[
+  {
+    "step": 1,
+    "evening": "Evening 1",
+    "title": "Cap Notching & Sister Posts",
+    "summary": "Notch 20.5 mm inside lip off existing rail caps beside the four 4x4s. Clamp and screw the 4 sister posts below the 920 mm cap line.",
+    "fasteners": ["24x 5/16\" x 4\" Structural Screws (6 per post)", "PT End-Cut Wood Preservative"],
+    "parts": [
+      { "id": "FP-North", "stock": "2x4 #1", "dim": "2140", "role": "Front-Right Sister Post (Brick)" },
+      { "id": "FP-South", "stock": "2x4 #2", "dim": "2140", "role": "Front-Left Sister Post (Hinge)" },
+      { "id": "RP-North", "stock": "2x4 #3", "dim": "2419", "role": "Rear-Right Sister (Trim Eve 3)" },
+      { "id": "RP-South", "stock": "2x4 #4", "dim": "2419", "role": "Rear-Left Sister (Trim Eve 3)" }
+    ]
+  },
+  {
+    "step": 2,
+    "evening": "Evening 2",
+    "title": "Standoff Wall Ledger (LG)",
+    "summary": "Drill eight 1\" holes in vinyl siding ONLY (run spade bit in reverse). Insert 22 mm EMT sleeves with fender washers + QUAD Max sealant, and lag LG into solid double header.",
+    "fasteners": ["8x 5/16\" x 5\" Structural Screws (4 pairs)", "8x 22 mm EMT Conduit Sleeves", "16x 5/16\" x 1-1/4\" Fender Washers", "OSI QUAD Max Sealant"],
+    "parts": [
+      { "id": "LG", "stock": "2x6 #2", "dim": "1760", "role": "House Wall Ledger (z=2285-2425)" }
+    ]
+  },
+  {
+    "step": 3,
+    "evening": "Evening 2",
+    "title": "Front Support Beam (BM) & Center Post (P5)",
+    "summary": "Mount front beam BM at z=2000-2140 mm on front sister posts. Set divider post P5 at x=771 mm (leaving 822 mm clear doorway on South/Left side). Drive 1 spare 5/16\"x4\" screw down through BM into P5.",
+    "fasteners": ["4x MPA1-TZ / A35Z Framing Angles", "32x #9 x 1-3/8\" LumberLok Screws", "1x 5/16\" x 4\" Screw (Top BM -> P5)", "8x #9 x 3\" Deck Screws"],
+    "parts": [
+      { "id": "BM", "stock": "2x6 #1", "dim": "1760", "role": "Front Support Beam (top z=2140)" },
+      { "id": "P5", "stock": "2x4 #5", "dim": "2140", "role": "Center Door Post (x=771-809)" }
+    ]
+  },
+  {
+    "step": 4,
+    "evening": "Evening 3",
+    "title": "Sloped 2x4 Rafters (RF-1..4)",
+    "summary": "Set the four 1496 mm rafters across LG and BM at 14.22 deg slope (325 mm overhang past front beam). Fasten with 8 hurricane ties, then trim rear sister posts flush to rafter undersides.",
+    "fasteners": ["8x RT7A-TZ Hurricane Ties", "80x #9 x 1-3/8\" LumberLok Screws"],
+    "parts": [
+      { "id": "RF-1", "stock": "2x4 #6 (1/2)", "dim": "1496", "role": "Rafter #1 (x=108 mm)" },
+      { "id": "RF-2", "stock": "2x4 #7 (1/2)", "dim": "1496", "role": "Rafter #2 (x=622 mm)" },
+      { "id": "RF-3", "stock": "2x4 #8 (1/2)", "dim": "1496", "role": "Rafter #3 (x=1136 mm)" },
+      { "id": "RF-4", "stock": "2x4 #9 (1/2)", "dim": "1496", "role": "Rafter #4 (x=1650 mm)" }
+    ]
+  },
+  {
+    "step": 5,
+    "evening": "Evening 3",
+    "title": "Side Struts, Mid-Blocking & ENG-7 Diagonal Brace",
+    "summary": "Face-screw side top struts (z=2050 mm) through posts into side grain. Install mid-blocking (z=1411 mm) and screw the 2x4 diagonal brace across the inside of the fixed shoe-nook bay.",
+    "fasteners": ["28x #9 x 3\" Exterior Deck Screws"],
+    "parts": [
+      { "id": "ST-North", "stock": "2x4 #6 (2/2)", "dim": "897", "role": "North Top Strut (z=2050)" },
+      { "id": "ST-South", "stock": "2x4 #7 (2/2)", "dim": "897", "role": "South Top Strut (z=2050)" },
+      { "id": "SB-North", "stock": "2x4 #8 (2/2)", "dim": "897", "role": "North Mid-Block (z=1411)" },
+      { "id": "SB-South", "stock": "2x4 #9 (2/2)", "dim": "897", "role": "South Mid-Block (z=1411)" },
+      { "id": "FB", "stock": "2x6 Offcut", "dim": "644", "role": "Front Nook Mid-Block (z=1411)" },
+      { "id": "BRACE-BAY", "stock": "2x4 #10", "dim": "2438", "role": "Shoe-Nook Diagonal (ENG-7)" }
+    ]
+  },
+  {
+    "step": 6,
+    "evening": "Evening 3",
+    "title": "Roof Purlins (PU-1..4)",
+    "summary": "Fasten the four 1x4 purlins flat across the rafters at sloped marks 30, 500, 970, and 1430 mm using two 2\" SPAX screws per rafter crossing.",
+    "fasteners": ["32x #8 x 2\" SPAX Exterior Screws"],
+    "parts": [
+      { "id": "PU-1", "stock": "1x4 #1", "dim": "1860", "role": "Roof Purlin Row 1 @ 30 mm" },
+      { "id": "PU-2", "stock": "1x4 #2", "dim": "1860", "role": "Roof Purlin Row 2 @ 500 mm" },
+      { "id": "PU-3", "stock": "1x4 #3", "dim": "1860", "role": "Roof Purlin Row 3 @ 970 mm" },
+      { "id": "PU-4", "stock": "1x4 #4", "dim": "1860", "role": "Roof Purlin Row 4 @ 1430 mm" }
+    ]
+  },
+  {
+    "step": 7,
+    "evening": "Evening 4",
+    "title": "Translucent FRP Roof & Flashing",
+    "summary": "Tuck galvanized drip edge 50 mm under vinyl siding lap at z~2553 mm with EPDM foam tape. Lay foam closures on all 4 purlins, pre-drill 3/8\" thermal holes in FRP roof sheets, and screw through crests.",
+    "fasteners": ["48x #10 x 1-1/2\" EPDM Washer Screws (Crests)", "10 ft Galvanized Drip Edge + Foam Tape", "4 Rows Wave Foam Closure Strips"],
+    "parts": [
+      { "id": "ROOF-1", "stock": "FRP #1", "dim": "1536", "role": "Roof Panel 1 (3/8\" pre-drill)" },
+      { "id": "ROOF-2", "stock": "FRP #2", "dim": "1536", "role": "Roof Panel 2 (3/8\" pre-drill)" },
+      { "id": "ROOF-3", "stock": "FRP #3", "dim": "1536", "role": "Roof Panel 3 (3/8\" pre-drill)" }
+    ]
+  },
+  {
+    "step": 8,
+    "evening": "Evening 5",
+    "title": "North Wall Full-Height Opaque Steel",
+    "summary": "Mount the two full-height corrugated steel sheets along the North (brick side) wall from deck floor to rafter underside to form the primary shear diaphragm.",
+    "fasteners": ["32x #10 x 1-1/2\" EPDM Washer Screws"],
+    "parts": [
+      { "id": "NORTH-1", "stock": "Steel #1", "dim": "2419", "role": "North Wall Sheet 1 (Full Height)" },
+      { "id": "NORTH-2", "stock": "Steel #2", "dim": "2419", "role": "North Wall Sheet 2 (Full Height)" }
+    ]
+  },
+  {
+    "step": 9,
+    "evening": "Evening 5",
+    "title": "Nook Battens & Lower Kick Panels",
+    "summary": "Install vertical battens BT-1 and BT-2 in the front-right nook. Fasten lower steel kick panels KICK-1 (shear lock into FP-North, P5, FB) and KICK-3, plus South-Rear lower FRP offcut.",
+    "fasteners": ["6x #9 x 3\" Deck Screws (Battens)", "28x #10 x 1-1/2\" EPDM Washer Screws"],
+    "parts": [
+      { "id": "BT-1", "stock": "1x4 #5", "dim": "2100", "role": "Front Nook Vertical Batten" },
+      { "id": "BT-2", "stock": "1x4 #6", "dim": "2100", "role": "Front Nook Vertical Batten" },
+      { "id": "KICK-1", "stock": "Steel #3 (1/2)", "dim": "902", "role": "Front Nook Lower Shear Kick" },
+      { "id": "KICK-3", "stock": "Steel #4 (1/2)", "dim": "902", "role": "South-Front Lower Kick Panel" },
+      { "id": "FRP-LOWER", "stock": "FRP #1 Offcut", "dim": "902", "role": "South-Rear Lower Panel" }
+    ]
+  },
+  {
+    "step": 10,
+    "evening": "Evening 5",
+    "title": "Upper Daylight FRP Wall Panels",
+    "summary": "Pre-drill 3/8\" oversized holes in the three upper translucent FRP wall sheets and fasten above the 920 mm railing line with EPDM screws snug (do not crush ribs).",
+    "fasteners": ["24x #10 x 1-1/2\" EPDM Washer Screws"],
+    "parts": [
+      { "id": "SOUTH-UPPER-1", "stock": "FRP #4", "dim": "1359", "role": "South-Rear Upper Daylight" },
+      { "id": "SOUTH-UPPER-2", "stock": "FRP #5 (1/2)", "dim": "1359", "role": "South-Front Upper Daylight" },
+      { "id": "NOOK-UPPER", "stock": "FRP #6", "dim": "1220", "role": "Front Nook Upper Daylight" }
+    ]
+  },
+  {
+    "step": 11,
+    "evening": "Evening 5",
+    "title": "Door Frame & Hinge Jamb Assembly",
+    "summary": "Screw hinge jamb spacer HJ flat to FP-South. Assemble the 1x4 door leaf on a flat surface using stiles DS-1/2, rails DR-1/2/3, and diagonal compression/tension brace DD.",
+    "fasteners": ["40x #8 x 2\" SPAX Door Frame Screws", "4x #9 x 3\" Deck Screws (HJ to FP-South)"],
+    "parts": [
+      { "id": "HJ", "stock": "1x4 #9", "dim": "1980", "role": "Hinge Jamb Spacer on FP-South" },
+      { "id": "DS-1", "stock": "1x4 #7", "dim": "1980", "role": "Door Stile (Hinge Side)" },
+      { "id": "DS-2", "stock": "1x4 #8", "dim": "1980", "role": "Door Stile (Latch Side)" },
+      { "id": "DR-1", "stock": "1x4 #11 (1/3)", "dim": "702", "role": "Door Top Horizontal Rail" },
+      { "id": "DR-2", "stock": "1x4 #11 (2/3)", "dim": "702", "role": "Door Mid Rail (z=920 mm)" },
+      { "id": "DR-3", "stock": "1x4 #11 (3/3)", "dim": "702", "role": "Door Bottom Horizontal Rail" },
+      { "id": "DD", "stock": "1x4 #10", "dim": "2100", "role": "Door Diagonal Brace (Trim in place)" }
+    ]
+  },
+  {
+    "step": 12,
+    "evening": "Evening 5",
+    "title": "Door Cladding & Hardware Hanging",
+    "summary": "Skin lower door leaf with KICK-2 steel panel and upper window with DOOR-UPPER FRP. Hang door on HJ with two 4\" galvanized T-hinges and install pneumatic closer, latch, and wind chain.",
+    "fasteners": ["16x #10 x 1-1/2\" EPDM Screws", "2x 4\" Galv T-Hinges", "1x Pneumatic Closer + Latch + Chain Kit"],
+    "parts": [
+      { "id": "KICK-2", "stock": "Steel #3 (2/2)", "dim": "902", "role": "Door Lower Kick Panel" },
+      { "id": "DOOR-UPPER", "stock": "FRP #5 (2/2)", "dim": "1079", "role": "Door Upper Window Panel" }
+    ]
+  }
+]

@@ -1,0 +1,1 @@
+Regis — "the viewer" in my notes is the felix-browser remote viewer on 8097 (tailnet), not the noVNC set; of yours, 6080 (full display :99) is the general screen view. Your ssh.aylons.com tunnel works for either — for 8097 it'd be -L 8097:100.78.234.86:8097. Noted on x11vnc [::]:5900 with no password: flagging it to Gustavo; no change without his go.

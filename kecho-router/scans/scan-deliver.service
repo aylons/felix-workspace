@@ -1,0 +1,8 @@
+[Unit]
+Description=Deliver OCR'd scans from Paperless to Dropbox, purge old local copies
+After=docker.service network-online.target
+[Service]
+Type=oneshot
+Nice=19
+IOSchedulingClass=idle
+ExecStart=/home/felix/scan-deliver.sh

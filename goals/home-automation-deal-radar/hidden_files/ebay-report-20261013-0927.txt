@@ -1,0 +1,19 @@
+eBay leg — 2026-10-13 09:27 CDT run (web-search index only; item pages 403/bot-walled from VM)
+Lighter leg (full sweep ran 00:27 CDT today, no changes): watch re-checks + ERV rotation 'Panasonic ERV' + SNZB-06P price landscape. No new qualifiers.
+
+Watch:
+- MSV00010 (272602802091): ABSENT from index this run (~72nd consecutive unverifiable). Carry $38.68/Best Offer (moot — valve bought direct).
+- eletechsup ESP32-C3 RS485 combo (376537132138): live, unchanged — $17.53+$9.99=$27.52 all-in, 9 avail / 2 sold. Over $8 cap.
+- Atlantic SS 1/2" auto-return NC valve (292940254723): live, unchanged — $74.95 free 2–4d ship, 53 sold, 10+ avail. Over $35 cap.
+- HSH-Flo 1/2" NPT brass valve (121822478154): LIVE at $23.99, 1/2" FNPT + DC12V + CR-04 auto-return-on-power-off, true NPT, free SpeedPAK ship, "Last one", 182 sold. Near-miss: under $35 cap but lead-free potable unverifiable; valve need already filled by USS-MBV00010 test purchase.
+- Plug 4-pack (146261711152): CONFIRMED STILL DEAD — out of stock, kegalle Sri Lanka, seller no returns.
+- coolo Tuya 24GHz mmWave (204869049610): absent from index. Lead only.
+
+Landscape (cheapest live seen regardless of cap — per 2026-10-12 market-snapshot rule):
+- Keen Smart Vent: no buyable eBay listings (forum threads, press, stale NC OfferUp 6x10 wrong-size only). Secondary market dry.
+- SNZB-06P (plan superseded, price state only): single 406125834553 $17.99+$5.00=$22.99 all-in ($16.91 w/ coupon), 87 avail/86 sold, Whippany NJ; 3-pack 296606508772 $54.99 free ship. Unchanged.
+- Zigbee 15A energy-monitoring plugs: genuine ThirdReality 3RSP02028BZ 4-pack 407011308033 at 75.55 CAD ≈ $54 = $13.50/unit; unbranded Gen2 4-pack 318875310648 $56.99 = $14.25/unit Katy TX. Both over $10/unit cap.
+
+ERV rotation ('Panasonic ERV'): Panasonic-indexed eBay items are bathroom ventilation FANS only (157667537091 open-box $88.19, FV-0511VFL1K used). Shoppok mirror (Greenville page, refreshed Oct 12) lists "Panasonic FV-10VEC2 energy recovery ventilator $300" — location and freshness unverifiable, not reportable; kept as lead. Next run rotates to 'energy recovery ventilator'.
+
+Passive radar: nothing.

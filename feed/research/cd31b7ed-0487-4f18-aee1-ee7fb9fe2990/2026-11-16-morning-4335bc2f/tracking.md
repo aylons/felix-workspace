@@ -1,0 +1,6 @@
+Beat: tracking
+Angle: Tracking serves the reader's top live threads — today's Tool Library return and the Nov 17-18 returns — and its recent picks keep printing, while schedule just closed quiet.
+
+## One of two Subscribe & Save items is back for Nov 23
+The Hethstia shirataki rice [will not be included in the Monday, November 23 Subscribe & Save delivery](https://www.amazon.com/gp/r.html?C=1790AFH8RNRRE&K=16DJQEL1OZCBV&M=urn:rtn:msg:2026111608310945acdc09dfd34925b80201089b40p0na&R=2ZPPNL6OR4ACA&T=C&U=https%3A%2F%2Fwww.amazon.com%2Fgp%2Fsubscribe-and-save%2Fmanage%3FshipId%3Dqhkpqunqrmkq%26deliveryBundleDate%3D1795420800000%26ref_%3Dpe_122043850_1028231000__em_rd&H=XAKINULORMP0HYAAFY7MXIMMYFUA&ref_=pe_122043850_1028231000__em_rd). The Soeos konjac noodles will arrive that day at a higher price from a new seller.
+- https://www.amazon.com/gp/r.html?C=1790AFH8RNRRE&K=16DJQEL1OZCBV&M=urn:rtn:msg:2026111608310945acdc09dfd34925b80201089b40p0na&R=2ZPPNL6OR4ACA&T=C&U=https%3A%2F%2Fwww.amazon.com%2Fgp%2Fsubscribe-and-save%2Fmanage%3FshipId%3Dqhkpqunqrmkq%26deliveryBundleDate%3D1795420800000%26ref_%3Dpe_122043850_1028231000__em_rd&H=XAKINULORMP0HYAAFY7MXIMMYFUA&ref_=pe_122043850_1028231000__em_rd (published 2026-11-16)

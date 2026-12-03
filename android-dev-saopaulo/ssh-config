@@ -1,0 +1,15 @@
+Host saopaulo-jump
+  HostName 100.96.73.56
+  User root
+  IdentityFile /home/hatch/.ssh/id_ed25519
+  UserKnownHostsFile /home/hatch/.ssh/known_hosts
+  ProxyCommand python3 /home/hatch/workspace/agent-bridge/tsconnect.py %h %p
+  ConnectTimeout 15
+Host android-dev
+  HostName 192.168.68.26
+  User felix
+  IdentityFile /home/hatch/.ssh/id_ed25519
+  UserKnownHostsFile /home/hatch/.ssh/known_hosts
+  StrictHostKeyChecking accept-new
+  ProxyJump saopaulo-jump
+  ConnectTimeout 15

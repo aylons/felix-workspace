@@ -1,0 +1,222 @@
+#+TITLE: Fresh org-roam reference system — proposal for Gustavo (FINISHED)
+#+DATE: 2026-11-24
+#+AUTHOR: Félix; reviewed by Regis 2026-11-24, all five of his changes folded in
+#+STATUS: FINISHED — awaiting Gustavo's approval in chat; no approval taken in the Matrix room
+#+OPTIONS: toc:2 num:nil
+
+* Decision this implements
+Gustavo, 2026-11-22: build a NEW org-mode + org-roam system FRESH from
+scratch. Explicitly NOT an expansion or migration of the existing toam
+reference tree (=/home/aylons/projects/toam/reference/=). Notes are carried
+over by hand only when cited in a new node.
+
+Two jobs, one graph:
+1. Félix's structured memory/reference. Félix is primary writer; Gustavo
+   reads, corrects, steers.
+2. Shared ground truth for dispatched agents (fleet captains, VPS coding
+   agents, subagents), so a dispatch points at nodes instead of
+   re-explaining briefs from scratch.
+
+Scope addition, Gustavo 2026-11-22 (evening): the graph must ALSO carry
+Félix's lessons and skills (AGENTS.md operating lessons, custom
+skills/playbooks) in agent-usable form — retrievable, linkable, per-task —
+not as a human-only archive.
+
+* Non-goals (v1)
+- No migration/bulk import from toam, MEMORY.md, or AGENTS.md.
+- No whole-graph access for dispatched agents.
+- No agent writes to the graph. Dispatched agents are read-only.
+- No hosting build-out in this proposal beyond skeleton + conventions.
+  Hosting is proposed, not open-ended (see §Canonical copy): kecho +
+  bruno-home remotes, primary checkout on kecho — Gustavo vetoes or
+  approves, he is not asked to design it.
+
+* Node types — few, closed set
+Only five types. Adding a type needs Gustavo's approval.
+
+| Type       | Holds                                              | Mutability        |
+|------------+----------------------------------------------------+-------------------|
+| =fact=     | A verified household/system/person fact            | Correct in place, git keeps history |
+| =lesson=   | Rule + Why + How (see below)                       | Candidate → adopted lifecycle |
+| =skill=    | Trigger + steps + verification for a procedure     | Candidate → adopted lifecycle |
+| =decision= | A decision, its date, who made it, what it supersedes | Append-only    |
+| =incident= | What happened, evidence, root cause if known       | Append-only       |
+
+Node = one org file, one top-level ID. No multi-topic files.
+
+* Node anatomy
+Every node carries a property drawer:
+
+#+begin_example
+:PROPERTIES:
+:ID:       <uuid>
+:TYPE:     fact | lesson | skill | decision | incident
+:SOURCE:   <where this came from: conversation / live check / document, with date>
+:VERIFIED: <date + how, or "unverified">
+:STATUS:   candidate | adopted | superseded | retired
+:CORRECTED_BY: <optional — e.g. "gustavo 2026-11-24", so his corrections stay visible without him re-reading everything>
+:END:
+#+end_example
+
+- Links are =id:= links ONLY. No file links, no fuzzy headline links —
+  renames and moves must never break the graph.
+- A =lesson= node body is exactly: *Rule* (one sentence, imperative),
+  *Why* (the incident/evidence that earned it), *How* (how to apply it,
+  incl. the discriminator/check), *Doesn't apply when*.
+- A =skill= node body is exactly: *Trigger*, *Steps*, *Verification*
+  (how the agent proves it worked), *Failure modes*.
+- Superseded nodes are never deleted and never edited back to life:
+  status flips to =superseded=, a new node links to it. That is the
+  "rebuild from the latest agreement, superseded = dead" rule, in data.
+
+* Lifecycle — lessons and skills
+- New lessons/skills enter as =candidate=.
+- Gustavo correction in any channel ⇒ =adopted= at once (his correction
+  is the adoption event; no extra ceremony).
+- Félix-proposed lessons from an incident ⇒ =candidate= until Gustavo or
+  a live acceptance test adopts them.
+- Seeding is ONE curated pass over AGENTS.md + custom skills, by hand:
+  each rule traced to its source incident or dropped if untraceable.
+  No bulk copy. Estimated seed: 20–35 nodes, not hundreds.
+- Worked example, seeded as the first lesson node: mcdvoice, 2026-11-22 —
+  a 34 s synchronous procedure succeeded server-side, the caller got a
+  proxy 504, result recovered only from the hub DB. Lesson: long-running
+  procedures must be async (ack + req_id <10 s), pollable, and idempotent
+  (duplicate submit returns the original result, never re-runs).
+
+* Argonne boundary (Regis change 2 — explicit, hard rule)
+- No Argonne National Laboratory work content enters the graph, except
+  what Gustavo himself hand-carries across — the same rule as the
+  Mindinha / semantic-firewall boundary, and the same rule as the
+  Regis + Félix room (personal/home side only).
+- A work-side lesson that genuinely applies on both sides is restated
+  generically in Félix's own words, never copied from work files.
+- This is also why hosting (below) is kecho + bruno-home, NOT the boring
+  node: that node is Argonne infrastructure and this graph holds
+  personal content.
+
+* How dispatched agents use it — context packs
+- Agents never browse the graph. Nothing is auto-loaded. Félix builds a
+  *per-task context pack* explicitly: the task node ID, the git commit
+  hash the pack was cut from, the extracted text of the cited nodes, and
+  the acceptance criteria stored in the task node itself — done means
+  the check in the node passes, not the agent saying so.
+- Pack caps: ~5 lesson nodes max, facts as needed. Each lesson is inlined
+  as Rule + id (so the agent can cite it), Why/How available via the
+  read-only lookup below.
+- Read-only agent interface (v1: simple, no write path at all):
+  - =get <id>= — one node, full text
+  - =backlinks <id>= — what points at it (decisions/incidents/lessons)
+  - =match <task tags>= — candidate nodes for a pack, Félix curates
+  Delivered as an MCP-style tool or a bridge procedure — implementation
+  choice is the builder's, interface is fixed by this proposal.
+- Agent reports are capped, returned to an inbox for Félix to merge
+  (single writer = no merge conflicts, one voice), and close with two
+  lines: *lessons applied* (ids) / *lessons that didn't fit* (ids +
+  one-line why). That feedback is how bad lessons get retired and good
+  ones get their How sharpened.
+
+* Writing discipline — how an agent-authored graph stays clean
+- Validated writing only: a write script/template checks ID present,
+  type in the closed set, provenance properties filled, links resolve —
+  a node that fails validation is not committed.
+- Nightly lint: broken id-links, orphan nodes, =candidate= nodes older
+  than 14 days, =unverified= facts older than 30 days, duplicate-title
+  check. Thresholds stay 14 / 30 days (Regis, on review).
+- Lint surfacing cap (Regis change 3): at most *2–3 items per weekly
+  batch* ever reach Gustavo — one or two nudges at a time. Everything
+  else stays in Félix's lint log; nothing is surfaced nightly or in
+  every debrief.
+- One writer at a time: Félix is the writer of record. Gustavo edits
+  freely (he outranks the linter); nobody else writes.
+- Org formatting: one paragraph per line, a blank line between
+  paragraphs, no =.md= anywhere. Measured facts are kept apart from
+  inferences in the node text (verify, don't infer).
+
+* Canonical copy, sync, survival (Regis change 1 — proposed, not asked)
+- Git history is canonical — not any host. History = the audit trail
+  (who/when/why per change).
+- *Proposed remotes, outright: kecho (home) + bruno-home (VPS), with the
+  primary checkout on kecho.* Two different failure domains (home vs
+  cloud), both Gustavo's own hardware, and kecho is the always-on box
+  that is Félix's home landing point. Alternative in one line: swap
+  bruno-home for a private off-site forge — at the cost of the content
+  leaving his hardware. Gustavo: veto or approve; no design work asked.
+- Explicitly NOT the boring node (Argonne infrastructure; see boundary).
+- Working copies are disposable checkouts. Losing any single box loses
+  at most unpushed commits; push-on-commit is the default. Explicit
+  paths and normal git only — no symlink / global-install sync magic.
+- The org-roam SQLite database is a derived cache: never committed,
+  rebuilt anywhere from the org files.
+- *Network-off read test (Regis's review check, 2026-11-22):* acceptance
+  for the skeleton is reading the graph — including the incident
+  runbooks — from a local clone with the network off, while Matrix,
+  Cloudflare and both SSH routes are assumed dead. That is the exact
+  2026-11-22 cascade failure this system must survive.
+- *Encryption choice is Gustavo's (Regis's review check, 2026-11-22):*
+  while both remotes stay on his own hardware, plain git is the
+  proposal; git-crypt (or equivalent) becomes required the moment any
+  remote leaves his hardware. His call at approval, changeable later
+  without restructuring the graph.
+
+* Relationship to existing stores (no silent duplication)
+- =MEMORY.md= stays the evergreen, always-in-context layer; the graph is
+  the deep, on-demand layer it points into. A fact lives in one place;
+  MEMORY.md may carry a one-line pointer, not a copy.
+- toam reference tree: unchanged, still canonical for what it already
+  holds, until/unless Gustavo separately decides otherwise. The fresh
+  graph does not compete with it on day one; hand-carried citations only.
+- AGENTS.md lessons: after the curated seed pass, the graph is where new
+  lessons are born; AGENTS.md keeps a pointer summary, updated in batch.
+- Regis's partituras (Regis change 4): Regis's fleet keeps its OWN
+  partituras. The graph and the partituras *cite each other by id/link
+  only — no duplicated nodes*, and nobody merges them later. Two
+  systems, cross-referenced, each with its own writer of record.
+
+* The first five real nodes (Regis's review check — shown, not just schema)
+Skeleton day writes these five, by hand, in full — they are the proof
+the shape works, and the seed grows from them:
+1. =incident= — the 2026-11-22 bruno-home cascade postmortem (coordination
+   living inside the failure it was coordinating about; root cause of the
+   hang still marked unknown pending evidence — measured vs inferred, kept apart).
+2. =lesson= — mcdvoice async/idempotency (above): long-running procedures
+   ack + req_id <10 s, pollable, idempotent.
+3. =decision= — this system itself: Gustavo's 2026-11-22 fresh-start
+   decision, with this proposal cited; append-only.
+4. =fact= — kecho is Félix's home landing point: bare-metal, always-on
+   home router (Debian 13); home-side endpoints live there, not in a VM.
+   Source: Gustavo 2026-11-21 + live checks; verified.
+5. =skill= — the Ada tool-request pattern: trigger = Félix repeats a
+   browsing task by hand; steps = research existing tools → spec with
+   ground truth + live acceptance criteria → Ada via
+   browser_automation.consult → track reply/build → verify acceptance
+   live, never simulated; verification = a live run, not a report.
+
+* Next steps, in order
+1. ✔ Regis reviewed the draft (2026-11-24); all five of his changes are
+   folded into this finished version.
+2. Gustavo approves this finished proposal (one approval; hosting and
+   encryption are proposed above — veto either line if you want it changed).
+3. Skeleton day: repos on kecho (primary) + bruno-home (remote), templates
+   for the 5 types, write-validator, lint script, the five nodes above,
+   and the network-off read test as the day's acceptance check.
+4. Curated seed pass (lessons/skills), ~5 nodes/day, each traceable.
+5. Context-pack tool (get/backlinks/match) + first real dispatch using
+   a pack (candidate: an Ada tool request — the pattern that most often
+   re-derives lessons today), with the applied/didn't-fit close-out.
+
+* Cost (Regis change 5)
+- Seed: finishes within *~2 weeks* at ~5 nodes/day (20–35 nodes).
+- Upkeep after the seed: *under ~10 min/day of Félix's time* — writing
+  nodes as part of work already being done, plus the nightly lint;
+  Gustavo's cost is only the capped 2–3-item weekly lint batch and
+  corrections he makes anyway.
+
+* What success looks like in 30 days
+- A dispatch that would previously have re-explained a lesson instead
+  cites its node id, and the close-out shows it applied.
+- Zero broken links on nightly lint; zero bulk-imported nodes.
+- Gustavo corrects the graph in place at least once and the correction
+  propagates to the next pack without Félix re-briefing it.
+- Upkeep and seed inside the cost lines above; if either blows its line,
+  that is reported as a failure of the system, not absorbed silently.

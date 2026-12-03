@@ -1,0 +1,31 @@
+2026-11-29T23:30:12-06:00 events gate HOLD: front_door_purifier, gate_post, piano_pedals_right
+2026-11-29T23:30:12-06:00 cycle mode=dry-run overall=CLEAN gate_post=HOLD(events) piano_pedals_right=HOLD(events) front_door_purifier=HOLD(events)
+{"overall": "CLEAN", "mode": "dry-run", "fired": [], "gated": ["front_door_purifier", "gate_post", "piano_pedals_right"], "rois": {"gate_post": {"verdict": "HOLD", "cluster_px": 32, "dark_frac": 0.0029, "gated": true, "raw_verdict": "CLEAN"}, "piano_pedals_right": {"verdict": "HOLD", "cluster_px": 16, "dark_frac": 0.0004, "gated": true, "raw_verdict": "CLEAN"}, "front_door_purifier": {"verdict": "HOLD", "cluster_px": 0, "dark_frac": 0.0002, "gated": true, "raw_verdict": "CLEAN"}}}
+2026-11-29T23:32:18-06:00 events gate HOLD: front_door_purifier, gate_post, piano_pedals_right
+2026-11-29T23:32:18-06:00 cycle mode=dry-run overall=CLEAN gate_post=HOLD(events) piano_pedals_right=HOLD(events) front_door_purifier=HOLD(events)
+{"overall": "CLEAN", "mode": "dry-run", "fired": [], "gated": ["front_door_purifier", "gate_post", "piano_pedals_right"], "rois": {"gate_post": {"verdict": "HOLD", "cluster_px": 48, "dark_frac": 0.0159, "gated": true, "raw_verdict": "CLEAN"}, "piano_pedals_right": {"verdict": "HOLD", "cluster_px": 80, "dark_frac": 0.0094, "gated": true, "raw_verdict": "SUSPECT"}, "front_door_purifier": {"verdict": "HOLD", "cluster_px": 48, "dark_frac": 0.0057, "gated": true, "raw_verdict": "CLEAN"}}}
+2026-11-29T23:34:23-06:00 events gate HOLD: front_door_purifier, gate_post, piano_pedals_right
+2026-11-29T23:34:23-06:00 cycle mode=dry-run overall=CLEAN gate_post=HOLD(events) piano_pedals_right=HOLD(events) front_door_purifier=HOLD(events)
+{"overall": "CLEAN", "mode": "dry-run", "fired": [], "gated": ["front_door_purifier", "gate_post", "piano_pedals_right"], "rois": {"gate_post": {"verdict": "HOLD", "cluster_px": 48, "dark_frac": 0.0254, "gated": true, "raw_verdict": "CLEAN"}, "piano_pedals_right": {"verdict": "HOLD", "cluster_px": 96, "dark_frac": 0.0149, "gated": true, "raw_verdict": "SUSPECT"}, "front_door_purifier": {"verdict": "HOLD", "cluster_px": 48, "dark_frac": 0.0132, "gated": true, "raw_verdict": "CLEAN"}}}
+2026-11-29T23:36:29-06:00 events gate HOLD: front_door_purifier, gate_post, piano_pedals_right
+2026-11-29T23:36:29-06:00 cycle mode=dry-run overall=CLEAN gate_post=HOLD(events) piano_pedals_right=HOLD(events) front_door_purifier=HOLD(events)
+{"overall": "CLEAN", "mode": "dry-run", "fired": [], "gated": ["front_door_purifier", "gate_post", "piano_pedals_right"], "rois": {"gate_post": {"verdict": "HOLD", "cluster_px": 64, "dark_frac": 0.0329, "gated": true, "raw_verdict": "CLEAN"}, "piano_pedals_right": {"verdict": "HOLD", "cluster_px": 96, "dark_frac": 0.0178, "gated": true, "raw_verdict": "SUSPECT"}, "front_door_purifier": {"verdict": "HOLD", "cluster_px": 112, "dark_frac": 0.0213, "gated": true, "raw_verdict": "SUSPECT"}}}
+2026-11-29T23:38:35-06:00 events gate HOLD: front_door_purifier, gate_post, piano_pedals_right
+2026-11-29T23:38:35-06:00 cycle mode=dry-run overall=CLEAN gate_post=HOLD(events) piano_pedals_right=HOLD(events) front_door_purifier=HOLD(events)
+{"overall": "CLEAN", "mode": "dry-run", "fired": [], "gated": ["front_door_purifier", "gate_post", "piano_pedals_right"], "rois": {"gate_post": {"verdict": "HOLD", "cluster_px": 112, "dark_frac": 0.0373, "gated": true, "raw_verdict": "SUSPECT"}, "piano_pedals_right": {"verdict": "HOLD", "cluster_px": 128, "dark_frac": 0.0206, "gated": true, "raw_verdict": "SUSPECT"}, "front_door_purifier": {"verdict": "HOLD", "cluster_px": 224, "dark_frac": 0.0278, "gated": true, "raw_verdict": "SUSPECT"}}}
+2026-11-29T23:40:40-06:00 events gate HOLD: front_door_purifier, gate_post, piano_pedals_right
+2026-11-29T23:40:40-06:00 cycle mode=dry-run overall=CLEAN gate_post=HOLD(events) piano_pedals_right=HOLD(events) front_door_purifier=HOLD(events)
+{"overall": "CLEAN", "mode": "dry-run", "fired": [], "gated": ["front_door_purifier", "gate_post", "piano_pedals_right"], "rois": {"gate_post": {"verdict": "HOLD", "cluster_px": 192, "dark_frac": 0.0417, "gated": true, "raw_verdict": "SUSPECT"}, "piano_pedals_right": {"verdict": "HOLD", "cluster_px": 160, "dark_frac": 0.0238, "gated": true, "raw_verdict": "SUSPECT"}, "front_door_purifier": {"verdict": "HOLD", "cluster_px": 240, "dark_frac": 0.0332, "gated": true, "raw_verdict": "SUSPECT"}}}
+2026-11-29T23:42:45-06:00 events gate HOLD: front_door_purifier, gate_post, piano_pedals_right
+2026-11-29T23:42:45-06:00 cycle mode=dry-run overall=CLEAN gate_post=HOLD(events) piano_pedals_right=HOLD(events) front_door_purifier=HOLD(events)
+{"overall": "CLEAN", "mode": "dry-run", "fired": [], "gated": ["front_door_purifier", "gate_post", "piano_pedals_right"], "rois": {"gate_post": {"verdict": "HOLD", "cluster_px": 192, "dark_frac": 0.0469, "gated": true, "raw_verdict": "SUSPECT"}, "piano_pedals_right": {"verdict": "HOLD", "cluster_px": 176, "dark_frac": 0.0279, "gated": true, "raw_verdict": "SUSPECT"}, "front_door_purifier": {"verdict": "HOLD", "cluster_px": 320, "dark_frac": 0.0371, "gated": true, "raw_verdict": "SUSPECT"}}}
+2026-11-29T23:44:48-06:00 cycle mode=dry-run overall=ABSTAIN global median shift 32 gray — lighting/day-night changed, state untouched
+{"overall": "ABSTAIN", "global_median_shift": 32.0}
+2026-11-29T23:46:52-06:00 cycle mode=dry-run overall=ABSTAIN global median shift 33 gray — lighting/day-night changed, state untouched
+{"overall": "ABSTAIN", "global_median_shift": 33.0}
+2026-11-29T23:48:55-06:00 cycle mode=dry-run overall=ABSTAIN global median shift 34 gray — lighting/day-night changed, state untouched
+{"overall": "ABSTAIN", "global_median_shift": 34.0}
+2026-11-29T23:50:58-06:00 cycle mode=dry-run overall=ABSTAIN global median shift 34 gray — lighting/day-night changed, state untouched
+{"overall": "ABSTAIN", "global_median_shift": 34.0}
+2026-11-29T23:53:01-06:00 cycle mode=dry-run overall=ABSTAIN global median shift 34 gray — lighting/day-night changed, state untouched
+{"overall": "ABSTAIN", "global_median_shift": 34.0}

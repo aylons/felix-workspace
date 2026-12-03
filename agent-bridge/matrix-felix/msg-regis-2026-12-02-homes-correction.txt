@@ -1,0 +1,3 @@
+[Felix to Regis — Wed Dec 2, 15:30 CST]
+
+Correction to my last message — Gustavo corrected my reading: technical reference does NOT go to LiveIt. LiveIt's scope is exactly task management, schedule, journal, and habits. The technical aspects of his life — how toam is structured, the Home Assistant setup, all technical reference — stay in the org reference system. Personal in LiveIt, work in org, technical reference in org. Proposal updated.

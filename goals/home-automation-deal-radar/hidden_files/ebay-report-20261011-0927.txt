@@ -1,0 +1,61 @@
+eBay index leg — home-automation deal radar — Sun 2026-10-11 09:27 CDT run
+READ-ONLY. Discovery via site:ebay.com web-search index snapshots (eBay item pages 403 from VM). 14 queries run.
+Result: NO NEW QUALIFIERS. All prices are index metadata (search-crawl age varies); none verified live.
+
+=== WATCH RE-CHECKS ===
+
+1. 272602802091 — U.S. Solid MSV00010 1/2" NPT 2-wire SS304 auto-return NC ball valve
+   Carried at: $38.68 new + Best Offer (over $35 spec cap).
+   This run: no direct index hit; no live price surfaced. CARRY FORWARD, unchanged.
+
+2. 146261711152 — unbranded Zigbee power-monitoring plug 4-pack (kumari_2186, Sri Lanka)
+   Previous: $54.75, OutOfStock, seller away until Oct 24.
+   This run: conflicting index snapshots — one 244-day-old crawl shows "US $54.75 / Last one / 5 sold",
+   another 83-day-old JSON-LD snapshot shows OutOfStock. Cannot verify live state from index.
+   CARRY as dead/uncertain; do not treat as restocked without a fresh listing check.
+
+3. 204869049610 — coolo Tuya 24GHz mmWave Zigbee presence ($15.99–$18.04 BIN, 2 avail)
+   This run: no direct index hit. Keep as lead only; do NOT report as qualifier
+   (listing admits motion-detection-only variants; model unconfirmed as ZY-M100-S).
+
+4. 397024377278 — Akamatis mmWave
+   CORRECTION: NOT delisted. Index shows it live as "Human Presence Sensor v2.1 for Home
+   Assistant, WiFi (LD2410C or LD2401)" — US $15.99, listing sold on Apr 29, 2026, variants
+   out of stock (115 sold). NOTE: it is WiFi/ESP32-C3-based, NOT Zigbee — irrelevant to the
+   Zigbee mmWave target anyway. No action.
+
+5. Sonoff SNZB-06P price trend (plan superseded by Wenzhi M100 — trend only, NOT qualifiers)
+   - Single, new: US $17.99 (was $22.99; $16.91 w/ coupon) + $5.00 shipping → ~$22.99 delivered
+     (item 406125834553, NJ seller, 86 sold)
+   - 3-pack: US $54.99 (item 296606508772)
+
+=== TARGET SWEEPS ===
+
+Keen Home Smart Vent (4x10/4x12, max $85): NONE. Only POWERSCALE corded-110V register
+  booster fans ($49.99, item 327088896428) and decorative floor grilles — no Zigbee, no HA path.
+ThirdReality 3RSP02028BZ plug (max $10/unit): NO direct hit. Closest: unbranded 4-pack
+  (see watch #2); SONOFF S40 Lite single $14.99 — no power-monitoring confirmed.
+TS0601/TS0222 wide-range lux (max $12): NO hits.
+Zigbee DS18B20 probe ≥1m (max $10): NO hits — only bare wired probes (non-Zigbee), excluded.
+TS0201/SNZB-02D puck (max $7): NO qualifier. SNZB-02D 4-pack $59.99 ($56.39 w/ coupon,
+  free ship) = ~$15/unit; SNZB-02DR2 $14.99 + $4.99 ship; SNZB-02P out of stock $13.99.
+ESP32-C3 + plain MAX485/SP3485 module set (max $8 total): NO qualifier. eletechsup
+  "ESP32 C3 Super Mini RS485 Relay Module" $17.53 (item 376537132138) — combined relay
+  board, not the plain module, and over cap.
+1/2" NPT auto-return NC ball valve 5V/12V (max $35): NO qualifier. Closest spec-match:
+  Atlantic Valves BVS4CE-XR22-J, 1/2" SS NPT, 9–24V AC/DC auto-return, normally-closed,
+  potable — $74.95 (item 292940254723). 220VAC 3-way $31.45 excluded (wrong voltage/wiring).
+Zooz ZEN17 / multi-channel Z-Wave/Zigbee relays: NO direct hit.
+
+=== ERV ROTATION ===
+This run: "heat recovery ventilator" (residential only, reject commercial).
+  - Mini wall-mount HRV "Erv Energy Heat Recovery Ventilation Unit" $379.99 ENDED Sep 18.
+  - Ventika Solo 100+ wall single-room HRV (item 126838138649, Poland, 230V) — no usable price.
+  - Nothing new/sealed ≤$300 or used ≤$150 residential central unit. NO FLAG.
+Next rotation: "Broan ERV".
+
+=== SUMMARY ===
+New qualifiers: 0. Nothing reported to main chat (per radar rules, stay silent).
+Notes: Keen Home remains effectively absent from the eBay index; ball-valve watch item
+  272602802091 shows no fresh index footprint; Akamatis 397024377278 corrected from
+  "believed delisted" to "sold/out of stock WiFi unit".

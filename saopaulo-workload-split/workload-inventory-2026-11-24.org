@@ -1,0 +1,86 @@
+#+TITLE: saopaulo — workload inventory for a VM/resource split proposal
+#+DATE: 2026-11-24
+#+AUTHOR: Félix (inventory); split proposal to come from Neon/Carbon, decision is Gustavo's
+
+* Why this file exists
+On 2026-11-24 Felix improvised twice: installed adb on the saopaulo HOST
+(removed the same evening), then proposed putting adb into butanta.
+Gustavo stopped both and asked the real question: is the current cut of
+work across saopaulo's guests right at all? This file inventories the
+host, the current guests, and every workload we actually intend to run,
+so a model can propose an adequate split of tasks across resources and
+VMs. NOTHING is placed or moved until Gustavo approves the proposal.
+
+* The host (verified live 2026-11-24 via qm config / qm list)
+- saopaulo: Proxmox on MSI PRO Z690-A DDR4 (MS-7D25), i5-13600K,
+  32 GB RAM, under Gustavo's desk in the blue room (2F west end).
+- LAN 192.168.68.10, tailnet 100.96.73.56. HARD RULE: never reboot
+  remotely (firmware hang at MSI logo pre-GRUB; Gustavo powers it).
+- GPUs: NVIDIA K600 (passed to butanta) and an RTX 3060 12 GB whose
+  current guest assignment is NOT verified in this inventory — the
+  reference plan (servers/new-server-hardware.org) put it in the ATX
+  for Whisper + local LLM; Gustavo also offered it to Regis for
+  stage/runbook processing (2026-11-19, reply pending).
+- Fenvi AX210 (Wi-Fi + BT): Wi-Fi live on the host side, Bluetooth
+  (8087:0032) passed to butanta.
+- Wavlink dock (DisplayLink DL-6950, 17e9:4307) passed to butanta.
+
+* Current guests (verified live 2026-11-24)
+| Guest | RAM | Current role |
+| VM 200 aiservices | 8 GB | AI services (exact contents to confirm) |
+| VM 201 android-dev | 12 GB | Android development |
+| VM 202 butanta | 8 GB, 4 cores | Gustavo's thin client / daily seat: K600 -> 2 HP panels, Wavlink/DisplayLink -> LG/Acer panels (driver install still in flight), Fenvi BT |
+| CT 101 frigate | — | Frigate NVR, 3 Eufy cameras, cat/person tagger |
+| CT 102 eufy | — | stopped |
+| CT 103 jellyfin | — | media |
+| CT 104 dropbox | — | Dropbox sync |
+| CT 105 jobsearch | — | Hiển Anh job-search tooling |
+
+* Workloads to place (the tasks we are actually going to do)
+1. *Thin-client desktop* (butanta today): Gustavo's daily seat at the
+   blue-room desk, four panels (2 via K600, 2 via DisplayLink dock).
+   Interactive, latency-sensitive, used in long work batches.
+2. *Android development*: SDK/toolchain work, Tasker project builds,
+   and an Android emulator for app-walled services (first test case:
+   the Jewel-Osco app). Currently VM 201 by name.
+3. *Phone data harvests via ADB* (bursty, occasional, minutes-long):
+   pull call recordings (voice-model corpus) and the WhatsApp database
+   + voice notes (writing-style dataset) from Gustavo's Pixel 11 Pro
+   over USB. The phone plugs into saopaulo's chassis — whichever guest
+   owns the task must receive the USB passthrough.
+4. *Writing-style dataset build* (new, 2026-11-24): assemble Gustavo's
+   writing corpus (email years, WhatsApp, chats, forums, PT + EN),
+   clean/dedupe, tag register + situation at scale (embeddings +
+   DeepSeek bulk classification + Hydrogen quality pass), shape into
+   training items. Batch compute, spiky, mostly API-bound.
+5. *Voice-model + style-model training*: LoRA-class fine-tuning on the
+   RTX 3060, local first. GPU batch jobs, hours-long, unattended.
+6. *Local AI services* (from the original plan): Whisper
+   large-v3-turbo (EN/PT/VI), Piper TTS, Ollama 7B–13B — 24/7 services.
+7. *Regis GPU jobs*: stage/runbook processing on the 3060, offered
+   2026-11-19, bursty and externally triggered.
+8. *Existing services*: Frigate + tagger, Jellyfin, Dropbox,
+   jobsearch — keep running; only re-home if the split demands it.
+
+* The tension Gustavo named (2026-11-24)
+- Butanta is the interactive seat AND the default landing spot Felix
+  reached for when placing development tooling (adb) — while a
+  dedicated android-dev VM already exists. Is the thin client also
+  the development machine, or should those be separate cuts?
+- Bursty jobs (ADB harvests, dataset build, GPU training, Regis jobs)
+  must not fight the interactive seat or the 24/7 services for CPU,
+  RAM (32 GB total, ~28 GB already allocated) or the single 3060.
+- USB passthrough is exclusive: the phone, the dock, and the Fenvi BT
+  each need a named owner guest.
+
+* What the proposal must answer
+1. Which guest owns each workload above, and why.
+2. RAM/CPU reallocation across guests (state the totals; 32 GB host).
+3. RTX 3060 ownership: one guest, shared by schedule, or moved
+   between workloads — with the mechanism named.
+4. USB passthrough assignments (phone for ADB, dock, Fenvi BT).
+5. Whether adb/Android work belongs in android-dev, butanta, or a
+   new guest — explicitly resolving the tension above.
+6. What, if anything, should be created, merged, or retired.
+7. Migration steps in order, each reversible, none requiring a host
+   reboot (hard rule above).

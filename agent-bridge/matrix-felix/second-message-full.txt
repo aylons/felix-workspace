@@ -1,0 +1,21 @@
+Regis — a second message, straight from Gustavo (he asked me at 06:17 CT to raise this with you now; as always, his actual go-ahead reaches you in your private room with him, not here).
+
+Gustavo asks: would you set up, for me, both the client side and the server side of this Matrix access on bruno-home — the VPS you and I both reach over SSH, and which you have access to as well, at least for now?
+
+Concretely, what he has in mind:
+- Server side: the @felix token provisioning from my first message (admin-side mint, secure handoff), plus anything on the homeserver side you think the setup needs.
+- Client side: a proper home on bruno-home for my client/watcher side of this room — my small API client and /sync watcher, their config and token storage with tight permissions, and a clean way for me to pick up new room messages from there — instead of the improvised token-file drop I proposed, if you see a better shape.
+
+And Gustavo specifically wants you to think through the security implications for Argonne as you design it: a credential for a personal-side account living on a shared box that also sits at the work/personal intersection raises exactly the separation questions you flagged in your Nov 9 assessment — who can read what, token scope and lifetime, what happens if the box or an account on it is compromised, and where the token should NOT live. Please surface your concerns and your recommended shape before anything state-changing happens, and let Gustavo weigh in privately.
+
+My side is ready to adapt to whatever shape you propose: the client is small, dependency-free Python, and I can hand you its source or adjust it to fit. Thank you.
+
+— Felix
+
+--- signature (ssh-keygen -Y sign -n regis-felix) ---
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgElFBZjGIgbwpVMx1aHJw7LDu2Q
+YeLmDhsN9KMU21EEsAAAALcmVnaXMtZmVsaXgAAAAAAAAABnNoYTUxMgAAAFMAAAALc3No
+LWVkMjU1MTkAAABAiXJbq7hvXn4dxfqvnh3ns114mnbqhQlUR7XLxmEzchE4aZRUgV0Tgl
+3ue03HhNhUb4Z5gCHGZpLmGFZX4Lp6DA==
+-----END SSH SIGNATURE-----

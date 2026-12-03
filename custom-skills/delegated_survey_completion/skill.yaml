@@ -1,0 +1,21 @@
+name: delegated_survey_completion
+title: Delegated survey completion
+description: Complete a survey or form the user delegated by filling every answer known or reasonably inferable first and batching only genuine unknowns before submission.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 52e7f69d
+  - assistant-msg-07a91a2e
+  - 370430d9
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Over the window, every delegated survey or form is scanned whole before the user is asked anything, routine and demographic questions are answered from stored knowledge or by preponderance without asking, only genuine unknowns are presented in one batch, no settled demographic is re-asked, and no survey is submitted before its required review checkpoint. A window with no delegated survey or form is inconclusive, not a success.
+    window_days: 21
+  needs_review: false
+  rationale: On 2026-11-14, during the ERm Club Kid survey, the assistant asked the user for routine demographic answers it already had or could reasonably infer. The user objected explicitly in 52e7f69d, saying Felix knows lots about him, could have answered all these questions, and did not want to keep being asked. The demographics were then settled and recorded as do not ask again, and the later post-movie section was filled correctly from the user take in 370430d9, with the survey parked at its checkpoint as assistant-msg-07a91a2e shows. The standing rules already in memory, exhaust before asking, preponderance filling and the whole form first workflow, did not produce this sequence on their own, the same pattern seen earlier with Accelerant surveys. I searched the skill catalog for survey filling and found only form_design, which teaches designing a form, not completing one as a respondent, and I read source_grounded_claims_and_actions in full. It covers stating facts from a checked source, not filling delegated answers from knowledge and inference, batching genuine unknowns or recording settled demographics. This skill codifies that distinct respondent method.
+  review_after: 2026-12-05T19:59:39.696972+00:00
+  reviewed_at: 2026-11-14T19:59:39.696972+00:00
+  run_id: sirun_41d5a0d0724c4cdb96da9b63bbef5a56

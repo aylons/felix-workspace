@@ -1,0 +1,138 @@
+{
+  "note": "Visually verified ground truth for cat-id calibration. Verified by Felix from Frigate snapshots/segments, 2026-11-23 evening investigation. Add labelled events here as they are confirmed; re-fit CAT_BANDS and person rules from /data/features.jsonl + this file.",
+  "verified": [
+    {
+      "event": "1795480229.627254-wd5pia",
+      "camera": "living_room",
+      "who": "Ada",
+      "when": "2026-11-23 18:30 CST"
+    },
+    {
+      "event": "1795481309.698027-j5v8p7",
+      "camera": "living_room",
+      "who": "Ada",
+      "when": "2026-11-23 18:48 CST"
+    },
+    {
+      "event": "1795495806.546664-u0vvqj",
+      "camera": "living_room",
+      "who": "Symba",
+      "when": "2026-11-23 22:50 CST"
+    },
+    {
+      "event": "1795495976.150746-wt4s25",
+      "camera": "living_room",
+      "who": "Symba",
+      "when": "2026-11-23 22:52 CST"
+    },
+    {
+      "event": "1795497464.973981-nakqje",
+      "camera": "kitchen_cam",
+      "who": "Symba",
+      "when": "2026-11-23 23:17 CST"
+    },
+    {
+      "event": "1795497471.960317-bpkfs2",
+      "camera": "kitchen_cam",
+      "who": "Symba",
+      "when": "2026-11-23 23:17 CST"
+    },
+    {
+      "event": "1795479535.210769-2lv1j6",
+      "camera": "living_room",
+      "who": "Hien Anh",
+      "when": "2026-11-23 18:18 CST",
+      "note": "bending over a box on the couch; Frigate label was dog"
+    },
+    {
+      "event": "1795495461.812978-n1jyen",
+      "camera": "living_room",
+      "who": "Hien Anh",
+      "when": "2026-11-23 22:44 CST",
+      "note": "bending by the front door, long hair down; Frigate label was dog"
+    },
+    {
+      "event": "1795495221.60921-4bmout",
+      "camera": "living_room",
+      "who": "Hien Anh",
+      "when": "2026-11-23 22:40 CST",
+      "note": "walking, long hair, light top"
+    },
+    {
+      "event": "1795498064.241755-znm7rt",
+      "camera": "living_room",
+      "who": "Gustavo",
+      "when": "2026-11-23 23:27 CST",
+      "note": "bending over the couch cleaning; Frigate label was dog"
+    },
+    {
+      "event": "1795498065.840284-vavfbt",
+      "camera": "living_room",
+      "who": "Gustavo",
+      "when": "2026-11-23 23:27 CST"
+    },
+    {
+      "event": "1795497827.843181-wg7cft",
+      "camera": "living_room",
+      "who": "Gustavo",
+      "when": "2026-11-23 23:23 CST",
+      "note": "dark t-shirt and shorts"
+    },
+    {
+      "event": "1795496954.0305-i17x9a",
+      "camera": "living_room",
+      "who": "Gustavo",
+      "when": "2026-11-23 23:09 CST"
+    },
+    {
+      "event": "1795497823.968892-ktuikz",
+      "camera": "kitchen_cam",
+      "who": "Gustavo",
+      "when": "2026-11-23 23:23 CST",
+      "note": "colour frame, doorway, partial box"
+    },
+    {
+      "event": "1795499762.461688-yt2tx1",
+      "camera": "living_room",
+      "who": "YJ",
+      "when": "2026-11-23 23:56 CST",
+      "note": "arrival, blue puffer jacket"
+    },
+    {
+      "event": "1795499891.270523-1076ry",
+      "camera": "living_room",
+      "who": "YJ",
+      "when": "2026-11-23 23:58 CST",
+      "note": "arrival, blue puffer jacket"
+    },
+    {
+      "event": "1795499792.116501-7m6i8k",
+      "camera": "kitchen_cam",
+      "who": "YJ",
+      "when": "2026-11-23 23:56 CST",
+      "note": "arrival, blue puffer jacket"
+    },
+    {
+      "event": "1795499876.121744-5pdzlf",
+      "camera": "kitchen_cam",
+      "who": "YJ",
+      "when": "2026-11-23 23:57 CST",
+      "note": "arrival, blue puffer jacket"
+    },
+    {
+      "event": "1795499907.32314-sjy7u9",
+      "camera": "kitchen_cam",
+      "who": "YJ",
+      "when": "2026-11-23 23:58 CST",
+      "note": "arrival, blue puffer jacket"
+    }
+  ],
+  "roster": {
+    "Gustavo": "1.83 m, male, short dark hair",
+    "Hien-Anh": "1.52 m, female, long dark hair (sub-label uses a hyphen: Frigate truncates at spaces)",
+    "Leo": "3 years old, child",
+    "YJ": "Yeonjun Jeong, Korean male, height between Hien-Anh and Gustavo; living at the house from 2026-11-23. Verified arrival samples 2026-11-23 23:56 (blue puffer jacket, carrying shoes and a bag). His living-room box heights 0.613/0.619 overlap Gustavo's range -- height does NOT separate them. No YJ auto-tag in the classifier yet.",
+    "Ada": "black cat, ~16, fixed female",
+    "Symba": "white cat with dark patches, male"
+  }
+}

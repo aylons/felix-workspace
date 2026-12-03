@@ -1,0 +1,31 @@
+{
+ "item_id": "880072227366",
+ "passed": true,
+ "failures": [],
+ "title": "First Alert ZCOMBO Z-Wave Smoke & Carbon Monoxide Detector White Photoelectric",
+ "live_price": 29.99,
+ "shipping_cost": 0.0,
+ "total_landed": 29.99,
+ "delivery_est": "",
+ "delivery_estimate": "",
+ "aspects": {
+  "Brand": "First Alert",
+  "Type": "Smoke & Carbon Monoxide Detector",
+  "Number of Batteries": "2",
+  "Power Source": "Battery",
+  "Battery Included": "No",
+  "Color": "White",
+  "Model": "First Alert ZCOMBO",
+  "Year Manufactured": "2022",
+  "Features": "Photoelectric Smoke Sensor",
+  "Smart Home Protocol": "Z-Wave"
+ },
+ "seller": {
+  "username": "mattmackel",
+  "feedbackPercentage": 100.0,
+  "feedbackScore": 133
+ },
+ "seller_rating": 100.0,
+ "feedback_score": 133,
+ "url": "https://www.ebay.com/itm/880072227366"
+}

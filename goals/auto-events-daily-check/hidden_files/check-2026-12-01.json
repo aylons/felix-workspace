@@ -1,0 +1,431 @@
+{
+  "accessRole": "owner",
+  "defaultReminders": [],
+  "description": "",
+  "etag": "\"p32fp57t6vqj9g0o\"",
+  "items": [
+    {
+      "summary": "[Option] Field Museum \u2014 Illinois Resident Free Wednesday",
+      "start": {
+        "dateTime": "2026-12-02T09:00:00-06:00",
+        "timeZone": "America/Chicago"
+      },
+      "end": {
+        "dateTime": "2026-12-02T17:00:00-06:00",
+        "timeZone": "America/Chicago"
+      },
+      "event_starts_at": {
+        "user_local": "2026-12-02T09:00:00.000-06:00",
+        "user_timezone": "America/Chicago",
+        "utc": "2026-12-02T15:00:00.000Z"
+      },
+      "event_ends_at": {
+        "user_local": "2026-12-02T17:00:00.000-06:00",
+        "user_timezone": "America/Chicago",
+        "utc": "2026-12-02T23:00:00.000Z"
+      },
+      "event_original_starts_at": {
+        "user_local": "2026-12-02T09:00:00.000-06:00",
+        "user_timezone": "America/Chicago",
+        "utc": "2026-12-02T15:00:00.000Z"
+      },
+      "location": "Field Museum, 1400 S DuSable Lake Shore Dr, Chicago, IL 60605",
+      "status": "confirmed",
+      "id": "q0maef82n9hb9stbro5jalvbh8_20261202T150000Z",
+      "recurringEventId": "q0maef82n9hb9stbro5jalvbh8",
+      "organizer": {
+        "displayName": "Auto events",
+        "email": "bcd9a19a7e2841f1a27f3cd8e384fa036f645cbb08bcc1a242ffb97bd2902032@group.calendar.google.com",
+        "self": true
+      },
+      "description": "Verified Illinois Resident Free Wednesdays at the Field Museum (free general admission every Wednesday through March 31, 2027; first Wednesday of each month is WTTW First Wednesday). Proof of Illinois residency required; advance online reservation recommended. Note: closes at 3:30 PM on Dec 16, 2026. Source: https://www.fieldmuseum.org/our-events/free-wednesdays",
+      "created": "2026-11-27T01:22:26.000Z",
+      "creator": {
+        "email": "aylons@gmail.com"
+      },
+      "etag": "\"3591485093670238\"",
+      "eventType": "default",
+      "event_created_at": {
+        "user_local": "2026-11-26T19:22:26.000-06:00",
+        "user_timezone": "America/Chicago",
+        "utc": "2026-11-27T01:22:26.000Z"
+      },
+      "event_updated_at": {
+        "user_local": "2026-11-26T19:22:26.835-06:00",
+        "user_timezone": "America/Chicago",
+        "utc": "2026-11-27T01:22:26.835Z"
+      },
+      "htmlLink": "https://www.google.com/calendar/event?eid=cTBtYWVmODJuOWhiOXN0YnJvNWphbHZiaDhfMjAyNjEyMDJUMTUwMDAwWiBiY2Q5YTE5YTdlMjg0MWYxYTI3ZjNjZDhlMzg0ZmEwMzZmNjQ1Y2JiMDhiY2MxYTI0MmZmYjk3YmQyOTAyMDMyQGc",
+      "iCalUID": "q0maef82n9hb9stbro5jalvbh8@google.com",
+      "kind": "calendar#event",
+      "originalStartTime": {
+        "dateTime": "2026-12-02T09:00:00-06:00",
+        "timeZone": "America/Chicago"
+      },
+      "reminders": {
+        "useDefault": true
+      },
+      "sequence": 0,
+      "updated": "2026-11-27T01:22:26.835Z"
+    },
+    {
+      "summary": "Millennium Park Holiday Sing-Along at The Bean",
+      "start": {
+        "dateTime": "2026-12-04T18:00:00-06:00",
+        "timeZone": "America/Chicago"
+      },
+      "end": {
+        "dateTime": "2026-12-04T19:00:00-06:00",
+        "timeZone": "America/Chicago"
+      },
+      "event_starts_at": {
+        "user_local": "2026-12-04T18:00:00.000-06:00",
+        "user_timezone": "America/Chicago",
+        "utc": "2026-12-05T00:00:00.000Z"
+      },
+      "event_ends_at": {
+        "user_local": "2026-12-04T19:00:00.000-06:00",
+        "user_timezone": "America/Chicago",
+        "utc": "2026-12-05T01:00:00.000Z"
+      },
+      "location": "Cloud Gate (The Bean), 201 E Randolph St, Chicago, IL 60602",
+      "status": "confirmed",
+      "id": "jpfnloqqpgtfrq9v7vcm3cqcv8",
+      "organizer": {
+        "displayName": "Auto events",
+        "email": "bcd9a19a7e2841f1a27f3cd8e384fa036f645cbb08bcc1a242ffb97bd2902032@group.calendar.google.com",
+        "self": true
+      },
+      "description": "Millennium Park Holiday Sing-Along at Cloud Gate (The Bean). Free festive outdoor community choral singing and holiday carols led by local choirs. Free songbooks provided. Great Friday post-daycare family outing paired with Millennium Park holiday lights. Info: https://www.chicago.gov/city/en/depts/dca/supp_info/millennium_park_sing_along.html",
+      "created": "2026-11-04T16:23:52.000Z",
+      "creator": {
+        "email": "aylons@gmail.com"
+      },
+      "etag": "\"3587618865822590\"",
+      "eventType": "default",
+      "event_created_at": {
+        "user_local": "2026-11-04T10:23:52.000-06:00",
+        "user_timezone": "America/Chicago",
+        "utc": "2026-11-04T16:23:52.000Z"
+      },
+      "event_updated_at": {
+        "user_local": "2026-11-04T10:23:52.911-06:00",
+        "user_timezone": "America/Chicago",
+        "utc": "2026-11-04T16:23:52.911Z"
+      },
+      "htmlLink": "https://www.google.com/calendar/event?eid=anBmbmxvcXFwZ3RmcnE5djd2Y20zY3FjdjggYmNkOWExOWE3ZTI4NDFmMWEyN2YzY2Q4ZTM4NGZhMDM2ZjY0NWNiYjA4YmNjMWEyNDJmZmI5N2JkMjkwMjAzMkBn",
+      "iCalUID": "jpfnloqqpgtfrq9v7vcm3cqcv8@google.com",
+      "kind": "calendar#event",
+      "reminders": {
+        "useDefault": true
+      },
+      "sequence": 0,
+      "updated": "2026-11-04T16:23:52.911Z"
+    },
+    {
+      "summary": "[Option] Chicago's Christmas Tree Ship & Ship Tours",
+      "start": {
+        "dateTime": "2026-12-05T10:00:00-06:00",
+        "timeZone": "America/Chicago"
+      },
+      "end": {
+        "dateTime": "2026-12-05T15:00:00-06:00",
+        "timeZone": "America/Chicago"
+      },
+      "event_starts_at": {
+        "user_local": "2026-12-05T10:00:00.000-06:00",
+        "user_timezone": "America/Chicago",
+        "utc": "2026-12-05T16:00:00.000Z"
+      },
+      "event_ends_at": {
+        "user_local": "2026-12-05T15:00:00.000-06:00",
+        "user_timezone": "America/Chicago",
+        "utc": "2026-12-05T21:00:00.000Z"
+      },
+      "location": "Navy Pier, 600 E Grand Ave, Chicago, IL 60611",
+      "status": "confirmed",
+      "id": "r8m497lrok4ktltgsmo09osge8",
+      "organizer": {
+        "displayName": "Auto events",
+        "email": "bcd9a19a7e2841f1a27f3cd8e384fa036f645cbb08bcc1a242ffb97bd2902032@group.calendar.google.com",
+        "self": true
+      },
+      "description": "The 27th anniversary arrival of the U.S. Coast Guard Cutter Mackinaw (Chicago's Christmas Tree Ship). Tree offloading begins at 8:30 AM, public dedication ceremony at 10:00 AM, followed by free public tours aboard the massive Coast Guard cutter ship in the afternoon. Free admission. Info: https://www.christmasship.org/",
+      "created": "2026-11-06T01:56:26.000Z",
+      "creator": {
+        "email": "aylons@gmail.com"
+      },
+      "etag": "\"3587860374273278\"",
+      "eventType": "default",
+      "event_created_at": {
+        "user_local": "2026-11-05T19:56:26.000-06:00",
+        "user_timezone": "America/Chicago",
+        "utc": "2026-11-06T01:56:26.000Z"
+      },
+      "event_updated_at": {
+        "user_local": "2026-11-05T19:56:27.136-06:00",
+        "user_timezone": "America/Chicago",
+        "utc": "2026-11-06T01:56:27.136Z"
+      },
+      "htmlLink": "https://www.google.com/calendar/event?eid=cjhtNDk3bHJvazRrdGx0Z3NtbzA5b3NnZTggYmNkOWExOWE3ZTI4NDFmMWEyN2YzY2Q4ZTM4NGZhMDM2ZjY0NWNiYjA4YmNjMWEyNDJmZmI5N2JkMjkwMjAzMkBn",
+      "iCalUID": "r8m497lrok4ktltgsmo09osge8@google.com",
+      "kind": "calendar#event",
+      "reminders": {
+        "useDefault": true
+      },
+      "sequence": 0,
+      "updated": "2026-11-06T01:56:27.136Z"
+    },
+    {
+      "summary": "[Option] Elmhurst Model Railroad Club Sunday Open House",
+      "start": {
+        "dateTime": "2026-12-06T13:00:00-06:00",
+        "timeZone": "America/Chicago"
+      },
+      "end": {
+        "dateTime": "2026-12-06T16:00:00-06:00",
+        "timeZone": "America/Chicago"
+      },
+      "event_starts_at": {
+        "user_local": "2026-12-06T13:00:00.000-06:00",
+        "user_timezone": "America/Chicago",
+        "utc": "2026-12-06T19:00:00.000Z"
+      },
+      "event_ends_at": {
+        "user_local": "2026-12-06T16:00:00.000-06:00",
+        "user_timezone": "America/Chicago",
+        "utc": "2026-12-06T22:00:00.000Z"
+      },
+      "event_original_starts_at": {
+        "user_local": "2026-12-06T13:00:00.000-06:00",
+        "user_timezone": "America/Chicago",
+        "utc": "2026-12-06T19:00:00.000Z"
+      },
+      "location": "111 E 1st St (Basement level), Elmhurst, IL 60126",
+      "status": "confirmed",
+      "id": "084o9sbgid1vb7cceqhlg4q8ec_20261206T190000Z",
+      "recurringEventId": "084o9sbgid1vb7cceqhlg4q8ec",
+      "organizer": {
+        "displayName": "Auto events",
+        "email": "bcd9a19a7e2841f1a27f3cd8e384fa036f645cbb08bcc1a242ffb97bd2902032@group.calendar.google.com",
+        "self": true
+      },
+      "description": "Weekly public open house at the Elmhurst Model Railroad Club. Multiple massive running layouts (O, HO, and N scale) with working signals, mountain tunnels, and bridges at toddler eye level. Kids are welcomed warmly and can ring a real Santa Fe locomotive bell at the entrance. Free admission (donations appreciated). Details: https://emrrc.net",
+      "created": "2026-11-06T17:15:38.000Z",
+      "creator": {
+        "email": "aylons@gmail.com"
+      },
+      "etag": "\"3587970680211902\"",
+      "eventType": "default",
+      "event_created_at": {
+        "user_local": "2026-11-06T11:15:38.000-06:00",
+        "user_timezone": "America/Chicago",
+        "utc": "2026-11-06T17:15:38.000Z"
+      },
+      "event_updated_at": {
+        "user_local": "2026-11-06T11:15:40.105-06:00",
+        "user_timezone": "America/Chicago",
+        "utc": "2026-11-06T17:15:40.105Z"
+      },
+      "htmlLink": "https://www.google.com/calendar/event?eid=MDg0bzlzYmdpZDF2YjdjY2VxaGxnNHE4ZWNfMjAyNjEyMDZUMTkwMDAwWiBiY2Q5YTE5YTdlMjg0MWYxYTI3ZjNjZDhlMzg0ZmEwMzZmNjQ1Y2JiMDhiY2MxYTI0MmZmYjk3YmQyOTAyMDMyQGc",
+      "iCalUID": "084o9sbgid1vb7cceqhlg4q8ec@google.com",
+      "kind": "calendar#event",
+      "originalStartTime": {
+        "dateTime": "2026-12-06T13:00:00-06:00",
+        "timeZone": "America/Chicago"
+      },
+      "reminders": {
+        "useDefault": true
+      },
+      "sequence": 0,
+      "updated": "2026-11-06T17:15:40.105Z"
+    },
+    {
+      "summary": "[Option] Field Museum \u2014 Illinois Resident Free Wednesday",
+      "start": {
+        "dateTime": "2026-12-09T09:00:00-06:00",
+        "timeZone": "America/Chicago"
+      },
+      "end": {
+        "dateTime": "2026-12-09T17:00:00-06:00",
+        "timeZone": "America/Chicago"
+      },
+      "event_starts_at": {
+        "user_local": "2026-12-09T09:00:00.000-06:00",
+        "user_timezone": "America/Chicago",
+        "utc": "2026-12-09T15:00:00.000Z"
+      },
+      "event_ends_at": {
+        "user_local": "2026-12-09T17:00:00.000-06:00",
+        "user_timezone": "America/Chicago",
+        "utc": "2026-12-09T23:00:00.000Z"
+      },
+      "event_original_starts_at": {
+        "user_local": "2026-12-09T09:00:00.000-06:00",
+        "user_timezone": "America/Chicago",
+        "utc": "2026-12-09T15:00:00.000Z"
+      },
+      "location": "Field Museum, 1400 S DuSable Lake Shore Dr, Chicago, IL 60605",
+      "status": "confirmed",
+      "id": "q0maef82n9hb9stbro5jalvbh8_20261209T150000Z",
+      "recurringEventId": "q0maef82n9hb9stbro5jalvbh8",
+      "organizer": {
+        "displayName": "Auto events",
+        "email": "bcd9a19a7e2841f1a27f3cd8e384fa036f645cbb08bcc1a242ffb97bd2902032@group.calendar.google.com",
+        "self": true
+      },
+      "description": "Verified Illinois Resident Free Wednesdays at the Field Museum (free general admission every Wednesday through March 31, 2027; first Wednesday of each month is WTTW First Wednesday). Proof of Illinois residency required; advance online reservation recommended. Note: closes at 3:30 PM on Dec 16, 2026. Source: https://www.fieldmuseum.org/our-events/free-wednesdays",
+      "created": "2026-11-27T01:22:26.000Z",
+      "creator": {
+        "email": "aylons@gmail.com"
+      },
+      "etag": "\"3591485093670238\"",
+      "eventType": "default",
+      "event_created_at": {
+        "user_local": "2026-11-26T19:22:26.000-06:00",
+        "user_timezone": "America/Chicago",
+        "utc": "2026-11-27T01:22:26.000Z"
+      },
+      "event_updated_at": {
+        "user_local": "2026-11-26T19:22:26.835-06:00",
+        "user_timezone": "America/Chicago",
+        "utc": "2026-11-27T01:22:26.835Z"
+      },
+      "htmlLink": "https://www.google.com/calendar/event?eid=cTBtYWVmODJuOWhiOXN0YnJvNWphbHZiaDhfMjAyNjEyMDlUMTUwMDAwWiBiY2Q5YTE5YTdlMjg0MWYxYTI3ZjNjZDhlMzg0ZmEwMzZmNjQ1Y2JiMDhiY2MxYTI0MmZmYjk3YmQyOTAyMDMyQGc",
+      "iCalUID": "q0maef82n9hb9stbro5jalvbh8@google.com",
+      "kind": "calendar#event",
+      "originalStartTime": {
+        "dateTime": "2026-12-09T09:00:00-06:00",
+        "timeZone": "America/Chicago"
+      },
+      "reminders": {
+        "useDefault": true
+      },
+      "sequence": 0,
+      "updated": "2026-11-27T01:22:26.835Z"
+    },
+    {
+      "summary": "Millennium Park Holiday Sing-Along at The Bean",
+      "start": {
+        "dateTime": "2026-12-11T18:00:00-06:00",
+        "timeZone": "America/Chicago"
+      },
+      "end": {
+        "dateTime": "2026-12-11T19:00:00-06:00",
+        "timeZone": "America/Chicago"
+      },
+      "event_starts_at": {
+        "user_local": "2026-12-11T18:00:00.000-06:00",
+        "user_timezone": "America/Chicago",
+        "utc": "2026-12-12T00:00:00.000Z"
+      },
+      "event_ends_at": {
+        "user_local": "2026-12-11T19:00:00.000-06:00",
+        "user_timezone": "America/Chicago",
+        "utc": "2026-12-12T01:00:00.000Z"
+      },
+      "location": "Cloud Gate (The Bean), 201 E Randolph St, Chicago, IL 60602",
+      "status": "confirmed",
+      "id": "j2epundt7ef7n4sqa7bnpcq8ug",
+      "organizer": {
+        "displayName": "Auto events",
+        "email": "bcd9a19a7e2841f1a27f3cd8e384fa036f645cbb08bcc1a242ffb97bd2902032@group.calendar.google.com",
+        "self": true
+      },
+      "description": "Millennium Park Holiday Sing-Along at Cloud Gate (The Bean). Free festive outdoor community choral singing and holiday carols led by local choirs. Free songbooks provided. Info: https://www.chicago.gov/city/en/depts/dca/supp_info/millennium_park_sing_along.html",
+      "created": "2026-11-04T16:23:52.000Z",
+      "creator": {
+        "email": "aylons@gmail.com"
+      },
+      "etag": "\"3587618865363870\"",
+      "eventType": "default",
+      "event_created_at": {
+        "user_local": "2026-11-04T10:23:52.000-06:00",
+        "user_timezone": "America/Chicago",
+        "utc": "2026-11-04T16:23:52.000Z"
+      },
+      "event_updated_at": {
+        "user_local": "2026-11-04T10:23:52.681-06:00",
+        "user_timezone": "America/Chicago",
+        "utc": "2026-11-04T16:23:52.681Z"
+      },
+      "htmlLink": "https://www.google.com/calendar/event?eid=ajJlcHVuZHQ3ZWY3bjRzcWE3Ym5wY3E4dWcgYmNkOWExOWE3ZTI4NDFmMWEyN2YzY2Q4ZTM4NGZhMDM2ZjY0NWNiYjA4YmNjMWEyNDJmZmI5N2JkMjkwMjAzMkBn",
+      "iCalUID": "j2epundt7ef7n4sqa7bnpcq8ug@google.com",
+      "kind": "calendar#event",
+      "reminders": {
+        "useDefault": true
+      },
+      "sequence": 0,
+      "updated": "2026-11-04T16:23:52.681Z"
+    },
+    {
+      "summary": "[Option] Elmhurst Model Railroad Club Sunday Open House",
+      "start": {
+        "dateTime": "2026-12-13T13:00:00-06:00",
+        "timeZone": "America/Chicago"
+      },
+      "end": {
+        "dateTime": "2026-12-13T16:00:00-06:00",
+        "timeZone": "America/Chicago"
+      },
+      "event_starts_at": {
+        "user_local": "2026-12-13T13:00:00.000-06:00",
+        "user_timezone": "America/Chicago",
+        "utc": "2026-12-13T19:00:00.000Z"
+      },
+      "event_ends_at": {
+        "user_local": "2026-12-13T16:00:00.000-06:00",
+        "user_timezone": "America/Chicago",
+        "utc": "2026-12-13T22:00:00.000Z"
+      },
+      "event_original_starts_at": {
+        "user_local": "2026-12-13T13:00:00.000-06:00",
+        "user_timezone": "America/Chicago",
+        "utc": "2026-12-13T19:00:00.000Z"
+      },
+      "location": "111 E 1st St (Basement level), Elmhurst, IL 60126",
+      "status": "confirmed",
+      "id": "084o9sbgid1vb7cceqhlg4q8ec_20261213T190000Z",
+      "recurringEventId": "084o9sbgid1vb7cceqhlg4q8ec",
+      "organizer": {
+        "displayName": "Auto events",
+        "email": "bcd9a19a7e2841f1a27f3cd8e384fa036f645cbb08bcc1a242ffb97bd2902032@group.calendar.google.com",
+        "self": true
+      },
+      "description": "Weekly public open house at the Elmhurst Model Railroad Club. Multiple massive running layouts (O, HO, and N scale) with working signals, mountain tunnels, and bridges at toddler eye level. Kids are welcomed warmly and can ring a real Santa Fe locomotive bell at the entrance. Free admission (donations appreciated). Details: https://emrrc.net",
+      "created": "2026-11-06T17:15:38.000Z",
+      "creator": {
+        "email": "aylons@gmail.com"
+      },
+      "etag": "\"3587970680211902\"",
+      "eventType": "default",
+      "event_created_at": {
+        "user_local": "2026-11-06T11:15:38.000-06:00",
+        "user_timezone": "America/Chicago",
+        "utc": "2026-11-06T17:15:38.000Z"
+      },
+      "event_updated_at": {
+        "user_local": "2026-11-06T11:15:40.105-06:00",
+        "user_timezone": "America/Chicago",
+        "utc": "2026-11-06T17:15:40.105Z"
+      },
+      "htmlLink": "https://www.google.com/calendar/event?eid=MDg0bzlzYmdpZDF2YjdjY2VxaGxnNHE4ZWNfMjAyNjEyMTNUMTkwMDAwWiBiY2Q5YTE5YTdlMjg0MWYxYTI3ZjNjZDhlMzg0ZmEwMzZmNjQ1Y2JiMDhiY2MxYTI0MmZmYjk3YmQyOTAyMDMyQGc",
+      "iCalUID": "084o9sbgid1vb7cceqhlg4q8ec@google.com",
+      "kind": "calendar#event",
+      "originalStartTime": {
+        "dateTime": "2026-12-13T13:00:00-06:00",
+        "timeZone": "America/Chicago"
+      },
+      "reminders": {
+        "useDefault": true
+      },
+      "sequence": 0,
+      "updated": "2026-11-06T17:15:40.105Z"
+    }
+  ],
+  "kind": "calendar#events",
+  "retrieved_at": "2026-12-01T06:24:00-06:00",
+  "summary": "Auto events",
+  "timeZone": "America/Chicago",
+  "updated": "2026-11-27T01:22:29.657Z"
+}

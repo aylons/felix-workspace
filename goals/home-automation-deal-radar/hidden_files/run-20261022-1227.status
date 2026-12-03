@@ -1,0 +1,10 @@
+run 2026-10-22 12:27 CDT — ha-deal-radar
+FB: 14 legs OK (no sort-by, best_match default). ERV rotation this cycle: "RenewAire" -> 0 results.
+  0-result legs: erv, esp32, flairvent, lux, mmwave, puck, snzb06p, zen17.
+  plugs: 2 results, all seen. probes: 5 results, all seen.
+  7 net-new, ALL JUNK: catgenie -> Munchkin diaper genie $20 (Chesterton IN); keen -> Keen Venice H2 sandals $25 (Mt Prospect); valve -> toilet braided-PVC stop valve $40 (Orland Park, manual not motorized); vent410 -> bag/baskets $25, log cabin 10x10 $59, cash register $75, kids toy register $20.
+  seen-list 1832 -> 1839. No listing-details verification needed (all obvious junk).
+eBay web-index fallback: no used RenewAire ERV (forum posts from 2006, parts auction); no used CatGenie 120 (reviews only). Nothing qualifying.
+AliExpress: single probe -> 200 shell with _____tmd_____/punish bot-wall markers; watch carried at last-verified values. Probe saved: ali-probe-20261022-1227.html.
+Mercari/OfferUp + Swappa legs skipped — both already ran today (00:39, once-per-day cap).
+No qualifiers; stayed silent. Next ERV rotation: "Fantech ERV".

@@ -1,0 +1,19 @@
+ROOT-CAUSE ASSESSMENT — Faifo claim-path defect (opencode.execute_task tasks expiring unclaimed/unfinished). You are working in the repo /home/aylons/projects/faifo on this host (bruno-home), master at df078b1. Read code + the hub ledger (data/faifo_hub.db, READ-ONLY queries only) + the faifo-worker-relay journal. Do not change any code, service, or DB row. Do not restart anything.
+
+VERIFIED FACTS (from the bridge ledger, already established — build on them, do not re-litigate):
+- Gates req_e481725aec57 (Papa Johns) and req_0f828e2274e1 (AliExpress) DISPATCHED cleanly via browser_automation.captain_dispatch (COMPLETED, attempts=1, {action: DISPATCH}).
+- Build task req_f28a28c6aa7e (Papa Johns): lease expired → requeued → claimed attempt 2 → COMPLETED exit 0. Minted 2026-11-11T05:47:43Z, completed 06:09:29Z.
+- Build task req_da4e448723fe (AliExpress): EXPIRED "TTL expired", attempts=1, minted 06:04:11Z, expired exactly +1800.0s. DO NOT revive it (operator decision).
+- Build task req_5d6a39f54e78 (exit-rule retrofit): EXPIRED "TTL expired", attempts=1, minted 18:29:15Z, expired exactly +1800.0s.
+- All three tasks show ttl_expires_at − created_at = 1800.0s exactly. Gates carry 86400s.
+- Expiry was silent: no alert anywhere.
+
+ANSWER THESE FOUR QUESTIONS FROM CODE + LEDGER + JOURNAL ONLY (cite file:line, SQL results, journal timestamps — never agent prose):
+1. Who claims opencode.execute_task requests? Is that claimer a systemd daemon, an in-process loop, or both? Was it alive and polling during 2026-11-11 06:04–06:34Z and 18:29–18:59Z (journal evidence)? Did it claim the two dead tasks, spawn opencode for them, and what did it log when they expired?
+2. What TTL do execute_task requests get per minting path (captain_dispatch interceptor vs consult path)? Trace the value through captain summon code → broker submit → hub_procedures registration. Do parent-request TTLs inherit?
+3. Why did req_f28a28c6aa7e get a lease-expiry requeue + second attempt while the other two went straight to TTL-expired after attempt 1? Reconstruct each task's state timeline (created → claimed → lease events → terminal) from the DB and journal.
+4. Does anything watch impending expiry (TTL renewal on heartbeat, watchdog, alerting)? Where exactly does the TTL sweep live, when does it run, and does it respect an active lease?
+
+ALSO REPORT: aggregate hub stats for ALL opencode.execute_task rows ever (count by state); whether the branches feat/task-req_da4e448723fe and feat/task-req_5d6a39f54e78 still exist; any other processes/units that call poll_target for target 'opencode'.
+
+OUTPUT: a structured markdown assessment with sections Q1–Q4, a defect list (each defect: mechanism, code citation, ledger/journal evidence), and open questions. Be precise about anything you could NOT verify.

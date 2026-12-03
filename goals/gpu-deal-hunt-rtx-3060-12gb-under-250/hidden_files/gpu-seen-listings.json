@@ -1,0 +1,920 @@
+{
+  "last_run": "2026-10-04T10:24:30-05:00",
+  "listings": [
+    {
+      "id": "28575391955444281",
+      "price": "$80",
+      "note": "RTX 1660 TI, Aurora IL - excluded (1660 Ti is 6GB <12GB VRAM); first seen 2026-10-03"
+    },
+    {
+      "id": "2164640937730108",
+      "price": "$150",
+      "note": "EVGA GeForce RTX 2060 SUPER XC Ultra Gaming 8GB GDDR6, Aurora IL 36 mi - excluded (8GB <12GB VRAM); first seen 2026-10-02"
+    },
+    {
+      "id": "2355418038534281",
+      "price": "$185",
+      "note": "MSI GeForce RTX 2070 SUPER Armor OC 8GB, McHenry IL 41 mi - excluded (8GB <12GB VRAM); first seen 2026-10-02"
+    },
+    {
+      "id": "976303351409485",
+      "note": "REPORTED 2026-10-02: ASUS RTX 3060 12GB, Plainfield IL 42 mi - Available, Used (good), 'Runs as it should with no issues', posted today - QUALIFIES (12GB, $200 under $250)",
+      "price": "$200"
+    },
+    {
+      "id": "1411768100362972",
+      "note": "Asus TUF gaming 3060 TI, New Lenox IL 37 mi - excluded (Ti, 8GB); first seen 2026-10-02",
+      "price": "$225"
+    },
+    {
+      "id": "1454031376581237",
+      "note": "HP ZBook 15U G3 laptop (AMD FirePro W4190M 2GB), Lombard IL - laptop, not a standalone GPU; first seen 2026-09-30",
+      "price": "$175"
+    },
+    {
+      "id": "2130753674184887",
+      "note": "RTX 3060 Ti 8GB - excluded (8GB, Ti)",
+      "price": "$240"
+    },
+    {
+      "id": "2059619077998199",
+      "note": "RTX 3060 Ti claimed 12GB - excluded per Ti rule; no 12GB Ti exists",
+      "price": "$175"
+    },
+    {
+      "id": "1455254436424865",
+      "note": "RTX 3060 Ti - excluded (Ti; also at $250 cap)",
+      "price": "$250"
+    },
+    {
+      "id": "2191873121671681",
+      "note": "RTX 3070 8GB - excluded (8GB)",
+      "price": "$200"
+    },
+    {
+      "id": "979549801827282",
+      "note": "RTX 2060 - excluded (2060 line ruled out 2026-09-26); price dropped to $140 on 2026-10-03",
+      "price": "$140"
+    },
+    {
+      "id": "27629618240072763",
+      "note": "RTX 2070 8GB - excluded (8GB)",
+      "price": "$225"
+    },
+    {
+      "id": "1586229913294558",
+      "note": "Dell OptiPlex 3060 PC - not a GPU",
+      "price": "$120"
+    },
+    {
+      "id": "994869980233332",
+      "note": "Dell OptiPlex 3060 PC - not a GPU",
+      "price": "$200"
+    },
+    {
+      "id": "1600374831757203",
+      "note": "ASUS ROG Zephyrus laptop - not a standalone GPU",
+      "price": "$73"
+    },
+    {
+      "id": "1100445929172434",
+      "note": "RTX 3070 8GB - excluded (8GB); price dropped to $160 on 2026-10-03",
+      "price": "$160"
+    },
+    {
+      "id": "1557416148937916",
+      "note": "Buyer WTB post, not a for-sale listing",
+      "price": "$1"
+    },
+    {
+      "id": "2911051599276958",
+      "note": "Zotac RTX 3060 Twin Edge - status Sold at time of check; excluded (not available)",
+      "price": "$200"
+    },
+    {
+      "id": "1599390211591804",
+      "note": "Gaming PC (RTX 4060) - whole PC, not a standalone GPU",
+      "price": "$123"
+    },
+    {
+      "id": "2292640828177673",
+      "note": "RTX 2060 Super 8GB - excluded (8GB)",
+      "price": "$180"
+    },
+    {
+      "id": "2839033019813473",
+      "note": "RTX 3050 - excluded (<12GB)",
+      "price": "$200"
+    },
+    {
+      "id": "1046045771588282",
+      "note": "RTX 3050 6GB - excluded (<12GB)",
+      "price": "$200"
+    },
+    {
+      "id": "1588386289593927",
+      "note": "RTX 2060 Super 8GB - excluded (8GB)",
+      "price": "$130"
+    },
+    {
+      "id": "2024138984897144",
+      "note": "RTX 2060 6GB - excluded (<12GB)",
+      "price": "$130"
+    },
+    {
+      "id": "1152889993847196",
+      "note": "RTX 2060 - excluded (<12GB)",
+      "price": "$100"
+    },
+    {
+      "id": "1019950187728212",
+      "note": "RTX 2060 6GB - excluded (<12GB)",
+      "price": "$100"
+    },
+    {
+      "id": "1401971998174361",
+      "note": "PC parts bundle - Ryzen 5 5600X + RTX 2060 SUPER 8GB + Kraken 120, Lemont IL 27 mi - not a standalone qualifying GPU; first seen 2026-09-30 (price dropped to $230 on 2026-10-02)",
+      "price": "$230"
+    },
+    {
+      "id": "2133678057578628",
+      "note": "RTX 2060 - excluded (<12GB)",
+      "price": "$200"
+    },
+    {
+      "id": "1809058010444371",
+      "note": "RTX 2060 KO Ultra - excluded (<12GB)",
+      "price": "$150"
+    },
+    {
+      "id": "28364817676475102",
+      "note": "RTX 3080 FE parts-or-repair - excluded (parts only)",
+      "price": "$150"
+    },
+    {
+      "id": "1068590485914161",
+      "note": "RTX 3050 8GB - excluded (<12GB)",
+      "price": "$175"
+    },
+    {
+      "id": "981911041560408",
+      "note": "RTX 3070 8GB blower - excluded (8GB)",
+      "price": "$200"
+    },
+    {
+      "id": "1713692806381941",
+      "note": "Dell OptiPlex 3060 PC - not a GPU",
+      "price": "$120"
+    },
+    {
+      "id": "2694400954290247",
+      "note": "16GB DDR5 SODIMM RAM - not a GPU",
+      "price": "$120"
+    },
+    {
+      "id": "2521885881629411",
+      "note": "Dell Inspiron 3650 desktop PC - whole PC, not a standalone GPU",
+      "price": "$149"
+    },
+    {
+      "id": "1055978667209649",
+      "note": "ASUS VivoBook laptop - not a standalone GPU; at $250 cap",
+      "price": "$250"
+    },
+    {
+      "id": "1384910073750501",
+      "note": "Dell Optiplex 3060 PC - not a GPU",
+      "price": "$150"
+    },
+    {
+      "id": "1363499715766816",
+      "note": "Asus ROG Strix RTX 3070 8GB - excluded (8GB; also at $250 cap)",
+      "price": "$250"
+    },
+    {
+      "id": "800716892158",
+      "note": "ASUS Dual RTX 2060 12GB - REPORTED 2026-09-26: new BIN find, $194.98 total",
+      "price": "$194.98"
+    },
+    {
+      "id": "116809513888",
+      "note": "MSI RTX 2060 Ventus 12GB GP OC - REPORTED 2026-09-26: new BIN find, $199.99 total",
+      "price": "$199.99"
+    },
+    {
+      "id": "178529100360",
+      "note": "PNY RTX 3060 12GB XLR8 REVEL EPIC-X RGB Dual Fan - REPORTED 2026-09-26: new auction find, sits $209.41 total",
+      "price": "$209.41"
+    },
+    {
+      "id": "257756931478",
+      "note": "Watched auction ASUS TUF 3060 12GB - UPDATED 2026-09-30: listing ENDED (redirects to eBay product page), cheapest current listing for that product $600 - dead; was REPORTED 2026-09-26 over cap at $264.86",
+      "price": "$600.00"
+    },
+    {
+      "id": "137772457764",
+      "note": "Watched auction PNY 3060 12GB - UPDATED 2026-09-29: $260.00 bid (19 bids, was $200) + $7.52 shipping = $267.52 total, NOW OVER $250 cap, ends Wed 9/30 ~8:10 PM; dead unless bid resets (unlikely)",
+      "price": "$267.52"
+    },
+    {
+      "id": "800706986730",
+      "note": "Watched auction HP OEM 3060 12GB - UPDATED 2026-09-30: $229.50 bid (26 bids, was $227.00) + $17.45 shipping = $246.95 total (was $244.45), still under cap, ends Wed 9/30 ~8:40 PM",
+      "price": "$246.95"
+    },
+    {
+      "id": "137775642811",
+      "note": "Watched auction EVGA 2060 12GB - UPDATED 2026-10-03: reappeared in sweep at $232.50 (21 bids, free delivery) - hard exclusion (all 2060s ruled out 2026-09-26)",
+      "price": "$232.50"
+    },
+    {
+      "id": "1738722694119672",
+      "note": "RTX 2080 Ti 11GB - excluded (11GB < 12GB VRAM; also at $250 cap)",
+      "price": "$250"
+    },
+    {
+      "id": "1566457634321274",
+      "note": "APX3.0 1080 graphics card - excluded (<12GB VRAM; GTX 1080 class, 8GB)",
+      "price": "$80"
+    },
+    {
+      "id": "3609970055818521",
+      "price": "$130",
+      "note": "RTX 5090 shell only, no GPU core/no VRAM - excluded (parts only)"
+    },
+    {
+      "id": "1394211142702774",
+      "price": "$200",
+      "note": "NVIDIA GeForce RTX 3060 Ti Founders Edition - excluded (Ti; RTX 3060 never had FE, so confidently 8GB Ti)"
+    },
+    {
+      "id": "2158655945077989",
+      "price": "$70",
+      "note": "ASUS TUF gaming monitor - not a GPU"
+    },
+    {
+      "id": "955738690897170",
+      "price": "$75",
+      "note": "GTX 1070 - excluded (<12GB)"
+    },
+    {
+      "id": "1541380190646794",
+      "price": "$60",
+      "note": "MSI R9 390 8GB - AMD, excluded"
+    },
+    {
+      "id": "955911773606977",
+      "price": "$150",
+      "note": "Zotac RTX 3060 Ti - excluded (Ti, 8GB)"
+    },
+    {
+      "id": "1089454630219711",
+      "price": "$100",
+      "note": "Radeon RX 5500 - AMD, excluded"
+    },
+    {
+      "id": "1647721380327121",
+      "price": "$20",
+      "note": "Graphics card, for parts only - excluded (parts only)"
+    },
+    {
+      "id": "1518351859980945",
+      "price": "$200",
+      "note": "PowerColor RX 6600 XT 8GB - AMD, excluded"
+    },
+    {
+      "id": "1629607435465976",
+      "price": "$160",
+      "note": "Intel Arc A750 8GB - Intel, excluded"
+    },
+    {
+      "id": "1084654190808247",
+      "price": "$230",
+      "note": "ASRock RX 7600 8GB - AMD, excluded"
+    },
+    {
+      "id": "1559063632021585",
+      "price": "$80",
+      "note": "MSI graphics card, desc 'Part' - excluded (parts only)"
+    },
+    {
+      "id": "4748686982118755",
+      "price": "$100",
+      "note": "GTX 1660 Super 6GB - excluded"
+    },
+    {
+      "id": "2091234371598292",
+      "price": "$50",
+      "note": "MSI GTX 1060 6GB - excluded"
+    },
+    {
+      "id": "2524477954725099",
+      "price": "$240",
+      "note": "Dell Latitude 7420 laptop - not a standalone GPU"
+    },
+    {
+      "id": "2647583072342619",
+      "price": "$185",
+      "note": "Intel i5-11400F + B560 motherboard + cooler + 750W PSU bundle (Romeoville, 32 mi) - CPU/mobo bundle, not a GPU; first seen 2026-09-27"
+    },
+    {
+      "id": "287610914300",
+      "price": "$331.52",
+      "note": "Watched auction ZOTAC RTX 3080 Trinity LHR 12GB - UPDATED 2026-09-30: $324.00 bid (20 bids) + $7.52 shipping = $331.52 total, still OVER cap, ends Thu 10/1 5:56 PM; dead"
+    },
+    {
+      "id": "9SIBP4YKY95181",
+      "price": "$209.99",
+      "note": "Newegg refurbished GIGABYTE RTX 3060 GAMING OC 12GB (GV-N3060GAMING OC-12GD) - re-checked 2026-10-03: still $209.99 refurb w/ FREE shipping but STILL OUT OF STOCK (Auto notify only, no Add to Cart); would qualify if restocked. Cheapest live refurb RTX 3060 12GB on Newegg now $389.99. Best Buy open-box: nothing 12GB+ NVIDIA under $250 (only RTX 5070 from $720.99)."
+    },
+    {
+      "id": "1071455679102871",
+      "price": "$250",
+      "note": "PNY XLR8 RTX 3070 8GB - excluded (8GB <12GB; also at $250 cap); first seen 2026-09-27"
+    },
+    {
+      "id": "1775331353597466",
+      "price": "$70",
+      "note": "RX 6500 XT 4GB - AMD, excluded; first seen 2026-09-27"
+    },
+    {
+      "id": "1746996609750450",
+      "price": "$220",
+      "note": "ZOTAC RTX 3050 Twin Edge OC 8GB - excluded (<12GB); first seen 2026-09-27"
+    },
+    {
+      "id": "1494879855691100",
+      "price": "$100",
+      "note": "Nvidia Quadro P4000 8GB - excluded (<12GB VRAM); first seen 2026-09-27"
+    },
+    {
+      "id": "1651931579925713",
+      "price": "$1",
+      "note": "TRADE: RTX 4080 Super Gaming PC + cash for 5080 build - trade post, not a for-sale GPU; excluded; first seen 2026-09-27"
+    },
+    {
+      "id": "2478831402617622",
+      "price": "$80",
+      "note": "Dell Precision Tower 7810 workstation PC - whole PC, not a standalone GPU; first seen 2026-09-27"
+    },
+    {
+      "id": "2900264623670528",
+      "price": "$1",
+      "note": "PC parts lot, Mt Prospect 16 mi (MSI 1070Ti 8GB, i7-8700K, Z370, 16GB RAM) - excluded (GPU 8GB <12GB); first seen 2026-09-28"
+    },
+    {
+      "id": "1597992368499304",
+      "note": "GTX 1050 Ti 4GB - excluded (<12GB)",
+      "price": "$60"
+    },
+    {
+      "id": "2583299282082776",
+      "note": "MSI Gaming X Trio RTX 2080 - excluded (8GB <12GB); first seen 2026-09-29",
+      "price": "$220"
+    },
+    {
+      "id": "3049432671893894",
+      "note": "Gigabyte RTX 3070 - excluded (8GB <12GB); first seen 2026-09-29",
+      "price": "$240"
+    },
+    {
+      "id": "1079290458395004",
+      "note": "Razer TOMAHAWK ATX PC case, brand new - not a GPU; first seen 2026-09-29",
+      "price": "$200"
+    },
+    {
+      "id": "1566663744585257",
+      "note": "MSI RTX 2080 Gaming X Trio 8GB - excluded (8GB <12GB); first seen 2026-09-29",
+      "price": "$195"
+    },
+    {
+      "id": "1333932301972000",
+      "note": "NZXT PC case - not a GPU; first seen 2026-09-29",
+      "price": "$120"
+    },
+    {
+      "id": "2458438944647009",
+      "note": "Alienware R8 Aurora gaming computer (whole PC) - not a standalone GPU; at $250 cap; first seen 2026-09-29",
+      "price": "$250"
+    },
+    {
+      "id": "2242866189618365",
+      "price": "$300",
+      "note": "NVIDIA GeForce RTX 3060 12GB, Tinley Park - over cap; first seen 2026-09-29"
+    },
+    {
+      "id": "1513571450793215",
+      "price": "$660",
+      "note": "Rtx3060 'need gone asap', Chicago - over cap; first seen 2026-09-29"
+    },
+    {
+      "id": "1638146391311878",
+      "price": "$265",
+      "note": "Gigabyte RTX 3060 Ti GAMING OC 8G - excluded (Ti 8GB); first seen 2026-09-29"
+    },
+    {
+      "id": "1413575000283455",
+      "price": "$380",
+      "note": "Gigabyte rtx 3060 12gb, Burbank - over cap; first seen 2026-09-29"
+    },
+    {
+      "id": "1076703145148008",
+      "price": "$380",
+      "note": "GeForce Dual RTX 3060, Chicago - over cap; first seen 2026-09-29"
+    },
+    {
+      "id": "1372975867939136",
+      "price": "$650",
+      "note": "White Gaming PC - whole PC, not standalone GPU; first seen 2026-09-29"
+    },
+    {
+      "id": "4588830324734458",
+      "price": "$400",
+      "note": "(Rare) Yeston RTX 3060 12GB LB Anime - over cap; first seen 2026-09-29"
+    },
+    {
+      "id": "1230604615916795",
+      "price": "$300",
+      "note": "PNY GeForce RTX 3060 12 GB, Markham - over cap; first seen 2026-09-29"
+    },
+    {
+      "id": "1318727913564390",
+      "price": "$500",
+      "note": "RTX 4070 12GB, Schaumburg - over cap; first seen 2026-09-29"
+    },
+    {
+      "id": "1435935805149764",
+      "price": "$260",
+      "note": "Alienware RTX 3070 - whole PC GPU; over cap; first seen 2026-09-29"
+    },
+    {
+      "id": "1392393309676964",
+      "price": "$625",
+      "note": "3080Ti Gigabyte Aorus 12GB with screen - over cap; first seen 2026-09-29"
+    },
+    {
+      "id": "1382492817376604",
+      "price": "$450",
+      "note": "EVGA RTX 3080 FTW3 ULTRA HYBRID 10GB - 10GB <12GB + over cap; first seen 2026-09-29"
+    },
+    {
+      "id": "1785223106131200",
+      "price": "$500",
+      "note": "RTX 3080 Ti, Gary IN - over cap; first seen 2026-09-29"
+    },
+    {
+      "id": "835589649616704",
+      "price": "$400",
+      "note": "MSI RTX 3080 Ventus 10GB - 10GB <12GB + over cap; first seen 2026-09-29"
+    },
+    {
+      "id": "1085052107649974",
+      "price": "$500",
+      "note": "MSI GeForce RTX 4070 12GB, Carpentersville - over cap; first seen 2026-09-29"
+    },
+    {
+      "id": "979130585197334",
+      "price": "$1,300",
+      "note": "High-End Gaming PC RTX 3080 Ti - whole PC; first seen 2026-09-29"
+    },
+    {
+      "id": "1106912768354767",
+      "price": "$500",
+      "note": "3080 TI EVGA FTW3 ultra 12gb - over cap; first seen 2026-09-29"
+    },
+    {
+      "id": "1077822101643580",
+      "price": "$800",
+      "note": "RTX 5070 12GB ZOTAC - over cap; first seen 2026-09-29"
+    },
+    {
+      "id": "2325682001173406",
+      "price": "$400",
+      "note": "Nvidia 3080 Founders Edition GPU - over cap; first seen 2026-09-29"
+    },
+    {
+      "id": "1080524064841031",
+      "price": "$400",
+      "note": "ASUS Prime RTX 5060 8GB - 8GB <12GB + over cap; first seen 2026-09-29"
+    },
+    {
+      "id": "4504509869826192",
+      "price": "$270",
+      "note": "GIGABYTE RTX 4060 WINDFORCE OC 8G - 8GB <12GB; first seen 2026-09-29"
+    },
+    {
+      "id": "1072537542036530",
+      "price": "$1,300",
+      "note": "Gaming PC RTX 4070 13700KF - whole PC; first seen 2026-09-29"
+    },
+    {
+      "id": "4821556078078247",
+      "price": "$1,250",
+      "note": "Custom Gaming PC RTX 4070 12GB - whole PC; first seen 2026-09-29"
+    },
+    {
+      "id": "1397473179121368",
+      "price": "$899",
+      "note": "Zotac RTX 4070 Super Twin Edge OC - over cap; first seen 2026-09-29"
+    },
+    {
+      "id": "1491788352998650",
+      "price": "$1,300",
+      "note": "Gaming PC RTX 4070 SUPER - whole PC; first seen 2026-09-29"
+    },
+    {
+      "id": "3423062937865328",
+      "price": "$325",
+      "note": "RTX 3070 Ti Founders Edition 8GB - 8GB <12GB + over cap; first seen 2026-09-29"
+    },
+    {
+      "id": "1094492856847010",
+      "price": "$1,300",
+      "note": "Gaming PC RTX 4070 Ryzen 7500x3d - whole PC; first seen 2026-09-29"
+    },
+    {
+      "id": "926445806756447",
+      "price": "$1,300",
+      "note": "PC RTX 4070 Ryzen 7 7800x3d - whole PC; first seen 2026-09-29"
+    },
+    {
+      "id": "198663323580",
+      "price": "$252.50",
+      "note": "UPDATED 2026-09-30: ASUS TUF GAMING RTX 3060 12GB (Pre-Owned), auction $232.50 bid (5 bids) + $20.00 ship = $252.50 total, NOW OVER cap (was $232.50), ends Thu 10/1 ~12:27 AM; dead; REPORTED 2026-09-29"
+    },
+    {
+      "id": "168735687841",
+      "price": "$305.98",
+      "note": "UPDATED 2026-09-30: MSI GeForce RTX 3060 VENTUS 12GB, auction $300.00 bid (15 bids, was $212.50) + $5.98 ship = $305.98 total, NOW OVER cap (was $218.48), ends Mon 10/5 09:36 AM; dead; REPORTED 2026-09-29"
+    },
+    {
+      "id": "820184345610",
+      "price": "$269.95",
+      "note": "UPDATED 2026-10-03: $255.00 bid (22 bids) + $14.95 ship = $269.95 total (was $217.45), seller umci-1 (23 feedback), ends Mon 10/5 8:43 PM CDT; OVER cap - dead"
+    },
+    {
+      "id": "267798557444",
+      "price": "$260.98",
+      "note": "UPDATED 2026-10-04 10:24 CDT: $255.00 bid (27 bids) + $5.98 ship = $260.98 total (was $239.48), seller jasolask0 (100% pos), ends Tue 10/6 1:53 AM CDT; NOW OVER cap - dead"
+    },
+    {
+      "id": "278418801280",
+      "price": "$239.50",
+      "note": "UPDATED 2026-10-04 10:24 CDT: $232.50 bid (10 bids) + $7.00 ship = $239.50 total, unchanged, seller 2014xcess (98.4% pos), ends Thu 10/8 8:56 PM CDT; still under cap; LIVE"
+    },
+    {
+      "id": "1067177379542330",
+      "price": "$160",
+      "note": "EVGA GeForce GTX 1080 Ti 11GB, Carpentersville IL 32 mi - excluded (11GB < 12GB VRAM); first seen 2026-09-29"
+    },
+    {
+      "id": "1085610507688820",
+      "price": "$150",
+      "note": "Corsair Hydro X PC water cooling, Chicago - not a GPU; first seen 2026-09-29"
+    },
+    {
+      "id": "2313746502784691",
+      "price": "$110",
+      "note": "RTX 2070 (\"must read description\"), Gary IN 32 mi - excluded (8GB <12GB VRAM); price dropped to $110 on 2026-10-03"
+    },
+    {
+      "id": "1094473996500753",
+      "price": "$139",
+      "note": "Toshiba Satellite laptop - not a GPU; first seen 2026-09-30"
+    },
+    {
+      "id": "137793817153",
+      "price": "$295.00",
+      "note": "UPDATED 2026-10-02 10:28 CDT: $295.00 bid (33 bids), FREE USPS Priority ship = $295.00 total, OVER cap (climbed $244.50 -> $275 -> $285 -> $295 this morning), seller exjra_23 (feedback 6, 100% pos), Phoenix AZ, ends TODAY 11:46 AM CDT; dead; REPORTED 2026-09-30"
+    },
+    {
+      "id": "1505444171341597",
+      "price": "$200",
+      "note": "Gigabyte GeForce RTX 2070 WINDFORCE 8G, Downers Grove IL 22 mi - excluded (8GB <12GB VRAM); first seen 2026-09-30"
+    },
+    {
+      "id": "1399564864934217",
+      "price": "$175",
+      "note": "RNRUO laptop, Bradley IL 58 mi - not a GPU; first seen 2026-10-01"
+    },
+    {
+      "id": "1443393244369472",
+      "price": "FREE",
+      "note": "Gaming headset - not a GPU; first seen 2026-10-01"
+    },
+    {
+      "id": "1462717085666860",
+      "price": "$75",
+      "note": "Samsung curved gaming monitor - not a GPU; first seen 2026-10-01"
+    },
+    {
+      "id": "1557767305630482",
+      "price": "$100",
+      "note": "Roblox gift cards - not a GPU; first seen 2026-10-01"
+    },
+    {
+      "id": "1657184242743292",
+      "price": "$140",
+      "note": "RX 5700 XT GPU - AMD, excluded; first seen 2026-10-01"
+    },
+    {
+      "id": "1832206158140292",
+      "price": "$100",
+      "note": "Lenovo ThinkPad laptop - not a GPU; first seen 2026-10-01"
+    },
+    {
+      "id": "2344556633039228",
+      "price": "$70",
+      "note": "Zalman PC case - not a GPU; first seen 2026-10-01"
+    },
+    {
+      "id": "2344595309691505",
+      "price": "$180",
+      "note": "CORSAIR 7000X PC case - not a GPU; first seen 2026-10-01"
+    },
+    {
+      "id": "838403959335092",
+      "price": "$15",
+      "note": "Neo Forza DDR4 RAM - not a GPU; first seen 2026-10-01"
+    },
+    {
+      "id": "938645379285915",
+      "price": "$75",
+      "note": "Antique Victorian paper art - not a GPU; first seen 2026-10-01"
+    },
+    {
+      "id": "2975428292797930",
+      "price": "$180",
+      "note": "T-Force Delta R DDR4 RAM 16GB x2 3600 (32GB total), Portage IN - RAM, not a GPU; first seen 2026-10-01"
+    },
+    {
+      "id": "1591650968998607",
+      "price": "$30",
+      "note": "VARX8P10656 ATI Rage XL 8MB PCI video card, Bensenville IL - vintage 8MB card, not a qualifying GPU; first seen 2026-10-01"
+    },
+    {
+      "id": "2849186762116816",
+      "price": "$80",
+      "note": "NVIDIA Quadro P2000 5GB GDDR5, Des Plaines IL - excluded (<12GB VRAM); first seen 2026-10-01"
+    },
+    {
+      "id": "189021885668",
+      "price": "$240.28",
+      "note": "UPDATED 2026-10-04 10:24 CDT: $232.50 bid (19 bids) + $7.78 ship = $240.28 total, unchanged, seller turtlebud (100% pos), ends Wed 10/7 9:54 PM CDT; still under cap; LIVE"
+    },
+    {
+      "id": "137794534300",
+      "price": "$250.78",
+      "note": "UPDATED 2026-10-04: auction LIVE at $241.00 (22 bids) + $9.78 ship = $250.78 total, seller zipsonic (100% pos), ends Tue 10/6 ~3:33 PM CDT; AT/OVER cap - dead"
+    },
+    {
+      "id": "1789848765525672",
+      "note": "Dell Latitude 5480 laptop, Plainfield IL - not a GPU; first seen 2026-10-01",
+      "price": "$225"
+    },
+    {
+      "id": "2548723255568030",
+      "note": "Seagate 8TB SkyHawk HDD, Joliet IL - not a GPU; first seen 2026-10-01",
+      "price": "$100"
+    },
+    {
+      "id": "1734160327889890",
+      "price": "$200",
+      "note": "HP laptop computer OBO, St Anne IL - not a GPU; first seen 2026-10-01"
+    },
+    {
+      "id": "1119764977277057",
+      "price": "$200",
+      "note": "NVIDIA RTX 2080, Tinley Park IL 29 mi - excluded (RTX 2080 is 8GB <12GB VRAM); first seen 2026-10-02"
+    },
+    {
+      "id": "1913608970022684",
+      "price": "$160",
+      "note": "Acer Aspire E15 15.6\" laptop, Crown Point IN - laptop, not a standalone GPU; first seen 2026-10-02"
+    },
+    {
+      "id": "1067539996058061",
+      "price": "$150",
+      "note": "Dell OptiPlex 3060 i5-8500 8GB PC, Lemont IL 28 mi - not a GPU; first seen 2026-10-02"
+    },
+    {
+      "id": "257776728951",
+      "price": "$240.02",
+      "note": "UPDATED 2026-10-04 10:24 CDT: $232.50 bid (20 bids) + $7.52 ship = $240.02 total, unchanged, seller mc84ss8h0l (100% pos), ends Thu 10/8 11:41 AM CDT; still under cap; LIVE"
+    },
+    {
+      "id": "147611262047",
+      "price": "$472.00",
+      "note": "UPDATED 2026-10-03: $457.00 bid (9 bids) + $15.00 ship = $472.00 total (was $237.50), seller bsawy002 (100% pos), ends Tue 10/6 7:15 PM CDT; OVER cap - dead"
+    },
+    {
+      "id": "1033939236364990",
+      "price": "$200",
+      "note": "Listing titled '3080', Addison IL 19 mi - excluded: seller says POSSIBLY BROKEN (display turning off/on, possibly more than a GPU issue), VRAM unconfirmed, Used (fair); first seen 2026-10-02"
+    },
+    {
+      "id": "1577433933870918",
+      "price": "$240",
+      "note": "PowerColor Radeon RX 6700 XT 12GB, Wheaton IL 25 mi, Used (like new) w/ box - excluded (AMD); first seen 2026-10-02"
+    },
+    {
+      "id": "2306903396738592",
+      "price": "$200",
+      "note": "HP Pavilion 250 G8 i5 laptop - not a GPU; first seen 2026-10-02"
+    },
+    {
+      "id": "287623847247",
+      "price": "$140.02",
+      "note": "UPDATED 2026-10-04 10:24 CDT: $132.50 bid (5 bids) + $7.52 ship = $140.02 total, unchanged, seller honey_fossil (94.4% pos), ends Sat 10/10 ~6:10 AM CDT; still under cap; LIVE"
+    },
+    {
+      "id": "206597345537",
+      "price": "$200.00",
+      "note": "UPDATED 2026-10-04 10:24 CDT: $200.00 bid (24 bids) + FREE ship = $200.00 total, unchanged, seller Wisetek Outlet (99.7% pos, 192k fb), ends Wed 10/7 ~6:00 PM CDT; still under cap; LIVE - nearest live lead"
+    },
+    {
+      "id": "820197014481",
+      "price": "$513.15",
+      "note": "UPDATED 2026-10-04: $505.00 bid (33 bids) + $8.15 ship = $513.15 total (was $210.65), seller eil_5481, ends Wed 10/7 ~9:36 PM CDT; NOW OVER cap - dead"
+    },
+    {
+      "id": "128109784424",
+      "price": "$160.95",
+      "note": "REPORTED 2026-10-03: Nvidia Titan Xp 12GB GDDR5X (MPN 900-1G611-0030-000, Pascal) BIN $160.95 total ($150 + $10.95 ship), NEW ('Just listed - last 3 days', updated Oct 1), seller owwa-21 (100% pos, 69 fb, 208 sold), 9 available/5 sold, 30-day returns. Qualifies by 12GB/under-$250 letter but OLDER GEN (2017 Pascal, slower than 3060 in gaming, no DLSS/RT) - flagged as borderline."
+    },
+    {
+      "id": "407262358724",
+      "price": "$48.26",
+      "note": "Excluded 2026-10-03: title says RTX 3060 12GB but item is actually a GTX 970 4GB (title, photos, description) - keyword stuffing; under 12GB VRAM."
+    },
+    {
+      "id": "4444999792435121",
+      "price": "$200",
+      "note": "Dell Latitude 5420 laptop, Chicago IL 3 mi - laptop with integrated Intel Xe graphics, not a GPU; first seen 2026-10-04"
+    },
+    {
+      "id": "1820824225947317",
+      "price": "$1",
+      "note": "PC and Parts (NOT $1) part-out, Norridge IL 9 mi - GPU is RTX 2070 Super ($180) 8GB, excluded (<12GB); first seen 2026-10-04"
+    },
+    {
+      "id": "336825309117",
+      "price": "$157.52",
+      "note": "REPORTED 2026-10-04: NVIDIA Titan X Pascal 12GB GDDR5X BIN $150.00 (OBO) + $7.52 ship, seller tabascotx (100% pos, 679 fb), Pleasant Garden NC, Used, listed Oct 3. CAVEAT: 2016 Pascal, older gen."
+    },
+    {
+      "id": "336819582329",
+      "price": "$155.70",
+      "note": "REPORTED 2026-10-04: NVIDIA GTX Titan Xp 12GB GDDR5X BIN $140.00 + $15.70 ship, NO I/O BRACKET, seller i875p (98.9% pos, 198 fb), New York NY, Used, 3 avail/2 sold. CAVEAT: missing bracket, older gen."
+    },
+    {
+      "id": "336819506613",
+      "price": "$162.80",
+      "note": "REPORTED 2026-10-04: NVIDIA GTX Titan X 12GB GDDR5 (Maxwell) BIN $145.00 + $17.80 ship, seller i875p (98.9% pos), New York NY, Used, 2 avail. CAVEAT: 2015 Maxwell, older gen."
+    },
+    {
+      "id": "168759066297",
+      "price": "$135.64",
+      "note": "UPDATED 2026-10-04 10:24 CDT: $129.50 bid (10 bids) + $6.14 ship = $135.64 total, unchanged, seller mcltrade (100% pos, 346 fb), ends Sat 10/10 ~10:36 AM CDT; still under cap; LIVE"
+    },
+    {
+      "id": "178552891413",
+      "price": "$319.99",
+      "note": "UPDATED 2026-10-04 10:24 CDT: $305.00 bid (5 bids) + $14.99 ship = $319.99 total (was $114.99), seller ghostjolt (thin history), ends Fri 10/9 ~12:36 AM CDT; NOW OVER cap - dead"
+    },
+    {
+      "id": "820200032835",
+      "price": "$118.07",
+      "note": "Excluded 2026-10-04: EVGA GTX Titan X 12GB, $110.00 + $8.07 ship - seller 'nickyish' has no feedback yet."
+    },
+    {
+      "id": "NEWEGG-BB-20261004",
+      "price": "$209.99",
+      "note": "2026-10-04 retail re-check: Newegg refurbished GIGABYTE RTX 3060 GAMING OC 12GB ($209.99) STILL OUT OF STOCK (Auto notify only); cheapest purchasable 12GB+ on Newegg $379.99 used. Best Buy open-box: nothing qualifying (only 6GB RTX 3050 $241.99; cheapest 12GB+ open-box RTX 5070 $720.99)."
+    },
+    {
+      "id": "1059507936905042",
+      "price": "$700",
+      "note": "GIGABYTE RTX 5070 12GB GDDR7, Chicago IL 6 mi - over cap; first seen 2026-10-04"
+    },
+    {
+      "id": "1080654211254459",
+      "price": "$650",
+      "note": "Gigabyte 4070 Super, Wheaton IL 25 mi - over cap; first seen 2026-10-04"
+    },
+    {
+      "id": "1417146300597043",
+      "price": "$9,500",
+      "note": "ASUS TUF RTX 5090 32GB, Lake in the Hills IL - over cap; first seen 2026-10-04"
+    },
+    {
+      "id": "1519289443288472",
+      "price": "$1,450",
+      "note": "RTX 4070 Super gaming PC, Aurora IL - whole PC; first seen 2026-10-04"
+    },
+    {
+      "id": "1554697122587833",
+      "price": "$1,350",
+      "note": "Custom gaming PC RTX 3080 Ti 12GB, Naperville IL - whole PC; first seen 2026-10-04"
+    },
+    {
+      "id": "1590628076048888",
+      "price": "$1,000",
+      "note": "PC parts lot (RTX 3080 FTW3 10GB w/ EK block + mobo/PSU/fans), Chicago IL - GPU 10GB <12GB, lot anyway; first seen 2026-10-04"
+    },
+    {
+      "id": "1636258474879303",
+      "price": "$1,200",
+      "note": "NZXT BLD gaming PC RTX 3080 Ti FE 12GB, Lombard IL - whole PC; first seen 2026-10-04"
+    },
+    {
+      "id": "1646991160376880",
+      "price": "$300",
+      "note": "Gigabyte RTX 3060 GAMING OC 12GB, South Bend IN 76 mi - standalone 12GB card but $300 OBO over cap; watch for price drop; first seen 2026-10-04"
+    },
+    {
+      "id": "1663575911799563",
+      "price": "$500",
+      "note": "PNY RTX 4070 Super OC 12GB, Racine WI - over cap; first seen 2026-10-04"
+    },
+    {
+      "id": "1668598204784412",
+      "price": "$400",
+      "note": "ASUS 4070 dual 12GB, St Joseph MI 63 mi - over cap; first seen 2026-10-04"
+    },
+    {
+      "id": "1757745838805721",
+      "price": "$265",
+      "note": "ASUS TUF RTX 3060 Ti V2 OC 8GB open-box, Aurora IL - excluded (Ti 8GB); first seen 2026-10-04"
+    },
+    {
+      "id": "1781096072918366",
+      "price": "$700",
+      "note": "Nvidia RTX 4070 Super Founders Edition, Sandwich IL - over cap; first seen 2026-10-04"
+    },
+    {
+      "id": "2014409732598859",
+      "price": "$400",
+      "note": "Zotac RTX3060, Northlake IL 13 mi, New - over cap; first seen 2026-10-04"
+    },
+    {
+      "id": "2108456813375978",
+      "price": "$400",
+      "note": "PC parts bundle (Ryzen 7 5700X + RTX 3060 12GB + DDR4), Chicago IL 4 mi - bundle $400, not standalone GPU; first seen 2026-10-04"
+    },
+    {
+      "id": "2157942238406966",
+      "price": "$700",
+      "note": "Gaming PC (3060 12gb), Chicago IL - whole PC; first seen 2026-10-04"
+    },
+    {
+      "id": "2251341442104327",
+      "price": "$1,050",
+      "note": "Gaming PC RTX 4070 Ti, Deerfield IL - whole PC; first seen 2026-10-04"
+    },
+    {
+      "id": "2263467284452021",
+      "price": "$650",
+      "note": "Gaming PC (RTX 3060 12gb), Frankfort IL - whole PC; first seen 2026-10-04"
+    },
+    {
+      "id": "2329822314456304",
+      "price": "$450",
+      "note": "EVGA RTX 3080 Ti, DeKalb IL - over cap; first seen 2026-10-04"
+    },
+    {
+      "id": "4478343059108080",
+      "price": "$400",
+      "note": "ASUS TUF RTX 3060 12GB Demon Slayer limited ed, Beach Park IL - over cap; first seen 2026-10-04"
+    },
+    {
+      "id": "4667843386778588",
+      "price": "$1,500",
+      "note": "Gaming PC RTX 4070 Ti 12GB, Chicago IL - whole PC; first seen 2026-10-04"
+    },
+    {
+      "id": "1109209461526244",
+      "price": "$20",
+      "note": "12GB (8GB+4GB) Samsung & Micron DDR3 1600MHz RAM, Milwaukee WI - RAM, not a GPU; first seen 2026-10-04"
+    },
+    {
+      "id": "1082771298059332",
+      "price": "$250",
+      "note": "HP ProBook 440 G7 laptop (i5-10210U), Elgin IL 33 mi - laptop, not a standalone GPU; first seen 2026-10-04"
+    },
+    {
+      "id": "128049709691",
+      "price": "$130.00",
+      "note": "REPORTED 2026-10-04: NVIDIA GTX Titan X 12GB GDDR5 (12G-P4-2990-KR) BIN $130.00 + FREE FedEx ship = $130.00 total, seller Potential-Electronics (100% pos, ~9.6k fb), Used, updated Sep 29. CAVEAT: 2015 Maxwell, older gen, no tensor cores - borderline."
+    },
+    {
+      "id": "336823584801",
+      "price": "$176.33",
+      "note": "REPORTED 2026-10-04: NVIDIA GTX Titan Xp 12GB GDDR5X (900-1G611-2530-000) BIN $170.00 + $6.33 ship = $176.33 total, seller twig1110 (100% pos, 147 fb), Used, just listed ~Oct 1-3. CAVEAT: 2017 Pascal, older gen - borderline."
+    },
+    {
+      "id": "366639473365",
+      "price": "$221.97",
+      "note": "NOT surfaced 2026-10-04: 'NVIDIA TITAN X 12GB GDDR6' $219.00 + $2.97 ship (from China) = $221.97, seller ujianggt752 (100% pos, 45 fb), Used - item specifics INCONSISTENT (MPN says TITAN RTX 24GB vs title Titan X 12GB); unreliable, skip."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+Beat: tracking
+Angle: Tracking serves the reader's top live threads — the TrueZONE deal, the SONOFF return due in a week, and the Amazon settlement claim — through Gmail and finances, and its recent picks mostly printed.
+
+## Your Subscribe & Save items have a price increase
+The Soeos konjac noodles and Hethstia shirataki rice in your [November 23 delivery are both out of stock](https://www.amazon.com/gp/r.html?C=J8A75YD75DCN&K=16DJQEL1OZCBV&M=urn:rtn:msg:2026111118143644484934019f405eb750a30a7b40p0na&R=1DPLBA9M3HTRE&T=C&U=https%3A%2F%2Fwww.amazon.com%2Fauto-deliveries%3FshipId%3Dqhkpqunqrmkq%26deliveryBundleDate%3D1795420800000%26ref_%3Dpe_194562430_1364172650&H=ZFMACICRNTOAPP9HGUJU2KYGGAIA&ref_=pe_194562430_1364172650). Tuesday, November 17 is the last day to manage that delivery, including picking a backup product or skipping it.
+- https://www.amazon.com/gp/r.html?C=J8A75YD75DCN&K=16DJQEL1OZCBV&M=urn:rtn:msg:2026111118143644484934019f405eb750a30a7b40p0na&R=1DPLBA9M3HTRE&T=C&U=https%3A%2F%2Fwww.amazon.com%2Fauto-deliveries%3FshipId%3Dqhkpqunqrmkq%26deliveryBundleDate%3D1795420800000%26ref_%3Dpe_194562430_1364172650&H=ZFMACICRNTOAPP9HGUJU2KYGGAIA&ref_=pe_194562430_1364172650 (published 2026-11-11)

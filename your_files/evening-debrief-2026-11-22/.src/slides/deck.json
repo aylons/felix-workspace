@@ -1,0 +1,93 @@
+{
+  "format_version": 1,
+  "main_title": "Evening Debrief Deck — Nov 22",
+  "canvas": {
+    "width": 1280,
+    "height": 720
+  },
+  "deck_css": "deck.css",
+  "theme": {
+    "id": "lesson_chalk_amber",
+    "css_variables": {
+      "--slide-accent": "#3BA873",
+      "--slide-bg": "#2C1C11",
+      "--slide-fg": "#FBE9C8",
+      "--slide-font-body": "\"Nunito\"",
+      "--slide-font-display": "\"Fredoka\"",
+      "--slide-muted": "color-mix(in srgb, var(--slide-fg) 80%, var(--slide-bg))",
+      "--slide-primary": "#DE8F10"
+    }
+  },
+  "slides": [
+    {
+      "index": 0,
+      "id": "cover",
+      "page_title": "Which agency for Leo's Vietnamese passport?",
+      "path": "cover.html",
+      "layout": "cover"
+    },
+    {
+      "index": 1,
+      "id": "what-leo-needs",
+      "page_title": "Leo needs two filings in one file, and the link must be explicit",
+      "path": "what-leo-needs.html",
+      "layout": "hero-stats"
+    },
+    {
+      "index": 2,
+      "id": "viet-passport",
+      "page_title": "Viet Passport — the incumbent, with a stale price",
+      "path": "viet-passport.html",
+      "layout": "statement"
+    },
+    {
+      "index": 3,
+      "id": "vietvisas",
+      "page_title": "VietVisas — $250 all-in, with the clearest paper trail",
+      "path": "vietvisas.html",
+      "layout": "headline-bullets"
+    },
+    {
+      "index": 4,
+      "id": "kpn",
+      "page_title": "KPN — $300, and the strongest professional credentials",
+      "path": "kpn.html",
+      "layout": "statement"
+    },
+    {
+      "index": 5,
+      "id": "viet-embassy",
+      "page_title": "Viet Embassy — promising claims, no published price: proceed with caution",
+      "path": "viet-embassy.html",
+      "layout": "statement"
+    },
+    {
+      "index": 6,
+      "id": "facebook-only-providers",
+      "page_title": "Facebook-only providers exist for this exact job — none clears the bar yet",
+      "path": "facebook-only-providers.html",
+      "layout": "headline-bullets"
+    },
+    {
+      "index": 7,
+      "id": "direct-filing",
+      "page_title": "Direct to the Embassy — cheapest on paper, costliest in returns",
+      "path": "direct-filing.html",
+      "layout": "statement"
+    },
+    {
+      "index": 8,
+      "id": "comparison",
+      "page_title": "Side by side: the bundle price is close — the trust evidence is not",
+      "path": "comparison.html",
+      "layout": "two-column"
+    },
+    {
+      "index": 9,
+      "id": "recommendation",
+      "page_title": "Recommendation: start with VietVisas, keep Viet Passport live",
+      "path": "recommendation.html",
+      "layout": "closing"
+    }
+  ]
+}

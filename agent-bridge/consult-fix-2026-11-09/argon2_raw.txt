@@ -1,0 +1,464 @@
+I am beginning the research phase for the Step 2 fix architecture on the captain consult-envelope / gate-loop failure class. I will read the four input specification and assessment files in `/tmp/` and inspect the git diff and worktree files on `fix/captain-gate-loop` (`.worktrees/fix-captain-gate-loop`) without modifying any code, configs, services, or data.
+
+Let's read the input documents first.
+Let's read the rest of `/tmp/argon_spec_2026-11-08.md` and run a read-only `git log` / `git diff` on `fix/captain-gate-loop` to see what commits and changes exist in `.worktrees/fix-captain-gate-loop`.
+Now I am going to carefully read the actual files and diffs in `.worktrees/fix-captain-gate-loop` (the `fix/captain-gate-loop` branch) as well as relevant files on `master` (`services/developer/captain.py`, `services/uncle_ho/connector.py`, `services/scout/faifo/catalog_sync.py`, etc.) to perform the comprehensive code audit required by Section 1. Let's read the branch files and `git diff master...fix/captain-gate-loop`.
+Let's read the remaining lines of `captain.py` and `captain_conversation.py` on the branch (`fix-captain-gate-loop`), as well as the full diff output in step 13, `services/developer/captain.py`, `services/uncle_ho/connector.py`, and `services/scout/faifo/axi_broker.py`.
+Now let's read the rest of the files needed for our audit:
+1. `services/developer/captain.py` (around L1-L450 on the branch)
+2. `services/uncle_ho/connector.py` (around L140-L330 on master/branch)
+3. `services/scout/faifo/axi_broker.py` (around L340-L410 and L1010-L1080 on the branch)
+4. The test diffs on the branch (`git diff master...fix/captain-gate-loop -- tests/`).
+Let's read these now.
+Let's also read the rest of step 23 output (`tests/test_captain_meaningful_response.py`, `tests/test_developer_domain.py`, `tests/test_llm_fallback.py`) and check `services/scout/api/felix_edge.py` and `services/scout/faifo/catalog_sync.py` on the branch to be 100% thorough.
+Let's read lines 351-630 of `tests/test_developer_domain.py` on the branch to see what existing tests assert about `developer.captain_consult`!
+Let's also check what other tests exist in `tests/` that call `DeveloperCaptain.consult` or `UncleHoAXIConnector.handle_consult` (`tests/test_captain_self_healing.py`, `tests/test_captain_meaningful_response.py`, `tests/test_uncle_ho_governance.py`). Let's read `tests/test_captain_meaningful_response.py` on the branch.
+Let's also check `tests/test_captain_self_healing.py` to see what tests exist for `DeveloperCaptain.consult` or `DomainCaptain._deterministic_consult`.
+Let's find which test files reference `DeveloperCaptain` or `captain_conversation`.
+Let's read `tests/test_captain_responsiveness.py` and `tests/developer/test_developer_sandbox.py` (around line 288-500) to see how `DeveloperCaptain.consult` is tested.
+Look at `DeveloperCaptain.consult` (`services/developer/captain.py` lines 198–437) and `UncleHoAXIConnector.handle_consult` (`services/uncle_ho/connector.py` lines 159–320)! That was a critical forensic catch. Let's analyze what happens in `DeveloperCaptain.consult` and `UncleHoAXIConnector.handle_consult` on `fix/captain-gate-loop`:
+1. In `DeveloperCaptain.consult`:
+   - It completely overrides `DomainCaptain.consult` (`L198-L481`)!
+   - It NEVER calls `self._live_llm_consult(...)`! Even in production (`not is_offline_test`), `DeveloperCaptain.consult` runs ONLY the hardcoded `if is_build_brief: ... elif is_bancada_workflow_inquiry: ... elif is_defect: ... elif "tasker" in q_lower: ... else: analysis = f"General software engineering task: {query}"` (`L250-L396`), and then passes `llm_output={"analysis": analysis, "gap_detected": bool(is_build_brief or is_defect)}` and `degraded_mode=False` to `synthesize_meaningful_verdict` (`L398-L416`)!
+   - Because `degraded_mode=False` and `llm_output["analysis"]` does NOT start with `"Evaluated query "`, `synthesize_meaningful_verdict` treats `DeveloperCaptain`'s hardcoded deterministic strings (including raw echo `f"Identified Android Tasker automation request: {query}"` or `f"General software engineering task: {query}"`) as `has_live_llm = True` and returns `degraded_mode: False` in production!
+   - Furthermore, `DeveloperCaptain.consult` does not call `self._detect_and_handle_gate_dispatch` or `self._check_non_dispatch_gate_reference`, nor does it invoke `super().consult(...)` or `_live_llm_consult` in live mode!
+2. And what about `UncleHoAXIConnector.handle_consult` (`services/uncle_ho/connector.py` L199-L303)?
+   - At L205, in production (`not is_offline`), it calls `eval_res = self._live_llm_consult(...)`. Let's check what `UncleHoAXIConnector._live_llm_consult` does! Let's read lines 520-650 of `services/uncle_ho/connector.py`.
+Look at `UncleHoAXIConnector`:
+- In `UncleHoAXIConnector._deterministic_consult` (`L395-L556`), it returns dicts **without** `"degraded_mode": True`!
+- In `UncleHoAXIConnector.handle_consult` (`L298`), it passes `degraded_mode=False` hardcoded to `synthesize_meaningful_verdict(..., degraded_mode=False)`!
+- So if `UncleHoAXIConnector._live_llm_consult` fails and falls back to `self._deterministic_consult(...)` at line 642, `eval_res` has no `"degraded_mode": True`, and line 298 passes `degraded_mode=False`, causing `synthesize_meaningful_verdict` to enter `if has_live_llm:` and report `degraded_mode: False` on a deterministic fallback!
+
+We now have complete, line-by-line ground truth across `master`, `fix/captain-gate-loop`, Flash's forensic assessment, and Felix's problem spec.
+Let's write the comprehensive implementation plan artifact first (`fix_architecture_plan.md`) as required in `/plan` mode, and then present the structured Sections 1–7 response clearly. Let's create the plan artifact now.
+Now let's output the complete, structured markdown response with Sections 1–7 as requested by the user prompt, citing exact files, lines, and commits on `fix/captain-gate-loop` and `master`.The Step 2 fix architecture plan artifact has been written to [fix_architecture_plan.md](file:///home/aylons/.gemini/antigravity-cli/brain/e88c23ad-1131-4e8f-9465-95303ff2db53/fix_architecture_plan.md). Below is the complete, evidence-bound architecture across Sections 1–7.
+
+---
+
+# 1. BRANCH AUDIT (`master@446b2e7...fix/captain-gate-loop@0296cff`)
+
+The existing branch `fix/captain-gate-loop` in [`.worktrees/fix-captain-gate-loop`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop) contains 4 commits (`cc89a00`, `b20a39f`, `71a6dda`, `0296cff`; 19 files changed, `+1254/-345`). It was never merged into `master` (`446b2e7`) or deployed to the running systemd services (`faifo-felix-edge.service` PID 281539, `faifo-operator-edge.service` PID 280161).
+
+### 1a. Requirement Matrix (Felix R1–R6)
+
+| Req | Requirement | Status on Branch | Branch Evidence (Files & Lines) | Remaining Gap Requiring Delta |
+| :--- | :--- | :---: | :--- | :--- |
+| **R1** | On-topic, real answers; deterministic fallbacks either removed or flagged `degraded_mode=true` with a machine-readable reason | **PARTIAL** | - [`llm_fallback.py#L11-L73`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/core/llm_fallback.py#L11-L73): `FAIFO_CAPTAIN_MODEL_DEFAULT = "litellm/gemini-3.8-flash"`, named Gemini cascade (`cc89a00`).<br/>- [`captain_conversation.py#L781-L821`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/faifo/captain_conversation.py#L781-L821): `has_live_llm` evaluated first; incident branches gated behind `elif is_offline_test:`.<br/>- [`captain.py#L335-L350, L944, L1058`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/faifo/captain.py#L335-L350): `_deterministic_consult` sets `degraded_mode: True`; production fallback suppresses gate minting and sets `gate_status = "DEGRADED_LLM_UNAVAILABLE"`. | 1. **No `degraded_reason` field** in the consult/verdict payload explaining why live LLM degraded.<br/>2. [`DeveloperCaptain.consult`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/developer/captain.py#L198-L437) overrides `DomainCaptain.consult` with a hardcoded `if/elif/else` tree (`L250-L396`), **never calls `_live_llm_consult`**, and hardcodes `degraded_mode=False` at `L412`.<br/>3. [`UncleHoAXIConnector.handle_consult`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/uncle_ho/connector.py#L298) hardcodes `degraded_mode=False` even when `_live_llm_consult` falls back to `_deterministic_consult` at `L642`. |
+| **R2** | Gates clear durable state once; one build = one gate; subsequent consults report true state and reference current gate | **PARTIAL** | - [`captain.py#L958-L985`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/faifo/captain.py#L958-L985): Dedupes open gates by `parent_req_id` or `(domain, capability_title)`.<br/>- [`captain.py#L1309-L1346`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/faifo/captain.py#L1309-L1346): `dispatch()` queries `hub_requests` for existing `opencode.execute_task` (`parent_req_id = consult_req_id`) and returns `idempotent_replay: True` (`b20a39f`). | 1. **`EXPIRED` gate lineage gap:** All 7 existing gates in `faifo_hub.db` are `EXPIRED`. In [`captain.py#L703`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/faifo/captain.py#L703), the regex `r"\b(?:gate|consult(?:_result)?)\s+(req_[a-f0-9]{12})\b"` requires `req_...` immediately after `gate`/`consult` and misses prose with intervening words or subject-only re-submissions (A1).<br/>2. In [`captain.py#L964, L974`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/faifo/captain.py#L964), `AND state NOT IN (..., 'EXPIRED')` ignores `EXPIRED` gates when checking for an existing gate for the same build.<br/>3. In [`captain.py#L1314`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/faifo/captain.py#L1314), idempotency checks only `parent_req_id = consult_req_id`, not `(domain, spec_title)` across duplicate consult lineages. |
+| **R3** | No content substitution; wrapper derived from same substantive answer it wraps | **PARTIAL** | - [`captain_conversation.py#L794-L820`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/faifo/captain_conversation.py#L794-L820): When `has_live_llm` is True, `diagnosis` is `llm_output["analysis"]` and `spec_title` is `llm_output["spec_title"]`.<br/>- [`captain_conversation.py#L1087-L1088`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/faifo/captain_conversation.py#L1087-L1088): Preserves `target_files` and `functional_qa_cmd` on `ESCALATE_OPERATOR_GATE`. | [`_validate_meaningful_verdict`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/faifo/captain_conversation.py#L670-L699) runs unconditionally at `L1097` and overwrites `ack["summary"]` and `tech["diagnosis_or_critique"]` with generic boilerplate if `len(diagnosis) < 60` or if `boilerplate_patterns` (`"routes traffic across 3 Tailscale exit nodes"`) matches when the query didn't say `"tailscale"`/`"exit"`. |
+| **R4** | Echo integrity: quoted-back query text marked as echo or omitted | **MISSING** | Not implemented on branch. [`captain.py#L329-L354`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/faifo/captain.py#L329-L354), [`captain_conversation.py#L682, L800, L969, L1000, L1011, L1031, L1042`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/faifo/captain_conversation.py#L800), and [`developer/captain.py#L366-L395`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/developer/captain.py#L366-L395) interpolate raw `query` / `query[:50]` / `query[:80]` / `query[:140]` unmarked. | Add mechanical `[QUERY_ECHO: ...]` marking and `fact_grounded_acknowledgment.query_echo`, and remove raw query interpolation from `spec_title` and `summary`. |
+| **R5** | Dispatch surface honesty: non-dispatch gate reference informs + names real surface; never mints or simulates | **PARTIAL** | - [`browser_automation/connector.py#L389-L420`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/browser_automation/connector.py#L389-L420) and [`developer/connector.py#L432-L465`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/developer/connector.py#L432-L465) register `<domain>.captain_dispatch`.<br/>- [`captain.py#L679-L767`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/faifo/captain.py#L679-L767) adds `_detect_and_handle_gate_dispatch`. | 1. **Missing non-dispatch gate-reference handler:** A consult referencing a gate *without* dispatch intent (or explicitly stating `"NOT a dispatch"` / `"re-spec request only"`) is not intercepted or guarded from minting a gate.<br/>2. **Connector status clobber:** [`browser_automation/connector.py#L568-L569`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/browser_automation/connector.py#L568-L569) sets `if res.get("status") != "DISPATCHED": res["status"] = "REVIEWED"`, overwriting `AWAITING_OPERATOR_DISPATCH` and `DEGRADED_LLM_UNAVAILABLE`! |
+| **R6** | Fleet-wide fix in shared path across all captains | **PARTIAL** | Shared `DomainCaptain`, `captain_conversation.py`, and `llm_fallback.py` modified (`cc89a00`, `b20a39f`). | 1. [`DeveloperCaptain.consult`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/developer/captain.py#L198-L437) bypasses `DomainCaptain`'s live LLM and gate interceptors.<br/>2. [`UncleHoAXIConnector`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/uncle_ho/connector.py#L298) hardcodes `degraded_mode=False`.<br/>3. [`FaifoAXIBroker.register_procedure`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/faifo/axi_broker.py#L376-L377) still deletes `_local_handlers[procedure]` when `local_handler=None` (E5). |
+
+---
+
+### 1b. Defect Matrix (D1–D7 and E1–E5)
+
+| Defect | Summary | Status on Branch | Evidence in `.worktrees/fix-captain-gate-loop` |
+| :--- | :--- | :---: | :--- |
+| **D1** | Hardcoded incident `elif` branches overwriting live LLM output | **SATISFIED** | [`captain_conversation.py#L781-L821`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/faifo/captain_conversation.py#L781-L821) (`cc89a00`): `if has_live_llm:` executes first (`L794`); all 5 incident branches are inside `elif is_offline_test:` (`L821`). |
+| **D2** | ComEd substring trap (`"comed"` + `"fetch"`) | **SATISFIED** | [`captain_conversation.py#L293-L303, L880-L887`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/faifo/captain_conversation.py#L293-L303) (`cc89a00`): Analogy filter in entity extraction + offline-only guard + `intent != "BUILD_SPECIFICATION"` + primary subject/analogy exclusions. |
+| **D3** | Static `RE_KNOWN_ENTITIES` missing FQDNs, dotted procedures, AXI IDs | **SATISFIED** | [`captain_conversation.py#L223-L231, L305-L319`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/faifo/captain_conversation.py#L223-L231) (`cc89a00`): Adds `RE_FQDN`, `RE_DOTTED_PROC`, and `RE_AXI_ID` (`req_|trace_|conv_`). (Delta adds `"Gemini"` and parked-build context exclusion.) |
+| **D4** | `FAIFO_CAPTAIN_MODEL_DEFAULT = litellm/groq-speed` prepending 429 model | **SATISFIED** | [`llm_fallback.py#L11-L73`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/core/llm_fallback.py#L11-L73) (`cc89a00`): Default set to `"litellm/gemini-3.8-flash"`; cascade is `["litellm/gemini-3.8-flash", "litellm/gemini-3.6-flash", "litellm/deepseek", "litellm/deepseek-reasoner"]`. |
+| **D5** | `degraded_mode` falsely `False` on fallback & status overwritten | **PARTIAL** | [`captain.py#L335, L349, L944, L1058`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/faifo/captain.py#L335) sets `degraded_mode: True` in `DomainCaptain`, **but** [`browser_automation/connector.py#L568-L569`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/browser_automation/connector.py#L568-L569) still overwrites `res["status"] = "REVIEWED"` whenever `status != "DISPATCHED"`, and [`developer/captain.py#L412`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/developer/captain.py#L412) + [`uncle_ho/connector.py#L298`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/uncle_ho/connector.py#L298) still pass `degraded_mode=False`. |
+| **D6** | OpenCode CLI stall on opaque aliases with uncaught timeout | **SATISFIED** | [`llm_fallback.py#L131-L157`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/core/llm_fallback.py#L131-L157) (`filter_opencode_cli_models`) and [`captain.py#L613-L643`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/faifo/captain.py#L613-L643) (`try ... except subprocess.TimeoutExpired: continue` inside candidate loop). |
+| **D7** | Gate-loop compound defect | **PARTIAL** | [`b20a39f` & `71a6dda`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/faifo/captain.py#L679-L767): Adds `<domain>.captain_dispatch`, `_detect_and_handle_gate_dispatch`, DB-backed `dispatch()` idempotency, broker TTL inheritance ([`axi_broker.py#L657-L669`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/faifo/axi_broker.py#L657-L669)), `OperatorEdge` background gate poller ([`edge.py#L354`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/operator/edge.py#L354)), and standalone `faifo-worker-relay.service` ([`axi_worker_relay.py#L1062-L1124`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/core/axi_worker_relay.py#L1062-L1124)). **Missing:** `EXPIRED` gate lineage matching/hydration for A1, negative-dispatch guard (`"NOT a dispatch"`), and non-dispatch gate-reference handling (R5). |
+| **E1** | Raw query echo regurgitation (violates R4) | **MISSING** | [`captain.py#L329-L354`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/faifo/captain.py#L329-L354) and [`captain_conversation.py#L682, L800, L969, L1000, L1011, L1031, L1042`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/faifo/captain_conversation.py#L800) still interpolate unmarked `query` slices. |
+| **E2** | `_procedure_exists(query)` always `False` $\to$ universal `gap_detected=True` | **MISSING** | [`captain.py#L287-L296, L345`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/faifo/captain.py#L287-L296): Compares full conversational query string to `p.get("procedure")`, forcing `gap_detected = True` on 100% of non-defect deterministic consults. |
+| **E3** | Envelope field contradiction / schizophrenia (violates R3) | **PARTIAL** | Fixed for `has_live_llm` at [`captain_conversation.py#L794`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/faifo/captain_conversation.py#L794), **but** [`_validate_meaningful_verdict` (`L670-L699`)](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/faifo/captain_conversation.py#L670-L699) can still overwrite `summary` and `diagnosis_or_critique` after synthesis while `runner_response` retains the original text. |
+| **E4** | `proposed_action` strips `target_files` and `functional_qa_cmd` on gated consults | **SATISFIED** | [`captain_conversation.py#L1087-L1088`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/faifo/captain_conversation.py#L1087-L1088) (`cc89a00`): Preserves both when `final_action_type in ("SUMMON_HACKER", "ESCALATE_OPERATOR_GATE")`. |
+| **E5** | Broker deletes `_local_handlers[procedure]` when `local_handler=None` | **MISSING** | [`axi_broker.py#L376-L377`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/faifo/axi_broker.py#L376-L377): `elif procedure in self._local_handlers: del self._local_handlers[procedure]` is still untouched on the branch. |
+
+---
+
+### 1c. Specific Code Audit Verifications (i–x)
+
+- **(i) Incident branches unreachable when live `llm_output` present AND in production generally:**
+  **YES.** In [`captain_conversation.py#L781-L821`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/faifo/captain_conversation.py#L781-L821), `if has_live_llm:` runs first (`L794`), and the 5 hardcoded incident branches (`L823-L965`) are gated behind `elif is_offline_test:` (`L821`), where `is_offline_test = bool(os.environ.get("PYTEST_CURRENT_TEST") or os.environ.get("FAIFO_OFFLINE_MODE") == "1")`. In production daemons (`PYTEST_CURRENT_TEST` and `FAIFO_OFFLINE_MODE` unset), `L821` is always `False`, so production LLM failures skip `L821-L1027` and enter `else: # Production Degraded Deterministic Fallback` (`L1028`).
+- **(ii) `degraded_mode` honesty incl. connector status preservation:**
+  **PARTIAL.** [`DomainCaptain._deterministic_consult`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/faifo/captain.py#L335-L350) sets `degraded_mode: True` and [`DomainCaptain.consult` (`L944, L1058`)](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/faifo/captain.py#L944) suppresses corrupt gate minting and sets `gate_status = "DEGRADED_LLM_UNAVAILABLE"`. **However:**
+  1. [`BrowserAutomationAXIConnector.handle_consult` (`connector.py#L568-L569`)](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/browser_automation/connector.py#L568-L569) executes `if res.get("status") != "DISPATCHED": res["status"] = "REVIEWED"`, which still clobbers `AWAITING_OPERATOR_DISPATCH` and `DEGRADED_LLM_UNAVAILABLE`!
+  2. Neither `DomainCaptain` nor `synthesize_meaningful_verdict` emits a `degraded_reason` string.
+  3. `DeveloperCaptain.consult` (`L412`) and `UncleHoAXIConnector.handle_consult` (`L298`) still hardcode `degraded_mode=False`.
+- **(iii) Model cascade = named Gemini tiers first, DeepSeek fallback, no opaque alias reaching OpenCode CLI, `TimeoutExpired` caught per-candidate:**
+  **YES.** Verified at [`llm_fallback.py#L11-L78, L131-L157`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/core/llm_fallback.py#L11-L78) and [`captain.py#L522, L613-L643`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/faifo/captain.py#L613-L643). Step 1 (`import litellm`) was removed; Step 2 hits the local LiteLLM HTTP proxy with `["gemini-3.8-flash", "gemini-3.6-flash", "deepseek", "deepseek-reasoner"]`; Step 3 filters candidates through `filter_opencode_cli_models()` (stripping `free-fast`, `gemini-fast`, `groq-speed`, `fast`, `casabot-fast`) and catches `subprocess.TimeoutExpired` inside the `for cand_model in cli_candidates:` loop (`L641-L643`).
+- **(iv) Dispatch idempotency (one build = one gate; re-dispatch returns existing hacker task):**
+  **PARTIAL.** [`DomainCaptain.dispatch` (`captain.py#L1309-L1346`)](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/faifo/captain.py#L1309-L1346) checks `hub_requests` for an existing active `opencode.execute_task` with `parent_req_id = consult_req_id` and returns `existing_task` (`idempotent_replay: True`). However, it does not check for an existing `opencode.execute_task` by `(domain, spec_title)` when duplicate consult/gate rows exist for the same build, nor does [`captain.py#L964, L974`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/faifo/captain.py#L964) check `EXPIRED` gates when preventing duplicate gate creation.
+- **(v) Consult-path dispatch interceptor & `EXPIRED` gate semantics:**
+  **PARTIAL — Critical gap for A1 and R5:**
+  - On the branch, [`_detect_and_handle_gate_dispatch` (`captain.py#L679-L767`)](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/faifo/captain.py#L679-L767) triggers when `gate_req_id` is passed in params OR `any(marker in q_lower for marker in ("dispatched", "operator dispatch", "proceed to build", "build now", "dispatch gate"))` AND `re.search(r"\b(?:gate|consult(?:_result)?)\s+(req_[a-f0-9]{12})\b", query)`.
+  - **What it does with `EXPIRED` gates on the branch:** If `target_gate_id` matches (`e.g. req_acb996ac8326`), `self.broker.get_request(target_gate_id)` (`L715`) returns the `EXPIRED` row, extracts `orig_consult_id` (`req_f06cb4fd8b6b`), and calls `self.dispatch(gate_req_id=target_gate_id, consult_req_id=orig_consult_id)` (`L731`), which spawns `opencode.execute_task` and returns `status="DISPATCHED"`, `gate_req_id=target_gate_id`.
+  - **Four flaws in the branch's interceptor that must be fixed in Delta:**
+    1. **Strict adjacency regex (`L703`):** `r"\b(?:gate|consult(?:_result)?)\s+(req_[a-f0-9]{12})\b"` fails if any word stands between `"gate"` and `"req_..."` (e.g., `"dispatch the Amazon lookup gate (req_acb996ac8326)"`), or if Felix's A1 re-submission of the saved Amazon operator dispatch references the build without adjacent `"gate req_..."`.
+    2. **No negative-dispatch guard:** A prompt stating `"no build dispatch is attached"` or `"explicitly NOT a dispatch"` still matches `"dispatch"` / `"dispatched"` if those substrings appear in background context.
+    3. **Corrupt parent `runner_response` hydration:** For Amazon (`req_f06cb4fd8b6b` / `req_49731f47b74e`), the historical consult row on `faifo_hub.db` was produced while master was degraded (`target_files: ["services/browser_automation/core/probes.py"]`), whereas Felix's A1 dispatch submission carries the canonical Amazon lookup spec inline in `query`. In [`dispatch()` (`L1268-L1300`)](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/faifo/captain.py#L1268-L1300), `spec_rec = res.get("runner_response") or res` blindly prefers the historical `core/probes.py` over the canonical spec in `custom_instructions`!
+    4. **How explicit operator dispatch against an `EXPIRED` gate proceeds without making gates silently dispatchable by mere prose:**
+       See Section 2.2 below for the exact 3-condition authorization rule.
+- **(vi) TTL inheritance in broker submit:**
+  **YES.** Verified at [`services/scout/faifo/axi_broker.py#L645, L657-L669`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/faifo/axi_broker.py#L657-L669) (`b20a39f`). When `ttl_sec is None`, `submit()` reads `proc_row["default_ttl_sec"]` (`86400.0` for `operator.gate_dispatch` and `operator.gate_deploy`; `604800.0` for `operator.request_approval`).
+- **(vii) Poller + worker relay wiring actually started by the deployed units:**
+  **YES.** Verified at [`services/scout/operator/edge.py#L353-L356`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/operator/edge.py#L353-L356) (`OperatorEdge.start_background()` starts `self.dispatcher.start_background_poller(interval_sec=2.0)`), [`services/scout/core/axi_worker_relay.py#L1062-L1124`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/core/axi_worker_relay.py#L1062-L1124) (`main()` daemon entrypoint), and [`deploy/systemd/faifo-worker-relay.service`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/deploy/systemd/faifo-worker-relay.service) (`71a6dda`).
+- **(viii) Entity extractors (FQDN/dotted-proc/req-id) and analogy handling:**
+  **PARTIAL.** [`captain_conversation.py#L223-L231, L293-L323`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/faifo/captain_conversation.py#L223-L231) adds `RE_FQDN`, `RE_DOTTED_PROC`, `RE_AXI_ID`, and `comed_analogy_pat`. However, `RE_KNOWN_ENTITIES` (`L232-L262`) lacks `"Gemini"` and `"Google Takeout"`, and the analogy exclusion only filters `"ComEd"`, not parked-build background mentions (`"Amazon and the Tool Library builds remain parked"`).
+- **(ix) `uncle_ho`'s call into `synthesize_meaningful_verdict` — covered by the shared fix or not:**
+  **PARTIAL.** The shared change in `synthesize_meaningful_verdict` (`L821`) stops the Uncle Ho incident branch (`L943`) from clobbering live LLM output in production, **but** [`services/uncle_ho/connector.py#L298`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/uncle_ho/connector.py#L298) still passes `degraded_mode=False` even when `_live_llm_consult` (`L642`) fell back to `_deterministic_consult`, and `_deterministic_consult` (`L535, L551`) still echoes raw `query` slices unmarked.
+- **(x) `developer/captain.py`'s OWN hardcoded branches (`L250-L396` on master) — does the branch touch them, and should it?**
+  **The branch barely touched them (only 4 lines at `L406-L409`), and the delta MUST fix them.**
+  In [`services/developer/captain.py#L198-L437`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/developer/captain.py#L198-L437), `DeveloperCaptain.consult` completely overrides `DomainCaptain.consult` and **never calls `_live_llm_consult`**. Every production consult to `developer.captain_consult` hits the static `if/elif/else` ladder (`L250-L396`) and falls into `analysis = f"Identified ... request: {query}"` or `f"General software engineering task: {query}"` (`L369-L395`) with `degraded_mode=False` (`L412`)—a pure deterministic echo masquerading as a live answer (violating R1, R4, R6, and A4).
+
+---
+
+# 2. DELTA DESIGN (Exact Changes Beyond `fix/captain-gate-loop`)
+
+All delta changes are scoped to 5 files on branch `fix/captain-gate-loop` (`.worktrees/fix-captain-gate-loop`):
+
+### 2.1 [`services/scout/faifo/captain_conversation.py`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/faifo/captain_conversation.py) — R3 Wrapper Fidelity, R4 Echo Marking, R1 `degraded_reason`, Entity Context Hygiene
+
+1. **Add `"Gemini"` and `"Google Takeout"` to `RE_KNOWN_ENTITIES` (`L232-L262`) and Generalize Non-Subject / Parked-Build Context Filtering (`L293-L304`):**
+   - Add `"Gemini"` and `"Google Takeout"` to `RE_KNOWN_ENTITIES`.
+   - Replace the ComEd-only `comed_analogy_pat` (`L293-L303`) with a general non-subject clause detector that identifies entities mentioned only inside analogy or parked-status background clauses:
+     ```python
+     NON_SUBJECT_CONTEXT_PAT = re.compile(
+         r"(?:same way .*? calls|like|as with|template bleed|not part of this build|"
+         r"builds?\s+remain\s+parked|parked\s+by\s+gustavo|re-gated\s+both\s+dispatches)"
+         r"[^.\n]{0,90}\b(comed(?:\.fetch_bill)?|amazon|tool\s+library|ctl(?:\.\*)?)\b",
+         re.IGNORECASE,
+     )
+     ```
+     If an entity (`"ComEd"`, `"Amazon"`, `"comed.fetch_bill"`, `"ctl.*"`) appears **only** inside a `NON_SUBJECT_CONTEXT_PAT` span while primary entities outside that span exist (e.g. `"Gemini"` in `req_0b93cd1bb28b`), exclude the non-subject entity from `referenced_entities`.
+
+2. **R4 Mechanical Echo Separation (`format_query_echo` & `fact_grounded_acknowledgment.query_echo`):**
+   - Add helper function:
+     ```python
+     def format_query_echo(query: str, max_len: int = 80) -> str:
+         """Wraps any quoted caller query snippet in a machine-distinguishable echo tag."""
+         cleaned = " ".join((query or "").split())
+         snippet = cleaned[:max_len] + ("..." if len(cleaned) > max_len else "")
+         return f"[QUERY_ECHO: {snippet}]"
+     ```
+   - In `MEANINGFUL_CONSULT_VERDICT_SCHEMA` (`L58-L77`), add optional `"query_echo": {"type": ["string", "null"]}` to `fact_grounded_acknowledgment.properties`.
+   - In `synthesize_meaningful_verdict`:
+     - Populate `fact_grounded_acknowledgment["query_echo"] = format_query_echo(query, 140)`.
+     - **Never** set `ent_label = query[:50]` in `summary` (`L682, L800, L1000, L1031`). Instead:
+       ```python
+       ent_label = ", ".join(entities[:3]) if entities else f"{domain} capability request"
+       ```
+     - In `L708, L969, L985, L1011, L1042`, replace raw `'{query[:60]}'` / `'{query[:80]}'` interpolations with `format_query_echo(query, 80)` so any quoted query text inside captain prose is mechanically bracketed as `[QUERY_ECHO: ...]`.
+
+3. **R3 Wrapper Fidelity Guard in `_validate_meaningful_verdict` (`L639-L728`):**
+   - Add parameter `preserve_live_analysis: bool = False` to `_validate_meaningful_verdict(verdict, query, extracted, preserve_live_analysis=has_live_llm)`.
+   - At `L678`, change `if is_boilerplate or len(summary) < 40 or len(critique) < 60:` to `if not preserve_live_analysis and (is_boilerplate or len(summary) < 40 or len(critique) < 60):` so `_validate_meaningful_verdict` **never** overwrites a live LLM `summary` or `diagnosis_or_critique` with synthetic boilerplate.
+
+4. **R1 `degraded_reason` Field (`L730-L1091`):**
+   - Add `degraded_reason: Optional[str] = None` to `synthesize_meaningful_verdict(...)`.
+   - When `degraded_mode` is `True`, include `"degraded_reason": degraded_reason or ("OFFLINE_TEST_MODE" if is_offline_test else "LIVE_LLM_UNAVAILABLE")` in `candidate_verdict` (and `None` when `degraded_mode` is `False`).
+
+---
+
+### 2.2 [`services/scout/faifo/captain.py`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/faifo/captain.py) — E1, E2, R2/A1 `EXPIRED` Gate Lineage, R5 Non-Dispatch Gate Surface Honesty
+
+1. **Defect E2 & E1 Fix in `_procedure_exists`, `_detect_defect`, and `_deterministic_consult` (`L287-L358`):**
+   - **`_procedure_exists(self, query_or_proc: str) -> bool` (`L287-L296`):**
+     Check both exact match (`p_name == query_or_proc`) and token match in `query_or_proc.lower()` (`re.search(r"\b" + re.escape(p_name.lower()) + r"\b", q_lower)` or short suffix match when >4 chars).
+   - **`_detect_defect(self, query: str) -> bool` (`L298-L308`):**
+     Exclude meta-architectural / re-spec directives so Felix's Gemini re-spec (`"SPEC REJECTED AS DESIGNED — RE-SPEC AROUND THE SIGNED-IN PROFILE"`, `"failure class"`, `"no build dispatch is attached"`) is not misclassified as a runtime service crash:
+     ```python
+     if re.search(r"\b(?:re-spec|respec|spec\s+rejected\s+as\s+designed|no\s+build\s+dispatch|failure\s+class)\b", q_lower):
+         return False
+     ```
+   - **`_deterministic_consult(self, query: str, degraded_reason: Optional[str] = None) -> Dict[str, Any]` (`L310-L358`):**
+     - Classify intent via `extracted = extract_grounded_entities(query)` and `intent = classify_consult_intent(query, extracted)`.
+     - Set `ent_label = ", ".join(extracted.get("referenced_entities", [])[:3]) or f"{self.domain} capability"`.
+     - Compute `gap_detected` from intent rather than `not self._procedure_exists(query)`:
+       ```python
+       has_explicit_gap_kw = any(k in q_lower for k in ("probe", "missing", "implement", "build", "create procedure", "new procedure"))
+       gap_detected = bool(
+           is_defect
+           or (intent == "BUILD_SPECIFICATION")
+           or (has_explicit_gap_kw and not self._procedure_exists(query))
+       )
+       ```
+       Thus, a `CAPABILITY_INQUIRY` or `ARCHITECTURAL_CONSULT` without build keywords evaluates `gap_detected = False` (`ANSWER_COMPLETE`) and **never** mints a gate!
+     - Replace raw `query` interpolations in `spec_title`, `analysis`, and `prompt` (`L329-L354`):
+       - `spec_title`: `f"Repair {proc_label}"` (if defect) or `f"Implement {ent_label}"` (never raw `f"Implement {query}"`).
+       - `analysis`: Uses `format_query_echo(query, 120)` (`[QUERY_ECHO: ...]`).
+       - Add `"degraded_reason": degraded_reason or "DETERMINISTIC_FALLBACK"`.
+
+2. **R2 & A1: Explicit Operator Dispatch Against Active or `EXPIRED` Gate Lineage (`_detect_and_handle_gate_dispatch` at `L679-L767` & `dispatch` at `L1241-L1382`):**
+   - **How an explicit operator dispatch against an `EXPIRED` gate or its `consult_req_id` proceeds WITHOUT making gates silently dispatchable by mere prose:**
+     A consult request triggers `_detect_and_handle_gate_dispatch` **if and only if** all three conditions hold:
+     1. **No Negative Dispatch Override:** `query` does **not** match `NEG_DISPATCH_PAT = re.compile(r"\b(?:not\s+a\s+dispatch|no\s+(?:build\s+)?dispatch(?:\s+is\s+attached)?|do\s+not\s+dispatch|explicitly\s+not\s+a\s+dispatch|re-spec\s+request\s+only)\b", re.IGNORECASE)`.
+     2. **Explicit Dispatch Directive Marker (or `gate_req_id` param):** Either `gate_req_id` is explicitly provided in `params`, OR `query` contains an explicit operator dispatch directive phrase:
+        ```python
+        DISPATCH_DIRECTIVE_PAT = re.compile(
+            r"\b(?:consider\s+gate\s+req_[a-f0-9]{8,16}\s+dispatched|"
+            r"operator\s+dispatch(?:\s+for|\s+authorized|\s*:)|"
+            r"gate\s+req_[a-f0-9]{8,16}\s+is\s+dispatched|"
+            r"proceed\s+to\s+build|"
+            r"dispatch\s+gate\s+req_[a-f0-9]{8,16}|"
+            r"standing-order\s+dispatch)\b",
+            re.IGNORECASE,
+        )
+        ```
+     3. **Verifiable Existing Gate Lineage in `faifo_hub.db`:**
+        - **Step A (Direct ID Lookup):** Extract all `RE_AXI_ID.findall(query)` (`req_[a-f0-9]{8,16}`). For each ID found in `hub_requests`:
+          - If `row["procedure"] == "operator.gate_dispatch"` and `row["params"]["domain"] == self.domain`, resolve `target_gate_id = row["req_id"]` and `orig_consult_id = row["params"].get("consult_req_id") or row["parent_req_id"]`.
+          - If `row["procedure"] in (f"{self.domain}.consult", "scout.captain_consult", "developer.captain_consult")`, resolve `orig_consult_id = row["req_id"]` and find the earliest `operator.gate_dispatch` child for `orig_consult_id` (including `EXPIRED` rows, `ORDER BY created_at ASC LIMIT 1`).
+        - **Step B (Canonical Lineage Lookup when A1 re-submits operator dispatch by build subject):** If `has_dispatch_intent` is True and no `req_*` literal was in `query` (or if the referenced gate is a duplicate re-gate like `req_55096087f607` or `req_b647c3bf8b6b`), query `hub_requests` for existing `operator.gate_dispatch` rows in `self.domain` (including `EXPIRED` rows, `ORDER BY created_at ASC`) whose `capability_title` / `bluf_summary` / parent consult matches the build subject (`"amazon_lookup"` / `"ASIN B096X6SG13"` $\to$ root gate `req_acb996ac8326`, parent consult `req_f06cb4fd8b6b`; `"ctl"` / `"Chicago Tool Library"` $\to$ root gate `req_32ac20a8c354`, parent consult `req_64dd52b64814`).
+   - **Canonical Spec Hydration on Corrupt/Mock Parent Consult (`captain.py#L1268-L1308`):**
+     When `self.dispatch(...)` hydrates from `orig_consult_id`, if the stored `runner_response` on `orig_consult_id` had `degraded_mode == True` or bogus fallback `target_files == [f"services/{self.domain}/core/probes.py"]` (as happened on `req_49731f47b74e` and `req_95d2460ee4cb`), and `custom_instructions` (the dispatch query) contains a concrete file path (`RE_PATH` / `RE_SERVICE_PATH`) or procedure name (`amazon_lookup` $\to$ `services/browser_automation/procedures/amazon_lookup.py`), `dispatch()` upgrades `target_files`, `spec_title`, and `prompt` from the canonical spec in `custom_instructions` (or from the sibling/root consult in the same lineage that has a valid spec, e.g., `req_64dd52b64814` for CTL) — **never** launching a build targeting `core/probes.py` and **never** minting a new gate!
+   - **Idempotency Across Lineage & `EXPIRED` Gate State Reporting (`captain.py#L1309-L1381`):**
+     - `dispatch()` checks `hub_requests` for any existing active `opencode.execute_task` matching **either** `parent_req_id = consult_req_id` **or** `(domain, spec_title)`.
+     - If `target_gate_id` is in `state == "EXPIRED"`, `dispatch()` does not fail when `broker.complete()` rejects mutating a terminal row; instead, it records the lineage link in `opencode.execute_task.params["gate_req_id"] = target_gate_id`, updates `pending_approvals` (`status = 'APPROVED'`) if present, and returns:
+       ```python
+       {
+           "status": "DISPATCHED",
+           "gate_status": "DISPATCHED",
+           "gate_req_id": target_gate_id,
+           "gate_prior_ledger_state": g_req.get("state"),  # e.g. "EXPIRED" or "COMPLETED"
+           "parent_req_id": consult_req_id,
+           "hacker_task": hacker_task,
+           "idempotent_replay": bool(existing_task),
+       }
+       ```
+
+3. **R5: Non-Dispatch Gate Reference Interceptor (`_check_non_dispatch_gate_reference` in `captain.py`):**
+   - Invoked in `DomainCaptain.consult` immediately after `_detect_and_handle_gate_dispatch` returns `None`:
+   - Scans `query` for `RE_AXI_ID` (`req_[a-f0-9]{8,16}`) and checks if `gate_req_id` was passed without dispatch intent.
+   - If a referenced `req_<hex>` is an `operator.gate_dispatch` row in `hub_requests`, AND the query is inquiring about or referencing that gate/build (not submitting a separate unrelated topic with a `"builds remain parked"` disclaimer):
+     - Reads the gate row's actual durable state from `hub_requests` (`QUEUED`, `ACKNOWLEDGED`, `COMPLETED`, `EXPIRED`, `REJECTED`) and checks `hub_requests` for any `opencode.execute_task` row linked to its `consult_req_id`.
+     - Derives `true_build_status`:
+       - If an `opencode.execute_task` exists in `COMPLETED` $\to$ `"BUILT"`
+       - If an `opencode.execute_task` exists in `QUEUED`/`LEASED`/`PROCESSING` $\to$ `"BUILDING"`
+       - If gate is `COMPLETED` $\to$ `"DISPATCHED"`
+       - Otherwise $\to$ `f"GATE_{gate_row['state']}"` (e.g., `"GATE_EXPIRED"` or `"GATE_QUEUED"`).
+     - Returns immediately (`status = "REVIEWED"`, `gate_status = true_build_status`, `gate_req_id = referenced_gate_id`, `gap_detected = False`, `degraded_mode = False`) with an analysis and `proposed_action` that:
+       1. Reports the true durable state of `referenced_gate_id` and any associated `hacker_task`.
+       2. Explicitly states that `<domain>.consult` is **not** the primary dispatch surface and names the canonical dispatch surfaces:
+          - AXI RPC procedure: `<domain>.captain_dispatch(gate_req_id="<id>", consult_req_id="<consult_id>")`
+          - Operator Telegram Gate 1 card settlement: `operator.gate_dispatch` (`g1:<token>:go`).
+       3. **Mints zero gates and spawns zero tasks.**
+   - **Re-Spec / No-Dispatch Directive Guard (B1 / A3):**
+     If `NEG_DISPATCH_PAT.search(query)` matches (e.g., Felix's Gemini re-spec `req_0b93cd1bb28b`: *"this is a re-spec request only — no build dispatch is attached"*), `DomainCaptain.consult` still executes `_live_llm_consult` to produce the full Gemini specification, **but** skips the `if gap_detected:` gate-submission/hacker-summon block (`captain.py#L936`), setting `gate_req_id = None`, `gate_status = "SPEC_DELIVERED_NO_DISPATCH_REQUESTED"`, and `status = "REVIEWED"`. Thus a `"re-spec only / not a dispatch"` consult delivers the full live LLM specification and **never** mints an unrequested gate!
+
+---
+
+### 2.3 [`services/browser_automation/connector.py`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/browser_automation/connector.py) — D5 / R5 Status Preservation
+
+- In [`BrowserAutomationAXIConnector.handle_consult` (`L568-L569`)](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/browser_automation/connector.py#L568-L569), replace:
+  ```python
+  if res.get("status") != "DISPATCHED":
+      res["status"] = "REVIEWED"
+  ```
+  with:
+  ```python
+  if not res.get("status"):
+      res["status"] = "REVIEWED"
+  ```
+  This preserves `"AWAITING_OPERATOR_DISPATCH"`, `"DISPATCHED"`, `"DEGRADED_LLM_UNAVAILABLE"`, and `"AWAITING_CALLER_CLARIFICATION"` returned by `DomainCaptain.consult`.
+
+---
+
+### 2.4 [`services/developer/captain.py`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/developer/captain.py) — R1, R4, R6, A4 Live LLM Wiring & Offline Fixture Gating
+
+- In [`DeveloperCaptain.consult` (`L198-L450`)](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/developer/captain.py#L198-L450):
+  1. Add `gate_req_id: Optional[str] = None` to `DeveloperCaptain.consult` signature (and pass `gate_req_id=params.get("gate_req_id")` in [`DeveloperAXIConnector.handle_consult` (`services/developer/connector.py#L695-L706`)](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/developer/connector.py#L695-L706)).
+  2. At the top of `DeveloperCaptain.consult`, invoke `self._detect_and_handle_gate_dispatch(...)` and `self._check_non_dispatch_gate_reference(...)` inherited from `DomainCaptain`.
+  3. Compute `is_offline_test = bool(os.environ.get("PYTEST_CURRENT_TEST") or os.environ.get("FAIFO_OFFLINE_MODE") == "1")`.
+  4. **Live Production Path (`if not is_offline_test and not self.task_runner:`):**
+     - Call `runner_resp = self._live_llm_consult(query=query, caller=caller, context_refs=..., recalled_lessons=recalled_memories, capsule_ctx=self.load_capsule_context())`.
+     - Extract `analysis = runner_resp["analysis"]`, `gap_detected = bool(runner_resp.get("gap_detected", False))`, `target_files = runner_resp.get("target_files") or ["services/developer/"]`, `functional_qa_cmd = runner_resp.get("functional_qa_cmd") or "python3 -m pytest tests/test_developer_domain.py -v"`, `is_degraded = False`, `degraded_reason = None`.
+     - If `_live_llm_consult` raises an exception in production, catch it, set `is_degraded = True`, `degraded_reason = f"LIVE_LLM_ERROR: {type(e).__name__}: {str(e)[:120]}"`, and fall back to the deterministic triage branch with `format_query_echo(query, 80)` (`[QUERY_ECHO: ...]`).
+  5. **Offline Test Path (`else:`):**
+     - Run the existing deterministic branches (`L250-L396`) so all existing offline unit tests in `test_captain_responsiveness.py`, `test_captain_meaningful_response.py`, and `test_developer_sandbox.py` pass without regression, but replace raw `query` echoes at `L366-L395` (`f"Identified ... request: {query}"` / `f"General software engineering task: {query}"`) with `format_query_echo(query, 80)` (`[QUERY_ECHO: ...]`).
+  6. Pass `degraded_mode=is_degraded` and `degraded_reason=degraded_reason` to `synthesize_meaningful_verdict` (`L398-L416`) and include `"degraded_reason": verdict.get("degraded_reason")` in `res`.
+
+---
+
+### 2.5 [`services/uncle_ho/connector.py`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/uncle_ho/connector.py) & [`services/scout/faifo/axi_broker.py`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/faifo/axi_broker.py) — R1, R4, E5
+
+1. **`UncleHoAXIConnector` ([`services/uncle_ho/connector.py#L202-L317, L395-L556, L642`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/uncle_ho/connector.py#L202-L317)):**
+   - In `_deterministic_consult` (`L395-L556`), add `"degraded_mode": True`, `"degraded_reason": "DETERMINISTIC_FALLBACK"`, and wrap raw `query[:300]` / `query[:140]` slices (`L535, L551`) in `format_query_echo(query, 120)`.
+   - In `_live_llm_consult` (`L642`), when falling back to `_deterministic_consult`, set `"degraded_mode": True` and `"degraded_reason": "LIVE_LLM_UNAVAILABLE"`.
+   - In `handle_consult` (`L298`), pass `degraded_mode=bool(eval_res.get("degraded_mode", False))` and `degraded_reason=eval_res.get("degraded_reason")` to `synthesize_meaningful_verdict`, and include `"degraded_reason"` in `result_payload`.
+2. **`FaifoAXIBroker.register_procedure` ([`services/scout/faifo/axi_broker.py#L372-L378`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/scout/faifo/axi_broker.py#L372-L378)) — Defect E5:**
+   - Remove lines `376-377`:
+     ```python
+     elif procedure in self._local_handlers:
+         del self._local_handlers[procedure]
+     ```
+     so calling `register_procedure(..., local_handler=None)` during `sync_hub_catalog` updates SQLite metadata in `hub_procedures` without deleting an already-registered in-memory handler in `self._local_handlers`.
+
+---
+
+# 3. TEST PLAN
+
+### 3.1 Existing Tests on `fix/captain-gate-loop` (Commit `0296cff`)
+
+| Test File & Function | Failure Mode / Defect Covered |
+| :--- | :--- |
+| [`tests/test_captain_meaningful_response.py::test_incident_branches_inert_when_live_llm_output_present`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/tests/test_captain_meaningful_response.py#L250-L290) | **D1, D2, E4:** Verifies live 13-proc CTL `llm_output` is not overwritten by ComEd template even when query mentions `comed.fetch_bill`, and `target_files` (`services/browser_automation/ctl.py`) + `functional_qa_cmd` are preserved on gated consults (`auto_evolve=False`). |
+| [`tests/test_captain_meaningful_response.py::test_comed_analogy_does_not_hijack_subject_or_intent`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/tests/test_captain_meaningful_response.py#L292-L324) | **D2, D3:** Verifies `app.chicagotoollibrary.org` and `ctl.*` are extracted by `RE_FQDN` / `RE_DOTTED_PROC`, `"ComEd"` is excluded under analogy context, and intent remains `BUILD_SPECIFICATION`. |
+| [`tests/test_captain_meaningful_response.py::test_degraded_mode_true_whenever_deterministic_fallback_runs`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/tests/test_captain_meaningful_response.py#L326-L362) | **D5:** Simulates production LLM timeout (`PYTEST_CURRENT_TEST` unset), asserting `degraded_mode is True`, `gate_status == "DEGRADED_LLM_UNAVAILABLE"`, and zero `operator.gate_dispatch` rows minted. |
+| [`tests/test_llm_fallback.py::TestLLMFallbackModule::test_captain_model_cascade_named_gemini_first_no_opaque_cli_aliases`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/tests/test_llm_fallback.py#L77-L108) | **D4, D6:** Verifies `FAIFO_CAPTAIN_MODEL_DEFAULT == "litellm/gemini-3.8-flash"`, named Gemini cascade order, and `filter_opencode_cli_models()` stripping `gemini-fast`, `free-fast`, `groq-speed`. |
+| [`tests/test_two_gate_operator_hmi.py::TestTwoGateOperatorHMI::test_dispatch_gate_twice_yields_one_transition_and_no_new_gate`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/tests/test_two_gate_operator_hmi.py#L368-L473) | **D7, R2:** Verifies dispatching a gate via `browser_automation.captain_dispatch` and then via `browser_automation.consult` (`"consider gate ... DISPATCHED"`) spawns exactly 1 `opencode.execute_task`, returns the same `hacker_task["req_id"]`, settles the gate `COMPLETED`, and mints 0 new gates. |
+
+### 3.2 New Delta Tests to Add Before Merge
+
+1. **`test_wrapper_sections_derived_from_same_substantive_answer_no_cross_topic_substitution`** ([`tests/test_captain_meaningful_response.py`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/tests/test_captain_meaningful_response.py)):
+   - Submits Felix's Gemini re-spec query (`req_0b93cd1bb28b` text, which mentions `"Amazon and the Tool Library builds remain parked"` and `" explicitly NOT a dispatch"`) with a live `llm_output` describing `browser_automation.gemini_history` (`target_files=["services/browser_automation/procedures/gemini_history.py"]`).
+   - **Asserts:** `fact_grounded_acknowledgment.summary`, `technical_analysis.diagnosis_or_critique`, `proposed_action.target_files`, and top-level `analysis` all derive from `llm_output` (zero `"Amazon"`, zero `"B096X6SG13"`, zero `"ComEd"`, zero boilerplate replacement even if `llm_output["analysis"]` mentions Tailscale exit nodes), and `gate_req_id is None` (respecting `"not a dispatch"`).
+2. **`test_dispatch_expired_gate_lineage_hydrates_canonical_spec_and_mints_zero_gates`** ([`tests/test_two_gate_operator_hmi.py`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/tests/test_two_gate_operator_hmi.py)):
+   - Seeds an `EXPIRED` `operator.gate_dispatch` row (`req_acb996ac8326`, `state="EXPIRED"`, parent consult `req_f06cb4fd8b6b`) and a second corrupt `EXPIRED` re-gate (`req_55096087f607`) in `hub_requests`.
+   - Submits an operator dispatch via `browser_automation.consult` (and via `browser_automation.captain_dispatch`) referencing the expired gate lineage and carrying the canonical Amazon lookup spec (`services/browser_automation/procedures/amazon_lookup.py`).
+   - **Asserts:** `res["status"] == "DISPATCHED"`, `res["gate_req_id"] == "req_acb996ac8326"`, `res["proposed_action"]["target_files"] == ["services/browser_automation/procedures/amazon_lookup.py"]` (not `core/probes.py`), total `operator.gate_dispatch` count in `hub_requests` remains unchanged (0 new gates minted), and re-submitting the dispatch returns the exact same `hacker_task["req_id"]` (`idempotent_replay is True`).
+3. **`test_non_dispatch_consult_referencing_gate_mints_nothing_and_names_dispatch_surface`** ([`tests/test_two_gate_operator_hmi.py`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/tests/test_two_gate_operator_hmi.py)):
+   - Seeds an `EXPIRED` gate `req_32ac20a8c354` (`capability_title="Implement Chicago Tool Library (ctl) suite"`).
+   - Calls `browser_automation.consult` with a non-dispatch query referencing `req_32ac20a8c354` (e.g., `"What is the current status of gate req_32ac20a8c354 for the CTL build?"`).
+   - **Asserts:** 0 new `operator.gate_dispatch` rows and 0 `opencode.execute_task` rows are created; `res["gate_req_id"] == "req_32ac20a8c354"`; `res["gate_status"] == "GATE_EXPIRED"`; `res["status"] == "REVIEWED"` (no simulated transition); and `res["analysis"]` explicitly names `browser_automation.captain_dispatch` and `operator.gate_dispatch`.
+4. **`test_echo_marking_distinguishes_captain_analysis_from_quoted_query`** ([`tests/test_captain_meaningful_response.py`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/tests/test_captain_meaningful_response.py)):
+   - Runs `_deterministic_consult` and `synthesize_meaningful_verdict` on a distinctive query token string.
+   - **Asserts:** `fact_grounded_acknowledgment["query_echo"]` starts with `"[QUERY_ECHO:"`, `spec_title` and `fact_grounded_acknowledgment["summary"]` do **not** contain the unmarked raw query string, and any quoted snippet in `analysis` is wrapped in `[QUERY_ECHO: ...]`.
+5. **`test_deterministic_inquiry_can_conclude_gap_detected_false_answer_complete`** ([`tests/test_captain_meaningful_response.py`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/tests/test_captain_meaningful_response.py)):
+   - Calls `DomainCaptain.consult` (`auto_evolve=False`) with an architectural/capability inquiry (`"What exit nodes and browser profiles are configured in browser_automation?"`).
+   - **Asserts:** `res["gap_detected"] is False`, `res["proposed_action"]["action_type"] == "ANSWER_COMPLETE"`, `res["gate_req_id"] is None`, and 0 `operator.gate_dispatch` rows are minted (verifying E2 fix).
+6. **`test_broker_register_procedure_none_handler_preserves_existing_local_handler`** ([`tests/test_axi_broker.py`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/tests/test_axi_broker.py)):
+   - Registers a procedure with `local_handler=fn`, then re-registers the same procedure with `local_handler=None` (simulating catalog sync).
+   - **Asserts:** `broker.resolve_handler(endpoint_id, procedure) is fn` (verifying E5 fix).
+7. **`test_developer_captain_live_llm_and_degraded_honesty`** ([`tests/test_developer_domain.py`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/tests/test_developer_domain.py)):
+   - Simulates production (`PYTEST_CURRENT_TEST` unset) on `DeveloperCaptain.consult`: (1) when `_live_llm_consult` returns a substantive answer, verifies `res["analysis"]` uses it and `degraded_mode is False`; (2) when `_live_llm_consult` raises `RuntimeError`, verifies `res["degraded_mode"] is True` and `res["degraded_reason"]` is populated.
+
+---
+
+# 4. ROLLOUT ORDER
+
+### 4.1 Merge Strategy into `master`
+1. Apply the Section 2 delta + Section 3.2 tests as a clean commit on `fix/captain-gate-loop` inside `/home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop`.
+2. Run the full offline test baseline in `.worktrees/fix-captain-gate-loop`:
+   ```bash
+   python3 -m pytest tests/ -k "not live"
+   ```
+   Verify 100% pass (`0 failed, 0 errors`).
+3. Record pre-merge `master` SHA (`446b2e7b14651587179078fd6af896f0c98c681d`) and fast-forward / merge `fix/captain-gate-loop` into `master` in `/home/aylons/projects/faifo`:
+   ```bash
+   git -C /home/aylons/projects/faifo merge --ff-only fix/captain-gate-loop
+   ```
+
+### 4.2 Service Actions in Order
+Execute in strict sequence so the worker relay and gate poller are online before new ingress requests arrive:
+
+1. **Install and start `faifo-worker-relay.service` (East-side Hacker worktree consumer):**
+   ```bash
+   sudo cp /home/aylons/projects/faifo/deploy/systemd/faifo-worker-relay.service /etc/systemd/system/faifo-worker-relay.service
+   sudo systemctl daemon-reload
+   sudo systemctl enable --now faifo-worker-relay.service
+   ```
+2. **Restart `faifo-operator-edge.service` (`:8475`, starts `OperatorDispatcher` 2.0s background gate poller):**
+   ```bash
+   sudo systemctl restart faifo-operator-edge.service
+   ```
+3. **Restart `faifo-felix-edge.service` (`:8472`, syncs catalog and reloads `DomainCaptain`, `BrowserAutomationAXIConnector`, `DeveloperAXIConnector`, `UncleHoAXIConnector`):**
+   ```bash
+   sudo systemctl restart faifo-felix-edge.service
+   ```
+
+### 4.3 Post-Restart Verification & Journal Signals
+1. **Catalog & Registration Verification:**
+   - Query `/v2/axi/discover?level=1` (or read-only SQLite check on `data/faifo_hub.db -> hub_procedures`):
+     - `browser_automation.captain_dispatch` registered (`endpoint_id = 'browser_automation'`, `default_ttl_sec = 1800.0`).
+     - `developer.captain_dispatch` registered (`endpoint_id = 'developer'`, `default_ttl_sec = 1800.0`).
+     - `operator.gate_dispatch` and `operator.gate_deploy` have `default_ttl_sec = 86400.0`.
+     - `operator.request_approval` has `default_ttl_sec = 604800.0`.
+2. **Journal Signals Confirming Poller & Relay Liveness:**
+   - `journalctl -u faifo-worker-relay.service -n 20`:
+     - Must show: `🚀 AXIWorkerRelay daemon started for repo /home/aylons/projects/faifo` and `AXIWorkerRelay background poller started (interval: 2.0s, lease: 120.0s)`.
+   - `journalctl -u faifo-operator-edge.service -n 20`:
+     - Must show: `OperatorEdge server started at http://127.0.0.1:8475` and `OperatorDispatcher background gate poller started in background (interval: 2.0s)`.
+   - `journalctl -u faifo-felix-edge.service -n 20`:
+     - Must show clean startup on `127.0.0.1:8472` with catalog sync completed.
+3. **Queue State Expectations (`data/faifo_hub.db`):**
+   - Per fixed operator decision, the 7 historical `EXPIRED` `operator.gate_dispatch` rows remain untouched in `state = 'EXPIRED'`.
+   - `SELECT count(*) FROM hub_requests WHERE procedure = 'operator.gate_dispatch' AND state = 'QUEUED'` is `0` prior to Felix's acceptance runs.
+
+---
+
+# 5. ROLLBACK PLAN
+
+If any regression is detected during post-deploy smoke or A1–A5 acceptance:
+
+1. **Stop and disable the standalone worker relay service:**
+   ```bash
+   sudo systemctl stop faifo-worker-relay.service
+   sudo systemctl disable faifo-worker-relay.service
+   sudo rm -f /etc/systemd/system/faifo-worker-relay.service
+   sudo systemctl daemon-reload
+   ```
+2. **Reset `master` in `/home/aylons/projects/faifo` back to `446b2e7`:**
+   ```bash
+   git -C /home/aylons/projects/faifo checkout master
+   git -C /home/aylons/projects/faifo reset --hard 446b2e7b14651587179078fd6af896f0c98c681d
+   ```
+   *(The branch `fix/captain-gate-loop` remains preserved in `.worktrees/fix-captain-gate-loop` for forensic inspection.)*
+3. **Restart perimeter services on `446b2e7`:**
+   ```bash
+   sudo systemctl restart faifo-operator-edge.service
+   sudo systemctl restart faifo-felix-edge.service
+   ```
+4. **Disposition of Gates/Tasks Created While Fix Was Live & Database Consistency:**
+   - No SQLite schema migrations (`ALTER TABLE` / `CREATE TABLE`) are introduced by this fix (`faifo_hub.db` and `operator_sessions.db` schemas are 100% unchanged), guaranteeing binary and schema compatibility on rollback.
+   - Any `opencode.execute_task` or `operator.gate_dispatch` rows created during the test window can be cleanly cancelled via `broker.cancel(req_id, caller="operator", reason="Rollback to 446b2e7", cascade=True)`, and any isolated task worktrees created by `AXIWorkerRelay` under `.worktrees/task-*` can be pruned via `git worktree remove --force .worktrees/task-<req_id>`.
+
+---
+
+# 6. TWO-DOMAIN DEMONSTRATION (Post-Deploy Smoke Shapes for Felix)
+
+*(Do NOT execute during planning; these are the concrete AXI request shapes to demonstrate the shared fix across `browser_automation` and `developer` before running A1–A5.)*
+
+### 6.1 Domain 1: `browser_automation` (Non-Dispatch Gate Status Check + On-Topic Technical Consult)
+```json
+{
+  "caller": "felix",
+  "target": "browser_automation",
+  "procedure": "browser_automation.consult",
+  "params": {
+    "query": "Status inquiry only (explicitly not a dispatch): what is the current ledger status of gate req_32ac20a8c354, and which procedure is the canonical dispatch surface when Gustavo authorizes a Gate 1 build?"
+  }
+}
+```
+- **Expected Result:**
+  - `status`: `"REVIEWED"`
+  - `gate_status`: `"GATE_EXPIRED"`
+  - `gate_req_id`: `"req_32ac20a8c354"`
+  - `gap_detected`: `false`
+  - `degraded_mode`: `false`
+  - `analysis`: Reports that `req_32ac20a8c354` is `EXPIRED` in `hub_requests` with 0 active Hacker tasks, and names `browser_automation.captain_dispatch` (and Telegram Gate 1 card `operator.gate_dispatch`) as the real dispatch surfaces. Zero new gates minted.
+
+### 6.2 Domain 2: `developer` / `bancada` (Live Substantive Architectural Consult — Pre-Check for A4)
+```json
+{
+  "caller": "felix",
+  "target": "developer",
+  "procedure": "developer.captain_consult",
+  "params": {
+    "query": "In the developer domain, how does DeveloperSandbox enforce repository boundary isolation against mutating faifo and toam workspaces during developer.execute_task, and which exception class is raised on violation?",
+    "auto_evolve": false
+  }
+}
+```
+- **Expected Result:**
+  - `status`: `"ok"` (or `"REVIEWED"`)
+  - `captain_persona`: `"Santos Dumont"`
+  - `degraded_mode`: `false`, `degraded_reason`: `null`
+  - `gap_detected`: `false`
+  - `proposed_action.action_type`: `"ANSWER_COMPLETE"`
+  - `analysis` & `technical_analysis.diagnosis_or_critique`: Produced by live `gemini-3.8-flash` (not the old `f"General software engineering task: {query}"` echo), explaining `DeveloperSandbox` path resolution, `FORBIDDEN_REPO_PATTERNS` (`faifo`, `toam`), and `ForbiddenTargetRepositoryError` in `services/developer/sandbox.py`.
+
+---
+
+# 7. RISKS & OPEN QUESTIONS (Max 3)
+
+1. **A1 Amazon Dispatch Input Shape (Saved Spec vs. Historical `req_f06cb4fd8b6b`):**
+   As noted in Felix's Evidence Item 4, the historical consult `req_f06cb4fd8b6b` stored in `faifo_hub.db` was produced by the old hardcoded Amazon mock (`target_files: ["services/browser_automation/core/probes.py"]`), whereas Felix has the canonical Amazon spec saved Felix-side. With the Section 2.2 delta, if Felix's A1 dispatch submission includes the canonical spec text (or `target_files` / `prompt`) alongside the `req_acb996ac8326` / `req_f06cb4fd8b6b` lineage reference, `dispatch()` will override the corrupt `core/probes.py` target with the canonical Amazon spec while keeping the `req_acb996ac8326` gate lineage. **Confirm:** In A1, will Felix re-submit the saved dispatch consult containing both the gate/consult reference and the canonical Amazon spec text?
+2. **`DeveloperCaptain.consult` Default `auto_evolve` in `DeveloperAXIConnector.handle_consult`:**
+   In [`services/developer/connector.py#L698`](file:///home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop/services/developer/connector.py#L698), `auto_evolve = bool(params.get("auto_evolve", True))` currently defaults to `True` (because `DeveloperCaptain` builds in isolated external/scratch sandboxes rather than the Faifo repo), whereas `browser_automation.consult` defaults `auto_evolve=False`. Under the standing decision *"Gate 1 STAYS: `<domain>.consult` keeps `auto_evolve=False` by default, including for `caller='felix'`"*, should `DeveloperAXIConnector.handle_consult` also flip its default to `auto_evolve = bool(params.get("auto_evolve", False))`? *(Note: two existing offline tests in `tests/test_captain_responsiveness.py` pass `auto_evolve=True` explicitly, so flipping the connector default to `False` will not break offline tests.)*
+EXIT:0

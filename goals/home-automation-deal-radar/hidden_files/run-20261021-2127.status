@@ -1,0 +1,7 @@
+# ha-deal-radar 21:27 CDT run (job ha-deal-radar)
+- FB (15 queries, ERV rotation "RenewAire" → 0 results): all 15 legs OK; 16 new IDs, all noise on search evidence (catgenie: free cat food, 2x diaper genie, cat tower; door: 2x vintage touch lamps, Toyota Camry, dressing table; keen: shoes/boots x4; probes: VAUNO meat thermometer $40 Chicago — WiFi/BT, over cap; valve: 2-pack 1" manual ball valves $23, 5x Grainger 3/4" manual brass $75; vent4x10: Royal cash register). 16 IDs added to seen-list (1822).
+- eBay web-index fallback: noise only (booster fan, JASCO Enbrighten add-on switch; litter boxes/clones/refills — no CatGenie 120 unit).
+- AliExpress: single probe → 302 redirect loop (bot-wall confirmed); watch carried at last-verified values (plug $9.41, SP3485 $1.88, ESP32-C3 $3.70, puck $5.41, MAX485 $1.22, probe $9.54).
+- Swappa + Mercari/OfferUp legs SKIPPED (both already ran today at 00:27 — once-per-day rule).
+- No qualifiers; stayed silent. Interim 4x10 registers bought new tonight by Gustavo — no used-lot leads needed.
+- Next ERV rotation: "Fantech ERV".

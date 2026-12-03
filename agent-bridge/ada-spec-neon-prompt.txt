@@ -1,0 +1,33 @@
+You are writing a fix specification, not implementing anything. Do NOT change any code, keys, configs, or files anywhere except writing the spec file named below. Do NOT dispatch anything to any captain or hacker. Read-only inspection of code is allowed and encouraged to pin exact file paths, function names, and line numbers.
+
+SOLE BASIS: read /tmp/ada-phase2-assessment-2026-11-27.md in full first. It is a Hydrogen assessment (step 1 of the Ada improvement playbook) proving the browser_automation consult path is NOT broken at the LLM/cascade level, but that grounding is broken. Everything in your spec must trace to that assessment. Do not invent new root causes. If a claim in the assessment needs a code check to pin down, verify it read-only in /home/aylons/projects/faifo before writing it into the spec.
+
+CONTEXT (from the assessment):
+- Production consult loads an empty domain spec and empty memory: services/browser_automation/connector.py:81-83 builds the captain with capsule_dir=services/browser_automation, but CAPTAIN.md lives at services/browser_automation/.agent/CAPTAIN.md and no memory.md exists anywhere under the service. load_capsule_context() therefore injects empty strings into every consult system prompt. Scout does it right (services/scout/api/server.py:1546-48 uses services/scout/.agent); developer defaults to .agent (services/developer/captain.py:58).
+- REQUIRES_HACKER_BUILD is the default verdict when auto_evolve=False (connector.py:557), not a degradation signal; both live canaries carried it, including the substantive one.
+- Hydrogen 10 s per-attempt timeout is marginal (1 timeout in 2 real calls; canary 2: Hydrogen timed out at 10 s, groq-speed answered, 11.3 s total). No global deadline is enforced in code; worst case 5 HTTP attempts x 10 s + 1 CLI attempt x 30 s = 80 s vs the decided 70 s shape-C budget (D8).
+- Double fallback layering: client-side cascade Hydrogen -> groq-speed -> Neon -> deepseek -> flash-paid, plus LiteLLM router_settings server-side fallbacks (Hydrogen -> Neon, deepseek; Neon -> Hydrogen, deepseek; num_retries: 0). The two layers can race/duplicate.
+- The §3 Shape A key-wiring code is uncommitted working-tree state, NOT at faifo HEAD 3c00857 (a 2026-11-18 commit). It is live only because the edge was restarted after the edit. Any checkout could wipe it.
+- The standing "probe lesson" in MEMORY.md is wrong in mechanism: consult() DOES call the LLM for inquiries (canary 1's stored runner_response is LLM-written). Meta questions fail for lack of grounding, not for lack of an LLM call.
+- Hygiene: services/scout/core/axi_worker_relay.py:1095 constructs DomainCaptain(domain=domain, broker=broker, repo_root=root) without capsule_dir, a required positional — latent TypeError in the hacker-completion path. The edge restart needed a SIGKILL after a stop-sigterm timeout (not graceful).
+- load_capsule_context() silently loads empty strings when CAPTAIN.md/memory.md are missing instead of warning or failing a health check.
+
+YOUR SPEC must cover, in this priority order:
+
+1. Fix the grounding wiring. Point browser_automation's captain at services/browser_automation/.agent (matching scout/developer); create a real memory.md for the domain (or make load_capsule_context fall back to .agent/); audit every domain's capsule_dir (mcdvoice, printer, hoan_kiem, uncle_ho included — only developer and scout were verified correct); add a startup assertion / test that each domain's capsule directory contains a non-empty CAPTAIN.md (and warn on missing memory.md); make missing context fail loud (log warning/error + surface in readiness) so an ungrounded captain can never look healthy again.
+
+2. Fix verdict semantics. Stop the auto_evolve=False default stamping healthy answers REQUIRES_HACKER_BUILD; distinguish "cannot verify" (grounding missing) from "needs build"; surface a grounding-health field in consult results; make auto_evolve explicit at the AXI layer or change the default feasibility for inquiries.
+
+3. Enforce the 70 s global deadline; retune and/or reorder the Hydrogen 10 s timeout for consult payloads; reconcile the client-side cascade with LiteLLM's server-side router fallbacks so the two layers do not race or duplicate each other.
+
+4. Observability. Raise the key-source line to INFO (or log on first use per domain per process); log which model answered each consult with per-attempt latencies; include consult latency in the result payload.
+
+5. Commit the working tree so "live at HEAD" is literally true (or otherwise pin it), and add a test that the consult path loads a non-empty capsule for every domain.
+
+6. Correct the probe lesson and the §3 HEAD claim in MEMORY.md (inquiries DO call the LLM; acceptance probes must be build/spec queries because meta questions need grounding; §3 is uncommitted working-tree state, not at HEAD 3c00857).
+
+7. Hygiene: fix the relay TypeError (axi_worker_relay.py:1095, missing capsule_dir) and investigate/fix why the edge restart needed a SIGKILL after a stop-sigterm timeout.
+
+For EACH item give: exact files/functions to change, the change itself, acceptance criteria verifiable live (commands to run, expected output), and what must NOT change (no model-family changes, no key rotations, no deployment beyond the edge restart the fix itself needs).
+
+OUTPUT: write the complete spec as Markdown to /home/aylons/tmp/ada-phase2-fix-spec-2026-11-27.md, then print a one-paragraph summary of what the spec covers. Spec only — implement nothing.

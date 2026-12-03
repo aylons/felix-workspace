@@ -1,0 +1,682 @@
+[
+ {
+  "id": "1795902044.925472-76vq3l",
+  "camera": "living_room",
+  "label": "cat",
+  "zones": [],
+  "start_time": 1795902044.925472,
+  "end_time": 1795902049.72964,
+  "has_clip": true,
+  "has_snapshot": true,
+  "plus_id": null,
+  "retain_indefinitely": false,
+  "sub_label": "Symba",
+  "top_score": null,
+  "false_positive": null,
+  "box": null,
+  "data": {
+   "box": [
+    0.5890625,
+    0.47685185185185186,
+    0.0828125,
+    0.0712962962962963
+   ],
+   "region": [
+    0.5385416666666667,
+    0.3787037037037037,
+    0.15625,
+    0.2777777777777778
+   ],
+   "score": 0.9404296875,
+   "top_score": 0.8857421875,
+   "attributes": [],
+   "snapshot_clean": true,
+   "snapshot_frame_time": 1795902045.12627,
+   "snapshot_area": 12243,
+   "snapshot_estimated_speed": 0,
+   "average_estimated_speed": 0,
+   "velocity_angle": 0,
+   "type": "object",
+   "max_severity": "alert",
+   "path_data": [
+    [
+     [
+      0.6302,
+      0.5481
+     ],
+     1795902045.12627
+    ],
+    [
+     [
+      0.6302,
+      0.5481
+     ],
+     1795902045.12627
+    ]
+   ]
+  },
+  "thumbnail": null
+ },
+ {
+  "id": "1795902032.73062-bcs0nt",
+  "camera": "living_room",
+  "label": "dog",
+  "zones": [],
+  "start_time": 1795902032.73062,
+  "end_time": 1795902037.135657,
+  "has_clip": true,
+  "has_snapshot": true,
+  "plus_id": null,
+  "retain_indefinitely": false,
+  "sub_label": "Ada",
+  "top_score": null,
+  "false_positive": null,
+  "box": null,
+  "data": {
+   "box": [
+    0.10104166666666667,
+    0.5972222222222222,
+    0.08125,
+    0.09722222222222222
+   ],
+   "region": [
+    0.06041666666666667,
+    0.5046296296296297,
+    0.15625,
+    0.2777777777777778
+   ],
+   "score": 0.82861328125,
+   "top_score": 0.73291015625,
+   "attributes": [],
+   "snapshot_clean": true,
+   "snapshot_frame_time": 1795902034.725711,
+   "snapshot_area": 16380,
+   "snapshot_estimated_speed": 0,
+   "average_estimated_speed": 0,
+   "velocity_angle": 0,
+   "type": "object",
+   "max_severity": "alert",
+   "path_data": [
+    [
+     [
+      0.1453,
+      0.6806
+     ],
+     1795902033.125134
+    ],
+    [
+     [
+      0.1464,
+      0.6806
+     ],
+     1795902033.325414
+    ]
+   ]
+  },
+  "thumbnail": null
+ },
+ {
+  "id": "1795901967.323888-meoty3",
+  "camera": "living_room",
+  "label": "dog",
+  "zones": [],
+  "start_time": 1795901967.323888,
+  "end_time": 1795901978.080682,
+  "has_clip": true,
+  "has_snapshot": true,
+  "plus_id": null,
+  "retain_indefinitely": false,
+  "sub_label": "Ada",
+  "top_score": null,
+  "false_positive": null,
+  "box": null,
+  "data": {
+   "box": [
+    0.0026041666666666665,
+    0.5842592592592593,
+    0.14114583333333333,
+    0.2212962962962963
+   ],
+   "region": [
+    0.0,
+    0.5814814814814815,
+    0.15625,
+    0.2777777777777778
+   ],
+   "score": 0.5283203125,
+   "top_score": 0.928955078125,
+   "attributes": [],
+   "snapshot_clean": true,
+   "snapshot_frame_time": 1795901975.72788,
+   "snapshot_area": 64769,
+   "snapshot_estimated_speed": 0,
+   "average_estimated_speed": 0,
+   "velocity_angle": 0,
+   "type": "object",
+   "max_severity": "alert",
+   "path_data": [
+    [
+     [
+      0.1896,
+      0.638
+     ],
+     1795901967.619611
+    ],
+    [
+     [
+      0.1901,
+      0.638
+     ],
+     1795901967.924587
+    ],
+    [
+     [
+      0.1453,
+      0.6796
+     ],
+     1795901973.068653
+    ],
+    [
+     [
+      0.0932,
+      0.763
+     ],
+     1795901975.008506
+    ]
+   ]
+  },
+  "thumbnail": null
+ },
+ {
+  "id": "1795901960.608464-qftt4s",
+  "camera": "living_room",
+  "label": "dog",
+  "zones": [],
+  "start_time": 1795901960.608464,
+  "end_time": 1795901963.208036,
+  "has_clip": true,
+  "has_snapshot": true,
+  "plus_id": null,
+  "retain_indefinitely": false,
+  "sub_label": null,
+  "top_score": null,
+  "false_positive": null,
+  "box": null,
+  "data": {
+   "box": [
+    0.14166666666666666,
+    0.5481481481481482,
+    0.044270833333333336,
+    0.13240740740740742
+   ],
+   "region": [
+    0.08333333333333333,
+    0.48055555555555557,
+    0.15625,
+    0.2777777777777778
+   ],
+   "score": 0.921875,
+   "top_score": 0.923828125,
+   "attributes": [],
+   "snapshot_clean": true,
+   "snapshot_frame_time": 1795901960.608464,
+   "snapshot_area": 12155,
+   "snapshot_estimated_speed": 0,
+   "average_estimated_speed": 0,
+   "velocity_angle": 0,
+   "type": "object",
+   "max_severity": "alert",
+   "path_data": [
+    [
+     [
+      0.1635,
+      0.6815
+     ],
+     1795901960.949481
+    ],
+    [
+     [
+      0.1703,
+      0.6611
+     ],
+     1795901961.124341
+    ]
+   ]
+  },
+  "thumbnail": null
+ },
+ {
+  "id": "1795901940.396161-3po4xd",
+  "camera": "living_room",
+  "label": "dog",
+  "zones": [],
+  "start_time": 1795901940.396161,
+  "end_time": 1795901942.727349,
+  "has_clip": true,
+  "has_snapshot": true,
+  "plus_id": null,
+  "retain_indefinitely": false,
+  "sub_label": "Ada",
+  "top_score": null,
+  "false_positive": null,
+  "box": null,
+  "data": {
+   "box": [
+    0.11041666666666666,
+    0.5861111111111111,
+    0.0484375,
+    0.10185185185185185
+   ],
+   "region": [
+    0.058333333333333334,
+    0.5046296296296297,
+    0.15625,
+    0.2777777777777778
+   ],
+   "score": 0.7783203125,
+   "top_score": 0.788330078125,
+   "attributes": [],
+   "snapshot_clean": true,
+   "snapshot_frame_time": 1795901941.526526,
+   "snapshot_area": 10230,
+   "snapshot_estimated_speed": 0,
+   "average_estimated_speed": 0,
+   "velocity_angle": 0,
+   "type": "object",
+   "max_severity": "alert",
+   "path_data": [
+    [
+     [
+      0.1339,
+      0.6935
+     ],
+     1795901940.39812
+    ],
+    [
+     [
+      0.1401,
+      0.688
+     ],
+     1795901940.733335
+    ]
+   ]
+  },
+  "thumbnail": null
+ },
+ {
+  "id": "1795901922.35713-3zuzwv",
+  "camera": "living_room",
+  "label": "dog",
+  "zones": [],
+  "start_time": 1795901922.35713,
+  "end_time": 1795901923.529917,
+  "has_clip": true,
+  "has_snapshot": true,
+  "plus_id": null,
+  "retain_indefinitely": false,
+  "sub_label": null,
+  "top_score": null,
+  "false_positive": null,
+  "box": null,
+  "data": {
+   "box": [
+    0.11302083333333333,
+    0.5861111111111111,
+    0.0640625,
+    0.08888888888888889
+   ],
+   "region": [
+    0.07604166666666666,
+    0.48333333333333334,
+    0.15625,
+    0.2777777777777778
+   ],
+   "score": 0.97314453125,
+   "top_score": 0.80419921875,
+   "attributes": [],
+   "snapshot_clean": true,
+   "snapshot_frame_time": 1795901922.35713,
+   "snapshot_area": 11808,
+   "snapshot_estimated_speed": 0,
+   "average_estimated_speed": 0,
+   "velocity_angle": 0,
+   "type": "object",
+   "max_severity": "alert",
+   "path_data": [
+    [
+     [
+      0.1448,
+      0.6806
+     ],
+     1795901922.527026
+    ],
+    [
+     [
+      0.1448,
+      0.6806
+     ],
+     1795901922.527026
+    ]
+   ]
+  },
+  "thumbnail": null
+ },
+ {
+  "id": "1795901919.724621-tjj6aj",
+  "camera": "living_room",
+  "label": "cat",
+  "zones": [],
+  "start_time": 1795901919.724621,
+  "end_time": 1795901923.278123,
+  "has_clip": true,
+  "has_snapshot": true,
+  "plus_id": null,
+  "retain_indefinitely": false,
+  "sub_label": "Symba",
+  "top_score": null,
+  "false_positive": null,
+  "box": null,
+  "data": {
+   "box": [
+    0.14427083333333332,
+    0.5555555555555556,
+    0.07916666666666666,
+    0.09166666666666666
+   ],
+   "region": [
+    0.11666666666666667,
+    0.4564814814814815,
+    0.15625,
+    0.2777777777777778
+   ],
+   "score": 0.8525390625,
+   "top_score": 0.864501953125,
+   "attributes": [],
+   "snapshot_clean": true,
+   "snapshot_frame_time": 1795901921.52614,
+   "snapshot_area": 15048,
+   "snapshot_estimated_speed": 0,
+   "average_estimated_speed": 0,
+   "velocity_angle": 0,
+   "type": "object",
+   "max_severity": "alert",
+   "path_data": [
+    [
+     [
+      0.2354,
+      0.6333
+     ],
+     1795901919.924254
+    ],
+    [
+     [
+      0.2234,
+      0.6296
+     ],
+     1795901920.126528
+    ],
+    [
+     [
+      0.1635,
+      0.6519
+     ],
+     1795901921.72821
+    ]
+   ]
+  },
+  "thumbnail": null
+ },
+ {
+  "id": "1795901899.322973-k682ko",
+  "camera": "living_room",
+  "label": "cat",
+  "zones": [],
+  "start_time": 1795901899.322973,
+  "end_time": 1795901908.12402,
+  "has_clip": true,
+  "has_snapshot": true,
+  "plus_id": null,
+  "retain_indefinitely": false,
+  "sub_label": "Symba",
+  "top_score": null,
+  "false_positive": null,
+  "box": null,
+  "data": {
+   "box": [
+    0.15416666666666667,
+    0.5731481481481482,
+    0.0640625,
+    0.10185185185185185
+   ],
+   "region": [
+    0.09166666666666666,
+    0.5018518518518519,
+    0.15625,
+    0.2777777777777778
+   ],
+   "score": 0.9326171875,
+   "top_score": 0.95361328125,
+   "attributes": [],
+   "snapshot_clean": true,
+   "snapshot_frame_time": 1795901905.533128,
+   "snapshot_area": 13530,
+   "snapshot_estimated_speed": 0,
+   "average_estimated_speed": 0,
+   "velocity_angle": 0,
+   "type": "object",
+   "max_severity": "alert",
+   "path_data": [
+    [
+     [
+      0.1401,
+      0.6731
+     ],
+     1795901899.534218
+    ],
+    [
+     [
+      0.1411,
+      0.6741
+     ],
+     1795901899.722882
+    ],
+    [
+     [
+      0.2078,
+      0.6546
+     ],
+     1795901905.924741
+    ]
+   ]
+  },
+  "thumbnail": null
+ },
+ {
+  "id": "1795901897.123519-p8t35g",
+  "camera": "living_room",
+  "label": "dog",
+  "zones": [],
+  "start_time": 1795901897.123519,
+  "end_time": 1795901907.923942,
+  "has_clip": true,
+  "has_snapshot": true,
+  "plus_id": null,
+  "retain_indefinitely": false,
+  "sub_label": "Symba",
+  "top_score": null,
+  "false_positive": null,
+  "box": null,
+  "data": {
+   "box": [
+    0.11979166666666667,
+    0.5740740740740741,
+    0.08072916666666667,
+    0.1
+   ],
+   "region": [
+    0.0890625,
+    0.47129629629629627,
+    0.15625,
+    0.2777777777777778
+   ],
+   "score": 0.9716796875,
+   "top_score": 0.939453125,
+   "attributes": [],
+   "snapshot_clean": true,
+   "snapshot_frame_time": 1795901897.323254,
+   "snapshot_area": 16740,
+   "snapshot_estimated_speed": 0,
+   "average_estimated_speed": 0,
+   "velocity_angle": 0,
+   "type": "object",
+   "max_severity": "alert",
+   "path_data": [
+    [
+     [
+      0.1599,
+      0.6741
+     ],
+     1795901897.323254
+    ],
+    [
+     [
+      0.149,
+      0.6769
+     ],
+     1795901897.531782
+    ]
+   ]
+  },
+  "thumbnail": null
+ },
+ {
+  "id": "1795901893.923882-fxgshr",
+  "camera": "living_room",
+  "label": "cat",
+  "zones": [],
+  "start_time": 1795901893.923882,
+  "end_time": 1795901895.123439,
+  "has_clip": true,
+  "has_snapshot": true,
+  "plus_id": null,
+  "retain_indefinitely": false,
+  "sub_label": "Symba",
+  "top_score": null,
+  "false_positive": null,
+  "box": null,
+  "data": {
+   "box": [
+    0.165625,
+    0.5398148148148149,
+    0.03697916666666667,
+    0.1259259259259259
+   ],
+   "region": [
+    0.1,
+    0.47314814814814815,
+    0.15625,
+    0.2777777777777778
+   ],
+   "score": 0.84814453125,
+   "top_score": 0.7822265625,
+   "attributes": [],
+   "snapshot_clean": true,
+   "snapshot_frame_time": 1795901894.123666,
+   "snapshot_area": 9656,
+   "snapshot_estimated_speed": 0,
+   "average_estimated_speed": 0,
+   "velocity_angle": 0,
+   "type": "object",
+   "max_severity": "alert",
+   "path_data": [
+    [
+     [
+      0.1839,
+      0.6657
+     ],
+     1795901894.123666
+    ],
+    [
+     [
+      0.1839,
+      0.6657
+     ],
+     1795901894.123666
+    ]
+   ]
+  },
+  "thumbnail": null
+ },
+ {
+  "id": "1795901883.531876-te95rc",
+  "camera": "living_room",
+  "label": "dog",
+  "zones": [],
+  "start_time": 1795901883.531876,
+  "end_time": 1795901887.439083,
+  "has_clip": true,
+  "has_snapshot": true,
+  "plus_id": null,
+  "retain_indefinitely": false,
+  "sub_label": "Symba",
+  "top_score": null,
+  "false_positive": null,
+  "box": null,
+  "data": {
+   "box": [
+    0.07447916666666667,
+    0.7490740740740741,
+    0.05677083333333333,
+    0.18888888888888888
+   ],
+   "region": [
+    0.022395833333333334,
+    0.7222222222222222,
+    0.15625,
+    0.2777777777777778
+   ],
+   "score": 0.94970703125,
+   "top_score": 0.918212890625,
+   "attributes": [],
+   "snapshot_clean": true,
+   "snapshot_frame_time": 1795901883.531876,
+   "snapshot_area": 22236,
+   "snapshot_estimated_speed": 0,
+   "average_estimated_speed": 0,
+   "velocity_angle": 0,
+   "type": "object",
+   "max_severity": "alert",
+   "path_data": [
+    [
+     [
+      0.1057,
+      0.9324
+     ],
+     1795901883.723601
+    ],
+    [
+     [
+      0.1057,
+      0.9324
+     ],
+     1795901883.723601
+    ],
+    [
+     [
+      0.1135,
+      0.8676
+     ],
+     1795901884.370077
+    ],
+    [
+     [
+      0.1161,
+      0.8083
+     ],
+     1795901885.47836
+    ]
+   ]
+  },
+  "thumbnail": null
+ }
+]

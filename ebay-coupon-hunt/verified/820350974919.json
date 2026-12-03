@@ -1,0 +1,22 @@
+{
+ "item_id": "820350974919",
+ "passed": false,
+ "failures": [
+  "Price $100.00 exceeds standard ceiling $75.00"
+ ],
+ "title": "KEEN Home Smart Vent Model SV02-410 4 X 10 Standard Duct Set Of 3",
+ "live_price": 100.0,
+ "shipping_cost": 0.0,
+ "total_landed": 100.0,
+ "delivery_est": "",
+ "delivery_estimate": "",
+ "aspects": {},
+ "seller": {
+  "username": "wiref-16",
+  "feedbackPercentage": 100.0,
+  "feedbackScore": 711
+ },
+ "seller_rating": 100.0,
+ "feedback_score": 711,
+ "url": "https://www.ebay.com/itm/820350974919"
+}

@@ -1,0 +1,26 @@
+[
+ {
+  "condition": "Used (good)",
+  "creation_date": "2026-10-02T12:05:17-07:00",
+  "description": "Tested and good , this would be a good one for home office , school or personal computer . ",
+  "distance": "5 mi",
+  "image_url": {
+   "withheld": "signed photo URL, withheld because a copied one breaks. To show it, pass the file from --out <file> to shopping.resolve_results; rerun with --out if you had none. Do not read that file or write an image link."
+  },
+  "listing_created_at": {
+   "user_local": "2026-10-02T14:05:17.000-05:00",
+   "user_timezone": "America/Chicago",
+   "utc": "2026-10-02T19:05:17.000Z"
+  },
+  "listing_id": "1565287561565519",
+  "listing_status": "Available",
+  "location": "Evanston, IL",
+  "mileage": null,
+  "price": "$100",
+  "product_url": "https://www.facebook.com/marketplace/item/1565287561565519",
+  "seller_id": "510421701",
+  "title": "HP ProDesk 400 g4 sff i7-7700  3.60GHz, 8gb Ram,128gbssd",
+  "transmission": null,
+  "year": null
+ }
+]

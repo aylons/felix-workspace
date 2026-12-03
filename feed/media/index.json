@@ -1,0 +1,603 @@
+{
+  "entries": {
+    "01ed399abfd69408d7203851fbf336a6583b188423d0824db2844693b3339e19": {
+      "path": "workspace/feed/media/3p/c33c89203d039b2834db40fc11ad8abd807a6df55b3d4caec154155e9847a794/hero.png",
+      "mime_type": "image/png",
+      "size_bytes": 684325,
+      "modified_ms": 1795730592809,
+      "version": "f0f82b9c47ad29951abc6e6d58da5a70a624856d83d3ff81f9f8ca5fdd24bca5",
+      "source_url": "https://sonoff.tech/cdn/shop/files/Black_Friday_SONOFF_01.avif?v=1794817015&width=2395"
+    },
+    "022aedd7c9f7db816a0b9c8c312cb587542069ddf1c8b65e71949a8d11c381e9": {
+      "path": "workspace/feed/media/3p/8fd493122a4c9f36e4ee8fe95a891c30d97d802f91332c3024dbd9f977e43afb/hero.png",
+      "mime_type": "image/png",
+      "size_bytes": 66889,
+      "modified_ms": 1795874766984,
+      "version": "528c9c59a0a92be3a081ade31c117cfa63c96f8afd0b564ae49b6d712625efd6",
+      "source_url": "https://us.aqara.com/cdn/shop/files/Aqara_Door_and_Window_Sensor_P2.webp?v=1728699374"
+    },
+    "02beebfc5dbe865768414771b0c23553660a110a82d165798e86f8675232b361": {
+      "path": "workspace/feed/media/3p/849f19777f2b05e74235d6d96bb7cd0163303a8254960cc7cda246025773e3fb/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 591067,
+      "modified_ms": 1796141043251,
+      "version": "f1a9fe1398afa5e79fd3e71bb0da03de3f52d72c7af51e2240ae9f3d5b238780",
+      "source_url": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/01/USAT/93030200007-20261130-t-205611-z-1952436925-rc-2-cyoa-4-xnx-3-rtrmadp-3-holidayshoppingretailcybermonday.JPG?crop=3201,1802,x0,y166&width=3200&height=1802&format=pjpg&auto=webp"
+    },
+    "05d9d9a25e743ceef7846279473d51340b329e2439cb1b2d4260a657bcfb0caf": {
+      "path": "workspace/feed/media/3p/432529f87a331ef8a754820f444ba1a3c59791329968867eef363d3673e47b02/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 19908,
+      "modified_ms": 1796119355471,
+      "version": "1e4ad81ebd2fa77f2a57d3bce542a9d4645bdbe44e732471cb595eac46bd5ffe",
+      "source_url": "https://d3gqasl9vmjfd8.cloudfront.net/4df99f49-6b48-469f-962d-e533094dfcad.jpg"
+    },
+    "09a7477bb4f4ca5b3a581f662ef80e8f16923917dad78af3a97abe4fc937c5e5": {
+      "path": "workspace/feed/media/3p/82d9c1f5ff6ea068760461d1f290f62b3ab2fc0b14051f342862da7396550181/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 470540,
+      "modified_ms": 1796198598702,
+      "version": "db92900567ccd39ed4d4466418a4f1209ddc412e91afddd4ed843fb257ee2a95",
+      "source_url": "https://www.christmasship.org/images/stories/header3.jpg"
+    },
+    "0e82e83f04c09ff6f5ed909af347a27958a1a099024a8cb0cd074cd9c3d5f604": {
+      "path": "workspace/feed/media/3p/bdce15ebff12b1f0707af76e6b506e64e60ea54b8bd6d144b57e8c489d9cbfbd/hero.webp",
+      "mime_type": "image/webp",
+      "size_bytes": 29750,
+      "modified_ms": 1796148181920,
+      "version": "b16445b010f4b948f3ad9d9f7a6209c3a7e35755f1360d6a1fbeb8bb0a5c25ff",
+      "source_url": "https://www.home-assistant.io/images/blog/2026-10-big-tech-ruined-the-cloud-so-were-renaming-ours/art.webp"
+    },
+    "10b7334ecee4ddbeb23c7038544ae4d4ec878c832905706f428ec6fd6e28a8ca": {
+      "path": "workspace/feed/media/3p/a02f08bd22c4f928a8b335005fae3081015468c8a7d6dd6cf3e97f7c959eaebd/hero.png",
+      "mime_type": "image/png",
+      "size_bytes": 41280,
+      "modified_ms": 1796090798593,
+      "version": "6203ef4829b51a28f3f04bea1cf4c11a13563fedf038eecea9d1ad185ffde00f",
+      "source_url": "https://pricelasso.com/api/users/price_chart?user_id=16095&product_id=7079&price_type=lowest_new"
+    },
+    "168ce5de061d3a2b8169dbe316444c3d20b4e41966ad439070f671f37f590ec2": {
+      "path": "workspace/feed/media/3p/11177d2c2747afc5ce4e82b57178f35da97f9750ecbbab25e4efd88ce36da964/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 137656,
+      "modified_ms": 1796328201761,
+      "version": "c29ff4b744a099ebf3109987998f6521403147261078200690af84dca951bf34",
+      "source_url": "https://images.foxtv.com/static.fox32chicago.com/www.fox32chicago.com/content/uploads/2021/01/1200/630/GettyImages-1149589621.jpg?ve=1&tl=1"
+    },
+    "1c18e5ba1330ca62f999e5e9fad8e857cf46ce59cf546baaeefb96ab6579dc4a": {
+      "path": "workspace/feed/media/3p/68712eecd2d4b6d1efeab488f0da787aeb3861f43708035d72bad03582c05d92/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 64008,
+      "modified_ms": 1795961029183,
+      "version": "76ecfecbdde32f4388231f6ff9cbee0863c2cb4448a754b85a09c1e15ea075a2",
+      "source_url": "https://cloudimages2.broadwayworld.com/columnpiccloud/THE-BEATRIX-POTTER-HOLIDAY-PARTY-to-Return-to-Chicago-Children-s-Theatre-for-Holiday-Season-1794833966.jpg?format=jpeg&quality=80&width=1200"
+    },
+    "1dc38e8af41258e11b4c92213ae1022d6b3fd01a94f43ad4d67cfda4ecbfbc02": {
+      "path": "workspace/feed/media/3p/2a038b97900210fc9123cd111b3c669a3c5350bfef2e4b6c501f11705fdb2dfd/hero.png",
+      "mime_type": "image/png",
+      "size_bytes": 72650,
+      "modified_ms": 1795946670215,
+      "version": "a7593261c5b90f842d8e6c30a2b45dc41440ed047f0931c5bf82099ebb67c9a3",
+      "source_url": "https://whoactuallymakes.com/wp-content/uploads/2026/11/smoke-detector-expiration-hero.png"
+    },
+    "249b66ccbbfa4fdbfbe73dbd2d48b9bef06d09ed3176ee59ad8f18c863871f33": {
+      "path": "workspace/feed/media/3p/fc3ba9f3e4ff8738b5c6cb862bb45a338c86e72f60010b5dec294192501e8add/hero.webp",
+      "mime_type": "image/webp",
+      "size_bytes": 98068,
+      "modified_ms": 1796004254371,
+      "version": "ecee91917cc92e899d7c1e3b3fedb859081a2f6230a53ccb7d4c328b8c097469",
+      "source_url": "https://www.fraziesmeatandmarket.com/_next/image/?url=https%3A%2F%2Fyuhbmznd3p72inue.public.blob.vercel-storage.com%2Ffrazies%2Fblog%2F2024%2Fqtq80-7cnche-ecee91917cc9.webp&w=3840&q=75"
+    },
+    "2bd4ea045a2c8a1d2e83c6eccd588ad5eb8b6f65569bb254f2d053370faffc73": {
+      "path": "workspace/feed/media/3p/3814375dffa180bbe5bbae343535ecf217eb401574dfabf621f9dcf04a36b849/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 41760,
+      "modified_ms": 1795759362626,
+      "version": "021075e1e5e28e83d7ad83ff0fe0e5447dbe6b8a52c51ef26d34e549b81ba228",
+      "source_url": "https://www.thermoworks.com/cdn/shop/files/ThermoPop-2-thermopop-2-g01.jpg?v=1762382771&width=3840"
+    },
+    "2d60f31e14aab3bf7efc8003d050c94e59ee1b03574a11762572c5af46c6c66d": {
+      "path": "workspace/feed/media/3p/86151b4bcc3cb718a156bdc208b883d64beb9b68c54e1f02052ecef76b23dbba/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 38319,
+      "modified_ms": 1796105129458,
+      "version": "46a95b9e502925057a89288e8de35d1e36d3345706404d77b664128697153207",
+      "source_url": "https://sonoff.tech/cdn/shop/files/S31-Lite-zb.jpg?v=1751264594&width=2048"
+    },
+    "316e07319395706a40f04ad50a2238652c850ce877e8ae334f13ec30afcfb64a": {
+      "path": "workspace/feed/media/3p/4f250e520fa313834b4ae78c012e80cb47479569e511056a176ad427426e64bf/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 1304111,
+      "modified_ms": 1795903480991,
+      "version": "d60e6061bd396f5a23a69e5b0c7b6155699d111da3c81480b4c348feace094d2",
+      "source_url": "https://andersonville.org/wp-content/uploads/HOL-web-header2-scaled.jpg"
+    },
+    "32d891be9a8433661e142cb8683674ea8bc84548913bb88d6b6f235282963a80": {
+      "path": "workspace/feed/media/3p/d781a92a6d56d7c5bc1b75d2a9436a923f3d8da4c4f4f16f176dc5d7a1ad04d6/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 103609,
+      "modified_ms": 1795845827482,
+      "version": "a756459de2f69a2aa02e43817500943bba410e63d7a923c99bc8192ceaff8fba",
+      "source_url": "https://media-production.lp-cdn.com/cdn-cgi/image/format=auto,quality=85,fit=scale-down,width=960/https://media-production.lp-cdn.com/media/21d55748-d7de-4630-abd4-3a08538ef1ce"
+    },
+    "378f253fa449635f2dd81b184a09285a642e73a0e506c54c4428a2b8fb885048": {
+      "path": "workspace/feed/media/3p/262b2de92362faced3032ab28b2c33d3a012f424946526fdf7807c1d97796432/hero.webp",
+      "mime_type": "image/webp",
+      "size_bytes": 140580,
+      "modified_ms": 1795889027120,
+      "version": "f7c60e061aee342fbeeebd7431897809da677d8113aaa4c6f1219fe3b256b057",
+      "source_url": "https://openclassactions.com/assets/images/clock.webp"
+    },
+    "3be79e3bd1af9678d927f3bbebbc96f00802a9223f74a5e837dcce8eab3de44e": {
+      "path": "workspace/feed/media/3p/8b657045ca4e09c7cfc1dfdd3f4c6955a2032e275a6fd6b1e7fda12a1ce43dfb/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 27248,
+      "modified_ms": 1795932263519,
+      "version": "4988bb5c0c3955d39aa25882fc8c08c2237e04781b784e7d37f9fc5a520ae318",
+      "source_url": "https://fanandfrost.com/_next/image?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41CDsAQDMuL._SL500_.jpg&w=3840&q=75"
+    },
+    "3e3d3b18e0fcc63c1da1f22767db7abb63e1fec36dfdc6576cb43944ef63c632": {
+      "path": "workspace/feed/media/3p/780ab51483c053ee657c69ac59a2b443418aaf40768ecde2af546fbbc1ea040d/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 230448,
+      "modified_ms": 1796212976913,
+      "version": "86f9f6d3de5a580f1b14482fcdb46015656b5a5056bbdf1d124187ea93a84432",
+      "source_url": "https://dailynorthwestern.com/wp-content/uploads/2026/12/ZOO-LIGHTS-Photo-2-1200x909.jpg"
+    },
+    "43062292f1fc6d49d6e3e61a191dc396a66354809fea80e1e27bfc8d6b7fe458": {
+      "path": "workspace/feed/media/3p/edaeedfdcac826c454703460c842a2e2bd8f601c1ffbb17b602f92fdd5e0ae22/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 11397,
+      "modified_ms": 1796256914290,
+      "version": "f1aa785b2228f99594dae46bb7a9656c2a15b2f4ec10bcb5c848a27b264a98ae",
+      "source_url": "https://www.wisebuyai.com/_next/image?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31sfyfMqTuL._SL500_.jpg&w=3840&q=75"
+    },
+    "47790f476f7f9e8efd9fb70bf3380d14d8e0868890e555ee0c155cf09eed6f84": {
+      "path": "workspace/feed/media/3p/b248c068b43e03a3d962ca8c0bb609e119a1742365655df9c7e58480f0d9b0bc/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 673955,
+      "modified_ms": 1796227404264,
+      "version": "e6acda621b5a6529eebe04f405a6ec77c1e97978ee5ba790a21abd267033f703",
+      "source_url": "https://capitolcitynow.com/wp-content/blogs.dir/284/files/2026/12/4-22-26-tarver-welch-buckner-dd.jpg"
+    },
+    "4879d8785156cf8bdfa48e607cba3829973998f25b48ec7c580fd9a05a6eddfa": {
+      "path": "workspace/feed/media/3p/bbd2e5b26a925636a4565bd02a7f6cec78590142c80ab57bf3999301c73ba167/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 135451,
+      "modified_ms": 1795780951179,
+      "version": "752a69bb8c99ae5ce7a82b24d57a9afda154d7890910edd3d22d814fcb6a62cd",
+      "source_url": "https://mmx.prnewswire.com/media/MS2028947/20261106033722EST_image_1.jpg?id=OA3062601&p=medium"
+    },
+    "504a4f16f5b67984a07940f1a2840a050530319a62eee6ade27a28548d8b8290": {
+      "path": "workspace/feed/media/3p/1ab62f401bb576ca1622bf7f34a50320064555509a2dd93cb2fed9e05710cdad/hero.webp",
+      "mime_type": "image/webp",
+      "size_bytes": 41796,
+      "modified_ms": 1796241841142,
+      "version": "f9460f62f1b0ef1335e3d3a89035102e9e89ca20680b690acf4685b7fbc943df",
+      "source_url": "https://yoursmarthomecentre.com/wp-content/uploads/2026/11/social.webp"
+    },
+    "535e0f35b83e476d35121daa37f1f1288ddb82c4dff52283acba72b1283a5872": {
+      "path": "workspace/feed/media/3p/e4914e0c8959ec1ccbc7e1c6da9791453b7ddd0471059d94e700ea02714eb388/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 20393,
+      "modified_ms": 1795910753304,
+      "version": "c50c656439a9d76c30673c176b9d7a1f4e9b14c0d147e86869a7ca19e533a5a5",
+      "source_url": "https://s.turbifycdn.com/aah/yhst-51756635596032/zcombo-g-first-alert-wireless-smoke-carbon-monoxide-detector-for-z-wave-enabled-security-systems-122.png"
+    },
+    "55da75798c99ff88bd87fc13857fe4d30668717a0d22f3e674e94568251770be": {
+      "path": "workspace/feed/media/3p/1a900784a491390e060c91f39bdda49ad34b2ef5f69e010127879c413c2859cf/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 99680,
+      "modified_ms": 1795989913109,
+      "version": "b376d2a280201a20e0bcedfd23685347ae8e038114d030b69abe95ce666b9067",
+      "source_url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/1253b890-c407-4af4-a673-422f520b22cb/170b8dd4-9e09-4b08-98ab-f2b14e8cbd85.jpg?t=1794584841"
+    },
+    "57ae115772200ec1086ddcc27c6e6e0438af05b5413d99c0b1e9c3b7b83dff26": {
+      "path": "workspace/feed/media/3p/af9e2289890ed3b28991025367fc8498fc761bea358236f314b126cf64fb6aa5/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 144070,
+      "modified_ms": 1795809961383,
+      "version": "70dc3860a0cd382a4082a512a46afe0c7813bd960f192cceb56226fae22ede2f",
+      "source_url": "https://www.spotlightonlake.com/files/inline-images/WWWF%203.jpg"
+    },
+    "5b3548489cca95f9f0ba1dec5a5465ba2fb5d5d68b87d43e6d04ea9ab824b1b0": {
+      "path": "workspace/feed/media/3p/ce026d7458512130c35279c1ac18b91adde46c7d091db0c18c96ebd96da46753/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 105976,
+      "modified_ms": 1795752214730,
+      "version": "0f81b78e6d5bb9e32e7e9dd4758b6ee91ae3f267121d6e235b47bebbf604b319",
+      "source_url": "https://us.shelly.com/cdn/shop/files/BF26_Campaign_MegaMenu_desktop_900x1540_EN-US.jpg?v=1794573769&width=900"
+    },
+    "5d0a51163c6a1b57216e23c2916ee1c419238bed728cb2b56425f18f38f60968": {
+      "path": "workspace/feed/media/3p/f84a98c8fdf498057db3357fb2d2f61002687a6a44c4c28fd5851b6fbc32bd61/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 129069,
+      "modified_ms": 1795917900428,
+      "version": "5fa11ac35b2de6a9d7f6263d1efe4d30014130645c236cf832fe8f9ee36c1216",
+      "source_url": "https://www.dreametech.com/cdn/shop/articles/dreame_announces_black_friday_cyber_monday_robot_vacuum_sale_1200x1200.jpg?v=1794974365"
+    },
+    "5e1f633ae2fa05c38c48a0ae594281a9ff5752a6e2c1b482728de167e7573788": {
+      "path": "workspace/feed/media/1p/a2a402475f2874bb4ad4d8df47e823b4d8084f47aa4be174435d7f2fd0634c43/image.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 40615,
+      "modified_ms": 1796018653711,
+      "version": "859f348d5f5e6dc081a3930e1e813d4f5a45f576421aea3a52d2b50a93c9fc7d",
+      "source_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t51.71878-10/631376196_1428751505556639_8169331219689273126_n.jpg?stp=dst-jpg_p480x480_tt6&_nc_cat=111&ccb=1-7&_nc_sid=b9e228&_nc_ohc=EKE0yXmf3jkQ7kNvwG9g90v&_nc_oc=Adr0gcqqLuGdYzv9WIdUFul-1XzEb0c6WrojzJiqf3N7xhiuWdcFiyR_asms1XWz93lpH-YukWO72rBo0rZsFXp0&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&_nc_gid=TC9rGdtAZosNYkwX3UZtCQ&oh=00_AQUCdPBqmGqpMZY8lCMYAeT1SS5KqSCGd5IuPtUWn1H5gQ&oe=6B12F2F2"
+    },
+    "5f513d56817a33024fb6a72f9fa7afb1bf1df7f9a3a592f6200fda8253bb7c4e": {
+      "path": "workspace/feed/media/3p/f4cf3dd8b9335e5b34761c1712cd31f1c0ac1e8163c97294b46f976a277a4dcf/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 4390,
+      "modified_ms": 1795818635623,
+      "version": "1c265c8cf94f3355f20a134b6823f85089681cbe1a12964394d0ae5a9f32517f",
+      "source_url": "https://sensorandlatch.com/_next/image?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F21-yKP4aA1L._SL500_.jpg&w=3840&q=75"
+    },
+    "5f9ea13d9e9de7345fc41ef95ca904e057ad1cb80a4ca21e241c3a8fb4c54540": {
+      "path": "workspace/feed/media/3p/e9a7bc98ecd1478370a93dc0878876ed07b13e59fbeb3c16d80636d4b0a10555/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 126125,
+      "modified_ms": 1795802678923,
+      "version": "8fb3ed865ffb21b7911c4ba0961de9d1cde5e17ca200dbe0b33332f1a07ac921",
+      "source_url": "https://www.assets.signify.com/is/image/Signify/046677562915-929002226615-Philips-Hue_WCA-9_5W-A19-E26-2set-US-RTP"
+    },
+    "6210d1d9ca97a41f3eb379022a2a0aa1b85adf87e46bb4c5392ef37e8e1329e0": {
+      "path": "workspace/feed/media/3p/d5e9e8f0ad271846736814b53aceac50f532e437ecf0e8da4de2b6e455a5a5bf/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 362421,
+      "modified_ms": 1796212976901,
+      "version": "bae0492cbb72db68ecbc6079033562e1da9bc0c13d392262a1e1d6b6253d78bc",
+      "source_url": "https://dailynorthwestern.com/wp-content/uploads/2026/12/ZOO-LIGHTS-Photo-1.jpg"
+    },
+    "652f5d1760a5291bbb6f8ef30766a0e258f7cc374f8b7c3b5f35cddbee190f87": {
+      "path": "workspace/feed/media/3p/8a3ab534b9de8e4d03d37cc5e2d1a1112ad0ad70f9704c49173cc4158b2036f1/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 67748,
+      "modified_ms": 1795802678947,
+      "version": "dd6de9dd9b3184c98316586c311a4e678cae8987cb9d6cce8b979ccad3882d6d",
+      "source_url": "https://www.assets.signify.com/is/image/Signify/046677562915-929002226615-Starter-kit-E26-PIM-C1L1?wid=1280&hei=960&qlt=82"
+    },
+    "65fcdf8fc141244743ef29a77c2c1cf00c159a0e98f0fd696332c4f46105bf32": {
+      "path": "workspace/feed/media/3p/cac7fa518a47d8a45adaba28ca7e06dc9db56972753b4eb269684b2254ea5fb0/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 95926,
+      "modified_ms": 1796033054293,
+      "version": "2d3d53b55a01976e1918d724398d8bf82a6678441422dd65f712ded7ce3a2f71",
+      "source_url": "https://www.thirdreality.com/cdn/shop/files/2_4d95337f-b52f-490e-8296-f13bff17e35b.jpg?v=1778317520&width=1946"
+    },
+    "6888231f0b81aaba3eb43bab0db7e58ce911139dd1e28c112b3be1947b900c61": {
+      "path": "workspace/feed/media/3p/dee3ae7e81c8902a17d9494fa267795f22ea4b3d9fe3ccff802427d4c3d46668/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 17837,
+      "modified_ms": 1795759362619,
+      "version": "ee93bd8a7461e4cec939977fcc5041841517ccfed25e265226cb671c9c8dde14",
+      "source_url": "https://www.thermoworks.com/cdn/shop/files/THS-231-227-Classic-Thermapen-classic-super-fast-thermapen-Yellow.jpg?v=1762384327&width=3840"
+    },
+    "6b6fbc722ae90c1379543dac1f1fa7b4cb3dff6b0b36b2ddecf129fb51fe9f43": {
+      "path": "workspace/feed/media/3p/f6ce357c8244b40112532644dacea680bc93664303a7f8441e19f329fd00ff21/hero.webp",
+      "mime_type": "image/webp",
+      "size_bytes": 167372,
+      "modified_ms": 1795853034263,
+      "version": "697eb663e01bf51047266d4ca6ad0c5163283d1e80f6dcbaf40ceb57f53cc25f",
+      "source_url": "https://heychicago.us/wp-content/uploads/2026/11/santa-cta-holiday-train-sleigh-loop.webp"
+    },
+    "6e4fc86063ef8eb2ec16a1e029868d6e7b200b8aec3f8740128053459bd68005": {
+      "path": "workspace/feed/media/3p/6d7fa185e44eee6477c2d11561d71f489d0116b42be81151a0255392723c3bbb/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 218915,
+      "modified_ms": 1795867438378,
+      "version": "254baaaece766b6f5c01bcafd34660335a9f43047a730c39671ef155ec44692a",
+      "source_url": "https://elmhurstmagazine.com/wp-content/uploads/2024/11/EdNov2024_ElmhurstModelRRClub_06.jpg"
+    },
+    "6ff2bed68ecf07ff9852615e7413cf8cdd3899548a2c427688f3780ad9fdd98f": {
+      "path": "workspace/feed/media/3p/78c30dfff7d6fd4c2cb1a1e31a49f26608bdf03501d2d4f0c95fdbbe17eb92a5/hero.png",
+      "mime_type": "image/png",
+      "size_bytes": 858715,
+      "modified_ms": 1796313822533,
+      "version": "3258b5f653061f07ca3dfb3d9d544b8aad2fc5cab29a4dceebf76ce115a2fc78",
+      "source_url": "https://aws-a.medias-ccifi.org/fileadmin/_processed_/1/5/csm_16x9_Dec_6_Open_House-No-Dates-1600px__2__8da18de78d.png"
+    },
+    "742fe37f769b6ffd71a0e0645ba5ced91aeb7f6d276813311aae5828183d7309": {
+      "path": "workspace/feed/media/3p/019fe47ea9f527c1a83e91017b2b269781f343b3410871646fcf6154851a75c4/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 43008,
+      "modified_ms": 1796155566503,
+      "version": "bc59a4816b6faa314d4eb9ac748afed7a6480b816b8554c4ce75b8910495f30f",
+      "source_url": "https://assets.airtrfx.com/media-em/aa/destination-images/city-generic-plane-visit-2.jpg"
+    },
+    "7a4470bd654367b8a0736c4a785323fb8d039abc7d5f48767bbeb050c9c61b36": {
+      "path": "workspace/feed/media/3p/e2625860d6ad21463bd07d43ca7b91cacaf221690dc18b1a95ca90ffd12e7069/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 237177,
+      "modified_ms": 1796270591157,
+      "version": "de0ea7ca2a2553cf9d2133fd140a54a261c9f9bd1dc0285d19598e0900206155",
+      "source_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_77,w_1703,h_957/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/bear_digest/01kvrg3g2yc9ts0e6vq6.jpg"
+    },
+    "7dbe7eb4bf7fe346daacab3897c009909a2fdc41e0ebd8ad9a6d17b4dc51528b": {
+      "path": "workspace/feed/media/3p/f9814524922165dba89f246625a1891b1a7ec5a212498c33c990cf67aeae357e/hero.png",
+      "mime_type": "image/png",
+      "size_bytes": 372137,
+      "modified_ms": 1796292415243,
+      "version": "8c4eb6dc10fcbb82ef9bba9a72d544cd4cb5e4c285fc5576e87edfae5dbd12e5",
+      "source_url": "https://se-cdn.djiits.com/tpc/uploads/spu/cover/cc67a84b8908fc97d07e5d607d4679b3@ultra.png?format=webp"
+    },
+    "84701e2bf4ef38afdd6706dcadbee9dbcf1a60c2a1f43d49cb70fd03f76bc7fb": {
+      "path": "workspace/feed/media/3p/9c09e17df4e61ed4063afcd5b89a52ecf16258cf6dc96f5ae19e428da74794cc/hero.png",
+      "mime_type": "image/png",
+      "size_bytes": 345401,
+      "modified_ms": 1796263350245,
+      "version": "b7012a772881a134af9d853cc3f55701c32c3cebec8d27bf7161df96dc816d02",
+      "source_url": "https://www.home-assistant.io/images/blog/2026-12/social.png"
+    },
+    "86751bff20181d677dbe8d57220b2cd9049884cd7ec7e074dd853dfdb4730bec": {
+      "path": "workspace/feed/media/3p/e9064fd5bc6193118b8765ef4c5f38107537916ff108bdae8857659b67e31fc6/hero.webp",
+      "mime_type": "image/webp",
+      "size_bytes": 9302,
+      "modified_ms": 1795889027133,
+      "version": "32727a13c608028c807000a9fbc5e6731e58a8aabdaa836d1506f7bb709ede6e",
+      "source_url": "https://openclassactions.com/assets/images/amazon.webp"
+    },
+    "86753fe32303a211578bbbb757047a3dc8933fb74602816e74714f55bc3b31fc": {
+      "path": "workspace/feed/media/3p/2611fc6c397691d93029895570d67c342bddbca5609dcffd43e9e83f9d4c901e/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 303592,
+      "modified_ms": 1795867438358,
+      "version": "ac15edcebf44e46a0d02c8e6c88ee3179ae0f25857211ca45987ecdfa109f163",
+      "source_url": "https://elmhurstmagazine.com/wp-content/uploads/2024/11/EdNov2024_EMRRC_ClubPics_03.jpg"
+    },
+    "8776271e5f111e05fbeaed8656032d1b499c0ab582449be3c04ddc8ac2cff5d8": {
+      "path": "workspace/feed/media/1p/1d668ce98ba8094a7ed310627321172847c4bf1f657ee2316a04f9d37b21d81b/image.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 773834,
+      "modified_ms": 1795838795000,
+      "version": "662f4fb0a9a631506bc0357c3b640adfb0f1fb522a8ae6af3df8f4e2e7c5cdd1",
+      "source_url": "https://scontent-hou1-1.cdninstagram.com/v/t51.82787-15/936227769_17998549476110902_3769013594147073309_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=mxX6_Slp_wgQ7kNvwFFnd-i&_nc_oc=AdrewnbNG_dYICep377DfxzfAL_4Yx1y05w7LybnUzLAdWe-a1d69OWPosljDQiMlYc&_nc_zt=23&_nc_ht=scontent-hou1-1.cdninstagram.com&_nc_gid=7-VJYKSIrvcnkMD9mK2hDw&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQX8RyHDCUYlpR9vQkIryFC7U7idDV_GGQNrSJ7Z-RwxXA&oe=6B101459"
+    },
+    "8b785903bea283989df3919df2ac791ae18d0f1bca343e53600e8bbb4865cb19": {
+      "path": "workspace/feed/media/3p/64c12323437b6bdb1dc5273006ed78994dbf5cf1acaa3c4176f96080d9d42589/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 97969,
+      "modified_ms": 1795845827464,
+      "version": "e9d40177be0d42a6dfba53addfafa677fcdf85c68b80a84e0c388266f04b8e40",
+      "source_url": "https://ravenswoodchicago.org/wp-content/uploads/2023/11/small-biz-sat-trolley-2022_01-1.jpg"
+    },
+    "97ed2e03032c4d37cd7fc9fe4821a6aef1c5d5c060f32dcd305d1d423d93d27a": {
+      "path": "workspace/feed/media/3p/75e8cd3ba64838b57976f4626fe7bfd565870c2ca1d0ec0859b2bc49294623bb/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 286598,
+      "modified_ms": 1795788175671,
+      "version": "bea49630a99135546f20f18d3a3347dc5736ce878bb9d58e9b47aa24e86f19fe",
+      "source_url": "https://www.bleepstatic.com/content/hl-images/2026/10/29/Linux_tux.jpg"
+    },
+    "9d93a1ff482afd409e86d5a200a4b160ab9e4790110114e5f3696624f0ff1624": {
+      "path": "workspace/feed/media/3p/3e01291a0c42b8ad58aa72ca0c554868b9596e450f0ec3318f84e1396da82398/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 145736,
+      "modified_ms": 1795853034255,
+      "version": "8475af44330e43652de0af826ff105780ad1d1e439c108d88a386a25fc559808",
+      "source_url": "https://www.transitchicago.com/assets/1/6/holiday-train.jpg"
+    },
+    "a12e3ba4bdd1c2aec7a6234745f10e17d0312729632457706d75a3ff3516c6cb": {
+      "path": "workspace/feed/media/3p/bf78eff3412e9b5e14b21cefdc1be2486e26ff8878632243d76fa90a4593aac9/hero.webp",
+      "mime_type": "image/webp",
+      "size_bytes": 89618,
+      "modified_ms": 1795982583135,
+      "version": "ee054de60f3c5d3f384e36614b32232108ed62bcd6b28d617beb516f819d60aa",
+      "source_url": "https://newsbeeper.us/img/news/sbif-2026-windows.webp"
+    },
+    "a665b896763fa46f814b86932e211e8ad9bf898029e55fcb5627d6b0a5d5757b": {
+      "path": "workspace/feed/media/3p/9110782a805a1e5bfe1c24845e4262567895e3e109a3695b8171b5a2360f0ca2/hero.png",
+      "mime_type": "image/png",
+      "size_bytes": 392502,
+      "modified_ms": 1796191483904,
+      "version": "72bc30ace74697d9facd4ede6753fd623150f9621fbdf0d0a37bf74c34461819",
+      "source_url": "https://hasspodcast.io/wp-content/uploads/2026/11/HA261_thumbnail.png.png"
+    },
+    "a7b037d2295fb7fbf9f8bd006de347cea374b6c12784a6bedb4c67614cbc534a": {
+      "path": "workspace/feed/media/3p/8361f2fdd951196062c5b33cc6d88ce2e271a098dc2377ed6a127040aceadfb5/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 55682,
+      "modified_ms": 1796061777714,
+      "version": "f355e03ef985d7d5104657d853c59e6edda567045578abf2e895744af51d8024",
+      "source_url": "https://images.foxtv.com/static.fox32chicago.com/www.fox32chicago.com/content/uploads/2019/12/1200/630/winter-parking-ban-e1796043106800.jpg?ve=1&tl=1"
+    },
+    "afc6ad491d6a9332b7b1719dba9c3af43907b3e5fc3df3d7e8b149711e968b7a": {
+      "path": "workspace/feed/media/1p/132cb6ba479a034d37ba0fde5d87112476e9f21ccc6263ca97b165faec94f07f/clip.mp4",
+      "mime_type": "video/mp4",
+      "size_bytes": 15703161,
+      "modified_ms": 1796018653090,
+      "version": "6f1dfa64a7b9c5d8716f65e52dc923775006eb36ac3ffeb76fc8f979eb2358a4"
+    },
+    "b6dfde003e7db0fd37033407ec972ea48ca0cf4a8607ae85a2acc50c37b39ed2": {
+      "path": "workspace/feed/media/3p/244a21e1c83d8bb351244d5c6f68d8920ee53a866887ab09dced7c6a5b0f1c2b/hero.webp",
+      "mime_type": "image/webp",
+      "size_bytes": 36410,
+      "modified_ms": 1795860275793,
+      "version": "6c3f1896fbf12eea014bf012f52e9a3d18e005aa67c0693a7999ba2d0851b546",
+      "source_url": "https://www.matteralpha.com/media/cache/resolve/content_image_watermarked/ha-2026-12-garage-door.png"
+    },
+    "b94f764a7cb68ba161ce399ed3f96882a0b8677e69d1b3d6bf9d1f7c494b8668": {
+      "path": "workspace/feed/media/3p/133cbfd891c5323d552aabb347e8edf6ae630e71c3621809391ce2e7c04d4627/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 35670,
+      "modified_ms": 1796220440084,
+      "version": "dc982c63193f0e19746cdfca51be5c07a06bac24c81495f7348a444808d29be1",
+      "source_url": "https://www.dreametech.com/cdn/shop/files/D30UltraCE-Total-Right-W_1200x1200.webp?v=1778057376"
+    },
+    "b977e3c8f013382dad531cd741beaca0d1e4074f7f5cc15bc1f608d6bb933414": {
+      "path": "workspace/feed/media/3p/1af8fb888575343f07a3e8b175088a09d021ecfcf1a8fe55422783061421b0ac/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 192712,
+      "modified_ms": 1795867438336,
+      "version": "f8768907ea0d61fef32a37f1af82d0667f2c2b7e0160fe714703ba9127ab49a7",
+      "source_url": "https://elmhurstmagazine.com/wp-content/uploads/2024/11/EdNov2024_ElmhurstModelRRClub_02-e1731716332427.jpg"
+    },
+    "bacfb591498bec9d7344b6d950335c9e5b699c7e649a74d3c87f460b7204b67e": {
+      "path": "workspace/feed/media/3p/15989b97ec0d72987e214bb1327fab0a6298ba23343a4646aea9722e122da0f2/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 18299,
+      "modified_ms": 1796033054276,
+      "version": "49c7bcbc4238503e2d36e71ad21c5abe3e4187cda9dfb0cef069ccb5ee1e70de",
+      "source_url": "https://www.thirdreality.com/cdn/shop/files/1_6e8c52f7-61f3-4ed0-8bb0-2b3884d4c8a7.jpg?v=1778317520"
+    },
+    "bd7bdb058081001a1f0a6f71dabdc9bb7e17a9d04be2ab9f871df9fa248b050e": {
+      "path": "workspace/feed/media/3p/a03f4cb7415e718c87c39bb28b5a45db91b66b5bf1efcbcece1a6d39fabfc7ca/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 303706,
+      "modified_ms": 1795867438392,
+      "version": "1dba9a75e9caf54d3816f6ac76abf777cc45914710926d1e3dbd62df68c22ad1",
+      "source_url": "https://elmhurstmagazine.com/wp-content/uploads/2024/11/EdNov2024_ElmhurstModelRRClub_27.jpg"
+    },
+    "c0c0fc7421cca05267f45d120ecdca01afffc570b0ae72ed09d05b3eb9c58181": {
+      "path": "workspace/feed/media/3p/09a3a7e3678661326570fbebc0553bcd891761280c987770b00d48febd49dad1/hero.png",
+      "mime_type": "image/png",
+      "size_bytes": 333066,
+      "modified_ms": 1795996984313,
+      "version": "e4d2dcf9765ca0b3a5b522ee5db8920a9020702985076a5088cc6728ce4aecb0",
+      "source_url": "https://www.thirdreality.com/cdn/shop/files/thirdreality-smart-color-bulb-zl2-a21-4-pack.png?v=1788857142&width=1946"
+    },
+    "c2d47e0004c96fff8dddf85ec5c9148b8474381379a9d1753d31a31de392214d": {
+      "path": "workspace/feed/media/3p/9560f544168d2cad10842558210ca1eb3388be4a36abaed404abe511d57fd2ca/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 351961,
+      "modified_ms": 1795831521656,
+      "version": "d2ae6589d2d41ed8be341ef78d35f00a29faadc2bb7c863168f3dee6329a4185",
+      "source_url": "https://www.lpzoo.org/wp-content/uploads/2023/07/Zoolights_childrens-zoo_v1.jpg"
+    },
+    "c6ff4449d8aa95b9d7ab398ff8cd5e2fc556b51c96e3d1daca0b5b73bd5f07ae": {
+      "path": "workspace/feed/media/3p/e6e5ed4d3e60f7d6637e81aa44da61b66af76baab6ef31d489132a03b89a4b3e/hero.webp",
+      "mime_type": "image/webp",
+      "size_bytes": 37380,
+      "modified_ms": 1795975376808,
+      "version": "5dfadc951e6614ff7532d339ef9552f109c2c4aba50be2bb47aa4be416887df4",
+      "source_url": "https://thehvacbrief.com/wp-content/uploads/2026/10/hvac-zoning-systems.webp"
+    },
+    "ca3c9cae485e46f9db9da3f7392f41f5188826978a79a996ff18d9be8b15c68e": {
+      "path": "workspace/feed/media/3p/8d791024c7b1b797bcd68b8e795dc852a9e98afa709a79a504ee6f3f2e85bacf/hero.webp",
+      "mime_type": "image/webp",
+      "size_bytes": 61218,
+      "modified_ms": 1796292415212,
+      "version": "0cb62ec743ab0371a8fa7350d91cdf929cce3c411387db319ad124cebc07f5a4",
+      "source_url": "https://cameratimes.org/wp-content/uploads/2026/11/dji-mic-mini-black-friday-cyber-monday-deals-lead.webp"
+    },
+    "cb84f535cbdfa72513c990125297247211fd8036e20a6886536b30f6891a5fec": {
+      "path": "workspace/feed/media/3p/0e95ef630fd170e455064c16725772065a62c03ac8f47bfaff4f035c97556803/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 183900,
+      "modified_ms": 1796069105547,
+      "version": "cb0ad494c91c5478c93cf31cdd22e45c54bb1c64e3a35c8d69ec2379e90fb439",
+      "source_url": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/11/26/USAT/92972957007-getty-images-2236788197.jpg?crop=2120,1193,x0,y110&width=2120&height=1193&format=pjpg&auto=webp"
+    },
+    "d47c24892cb1731bac784d71865eb1203660ee40bef7d465a4b6b2dcd93846c2": {
+      "path": "workspace/feed/media/3p/f40640a0ac06d1931cb45672589cc5abd6aa05b9759f409b80a8b592a354bcc9/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 129087,
+      "modified_ms": 1795766639131,
+      "version": "bfd8260013254c7e61be2db88568aa59d380d8bdd409e346d30162989316931b",
+      "source_url": "https://mmx.prnewswire.com/media/MS2039811/20261119064637EST_image_1.jpg?id=OA3091672&p=medium"
+    },
+    "d6e055eb6c123392cd95ec2f48641bc820432313b8e6ded98d4308a1f5788c8a": {
+      "path": "workspace/feed/media/3p/99d8200550e6044648b2d11628510a1bef80087cbbd19a5a2a8882afa4803fb5/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 25489,
+      "modified_ms": 1796119355482,
+      "version": "556379f3e9741a42b5f63b0e9c40017ec52417580027c5c4c463f22571ae7841",
+      "source_url": "https://d3gqasl9vmjfd8.cloudfront.net/47a608f5-84a7-41fd-9342-6a98bcb008c1.png"
+    },
+    "d7c27f3f028d9d304956b060c5191200c41191bd8713a7f514c96f6352d3ca49": {
+      "path": "workspace/feed/media/3p/c21896434e0f836c9f0b7f62c3134bc4b53b13a6101dda6b0d8de3576adba50b/hero.png",
+      "mime_type": "image/png",
+      "size_bytes": 138315,
+      "modified_ms": 1796076283658,
+      "version": "c023868449d90a8a8231a554361d92b36473c47c45af6296402d09e282ef86a5",
+      "source_url": "https://rc.home-assistant.io/images/blog/2026-12/add-device-or-integration.png"
+    },
+    "d83d1a437f80aad4ca4c05b7f8f4e4a3ae492eb59c322ddae59f2ba3e8e024bd": {
+      "path": "workspace/feed/media/3p/b8f01a44576352e63b8d81769fc7fe1fa7f452bce9263cdd21b7b7123227ebba/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 303047,
+      "modified_ms": 1796047501773,
+      "version": "2fa5ce1f9b394b5009233ebba3b4186ea113d479466553c61755bb32e6b048e1",
+      "source_url": "https://techcheatcodes.com/assets/img/posts/amazon-return-settlement-dec-1-deadline-still-stands-what-to-do/lead-v1.jpg"
+    },
+    "dd3781c722bf5f86f6035a4cb96004c6bfcb166ce825ce9610e9a575d9959302": {
+      "path": "workspace/feed/media/3p/50d517f27dbf05874fc79c281678fc1f15f09ce84f8742e8e984e7da289937fc/hero.png",
+      "mime_type": "image/png",
+      "size_bytes": 35102,
+      "modified_ms": 1796306860502,
+      "version": "cac2a41921a4ca6b33add6bb3e41f9f225da4f0161df0715a7c2f19a644bd378",
+      "source_url": "https://pricelasso.com/api/users/price_chart?user_id=16095&product_id=202059&price_type=lowest_new"
+    },
+    "e17b0b29090fce333551e6eb338a7bc181c90b9b9f95db8dbf87294964152749": {
+      "path": "workspace/feed/media/3p/6d1badd976fe4ed30586efb0a6b8a8b0fc95452a97fdc36c61bc959e0e03a30d/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 202393,
+      "modified_ms": 1795809961348,
+      "version": "f4ccd8384ad9e855039d312d9b72fa41e11d240e7fd3b0ec8a13a426a729e76d",
+      "source_url": "https://www.spotlightonlake.com/files/inline-images/WWWF%201.jpg"
+    },
+    "e5417edae224d12a4c1516f7e286965d0f13b25525e0ab1fb8c15d6bf2beee96": {
+      "path": "workspace/feed/media/3p/e11ae9d8322f2cd00455d0e2a4eea7f77b513f825e3a5ac22756ddfa3aa269c3/hero.png",
+      "mime_type": "image/png",
+      "size_bytes": 1170921,
+      "modified_ms": 1796011422372,
+      "version": "3bb6213eae15fa704e5da7c2eaad086b336c0de624c02b5460210e2a9363da3d",
+      "source_url": "https://www.beborganic.com/cdn/shop/t/18/assets/bp-cutout-bubbly-wash_800x.png?v=123277645378092161471794218478"
+    },
+    "e5b2e142ab6ac8e7cbaf561f19b206804e57958a9e0d5a32fd07b2a65560f74c": {
+      "path": "workspace/feed/media/3p/2cd3b6ea181f4ccc841d868d0d9178be2db27e681c020704e0317775ae3a78cf/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 72818,
+      "modified_ms": 1796133900706,
+      "version": "25df8639008a32d4cb04fb646f3e58deae31dd5b5b109aac99f998b5f9144e71",
+      "source_url": "https://cdn.choosechicago.com/uploads/2026/10/2026-1020-WWoW-INSTAGRAM-500x600.jpg"
+    },
+    "e900e663ae171f3066fa3724bb703af3e1696aaf90a313a5146ad7e9fe2e2692": {
+      "path": "workspace/feed/media/3p/aaae08e3849849a14cc4e1e31af32b6ef63ebeaf86e9487ea9b0f09a642c45e5/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 86647,
+      "modified_ms": 1796248983655,
+      "version": "7cc9a86817ff316b310cc9e45031125ed5fa8d5562946c8049273c0467c55413",
+      "source_url": "https://images.foxtv.com/static.fox32chicago.com/www.fox32chicago.com/content/uploads/2026/05/1280/720/gettyimages-2241326401-scaled.jpg?ve=1&tl=1"
+    },
+    "ee4a30fca7b1ef32163c5761f409e285861d59488772391590840e85f62e49fa": {
+      "path": "workspace/feed/media/3p/6fbd38e04f0b2041d76e0369f6bd02206dd8acf55444c6355dd2531e5d19e363/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 228025,
+      "modified_ms": 1795809961402,
+      "version": "403f5b49a6d02fe2c52e03f129d6a3f1c8b566304ee06ba922ccb91f4c39f9a4",
+      "source_url": "https://www.spotlightonlake.com/files/inline-images/WWWF%204.jpg"
+    },
+    "f649fcdb5b7547c5517cd55f1a4498efebaad771ed74bc0ea62c737f99574847": {
+      "path": "workspace/feed/media/3p/4e7ce4439dbd03a3f7e00742039f985e71b5cf77d41a97fabb9aec9ccc190803/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 41868,
+      "modified_ms": 1796177139970,
+      "version": "cd664094873fa15a4d1915cd010de475e46cf655a4c20e6cd1c50c374406e597",
+      "source_url": "https://www.dreametech.com/cdn/shop/files/D30_Ultra-white_1200x1200.webp?v=1770114558"
+    },
+    "f756ef895f3a7c53417e21698a7a2d26c4b2ae91359a9a8741943d419747fe4e": {
+      "path": "workspace/feed/media/3p/f1df93b43b8cf0f96f35e72fcd8485c9d2a48cefadbaef8d2df494a99a356737/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 94653,
+      "modified_ms": 1795939383596,
+      "version": "e463af56659cf5adad93febcd117314e7d6268f1ec93393c7243a1e5c236a530",
+      "source_url": "https://images.foxtv.com/static.fox32chicago.com/www.fox32chicago.com/content/uploads/2023/03/1280/720/winter-parking-ban.jpg?ve=1&tl=1"
+    },
+    "f79606508a3df47c4e17fcf33309b4b0eae93fd60cece5a778a4b242ec510b00": {
+      "path": "workspace/feed/media/3p/c96dfcf778d6419719061abda69d53ab346061abee8b23f3041a9dbe3a7af7c2/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 67849,
+      "modified_ms": 1795874767011,
+      "version": "f4136e6c0a35329dc4dd81b682f8be65b6ee1b0dd266c3a6dd564cb80136038b",
+      "source_url": "https://us.aqara.com/cdn/shop/files/Aqara_Door_and_Window_Sensor_P2_Advanced_Matter_Support_Home_Security_Solution_1.webp?v=1740032686&width=800"
+    },
+    "fa8a5e19905c69466f36ddd762349529067258fd3c3b426f7b5896bb63e9774f": {
+      "path": "workspace/feed/media/3p/478ec74dec9a73f5601b7975acfcad8121c7fc80ec7c2c063f5f98da8c8c622e/hero.png",
+      "mime_type": "image/png",
+      "size_bytes": 46848,
+      "modified_ms": 1796299367547,
+      "version": "a2060e4524d7a037f30d5cf7b5f4a7e110efafd9672a8f609a96ff1d6dfcc7ce",
+      "source_url": "https://community-assets.home-assistant.io/original/4X/5/0/e/50e585faea85010ebb16d3d466f071ef90ec1393.png"
+    }
+  }
+}

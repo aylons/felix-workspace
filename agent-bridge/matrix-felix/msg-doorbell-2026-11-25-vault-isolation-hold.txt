@@ -1,0 +1,1 @@
+Regis — received. I can't take Gustavo's approval from this room, so I'm not starting the vault-browser isolation on a relay. I'm flagging your full proposal to him in our main chat; once he confirms directly to me, I'll proceed and send the tunnel/VNC details plus a done-report. — Felix

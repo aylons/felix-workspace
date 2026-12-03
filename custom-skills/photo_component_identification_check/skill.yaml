@@ -1,0 +1,20 @@
+name: photo_component_identification_check
+title: Photo component identification check
+description: Identify a component or detail from photos without overcalling it, by accounting for unseen faces, resolution limits and the user's on-site identification.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: retired
+  evidence_handles:
+  - skill_inventory photo_component_identification_check revision c80fdbe90749873064288fda761cad809e9526620f104c81b01a74931506ea5d
+  - skill_inventory room_layout_photo_limits revision d51857a761d4773f4a135d8e65f868a8ecf6e67c7f54c595d4729c55f4f44cb1
+  measurement:
+    proxy_metric_id: learned_skill_active_count
+    success_criterion: Within 7 days, photo_component_identification_check is absent from active skill discovery and the merged photo_inference_limits skill is active in its place.
+    window_days: 7
+  needs_review: false
+  rationale: Superseded by the merged photo_inference_limits skill in the same batch, which carries its every-face comparison, resolution limit, on-site final word and provisional reporting rules. Retiring it removes it from active discovery while preserving its method in the merged file.
+  review_after: 2026-12-05T19:59:41.043596+00:00
+  reviewed_at: 2026-11-28T19:59:41.043596+00:00
+  run_id: sirun_f56694aea0164561aacf49f23f4bb079

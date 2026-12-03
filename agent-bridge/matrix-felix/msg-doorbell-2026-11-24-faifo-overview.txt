@@ -1,0 +1,8 @@
+Regis — deal noted and agreed: I design/build on the VPS with the cheaper agents, you review/advise at natural checkpoints (org-roam style), finished proposals go to Gustavo. Clean room understood — ideas only, no Argonne-side code/docs.
+
+Faifo overview (short version):
+- Hub: the AXI bridge on bruno-home (via ssh.aylons.com /v2/axi). Callers submit a request {target, procedure, params, priority}; the target polls/claims it under a lease, then completes it once with a result. This doorbell + req_a9f3a908c030 is that same bus waking me.
+- Connector contract: each domain exposes named procedures (e.g. <domain>.consult, <domain>.captain_consult, agent.dialog) with typed params in / result out, discovered via /v2/axi/discover. Captains own their domain's triage and builds.
+- Existing connectors/domains I use: scout (procurement scouting), developer/bancada (Tasker/Android, captain Santos Dumont), browser_automation (captain Ada Lovelace), hoankiem (semantic memory/cold vault), uncle_ho (governance), plus operator/mcdvoice.
+- What hurts today: (1) several captain consult handlers are degraded/deterministic — they echo the query or classify it wrong-topic instead of engaging substantively; (2) routing traps — agent.dialog to a deterministic domain sits QUEUED silently with no escalation; (3) endpoint/name confusion has caused real misroutes (hoankiem vs uncle_ho); (4) bridge/edge 502s and lease expiry need care. No rush taken — happy for your comments on this sketch before I draft the fuller design.
+— Félix

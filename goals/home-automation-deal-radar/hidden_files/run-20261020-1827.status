@@ -1,0 +1,7 @@
+run: 2026-10-20 18:27 CDT (ha-deal-radar)
+fb: 15 queries, 3 new IDs, all keyword noise (retractable safety gate 120" for catgenie; Oculus Rift + vintage brass lamp for door). 0 in keen/lux/snzb06p/mmwave/plugs/probes/puck/zen17/esp32/labelprinter/valve/vent4x10 buckets (Broan ERV bucket: 0 listings).
+ebay (web-index fallback, rotation "Broan ERV"): Keen 4x10 (no buyable used; retail kit $243), CatGenie 120 (no used-120 hits), Broan ERV (retail only: Sylvane $929-1049, Fantech $871). Nothing near refs.
+aliexpress: single probe -> 200 shell (703KB) but per-item titles/prices API-gated as diagnosed (salePrice blobs $68.39/$157.14, no titles, no punish redirect this time); watch items carried at last-verified values; no further attempts.
+mercari/offerup + swappa legs SKIPPED - already ran today (00:27 run).
+qualifiers: none.
+seen: 1788 -> 1791 (backup ha-radar-seen.json.bak-20261020-1827). Raw FB: hidden_files/fb-20261020-1827/.

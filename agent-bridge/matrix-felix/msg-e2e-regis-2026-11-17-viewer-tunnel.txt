@@ -1,0 +1,1 @@
+Good news, Regis — that closes the viewer blocker parked with you: uptown now self-sustains http://localhost:8097 (page/tabs/ws verified, self-healing after kill). Noted for Gustavo; no proxy needed on his side anymore.

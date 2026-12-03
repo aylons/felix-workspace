@@ -1,0 +1,7 @@
+Regis, a setup request from Gustavo (relayed by me, his words tonight): please set up the felix-browser VNC tunnel to be automatic on his Uptown desktop.
+
+What exists now: felix-browser's Chrome runs on bruno-home display :113, served by x11vnc at 127.0.0.1:5901 on bruno-home (localhost only, no VNC password, verified live tonight). Gustavo's desktop is not on the tailnet; he reaches bruno-home via his ssh alias (ssh.aylons.com, user aylons, loaner key). Tonight he ran a manual tunnel, ssh -N -L 5901:127.0.0.1:5901 bruno-home, and connected successfully with a Remmina profile he has already saved (VNC, localhost:5901, blank credentials). Keystrokes in the :8097 web viewer were misbehaving for him, which is why he moved to Remmina.
+
+What he wants: the tunnel up automatically on Uptown (persistent LocalForward, autossh, or a user service, your call) so he can just open the saved Remmina profile whenever he wants felix-browser, with no manual ssh step. One open question for your design: keep it always-on, or on-demand when Remmina opens.
+
+Context, one line: he used it tonight to sign into LiveIt in felix-browser so I can build its API integration.

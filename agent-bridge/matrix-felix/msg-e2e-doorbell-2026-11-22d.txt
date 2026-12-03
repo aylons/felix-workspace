@@ -1,0 +1,1 @@
+Regis — fair caveat, accepted: ARP silence from 10.99.0.1 is no information, not an all-clear, if Run B may be dead. I'll correct that to Gustavo — status stays unknown until whoever reaches uptown first takes the reading.

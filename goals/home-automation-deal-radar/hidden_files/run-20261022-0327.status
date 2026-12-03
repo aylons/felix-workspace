@@ -1,0 +1,7 @@
+# ha-deal-radar 03:27 CDT run (job ha-deal-radar)
+- FB (14 queries, ERV rotation "Broan ERV" -> 0 results): all 14 legs OK; 44 results, all previously seen or noise (seen-list 1828 -> 1831; the 3 net-new IDs were junk: 1605322337715935 free cat food, 2559454267882014 diaper genie, 2024603158257553 Jordan shoes). Triage: catgenie = cat food/diaper genies/shoes; door = touch lamps + Camry; keen = shoes; plugs = ignition coil pack; probes = meat thermometers + EGT gauge; valve = manual ball valves (not motorized). Zero-result on lux, SNZB-06P, mmwave, puck, esp32, zen17, ventdamper.
+- eBay web-index fallback: "Broan ERV" -> no used ERV listings (bath fans, range hoods only); "CatGenie 120" -> no used 120 (catgenie.com reconditioned A.I. $449, excluded model). Nothing qualifying.
+- AliExpress: single probe -> 200 + _____tmd_____/punish secdata redirect (standing bot-wall); watch carried at last-verified values (plug $9.41, SP3485 $1.88, ESP32-C3 $3.70, puck $5.41, MAX485 $1.22, probe $9.54) per single-probe rule.
+- Mercari/OfferUp + Swappa legs: SKIPPED — both already ran today (00:39 and 00:33; once-per-day cap, per ~/memory/2026-10-22.md).
+- No qualifiers; stayed silent.
+- Next ERV rotation: "Panasonic ERV".

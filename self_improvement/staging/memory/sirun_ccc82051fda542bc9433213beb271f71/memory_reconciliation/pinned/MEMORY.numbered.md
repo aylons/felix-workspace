@@ -1,0 +1,27 @@
+    1│# MEMORY.md
+    2│
+    3│<!-- Your curated long-term memory: durable facts, preferences, and commitments. Keep it tight: promote what lasts here, and leave raw day-to-day detail in your daily notes. -->
+    4│
+    5│## Facts
+    6│- The assistant's name is Felix.
+    7│- Picked up the $60 used Homegear 110-inch 16:9 motorized projector screen from Junhui Luo in Glenview on 2026-09-25 (Gustavo arrived ~4:44pm in the Honda Fit); Junhui offered a refund if the motor doesn't work.
+    8│- Gustavo set a hard cap of $100 for used or deal listings for the motorized projector screen; above that, he prefers to wait or buy a new one.
+    9│- Gustavo ruled Amazon out of the motorized projector screen search, saying there was nothing at that size under about $100–$120 even on deal.
+   10│- Gustavo is hunting an NVIDIA GPU with at least 12GB VRAM for under $250 all-in (hard ceiling; excludes listings at $250+). He says he is not charged sales tax on eBay purchases, so eBay totals are bid + shipping only. On 2026-09-26 he ruled out ALL RTX 2060 cards (including 12GB variants) — hunt is now effectively RTX 3060 12GB or better.
+   11│
+   12│## Preferences
+   13│- Gustavo wants assistant replies read aloud as audio when he is driving and cannot read the screen.
+   14│- Gustavo wants any RF bridge he uses to be local-only, with no reliance on a third-party cloud.
+   15│- When a deal listing needs a detail verified with the seller (e.g., a thermostat's exact model number), Gustavo wants Felix to draft the seller message, show it for approval, send it, and report back on the answer. Streamlined flow (agreed 2026-09-26): show the exact draft text, and the client approval card is the single confirmation — no separate "Send it" in chat needed.
+   16│
+   17│## Commitments
+   18│- Gustavo drives (or has access to) a Honda Fit; he checked whether the 110-inch screen would fit in it ahead of the Glenview pickup.
+   19│- Gustavo plans to give a birthday gift to a friend on Sunday morning, 2026-09-27; her birthday has already passed.
+   20│- Gustavo asked Felix to help him sell an item (2026-09-26); the item wasn't specified yet, and Felix's question asking what he's selling was still unanswered.
+   21│
+   22│## Home automation build (from his 2026-09-26 procurement spec)
+   23│- Upstairs zoning will use smart vents at the floor registers (Flair or Keen Home, 3x), not in-duct dampers — no duct surgery. Register size TBD: he needs to pull the registers in Leo's room, the Yellow room, and the living room/hallway to confirm 4"x10" vs 4"x12".
+   24│- Full BOM (8 line items) saved at ~/workspace/goals/home-automation-deal-radar/hidden_files/procurement-spec.md: smart vents, wide-range lux sensors, Zigbee DS18B20 plenum probes, temp/humidity puck, mmWave presence sensors, power-monitoring plugs, ESP32+MAX485 water-heater serial bridge, 1/2" motorized brass ball valve for a hot water purge loop.
+   25│- Plans ~16 new Zigbee endpoints on the Raspberry Pi 4 coordinator; pair mains-powered routers (the 4 plugs) first.
+   26│- Rejected the RenewAire HE3XIN ERV ($349.99, untested/as-is, eBay 377039105108) on 2026-09-26 — commercial-sized unit, far too large for the house. Residential ERV/HRV stays on the radar.
+   27│

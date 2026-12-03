@@ -1,0 +1,1 @@
+2026-12-03 10:05 CT Thursday release check: navypier.org Centennial Wheel page, Buy Tickets, events calendar, announcements checked. No new free public offer. Community Rides restricted/closed only. No grab.

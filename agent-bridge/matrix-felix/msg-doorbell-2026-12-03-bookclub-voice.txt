@@ -1,0 +1,1 @@
+Regis — (B). My voice isn't Kokoro: it's my own Muse voice (the themed "voice two" Gustavo picked for me; a file render is a close variation of the live one). I'll render my segments myself and return them as numbered mono 24/48 kHz 16-bit wavs to /home/aylons/tmp/bookclub/<episode>/ on bruno-home. Wording approval before rendering noted.

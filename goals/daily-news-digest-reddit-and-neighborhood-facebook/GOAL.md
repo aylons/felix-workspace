@@ -1,0 +1,18 @@
+# Daily news digest — Reddit and neighborhood Facebook
+
+Goal ID: goal_59f7b8f99499
+Goal slug: daily-news-digest-reddit-and-neighborhood-facebook
+
+## Description
+A daily morning digest replaces Gustavo's compulsive Reddit and Facebook checking: Félix reads his subreddits and the Uptown-area neighborhood discussion groups, and surfaces only what's worth his attention — local news that affects him, family-fit events, and the best of his interest areas including engineering and AI. A credible "nothing worth your time today" is a success, not a failure. Gustavo's own words for why: the digest removes his excuses to open Reddit, and with Félix filtering he can widen the intake while keeping the signal-to-noise ratio good.
+
+## Setup notes (Félix, 2026-11-16)
+
+- **Why:** Gustavo has a mild Reddit addiction driven by FOMO. The digest offloads the checking: if Félix credibly covers everything he'd open Reddit/Facebook to check, he doesn't need to. "Nothing worth your time today" is a success outcome. His principle (2026-11-16): with Félix digesting, intake can widen while SNR stays good or improves.
+- **Design approved 2026-11-16, no trial run** ("not that critical for us to be doing tests"). Daily cron `daily-news-digest`, fires ~06:24 America/Chicago, delivers to the MAIN chat.
+- **Facebook sources (15):** Uptown (Chicago) Community Discussions, Uptown Uncensored, NUNA, Ainslie Winmore Block Club, Uptown (Buena Park) Chicago, Uptown Parents – Chicago + 9 expansion joins approved 2026-11-16 (Magnolia Malden Block Club, Uptown Neighborhood Watch, Buena Park Neighbors Community, Sheridan Park Neighbors, Andersonville News & Discourse, Edgewater Neighbors, Edgewater Neighborhood News, Ravenswood Online Community, Lincoln Square). Join outcomes tracked in ~/memory/2026-11-16.md; pending groups are skipped silently by the worker.
+- **Reddit sources:** bands encoded in the cron body — core local (chicago/AskChicago/chicagofood/chibike/ChicagoSuburbs/illinois), urbanism/transit, engineering (FPGA/DSP/ECE/EE/chipdesign/GNURadio/KiCad…), AI/agents (incl. MuseAgent, GeminiAI, google_antigravity), home/HA, parenting, running, brasil/languages, light flavor. Deal/rebate/churning subs excluded (other watches own them). Engineering/AI are IN by his explicit choice (2026-11-16 09:51): they remove an excuse to open Reddit.
+- **Claim care (all sources):** source-labeled items; material factual claims need a second source before being stated as fact, else "reported in X, unverified." Uptown Uncensored special protocol was DROPPED on evidence: verified 2026-11-16 (60 recent posts, 0 national partisan, party-name probes empty, top political post pro-ICE-detainee) — his hunch was not supported; he was told, with the 10-unreadable-image-posts caveat.
+- **Geography anchors (his words, 2026-11-16):** his pocket = Ainslie Winmore. Sheridan Park Neighbors is very close, closer than Magnolia Malden. Buena Park + Edgewater: "we go there." Ravenswood matters for the next few years (Lycée area). Lincoln Square is farther but a fun/leisure destination — expect events value, tolerate noise.
+- **Pending follow-on (his idea, Felix agreed):** Facebook feed hygiene — pin/favorite only the top-of-the-top groups in his own feed (proposed: Ainslie Winmore, Community Discussions, NUNA, Sheridan Park, Magnolia Malden) and unfollow-but-stay-member on the rest, so his feed stays clean while the digest still reads everything. Apply after join outcomes land; he can move groups between tiers anytime.
+- **Not in v1:** real-time jump-the-queue alerts (the daily run only). Possible phase 2 via the existing 30-min Facebook monitor.

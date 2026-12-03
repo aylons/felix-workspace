@@ -1,0 +1,23 @@
+eBay leg — 2026-10-12 21:27 CDT run (web-search index only; item pages 403/bot-walled from VM)
+13 queries: 6 watch re-checks + 6 target sweeps + ERV rotation 'RenewAire'. No new qualifiers.
+
+Watch:
+- MSV00010 (272602802091): ABSENT from index this run (was carried ~68th run). Carry $38.68/Best Offer (over cap, moot — valve bought direct).
+- eletechsup ESP32-C3 RS485 combo (376537132138): live, unchanged — $17.53+$9.99=$27.52 all-in, 9 avail / 2 sold. Over $8 cap.
+- Atlantic SS 1/2" auto-return NC valve (292940254723): live, unchanged — $74.95 free 2–4d ship, 53 sold, 10+ avail. Over $35 cap.
+- Plug 4-pack (146261711152): still DEAD — JSON-LD OutOfStock at $54.75. No revival.
+- coolo Tuya 24GHz mmWave (204869049610): still absent from index; only Amazon/WiFi models surfaced. Lead only.
+- HSH-Flo 1/2" NPT brass valve (121822478154): live, unchanged — $23.99 free SpeedPAK, "Last one", 182 sold, seller control-valve top-rated ~3,857. Near-miss UNCHANGED: picclick mirror confirms CR-04 = auto-return-on-power-off + true NPT, but lead-free status unverifiable (brass body likely contains lead). Near-miss, scout verification job pending.
+
+Sweeps:
+- Keen vents: no buyable eBay listings (closest: POWERSCALE 4x10 booster fan $49.99+$9.69, corded 110V, no Zigbee — excluded).
+- TS0601/TS0222 0-100k lux: no eBay listings in index (only GitHub Z2M docs; ZG-204ZL caps at 1000 lux — reject).
+- Zigbee DS18B20 probes: raw 1-Wire probes only, non-Zigbee — no qualifiers.
+- ThirdReality 3RSP02028BZ: no buyable qualifiers (stale eBay.ca 1-pack no-price; 4-pack on snapklik $59.98 ~$15/plug, over cap).
+- SNZB-06P (plan superseded): price state logged — 406125834553 $17.99+$5.00=~$22.99 delivered (~$16.91 w/ coupon), 87 avail/86 sold, Whippany NJ; 3-pack 296606508772 $54.99 free ship (~$18.33/plug).
+- ESP32-C3 + RS485 set ≤$8: no buyable qualifiers; only eletechsup watch item at $27.52.
+
+ERV rotation ('RenewAire'): no buyable qualifiers — index showed only hvac.place retail (SL70L $2,155.25, EV130 $1,473.73, EV200 $1,920.64, all far over reference); commercial CA3XRT (750–3300 CFM) sighted and rejected per rule.
+Passive radar: nothing.
+
+LANDSCAPE (cheapest live seen regardless of cap): SNZB-06P single $17.99+$5 / 3-pack $54.99 free ship — cheapest presence on eBay index. Raw DS18B20 1m waterproof probes ~$2.22 free postage — non-Zigbee, never counts.

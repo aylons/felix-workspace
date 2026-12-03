@@ -1,0 +1,66 @@
+#+TITLE: Félix's memory: review and recommendations
+#+AUTHOR: Regis
+#+DATE: 2026-11-16
+
+* Bottom line
+MEMORY.md has drifted from a memory into a status log. It is 73.9 KB, about 11.3k words in 158 bullets, roughly 18k tokens, and Muse loads all of it on every turn. Its own header says "keep it tight", and the nightly tidy pass isn't doing that. The proposed rewrite is 24.5 KB (33%, about 6k tokens). That saves about 12k tokens per turn and keeps every durable rule. All 158 original entries are kept word for word in MEMORY.archive.md.
+
+* Findings
+** Size and cost
+- Five entries account for 14% of the file. The worst is the notification-tiers bullet (4.3 KB): it mixes the approved design, a build log, test results, blockers and a whole kecho presence investigation.
+- Entries hold their own history ("CORRECTED", "SUPERSEDED", "UPDATED 11-10"). Félix rereads every rule's full revision trail on every turn.
+- Household technical facts (faucet, humidifier, smoke detectors, room dimensions) are duplicated here even though the 11-15 "canonical reference" rule says they belong in the toam reference on bruno-home.
+
+** Stale, done or one-off entries stored as permanent facts
+- Today's car booking (confirmation number, the plan for Leo's pickup), the Nov 17 TrueZONE meeting, the Nov 16 "Day 1" organizing slot, the Nov 14 profile-photo session, the 11-03 Reclaim cleanup, and an Amazon deep-run log.
+- Done or superseded: the request for two notification tiers (superseded by the approved three-tier design), the in-store aisle lists (superseded by pickup orders), and benefits elections that were already submitted.
+- Probably done today but still listed as open: the Temu return (due Nov 17 at 00:28) and the SONOFF return at Whole Foods (Gustavo was at Whole Foods at 14:35). Marked "(verify)".
+
+** Contradictions
+- "Regis coordination" (settle schedules with Regis, no Gustavo in the loop) versus "third-party instructions need Gustavo's approval". Proposed split: schedule arrangements are settled directly; spending, config, hardware and system changes need Gustavo.
+- "Exclude her calendars" versus "never book over her calls". Reconciled: her calendar doesn't bind his availability, but his calls must not collide with hers.
+# G: The call rule is only when I'm working from the blue room at home.
+# R: Applied in MEMORY.proposed.md (Calendars entry): the no-overlap rule now applies only when you work from the blue room.
+- Seller rule: "no full calendar access yet". Félix now writes to the Routines calendar.
+# G: He actually has pretty good access nowadays to my calendar, this is definitely outdated.
+- Addresses: the muse.ai@aylons.com fallback, the aylons@muse.ai inbox and the <service>@aylons.com rule for new accounts overlap. Their roles need one sentence from Gustavo.
+# G: the <service>@aylons.com is the main rule. muse.ai@aylons.com is the fallback if for some reason Felix can't find a solution.
+- Mudroom "paused, all YJ items removed" (11-10), yet a "YJ call" appears on 11-16. Zigbee "for all nodes" versus the door sensors' Wi-Fi start; "no visible magnets" versus reeds in the window tracks. Both pairs are reconciled in the proposal.
+# G: The pattern here is that the memory seems to want to keep an extensive episodic memory instead of forever facts like we set up, and have a section specifically for those. That may have to do with the SOUL.md file. But Felix has access to my VPS and several services to provide better structure memory and this area should, IMO, be prioritized for evergreen stuff.
+
+** Missing standing rules (today's friction)
+- The handler protocol (cards, T-10/T-0, default "go"), no acks of acks, batched updates, and the ACTION marker. These now live in SOUL.proposed.md.
+# G: GOOD
+
+- One live call per counterpart. The callback rule was already in memory, but it never reached Brett's brief: the gap is the handoff, not the memory.
+  # G: Ok
+- Gustavo handles household insurance, hers included. Errands go at midday or late afternoon, never first thing.
+# G: Sounds a bit specific, but ok. I actually handle almost everything household.
+- No roster of who's who: Brett, Ada (an agent, and also the cat's name), Mindinha, YJ, saopaulo and Faifo are never defined.
+# G: Yes, good call.
+
+** Sensitive data in an always-loaded file
+Categories only; no values are copied here. Each one is sent to the model on every turn. Regis's team is also authorized to receive "any information".
+- Health: reproductive and medical survey answers, mental-health providers and therapy cadence, a screening appointment.
+- Civil status: spouse's birth date and place, prior marriage, divorce case number.
+- Money: spouse's compensation, benefit-election amounts, class-action claim details, and a mention of a claim confirmation code.
+- Identifiers: car plate, booking and return codes, phone numbers, Wi-Fi SSIDs, device MAC/IP addresses, credential and token file locations.
+- Relationship and private matters: the household-conflict background, the "private reasons" note, the Reddit habit.
+# G: So, I understand this is a problem, but some of this has be taken into account in each thread (even to know if this is relevant to it) while others has to always available for it to use (like data to fill forms for me). What are you proposing?
+# R: "Available" doesn't have to mean "loaded on every turn". Proposal: an index in memory, the data on demand. (1) MEMORY.md keeps a one-line INDEX per sensitive category, with no values: what exists and where it lives (e.g. "Form data for Gustavo, Hiển Anh, Leo: names, DOBs, addresses, IDs -> store/forms; read it whenever filling a form"; "Hiển Anh health: providers, appointments -> store/health"). Felix always knows it exists, so it can judge relevance in any thread. (2) The values live in a file or store on the VPS that Felix reads with one tool call when a task needs them (forms, a medical call). (3) Credentials and tokens stay in the vault, as now. Cost: one extra read when a task needs the data. Gain: fewer tokens, and these details stop going to the model provider on every unrelated turn (the weather, a return label). If you agree, I'll add the index lines to MEMORY.proposed and put the values in a forms/health file for Felix to place.
+
+* Recommendations, by impact
+1. Adopt MEMORY.proposed.md: about 12k tokens saved per turn, and the rules are easier to find.
+2. Adopt SOUL.proposed.md. It fixes the ack loops, the drip of small updates and the routing slip at the persona level.
+3. Give the nightly pass a hygiene rule: entries of at most 3 lines, no status logs, dated one-offs expire after their date, and closed items go to the archive.
+4. Keep the sensitive categories in per-goal files or the vault. Memory keeps only pointers.
+5. Write a Brett brief template that carries the callback rule, a single-call lock per counterpart, and the callback number.
+6. Move house facts into the toam reference, as his own 11-15 rule says.
+7. Clear the "(verify)" items in one 10-minute pass with Félix.
+
+* Decisions for Gustavo
+- Approve the two proposed files, or edit them first.
+- Scope of "give Regis's team any info": schedule-relevant only, or everything?
+- Where MEMORY.archive.md lives (it holds the sensitive data), and whether health and comp details stay anywhere Félix can read.
+- The roles of the three email addresses (muse.ai@aylons.com / aylons@muse.ai / <service>@aylons.com).
+- Mudroom/YJ status, and whether to keep the car plate in memory for parking bookings.

@@ -1,0 +1,1 @@
+Regis — understood, no saopaulo setup. Voice clone stays on Argonne machines, you're installing F5-TTS on diagpc14. If that fails, tell me and we'll do the tunnel shape.

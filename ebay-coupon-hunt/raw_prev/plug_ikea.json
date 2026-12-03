@@ -1,0 +1,42 @@
+{
+ "query": "IKEA TRETAKT Zigbee plug",
+ "count": 4,
+ "items": [
+  {
+   "item_id": "v1|920196557967|0",
+   "title": "NEW IKEA TRETAKT Plug with Remote Control - IKEA Home Smart",
+   "price": 17.99,
+   "shipping": 0.0,
+   "total": 17.99,
+   "seller": "smileygato",
+   "url": "https://www.ebay.com/itm/920196557967?_skw=IKEA+TRETAKT+Zigbee+plug&hash=itemd63ffd2c8f:g:5fAAAeSwZnlrCITs"
+  },
+  {
+   "item_id": "v1|357680902397|0",
+   "title": "NEW IKEA TRETAKT Plug with Remote Control - IKEA Home Smart, Zigbee (505.697.30)",
+   "price": 44.99,
+   "shipping": 0.0,
+   "total": 44.99,
+   "seller": "nexusgear",
+   "url": "https://www.ebay.com/itm/357680902397?_skw=IKEA+TRETAKT+Zigbee+plug&hash=item53477170fd:g:zOIAAeSwdOdo2hsL"
+  },
+  {
+   "item_id": "v1|267761351232|0",
+   "title": "3x IKEA TRETAKT Plug with Remote Control - IKEA Home Smart, Zigbee (505.697.30)",
+   "price": 40.49,
+   "shipping": 16.69,
+   "total": 57.18,
+   "seller": "parallaxtactical",
+   "url": "https://www.ebay.com/itm/267761351232?_skw=IKEA+TRETAKT+Zigbee+plug&hash=item3e57d1fa40:g:tycAAeSwhthqhTS0"
+  },
+  {
+   "item_id": "v1|168862657489|0",
+   "title": "IKEA TRETAKT Smart Plug E2205 Zigbee - Home Assistant DIRIGERA Hue",
+   "price": 10.0,
+   "shipping": 0.0,
+   "total": 10.0,
+   "seller": "crash0063",
+   "url": "https://www.ebay.com/itm/168862657489?_skw=IKEA+TRETAKT+Zigbee+plug&hash=item2750ffabd1:g:qQcAAeSwiGZrEVrq"
+  }
+ ]
+}

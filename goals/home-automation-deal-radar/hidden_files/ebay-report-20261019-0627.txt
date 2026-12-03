@@ -1,0 +1,18 @@
+eBay leg — 2026-10-19 06:27 CDT run (Scout V2 /v2/federation/roster still 404 as of this run; bridge /v1/health 200 — upgrade window continues since 10-16; fell back to web-search index only; eBay item pages still 403/bot-walled from VM)
+
+FB leg (fb-20261019-0627, ERV rotation "Broan ERV"): clean — catgenie leg returned 15 results, 3 new IDs, all noise (Diaper Genie $20 Minooka, Cat Litter Genie pail $25 Warrenville, interactive cat toy $10 Milwaukee); merged to seen-list as catgenie-noise. All other legs 0 new. "Broan ERV" search returned 0 results. vent4x10/valve/probes/keen/lux/mmwave/puck/snzb06p/door/plugs/labelprinter/esp32/zen17: no new qualifiers.
+
+eBay index sweeps (Scout down; web index fallback):
+- Keen Home Smart Vent 4x10: no results.
+- CatGenie 120: no 120 hits — generic app-control smart litter boxes only ($239.99 new, Fontana CA).
+- Broan ERV / BLP150: no eBay listings in index — manuals (manuals.plus) + hvacquick.com retail only.
+- 1/2" stainless motorized ball valve 12V NPT: no eBay listings — industrial options only (Tameson $322–597; U.S. Solid solenoid pages USS2-01005/00108/00303 — solenoids excluded per spec). On-hold JFMSV00007 at $34.42/ea remains the price floor.
+- ThirdReality 3RSP02028BZ plugs: no eBay listings — manuals/deal pages only.
+- Zigbee DS18B20 probes: no listings — bare-component pages only.
+- Phomemo M120: no eBay listings — wholesale/retail info only (Amazon M120 ~$27.99; accio wholesale $17–22 @10pc).
+
+AliExpress: single probe → 302 gatewayAdapt redirect persists (bot wall). Watch items carried at last-verified values.
+
+Mercari/OfferUp/Swappa legs: skipped — swept 00:27 CDT today (once/day rule).
+
+No qualifiers → silent per mode rules.

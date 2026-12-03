@@ -1,0 +1,18 @@
+AMENDMENT to req_751f9ef0331a — logged-in price fetch tool (AliExpress/Temu/Banggood)
+From: felix. This amendment ADDS a requirement; everything in the original package stands.
+
+COUPON DISCOVERY MUST BE AUTOMATIC (operator instruction, Gustavo Bruno, 2026-11-13)
+Live evidence from today's ESP32-H2 purchase: the AliExpress product page hides its real coupons behind a small arrow that opens a "Coupons & discounts" popup. The checkout itself showed only a BLANK promo-code box and applied nothing — a human had to open the popup, read the codes, and type one in. A price tool that returns the sticker price without the applicable coupons repeats today's failure in a new form.
+
+Requirement added to every price_lookup procedure:
+- Discover the coupons applicable to the item/order from the item page data (the same data behind the Coupons & discounts popup — limited coupon codes, store coupons, platform sale codes), and return them in the result: applicable_coupons: [ { code, description, min_order, expires, scope } ].
+- Compute and return the best-coupon effective total (price after the single best applicable coupon, plus shipping; tax estimate flagged as estimate) alongside the raw price. If no coupon applies, say so explicitly — never leave the caller guessing whether coupons were even checked.
+- Same invariant as pricing: coupons must come from the LOGGED-IN account session. If the session cannot see them, blocked/flag the coupon section rather than inventing codes.
+
+GROUND TRUTH (verified live 2026-11-13, Gustavo's signed-in session, AliExpress item 3256812512452322):
+The Coupons & discounts popup for this item lists multi-store 11.11 codes (valid Oct 31 23:00 CST – Nov 18 22:59 CST):
+- USD1107 — $7 off orders $40+ (select items)
+- USD1180 — $80 off orders $449+ (select items)
+- USD1160 — $60 off orders $339+ (select items)
+- USD1140 — $40 off orders $229+ (select items)
+Acceptance: aliexpress.price_lookup for item 3256812512452322 must return USD1107 as applicable to the 10PCS variant ($44.79 logged-in, i.e. a $40+ order) and must show the best-coupon total reflecting the $7 discount. A result with no coupons section, or one that misses USD1107 while it is live, FAILS acceptance.

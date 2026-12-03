@@ -1,0 +1,24 @@
+name: photo_inference_limits
+title: Photo inference limits
+description: Identify components and room layouts from photos without overcalling them, by treating photo reads as unverified until measured, user confirmed or settled by a close-up.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - skill_inventory photo_component_identification_check revision c80fdbe90749873064288fda761cad809e9526620f104c81b01a74931506ea5d
+  - skill_inventory room_layout_photo_limits revision d51857a761d4773f4a135d8e65f868a8ecf6e67c7f54c595d4729c55f4f44cb1
+  - msg-67cf83bb
+  - 8edac0a2
+  - message:f8054f3f-78c8-4170-9a09-50a9f7bc5a3d
+  - message:4e5d128d-201e-4996-9836-c395b42c2722
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Over 21 days, no photo-based component identification is stated confidently and then corrected by the user for a face or resolution reason, no compass direction, wall assignment, relative position or dimension is presented as fact from photo inference alone, and after two user corrections of a spatial read in one task the agent stops photo deriving and switches to measured CAD scaffolding. A window with no photo identification or room layout task is inconclusive, not a success.
+    window_days: 21
+  needs_review: false
+  rationale: 'The run counts 10 active learned skills, which calls for consolidation before adding more. photo_component_identification_check and room_layout_photo_limits share one mechanism: both forbid confident claims from photos alone, require tagging the unverified remainder, and weight the user on-site or measured anchor as final. I read both files in full and merged every rule into photo_inference_limits, so no check is lost: every face, resolution limit, on-site final word, anchor tagging, no compass or dimension from a photo alone, and the stop after two corrections and switch to CAD scaffolding. The other eight active learned skills are topically distinct gates for calendar attribution, captcha handoff, phone calls, surveys, marketplace actions, seat booking, source grounding and store services, so no other honest merge exists. The many exec, browser and cron failures in the window are infrastructure errors with no new instruction contract, and the deterministic repeated-handoff and ideas recurring-failure candidates concern objective-loop prompts, which this loop does not change.'
+  review_after: 2026-12-19T19:59:41.043596+00:00
+  reviewed_at: 2026-11-28T19:59:41.043596+00:00
+  run_id: sirun_f56694aea0164561aacf49f23f4bb079

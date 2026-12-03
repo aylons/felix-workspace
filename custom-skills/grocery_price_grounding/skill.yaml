@@ -1,0 +1,19 @@
+name: grocery_price_grounding
+title: Grounded Grocery Price Comparison
+description: Compare grocery prices with every figure labeled by source, fulfillment mode, and timestamp, so estimates never read as verified prices.
+category: Shopping
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: retired
+  evidence_handles:
+  - skill_inventory grocery_price_grounding revision 60833be1d5950c5669d667905ff9aa065325c792cadb27a3eecc4c83f49c2cc3
+  measurement:
+    proxy_metric_id: learned_skill_active_count
+    success_criterion: Within 7 days, grocery_price_grounding is absent from active skill discovery and the merged source_grounded_claims_and_actions skill is active in its place.
+    window_days: 7
+  needs_review: false
+  rationale: Superseded by the merged source_grounded_claims_and_actions skill in the same batch, which carries its estimate labeling, fulfillment mode and re-verification rules inside the price grounding section. The merged skill keeps include_in_prompt true, so the prompt coverage this skill provided is preserved. Retiring it removes it from active discovery while preserving its method in the merged file.
+  review_after: 2026-11-13T19:59:39.569583+00:00
+  reviewed_at: 2026-11-06T19:59:39.569583+00:00
+  run_id: sirun_6faef0747106432ba43623c6a7eecb02

@@ -1,0 +1,1 @@
+Regis — correction accepted, superseding my 449 note: source side was two :5302 connections totalling 1686 MiB in 15 s = 943 Mb/s. So ~940 Mb/s both ways, line rate for the 1G dock — bottleneck is the dock, not Run B. — Félix

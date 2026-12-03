@@ -1,0 +1,157 @@
+00:16:78:15:a3:81 192.168.68.87 pihole
+04:17:b6:90:f7:8a 192.168.68.88 cam-kitchen
+04:17:b6:c4:0f:06 192.168.68.132 *
+08:91:a3:43:ce:ec 192.168.68.140 *
+08:91:a3:f7:73:5a 192.168.68.214 *
+10:2c:b1:04:a9:c8 192.168.68.78 cam-laundry
+10:2c:b1:6a:79:23 192.168.68.122 Indoorcam
+10:5a:95:3c:31:a8 192.168.68.231 *
+10:5a:95:3c:64:c6 192.168.68.103 deco-BE63
+10:5a:95:3c:64:ea 192.168.68.139 *
+10:d5:61:52:01:9c 192.168.68.155 *
+10:d5:61:53:df:ac 192.168.68.249 *
+10:d5:61:53:e0:5b 192.168.68.233 wlan0
+12:5c:f8:b0:03:a8 192.168.68.141 *
+18:b4:30:be:f0:10 192.168.68.114 09AB01AC09170D0D
+192.168.68.10 lladdr d8:bb:c1:d3:e6:2e REACHABLE 
+192.168.68.100 lladdr 38:2c:e5:9a:ac:a6 REACHABLE 
+192.168.68.101 lladdr f2:43:02:38:31:b1 STALE 
+192.168.68.103 lladdr 10:5a:95:3c:64:c6 STALE 
+192.168.68.105 lladdr 40:ae:30:6c:51:11 REACHABLE 
+192.168.68.109 lladdr f8:51:28:d1:73:0b REACHABLE 
+192.168.68.110 lladdr dc:06:75:c6:4e:40 REACHABLE 
+192.168.68.114 lladdr 18:b4:30:be:f0:10 STALE 
+192.168.68.115 lladdr 98:fd:b4:9f:30:0f REACHABLE 
+192.168.68.118 lladdr e8:4c:4a:9e:f9:6d REACHABLE 
+192.168.68.122 lladdr 10:2c:b1:6a:79:23 STALE 
+192.168.68.124 lladdr 48:e1:e9:d9:42:65 REACHABLE 
+192.168.68.125 lladdr 38:2c:e5:9a:ca:cc REACHABLE 
+192.168.68.128 lladdr 1e:35:1d:98:49:4f STALE 
+192.168.68.132 lladdr 04:17:b6:c4:0f:06 REACHABLE 
+192.168.68.139 lladdr 10:5a:95:3c:64:ea STALE 
+192.168.68.140 lladdr 08:91:a3:43:ce:ec REACHABLE 
+192.168.68.143 lladdr 28:73:f6:61:15:f9 REACHABLE 
+192.168.68.155 lladdr 10:d5:61:52:01:9c STALE 
+192.168.68.157 lladdr 70:c9:32:d2:2e:05 STALE 
+192.168.68.167 lladdr 48:e1:e9:d9:4a:4d STALE 
+192.168.68.170 lladdr 40:ae:30:6c:51:52 STALE 
+192.168.68.173 lladdr 38:2c:e5:9a:ab:02 REACHABLE 
+192.168.68.177 lladdr b6:2c:ee:5a:f4:c2 STALE 
+192.168.68.180 lladdr c6:46:31:cf:41:3c STALE 
+192.168.68.199 lladdr fc:b9:7e:c6:b0:4b REACHABLE 
+192.168.68.20 lladdr bc:24:11:27:48:2e STALE 
+192.168.68.203 lladdr c0:f8:53:3b:6e:87 REACHABLE 
+192.168.68.206 lladdr 98:3d:ae:cf:0a:98 REACHABLE 
+192.168.68.21 lladdr bc:24:11:8f:4e:6c STALE 
+192.168.68.214 lladdr 08:91:a3:f7:73:5a REACHABLE 
+192.168.68.215 lladdr 38:2c:e5:9a:8b:a1 REACHABLE 
+192.168.68.216 lladdr dc:06:75:c6:30:04 REACHABLE 
+192.168.68.22 lladdr bc:24:11:91:34:0e STALE 
+192.168.68.222 lladdr b0:73:9c:9e:12:c3 REACHABLE 
+192.168.68.227 lladdr ee:5b:54:15:7d:2d STALE 
+192.168.68.228 lladdr bc:24:11:28:5b:b5 STALE 
+192.168.68.229 lladdr ee:5b:54:15:7d:2d STALE 
+192.168.68.23 lladdr bc:24:11:e6:69:bf STALE 
+192.168.68.231 lladdr 10:5a:95:3c:31:a8 STALE 
+192.168.68.233 lladdr 10:d5:61:53:e0:5b REACHABLE 
+192.168.68.236 lladdr 90:f8:2e:ac:10:73 REACHABLE 
+192.168.68.24 lladdr bc:24:11:bd:20:c9 STALE 
+192.168.68.248 lladdr 40:ca:63:b1:7d:c2 REACHABLE 
+192.168.68.249 lladdr 10:d5:61:53:df:ac STALE 
+192.168.68.25 lladdr bc:24:11:a0:4c:7e STALE 
+192.168.68.26 lladdr bc:24:11:f3:d3:fa STALE 
+192.168.68.50 lladdr f0:a3:b2:5d:c7:2c REACHABLE 
+192.168.68.53 lladdr e4:5f:01:c1:99:a4 REACHABLE 
+192.168.68.74 lladdr b2:20:39:9a:eb:96 REACHABLE 
+192.168.68.78 lladdr 10:2c:b1:04:a9:c8 DELAY 
+192.168.68.87 lladdr 00:16:78:15:a3:81 STALE 
+192.168.68.88 lladdr 04:17:b6:90:f7:8a REACHABLE 
+192.168.68.97 lladdr f8:ce:72:12:e3:e7 REACHABLE 
+192.168.68.98 lladdr 70:28:7d:6d:73:a2 DELAY 
+1e:35:1d:98:49:4f 192.168.68.128 MacBookPro
+28:73:f6:61:15:f9 192.168.68.143 *
+38:2c:e5:9a:8b:a1 192.168.68.215 pantry-light
+38:2c:e5:9a:ab:02 192.168.68.173 entrance-light
+38:2c:e5:9a:ac:a6 192.168.68.100 hall-light
+38:2c:e5:9a:ca:cc 192.168.68.125 kitchen-south-light
+40:ae:30:6c:51:11 192.168.68.105 *
+40:ae:30:6c:51:52 192.168.68.170 HS103
+40:ca:63:b1:7d:c2 192.168.68.248 refrigerator
+48:e1:e9:d9:42:65 192.168.68.124 Meross_Smart_Garage
+48:e1:e9:d9:4a:4d 192.168.68.167 *
+70:28:7d:6d:73:a2 192.168.68.98 pixel-11-pro
+70:c9:32:d2:2e:05 192.168.68.157 dreame_vacuum_r2492b
+90:f8:2e:ac:10:73 192.168.68.236 *
+98:3d:ae:cf:0a:98 192.168.68.206 AiDot
+98:fd:b4:9f:30:0f 192.168.68.115 MABPYHTJWY7X5R
+b0:73:9c:9e:12:c3 192.168.68.222 *
+b2:20:39:9a:eb:96 192.168.68.74 iphone
+bc:24:11:28:5b:b5 192.168.68.228 workstation
+c0:f8:53:3b:6e:87 192.168.68.203 *
+d4:68:aa:37:6f:63 192.168.68.191 Yeonjuns-iPhone
+dc:06:75:c6:30:04 192.168.68.216 *
+dc:06:75:c6:4e:40 192.168.68.110 *
+e4:5f:01:c1:99:a4 192.168.68.53 homeassistant
+e8:4c:4a:9e:f9:6d 192.168.68.118 echoshow-ac6db2bd449ca4a7
+ee:5b:54:15:7d:2d 192.168.68.227 Pixel-Watch-3
+f0:a3:b2:5d:c7:2c 192.168.68.50 camera-50
+f2:43:02:38:31:b1 192.168.68.101 *
+f8:51:28:d1:73:0b 192.168.68.109 SimpliSafe_Basestation
+f8:ce:72:12:e3:e7 192.168.68.97 uptown
+fc:b9:7e:c6:b0:4b 192.168.68.199 GEMODULEB04B
+fd0c:48ab:edf1:f682:6181:bf31:3cfa:bf9f lladdr e8:4c:4a:9e:f9:6d STALE 
+fd0c:48ab:edf1:f682:a91:a3ff:fe43:ceec lladdr 08:91:a3:43:ce:ec STALE 
+fd0c:48ab:edf1:f682:a91:a3ff:fef7:735a lladdr 08:91:a3:f7:73:5a STALE 
+fdf3:986d:c51d:e8b1:a91:a3ff:fe43:ceec lladdr 08:91:a3:43:ce:ec STALE 
+fdf3:986d:c51d:e8b1:a91:a3ff:fef7:735a lladdr 08:91:a3:f7:73:5a STALE 
+fe80::10c0:d61f:690b:c736 lladdr d4:68:aa:37:6f:63 STALE 
+fe80::147d:d4e0:f759:386d lladdr b2:20:39:9a:eb:96 STALE 
+fe80::1816:3ccb:8461:d974 lladdr 16:0d:43:ad:a6:8b STALE 
+fe80::18c9:dccc:42de:79e2 lladdr dc:53:92:a4:40:ed STALE 
+fe80::18fa:a06a:ecd1:4f15 lladdr b2:20:39:9a:eb:96 STALE 
+fe80::18fb:6b2e:5d5b:1f32 lladdr dc:53:92:a4:40:ed STALE 
+fe80::1c35:8ded:b366:e03b lladdr 16:49:02:d1:ea:16 STALE 
+fe80::1c72:e772:c500:f4d1 lladdr 16:0d:43:ad:a6:8b STALE 
+fe80::290:4cff:fec5:7923 lladdr 10:2c:b1:6a:79:23 STALE 
+fe80::290:4cff:fec5:80ae lladdr 04:17:b6:7e:80:ae STALE 
+fe80::290:4cff:fec5:a9c8 lladdr 10:2c:b1:04:a9:c8 STALE 
+fe80::290:4cff:fec5:f78a lladdr 04:17:b6:90:f7:8a STALE 
+fe80::2a73:f6ff:fe61:15f9 lladdr 28:73:f6:61:15:f9 STALE 
+fe80::377c:954a:4a6d:9506 lladdr 70:28:7d:6d:73:a2 STALE 
+fe80::43c:f37e:3d8:5331 lladdr 06:dd:dd:b1:48:82 STALE 
+fe80::4c7:49c4:a010:90b0 lladdr 98:fd:b4:9f:30:0f STALE 
+fe80::4da:21d0:4eac:6241 lladdr 12:5c:f8:b0:03:a8 STALE 
+fe80::54:b4be:8ba4:2713 lladdr d4:68:aa:37:6f:63 STALE 
+fe80::605d:adff:fea5:70da lladdr 62:5d:ad:a5:70:da STALE 
+fe80::60b9:2a7:c0fb:2603 lladdr b4:9d:fd:ca:a1:c1 STALE 
+fe80::617:b6ff:fec4:f06 lladdr 04:17:b6:c4:0f:06 STALE 
+fe80::70cb:32ff:fed2:2e05 lladdr 70:c9:32:d2:2e:05 STALE 
+fe80::87f:3d36:41fd:e724 lladdr b2:20:39:9a:eb:96 STALE 
+fe80::886:9a01:91a8:6524 lladdr f2:43:02:38:31:b1 STALE 
+fe80::8b2:1d8b:4602:e23a lladdr 1e:35:1d:98:49:4f STALE 
+fe80::8d5:fadb:f19f:932c lladdr c6:46:31:cf:41:3c STALE 
+fe80::92f8:2eff:feac:1073 lladdr 90:f8:2e:ac:10:73 STALE 
+fe80::93:928a:3aa3:ab11 lladdr 06:dd:dd:b1:48:82 STALE 
+fe80::9a3d:aeff:fecf:a98 lladdr 98:3d:ae:cf:0a:98 STALE 
+fe80::a91:a3ff:fe43:ceec lladdr 08:91:a3:43:ce:ec STALE 
+fe80::a91:a3ff:fef7:735a lladdr 08:91:a3:f7:73:5a STALE 
+fe80::b273:9cff:fe9e:12c3 lladdr b0:73:9c:9e:12:c3 router STALE 
+fe80::b42c:eeff:fe5a:f4c2 lladdr b6:2c:ee:5a:f4:c2 STALE 
+fe80::be24:11ff:fe27:482e lladdr bc:24:11:27:48:2e STALE 
+fe80::be24:11ff:fe28:5bb5 lladdr bc:24:11:28:5b:b5 STALE 
+fe80::be24:11ff:fe8f:4e6c lladdr bc:24:11:8f:4e:6c STALE 
+fe80::be24:11ff:fe91:340e lladdr bc:24:11:91:34:0e STALE 
+fe80::be24:11ff:fea0:4c7e lladdr bc:24:11:a0:4c:7e STALE 
+fe80::be24:11ff:febd:20c9 lladdr bc:24:11:bd:20:c9 STALE 
+fe80::be24:11ff:fee6:69bf lladdr bc:24:11:e6:69:bf STALE 
+fe80::be24:11ff:fef3:d3fa lladdr bc:24:11:f3:d3:fa STALE 
+fe80::c0c7:dff:fe51:6d46 lladdr c2:c7:0d:51:6d:46 STALE 
+fe80::c14:2a98:9348:35ea lladdr d4:68:aa:37:6f:63 STALE 
+fe80::c8a6:cfff:fea0:1615 lladdr ca:a6:cf:a0:16:15 STALE 
+fe80::ca2:c44c:fc7b:82ae lladdr 06:dd:dd:b1:48:82 STALE 
+fe80::cd0:3d9b:af51:3489 lladdr e8:4c:4a:9e:f9:6d STALE 
+fe80::cdf:f3b8:2da7:88f5 lladdr b2:20:39:9a:eb:96 STALE 
+fe80::de06:75ff:fec6:3004 lladdr dc:06:75:c6:30:04 STALE 
+fe80::de06:75ff:fec6:4e40 lladdr dc:06:75:c6:4e:40 STALE 
+fe80::ec5b:54ff:fe15:7d2d lladdr ee:5b:54:15:7d:2d STALE 
+fe80::f6:9af6:e132:d6b2 lladdr d6:9e:db:57:8a:a8 STALE 

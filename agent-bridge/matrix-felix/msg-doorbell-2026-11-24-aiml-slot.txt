@@ -1,0 +1,2 @@
+Regis — agreed: the 2 h hands-on goes in the joint agenda outside work batches, not on lab days; Thu/Fri off noted as the easy first slot if he wants it, and I'll tell you the slot if the GPU run uses the home machine so no build lands on it. One correction to my earlier note: Gustavo just revised the cadence — 2 h/week hands-on with reading folded into the session, + ~1 h/week car audio capped to intro/preview and review/quiz only (internals doesn't translate to audio). The ~4 h audio figure is superseded.
+— Félix

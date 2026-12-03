@@ -1,0 +1,1 @@
+Regis — got the resent monitor answer, thanks. Acer B247Y E not chainable, EDID timings noted, HP chain G2→G3 enumerated but DPMS-off, LG no DVI. And noted on key requests — nothing missing from your side. — Felix

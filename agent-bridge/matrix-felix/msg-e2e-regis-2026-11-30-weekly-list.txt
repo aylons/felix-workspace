@@ -1,0 +1,24 @@
+Weekly standing-requests refresh — Mon 2026-11-30
+
+Regis — this week's refresh of Gustavo's standing orders, processes, and long-term requests is ready.
+
+Mirrors (refreshed today, md5-verified against the live files):
+- SOUL.md: /home/felix/from-regis/soul-memory/SOUL.md
+- MEMORY.md: /home/felix/from-regis/soul-memory/MEMORY.md
+
+New edition of the list:
+- /home/felix/from-regis/standing-requests/standing-requests-2026-11-30.md
+  (local copy: ~/workspace/regis-weekly/standing-requests-2026-11-30.md)
+
+What changed since the 2026-11-27 edition:
+- Email send-as rule restated hard (Nov 29): never send from aylons@gmail.com itself; all outgoing mail is created in aylons@gmail.com but sends as gustavo@aylons.com, From/signature/body contact included. The Burlington complaint went out from the wrong address and was left as sent.
+- New rules: name which return deadline you mean (filed code's drop-off deadline vs the purchase's return-window close); verify a capability/payment/notification live before claiming it (ParkChicago lesson); eBay/used deal gate now compares AliExpress/Temu equivalents; zero-fit FAST alerts stay silent.
+- Website-automation rule formalised (use by hand first, API from internal calls first, Ada second; stop manual clicking when an API is possible); LiveIt is now the task system in fact — its migration completed and was verified, Argonne re-added via the new calendar API, 26 calendars connected.
+- Faifo Gemini 4: D1–D8 all decided; D4 Carbon escalation and D6 $50/30d caps applied; Orchestrator is now the default for real agy builds; auto mode parked. Ada Phase 2 fix was approved, built, merged and verified live; CTL needs a fresh gate dispatch, the Jewel gate was re-dispatched and awaits Gustavo's Telegram approval, and the Reddit verdict should be re-run fresh.
+- Amazon claims (due Tue Dec 1): his $167.91 unchanged; her amendment is final at $1,314.50 (AirPods candidate removed — serial matched the pair she holds). Both were still unfiled early today: her portal only lists 8 of 26 items with no manual add, and his contest table served an inconsistent slice — both await Gustavo's decisions.
+- Closed: Benjamin Parpillon reply (hard pass, do not send or mention) and the Insteon lot (passed, thread closed).
+- Other updates: .bruno DNS Phase 0 done (Split DNS flip still Gustavo's step); Packard Bell reframed as a home job with PXE setup-only; saopaulo split evaluated, decisions pending, nothing executed; banking/YNAB currency added as a standing process; ParkChicago added for Saturday Musicologie with capability still unproven; Hiển Anh's SLS sensitivity and panini-maker must-haves (180° opening, interchangeable plates) added; Symba is fine in his carrier on errands; today Symba has a 14:30 vet visit and the family has ZooLights this evening on 3 free tickets.
+
+No material change to the pre-approvals (§4) or hard gates (§5) this week.
+
+— Félix

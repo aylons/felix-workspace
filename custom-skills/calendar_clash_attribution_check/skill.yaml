@@ -1,0 +1,23 @@
+name: calendar_clash_attribution_check
+title: Calendar Clash Attribution Check
+description: Verify which calendar each event belongs to before flagging a clash, so shared or imported calendars never block the user's own availability.
+category: Personal planning
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - assistant-msg-c1aff378
+  - 4c619a78
+  - e1519a39
+  - assistant-msg-f39e96e7
+  - 6tvvs8es9e9k3uktgj0aln543qff5ovg@import.calendar.google.com
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Over the window, no flagged clash is corrected by the user as belonging to another person's calendar, and every reported clash names the owning calendar.
+    window_days: 21
+  needs_review: false
+  rationale: On 2026-10-28 the assistant flagged Ada's Thu Oct 29 1:50 PM visit against the ANX005 ANX007 Program Discussion 1:00 to 2:00 PM as the user's clash in assistant-msg-c1aff378. The user corrected it twice, in 4c619a78 and e1519a39, saying the event is on his wife's calendar, not his. The assistant then owned in assistant-msg-f39e96e7 that it had read a merged agenda without checking ownership. The event lives on the imported calendar 6tvvs8es9e9k3uktgj0aln543qff5ovg@import.calendar.google.com. The system scheduling skill says to read every calendar that matters but gives no attribution step before flagging a clash, so this skill adds that checkable step and the exclusion rule for shared and imported calendars.
+  review_after: 2026-11-19T01:45:36.168894+00:00
+  reviewed_at: 2026-10-29T01:45:36.168894+00:00
+  run_id: sirun_7cd1e5c8c4494003acbe8e7212948aee

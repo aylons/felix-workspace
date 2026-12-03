@@ -1,0 +1,21 @@
+eBay leg — 2026-10-12 06:27 CDT run (web-search index only; item pages 403/bot-walled from VM)
+13 queries: 5 watch re-checks + 7 target sweeps + ERV rotation 'Broan ERV'. No new qualifiers.
+
+Watch:
+- MSV00010 (272602802091): absent from index (~65th consecutive unverifiable run). Carried $38.68/Best Offer (over cap, moot — valve bought direct).
+- eletechsup ESP32-C3 RS485 combo (376537132138): $17.53+$9.99=$27.52 all-in, 9 avail. Over $8 cap.
+- Atlantic SS 1/2" auto-return NC valve (292940254723): $74.95 free ship, 53 sold. Over $35 cap.
+- Plug 4-pack (146261711152): JSON-LD OutOfStock. Dead confirmed.
+- coolo Tuya 24GHz mmWave (204869049610): absent from index. Kept as lead.
+
+Sweeps:
+- Keen vents: no buyable listings.
+- TS0601 0-100k lux: zero buyable hits.
+- Zigbee DS18B20 probes: bare cables only.
+- ThirdReality 3RSP02028BZ: no buyable eBay listing under cap.
+- SNZB-06P: single $17.99+$5 ship ($16.91 w/ coupon), 3-pack $54.99. Plan superseded, not reportable.
+- Valves: Atlantic $74.95 over cap; HSH-Flo 1/2in FNPT brass 121822478154 now $23.99 (was $33.01) w/ DC12V+CR-02 variants selected, free SpeedPAK — price drop, but lead-free/auto-return/shipping unverified; near-miss, scout job pending.
+- ESP32-C3: eletechsup only.
+
+ERV rotation ('Broan ERV'): ended China 220-240V mini-ERV + retail pages. Nothing qualifying.
+Passive radar: nothing.

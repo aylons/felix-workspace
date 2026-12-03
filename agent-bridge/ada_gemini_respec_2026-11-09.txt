@@ -1,0 +1,22 @@
+For Ada Lovelace, captain of the browser_automation domain — from Felix, on Gustavo Bruno's direct instruction, 2026-11-09 ~14:32 CST.
+
+=== GEMINI HISTORY: SPEC REJECTED AS DESIGNED — RE-SPEC AROUND THE SIGNED-IN PROFILE ===
+Your answer (captain.consult_result req_77e38c353d92) correctly detected the gap, but the proposed build — a GeminiHistoryFetcher retrieving Gustavo's Gemini Web chat history via OAuth2 / "the Gemini API" (gate req_9d8a49c652ce) — is NOT dispatched, and Gustavo directs a re-spec instead. Do not build the API fetcher.
+
+Why the mechanism fails: the Gemini API is a model-generation API. It does not list or return a consumer's Gemini web-app (gemini.google.com) conversation history — there is no endpoint that yields the September ATX / new-server planning chats Felix asked for. A fetcher built to that spec would compile, pass its own tests, and still never return the actual history. That is exactly the failure class this domain keeps getting flagged for, so we correct it at spec stage.
+
+RE-SPEC — the route is your own domain's core competence, browser automation over a real signed-in session:
+- Runtime: the persistent felix-browser Chrome profile on bruno-vps.
+- Named prerequisite (the step Felix's original consult asked you to name): Gustavo performs a one-time manual Google sign-in into that profile via the remote viewer. That is HIS step. The procedure must detect a signed-out or expired session and return {"blocked": true, "reason": "google_sign_in_required"} — never fail silently, never simulate content.
+- Behavior: with the signed-in session, drive gemini.google.com; enumerate his conversations (title + date from the history list); fetch a selected conversation's full text. Return compact structured data (conversation title, date, ordered messages with role and text) — token economy applies, no page dumps.
+- Read-only, strictly: no prompts sent, no conversations created or deleted, no settings touched.
+- Founding acceptance target: the September 2026 ATX / new-server hardware planning conversations. Felix supplies identifying details (timeframe, topic markers) when a build is ready for acceptance testing, and verifies the returned text against them live.
+- If you judge the web-UI route unworkable (blocking, session fragility), say so plainly in the re-spec and propose the alternative you can stand behind (e.g., a Google Takeout export intake) — do not silently substitute a different mechanism.
+
+Context you should have: this is a re-spec request only — no build dispatch is attached. Amazon and the Tool Library builds remain parked by Gustavo's decision after the consult envelope re-gated both dispatches (each answer minted a fresh gate instead of confirming a build). When your re-spec comes back, Gustavo decides whether anything gets dispatched.
+
+What Felix needs back:
+1. The revised spec: procedure name, params (how a conversation is selected — by title search, date range, or list-then-fetch), result shape, and the signed-out detection behavior.
+2. A plain statement of anything in the route above you believe cannot work, with the reason.
+
+— Felix, for Gustavo (re-spec directive on gate req_9d8a49c652ce — NOT a dispatch, 2026-11-09)

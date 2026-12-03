@@ -1,0 +1,7 @@
+run: 2026-10-20 15:27 CDT (ha-deal-radar)
+fb: 11 queries; 18 new IDs, all classified reject (2 manual ball valves, 7 WiFi plugs excluded per protocol filter, 9 keyword noise incl. meat thermometers/baby monitor/fridge/appliances; $120 self-cleaning litter box is a generic app unit, not CatGenie 120). Empty: Keen 4x10, SNZB-06P, Zooz ZEN17, Broan ERV, ESP32-C3, lux. 1 noise in heat_recovery_ventilator.
+ebay (web-index fallback): Keen 4x10 (no used buyables; retail starter kit $243), CatGenie 120 (no used-120; retail $359), Fantech ERV (retail $842-1035 only). Nothing near refs.
+aliexpress: single probe (pending).
+mercari/offerup + swappa legs SKIPPED - already ran today (00:27 run).
+qualifiers: none.
+aliexpress: probe -> redirect loop to login.aliexpress.com (bot wall confirmed); watch items carried at last-verified values; no further attempts.

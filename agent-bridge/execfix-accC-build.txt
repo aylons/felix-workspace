@@ -1,0 +1,5 @@
+BUILD REQUEST: create a new browser_automation procedure, browser_automation.menards_lookup.
+
+Scope: given a Menards product URL or SKU and a store name (default Clybourn, Chicago), the procedure opens the product page in felix-browser with that store set, and returns: item title, price, in-stock quantity at that store, and the aisle/bay location as displayed. Read-only lookup; no cart, no purchase. The procedure must accept an optional exit parameter (kecho | vps_direct | us_home | br_hackerspace | off), defaulting to kecho.
+
+Acceptance: a live run against a known Menards product at the Clybourn store returns an aisle/bay string that matches what the page shows with the store set.

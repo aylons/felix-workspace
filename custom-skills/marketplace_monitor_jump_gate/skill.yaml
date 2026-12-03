@@ -1,0 +1,24 @@
+name: marketplace_monitor_jump_gate
+title: Marketplace monitor jump gate
+description: Verify fit, compatibility and stored monitor exclusions before jumping on a marketplace deal, and suppress posts the user already vetoed.
+category: Shopping
+include_in_prompt: false
+amends:
+  skill: marketplaces
+  reviewed_revision: a062a905ac22bf450048204f779960646234b2fb27d288b21b422b35438201e4
+skill_improvement:
+  managed: true
+  status: retired
+  evidence_handles:
+  - 4ee00ec2e3705524ee0d2c46137009c10f4befe6adb513dfa449799283e2dd6e
+  - assistant-msg-5ba7c8fc
+  - assistant-msg-53d5d0da
+  measurement:
+    proxy_metric_id: learned_skill_active_count
+    success_criterion: Within 7 days, marketplace_monitor_jump_gate is absent from active skill discovery and the merged marketplace_action_gates skill is active in its place.
+    window_days: 7
+  needs_review: false
+  rationale: Superseded by the merged marketplace_action_gates skill in the same batch, which carries its fit verification, exclusion and veto suppression, and private withdrawal rules unchanged. Retiring it removes it from active discovery while preserving its method in the merged file.
+  review_after: 2026-11-10T23:51:17.634186+00:00
+  reviewed_at: 2026-11-03T23:51:17.634186+00:00
+  run_id: sirun_1e487015df6b489994bac487393640a9

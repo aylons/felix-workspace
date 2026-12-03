@@ -1,0 +1,35 @@
+---
+display_name: Jonathan
+first_name: Jonathan
+summary: "OfferUp buyer for Gustavo's Pixel Watch 3; accepted the $95 minimum on Nov 5 — reply sent proposing 7:30 PM that night at Argyle & Kenmore, awaiting his confirmation."
+---
+
+# Jonathan
+
+## Facts
+- OfferUp contact who messaged on 2026-11-03 at 1:41 PM asking "Is this still available?" about Gustavo's Google Pixel Watch 3 41mm LTE listing, priced at $100 (memory/2026-11-04.md#L306).
+- As of the morning brief on 2026-11-04, no reply had been sent to him in the thread (memory/2026-11-04.md#L306).
+- 2026-11-04 23:44: Jonathan offered $80 for the watch and asked about availability "tomorrow" (memory/2026-11-05.md#L243; memory/2026-11-05.md#L251).
+- 2026-11-05: Gustavo set his floor — the $100 list is his firm posture and he can wait, Jonathan's $80 offer is way too low, he will not sell at $90, and $95 is the minimum he will concede to (memory/2026-11-05.md#L251; memory/2026-11-05.md#L268).
+- 2026-11-05: Felix replied to Jonathan conveying the $95 minimum (memory/2026-11-05.md#L251).
+- Works in Wicker Park and gets off work at 7:00 PM (message:assistant-msg-cc1d3d22-d634-43cd-8bc4-0fd2ccc35fa0).
+- 2026-11-05 at 1:58 PM: Jonathan accepted $95 for the Pixel Watch and said he can stop by after work that day; he needed the time and place confirmed (message:assistant-msg-148a5bbe-3fa7-73d0-0f0e-e90e28366627).
+- Last spoke: 2026-11-05, about Jonathan accepting $95 and the proposed 7:30 PM meeting that night.
+
+## History
+- 2026-11-03: Jonathan inquired via OfferUp whether the Google Pixel Watch 3 41mm LTE listed at $100 was still available (memory/2026-11-04.md#L306).
+- 2026-11-04: At Gustavo's instruction ("Send the offer up thing", message:e6a8c02f-826d-401c-b65b-6fb989f0f190), Felix sent the pending OfferUp reply confirming the watch is still available at $100 firm, with pickup in Uptown near Argyle & Kenmore, and asking when he would like to come by (memory/2026-11-04.md#L357; message:assistant-msg-a887240a-af2d-4cae-84b4-ad70e81f398a).
+- 2026-11-04 23:44: Jonathan came back offering $80 and asking about availability the next day (memory/2026-11-05.md#L243).
+- 2026-11-05: Gustavo declined the $80 offer and set a $95 minimum; Felix replied with that minimum, and the marketplace watcher item for Jonathan was closed as already handled (memory/2026-11-05.md#L251; message:assistant-msg-18aed434-3a81-8f6c-da83-59f44532b3dc).
+- 2026-11-05: Jonathan accepted the $95 price at 1:58 PM and said he could stop by after work (message:assistant-msg-148a5bbe-3fa7-73d0-0f0e-e90e28366627). At Gustavo's instruction (message:d338edf4-a9d9-470c-88cd-095663a99aa2), Felix sent and verified a reply in the OfferUp thread confirming $95 and proposing Argyle & Kenmore at 7:30 PM that night (message:assistant-msg-cc1d3d22-d634-43cd-8bc4-0fd2ccc35fa0).
+
+## The relationship
+- Purely a transactional marketplace contact; the user has named no relationship, so none is stated.
+
+## In common
+
+## Open threads
+- [ ] Pixel Watch 3 sale at the agreed $95: Jonathan accepted on 2026-11-05; a reply was sent proposing 7:30 PM on 2026-11-05 at Argyle & Kenmore in Uptown, and his confirmation of that time and place was still pending (message:assistant-msg-cc1d3d22-d634-43cd-8bc4-0fd2ccc35fa0).
+- [ ] Factory reset and unpair the Pixel Watch 3 before Jonathan arrives, so it is clean for handoff (message:assistant-msg-148a5bbe-3fa7-73d0-0f0e-e90e28366627).
+
+## Strengthening

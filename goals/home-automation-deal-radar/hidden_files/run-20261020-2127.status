@@ -1,0 +1,7 @@
+run: 2026-10-20 21:27 CDT (ha-deal-radar)
+fb: 15 queries, 6 new IDs, all classified reject (Audi A6 for door; disco ball motor for valve; house for vent4x10; 3 label-printer listings — PERIPAGE BT $20, KIDS BT $20, Epson desktop $150 — hunt closed post PT-210 buy). ERV rotation "Panasonic ERV": 0 listings. 0 in keen/lux/snzb06p/mmwave/plugs/probes/puck/zen17/esp32/catgenie buckets.
+ebay (web-index fallback, rotation "Fantech ERV"): dryer-booster noise only for Fantech; Keen 4x10 = forum threads, no buyable used units. Nothing near refs.
+aliexpress: single probe -> 302 redirect (bot wall confirmed); watch items carried at last-verified values; no further attempts.
+mercari/offerup + swappa legs SKIPPED - already ran today (00:27 run).
+qualifiers: none.
+seen: ids 99 -> 105 (backup ha-radar-seen.json.bak-20261020-2127). Raw FB: hidden_files/fb-20261020-2127/.

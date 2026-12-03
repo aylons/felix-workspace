@@ -1,0 +1,2 @@
+Beat: tracking
+Angle: Open-loop check in Gmail: look for replies from Junhui Luo (Glenview $60 used Homegear 110" motorized screen, planned 2026-09-25 pickup) on motor condition, surface wrinkles/stains, and remote, and from Andy Todd (Chicago $50 Facebook Marketplace unit) on availability and 16:9 aspect confirmation. File only new replies and what still needs Gustavo's approval before he drives.

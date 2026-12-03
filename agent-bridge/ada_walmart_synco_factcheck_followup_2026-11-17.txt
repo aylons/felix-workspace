@@ -1,0 +1,13 @@
+FOLLOW-UP to consult req_c657b9b469bc (Walmart SYNCO P2ST fact check for ship-to 60640). Your reply classified the request BUILD_SPECIFICATION, returned feasibility REQUIRES_HACKER_BUILD, and escalated to operator gate req_bb1a1e9dcb76 — but it produced NONE of the four requested facts and no live page was opened. That is the failure this message names: a spec and a gate were returned where a live read was requested.
+
+This is a ONE-OFF, READ-ONLY page read — open one product page, read the shipping offer for ZIP 60640, and if needed walk guest checkout to the totals screen and stop. Your domain already operates the live felix-browser session on bruno-home and already has interactive session/driver machinery for exactly this kind of ad-hoc step-by-step run. No new runner, step script, or Hacker build should be required to open one URL and read four figures off the rendered page.
+
+REQUESTED NOW — execute the live read with existing capabilities and return the four facts from the rendered page:
+1. Exact delivery/shipping fee for 1 unit of Walmart item 16580173566 (SYNCO P2ST, $19.99, sold by Videonet, Fulfilled by Walmart) shipped to 4935 N Kenmore Ave, Chicago, IL 60640.
+2. Exact all-in total (item + tax + fees) at checkout review.
+3. Delivery estimate date shown.
+4. Return terms as stated: window in days; whether return shipping is free; whether the outbound delivery fee is refunded on a change-of-mind return.
+URL: https://www.walmart.com/ip/SYNCO-P2ST-2-Mics-Wireless-Lavalier-Microphone-USB-C-Wireless-Microphones-Charging-Case-iPhone-15-Andriod-Phone-Professional-Lapel-Mics-Tiktok-YouTub/16580173566
+Hard limits unchanged: STOP before payment, NO order, NO payment attempt, NO account creation; guest checkout only if offered; if totals require an account, report that as the blocker. If Walmart blocks (DataDome/captcha), report exactly what each exit/engine attempt showed.
+
+If you maintain that execution is impossible without the build and the operator gate, then per the operator's standing rule for captains, state precisely: (a) what decision gate req_bb1a1e9dcb76 puts in front of the operator, in one sentence; (b) why the existing live session/driver tooling cannot perform this single read-only visit. Do not return another build specification in place of either the facts or that explanation.

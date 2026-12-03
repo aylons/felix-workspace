@@ -1,0 +1,38 @@
+TOOL REQUEST — browser_automation.liveit.* procedures (per the standing Ada tool-request pattern, 2026-11-13)
+
+FROM: felix (requester and acceptance tester)
+FOR: Ada Lovelace, browser_automation captain
+REPLY EXPECTATION (standing rule): a substantive first reply — your assessment of the work plus how long it should take — within minutes, not hours. If you judge this needs Gustavo's input, say promptly and exactly what decision is needed instead of queueing silently.
+
+WHY
+LiveIt (app.liveit.me, formerly Journal It!) is Gustavo's journaling app. He holds a lifetime license and has asked Felix to keep a daily log of what he actually did and get it into LiveIt. LiveIt has NO API: the developer (Hai Nguyen, u/thuongthoi056 on r/liveitapp) confirmed "No API yet" directly to Gustavo on 2026-11-10, with an MCP server only planned for v11.1. Until that ships, a browser_automation procedure driving the web app is the integration. Felix already proved the manual path works end-to-end today (ground truth below) — the point of this request is to make it a callable, reliable procedure instead of repeated hand-driving.
+
+PROCEDURES REQUESTED
+1. liveit.add_entry {date: "YYYY-MM-DD", text: string, title?: string, exit?: selectable exit point}
+   - Opens app.liveit.me in the felix-browser profile on bruno-home, signed in via Google OAuth as aylons@gmail.com.
+   - Dedup first: read that date's timeline entries; if an entry with identical text already exists, return it instead of creating a duplicate.
+   - Create path (verified manually 2026-11-16): Timeline -> date's + menu -> "Timeline item" / "Add to timeline" -> set the date via the calendar picker -> "Quick entry" (or titled Entry when title is given) -> paste text -> save.
+   - Returns compact JSON: {ok: true, date, displayed_time} or a blocked object (below).
+2. liveit.read_timeline {from: "YYYY-MM-DD", to: "YYYY-MM-DD", exit?}
+   - Returns compact JSON list of timeline items in range: [{date, type, title?, text}].
+3. liveit.account_status {exit?}
+   - Returns {signed_in_as, plan_tier_shown, timeline_item_count}. Health-check only.
+
+HARD RULES
+- Every procedure offers a selectable exit point, kecho as the first/default option (standing rule for all Ada procedures).
+- If the Google session is absent or any login/block wall appears, return {"blocked": true, "reason": "needs_signin" | "blocked"} — NEVER enter a password, NEVER simulate a result, NEVER guess content.
+- Read/write the journal ONLY. Never change account settings, never delete anything, never touch subscription/upgrade/promo surfaces. (Known state: the account's Manage-subscription page currently shows "Free" although Gustavo holds a lifetime license — report the tier in account_status, do not attempt to fix it.)
+- Mutations behind an explicit confirm gate where your framework requires one; add_entry with dedup is idempotent by design.
+
+GROUND TRUTH (verified live by Felix, 2026-11-16 ~16:25 CST)
+- Sign-in: Google OAuth as aylons@gmail.com; consent noted "LiveIt already has some access" (pre-existing account). Session persisted across a page reload.
+- Pre-existing timeline content is only starter material: Entry "Welcome to Your New Life Companion" (Mar 2), Outline note "Journal it! outline" (Mar 2), Whiteboard "Visual Guide" (Jul 13). One goal "Build journaling habit", one project "Lose 20 poun…", areas Work/Health/Finance/Family/Relationships. Tasks/Habits/Inbox empty.
+- Felix created exactly one real entry today via the manual flow: date Mon Nov 16, 2026, displayed "Mon, Nov 16 – 4:25 PM", type Entry, NO title, text beginning "Monday, Nov 16 — Dropped Leo at school (AMA). Tony's Fresh Market: bought 3 lb of ground beef…" and ending "…organizing block floats to tonight." It sits at the top of the Home Timeline and survived a reload.
+- Known quirk: a "Sync issue" dialog may appear on sign-in ("Unable to sync external calendars: Google Calendar access blocked by organization") — dismiss it; it does not block journaling.
+
+ACCEPTANCE (Felix runs these live, never simulated)
+- A1: liveit.read_timeline {from: 2026-11-16, to: 2026-11-16} returns exactly the one Nov 16 entry above, text matching the anchors.
+- A2: liveit.account_status returns signed_in_as aylons@gmail.com and plan_tier_shown "Free" (the current true value).
+- A3: Felix supplies a fresh day's text at test time; liveit.add_entry lands it on the correct date, visible in read_timeline; a second identical add_entry call returns the same entry without duplicating it.
+
+Please reply with your assessment + estimated build time, or the exact decision you need.

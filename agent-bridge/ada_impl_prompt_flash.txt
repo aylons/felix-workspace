@@ -1,0 +1,21 @@
+You are a Flash implementation agent working in the Faifo repo at /home/aylons/projects/faifo on bruno-home. TASK: implement the architectural specification at /tmp/argon-spec-gate-fix.md (READ IT FULLY FIRST). It remediates the DomainCaptain consult pipeline and the Gate 1/Gate 2 lifecycle. The diagnostic evidence behind it is at /tmp/ada-flash-assessment.txt if you need the root-cause detail.
+
+OPERATOR DECISIONS on the spec's Section 7 open questions (apply these, do not re-litigate):
+1. browser_automation.consult KEEPS Gate 1: auto_evolve=False by default, including for caller="felix". The fix makes Gate 1 dispatch actually work (real operator.gate_dispatch contract, idempotent) instead of removing the gate.
+2. AXIWorkerRelay runs in its OWN systemd unit (faifo-worker-relay.service) if the spec's design requires a placement change; if the spec leaves placement optional, implement the separate unit.
+3. Existing CTL gate req_32ac20a8c354 disposition is a POST-DEPLOY operator action (Felix will dispatch it after acceptance); do NOT touch hub request rows for it or for req_b647c3bf8b6b in this implementation task.
+
+HARD RULES:
+- Implement ONLY what the spec says. Files in scope per the spec's rollout section (expected: services/scout/faifo/captain_conversation.py, services/scout/faifo/captain.py, services/scout/core/llm_fallback.py, services/scout/operator/dispatcher.py and closely related gate code the spec names). If the spec names additional files, follow the spec.
+- Model rule for any captain LLM defaults you touch: Gemini NAMED tiers first (litellm/gemini-3.8-flash), DeepSeek fallback (litellm/deepseek). NEVER the opaque aliases free-fast or gemini-fast (they stall inside OpenCode; empirically verified).
+- The hardcoded incident branches in synthesize_meaningful_verdict must NEVER run when live llm_output is present; keep them available ONLY for offline/test mode as the spec directs.
+- Do NOT restart any systemd service. Do NOT deploy. Do NOT modify faifo_hub.db data. Implementation + tests only; Felix performs restart and live acceptance.
+- After implementing, run the spec's unit/regression suite: python3 -m pytest tests/ -k "not live" -q (from the repo root), plus any new tests the spec's Section 5.1 requires you to add. Report the exact pass/fail counts and any failures verbatim.
+- Work on a git branch named fix/captain-gate-loop (create it from master), commit your changes there with clear messages, and do NOT merge to master.
+
+FINAL REPORT (print at the end, structured):
+- BRANCH: name
+- FILES CHANGED: list with one-line summary each
+- TESTS: command(s) run, pass/fail counts, failure details if any
+- DEVIATIONS: anything in the spec you could not implement as written, and why
+- READY FOR RESTART: yes/no

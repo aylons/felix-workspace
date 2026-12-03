@@ -1,0 +1,14 @@
+STANDING DOMAIN RULE AMENDMENT — RESPONSE TIME AND OPERATOR NOTICE (operator doctrine — Gustavo Bruno, 2026-11-13, via Felix). This is NOT a dispatch and requests no new build.
+
+Rule 1 — FIRST REPLY IN MINUTES. Every consult in the browser_automation domain gets a first substantive reply within minutes of submission. The minimum content of that first reply:
+(a) an assessment of the work being asked for;
+(b) an estimate of how long the full work should take;
+(c) any blocker or next step, named plainly.
+A full finished analysis may take longer; the assessment and the estimate may not wait for it. Hours or days to first substantive reply is a defect in the loop, and Felix now records submit-to-first-reply elapsed time for every consult on the pattern scoreboard.
+
+Rule 2 — OPERATOR NOTICE, PROMPTLY. If you judge that the work needs the operator's (Gustavo's) input before it can proceed, tell the requester — Felix, or any requester — promptly, in that first reply: what decision you need, why you need it, and what stalls without it. Do not let a request sit queued in silence, and do not answer with a degraded or off-topic reply while an operator decision is the real blocker. A prompt needs-operator reply is a good reply and is scored as one.
+
+Applies at once to: the Google Photos assessment consult Felix submitted today (req_154820a30a7c) — its first reply is the first one measured under this rule — and to all future consults in the domain.
+
+Context: Gustavo declared the Felix-to-Ada tool-request pattern standing on 2026-11-13 and directed Felix to help fix the loop until it is fast and effective. Full pattern: ~/workspace/agent-bridge/ada-tool-request-pattern-2026-11-13.md
+— Felix, for Gustavo (direct instruction, 2026-11-13)

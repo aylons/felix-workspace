@@ -1,0 +1,14 @@
+{
+  "http_status": 200,
+  "result": {
+    "id": "ssl",
+    "value": "full",
+    "modified_on": null,
+    "certificate_status": "active",
+    "validation_errors": [],
+    "editable": true
+  },
+  "success": true,
+  "errors": [],
+  "messages": []
+}

@@ -1,0 +1,163 @@
+#+TITLE: saopaulo — revised split (Gustavo's correction, 2026-11-30)
+#+DATE: 2026-11-30
+#+AUTHOR: Félix, revised after Gustavo rejected the 2026-11-25 proposal
+
+* Why this revision exists
+Gustavo rejected the Nov 25 split proposal: too many VMs, too rigid.
+His principle: the divisions are PRACTICAL divisions to aid managing
+resources, not strict containerization by functionality. Functions
+share machines; isolation inside a machine is a user/permissions
+matter. Occasional-use work (his example: Regis GPU jobs) does not get
+its own machine or ramp-up infrastructure — it runs inside the same
+VM as the related work, mostly idle.
+
+The Nov 25 proposal's error started in Félix's inventory framing:
+"which guest owns each workload" invited one-box-per-function.
+
+* The revised division — three VMs, divided by hardware/resource shape
+1. VM 202 butanta — the seat. Desktop, K600 + DisplayLink display
+   stack, Fenvi BT, clients for reaching everything else. Nothing
+   else installed. Fixed 8 GB (pinned by passthrough regardless);
+   P-core affinity so the seat never stutters.
+2. VM 200 aiservices — the GPU box. Everything that needs the
+   RTX 3060 or serves AI APIs: Whisper / Ollama / Piper 24/7, LoRA
+   training, Regis GPU jobs, GPU batch generally. Regis jobs run as
+   a restricted user (or plain container) inside this same VM, with
+   no access to Gustavo's data directories — user-level isolation,
+   no separate machine, no lease/queue system. Batch jobs run one at
+   a time via a trivial guard (lockfile + Ollama unload via API),
+   nice'd below the always-on services. The VM is already on 24/7;
+   nothing ramps up for occasional jobs.
+3. VM 201 android-dev — the dev/batch box. Android SDK, AVD
+   emulator, adb, Pixel harvests (dedicated labeled physical USB
+   port), plus general dev and batch work — including the
+   writing-style corpus build, which sits next to the harvests it
+   consumes. RAM sized from measurement; ballooned so it shrinks
+   when idle.
+4. CTs unchanged: 101 frigate, 103 jellyfin, 104 dropbox,
+   105 jobsearch keep running as-is. CT 102 eufy stays stopped until
+   Gustavo says retire it (costs nothing stopped).
+
+* Resource handling
+- Measure first: a few days of real per-guest RAM/CPU telemetry
+  before any cap is set. Caps come from observation, not a table.
+- Only hard numbers: the pinned floor — two passthrough VMs (8 + 8)
+  plus host (~2.5 GB) = ~18.5 GB of the 32 GB; the rest is shared.
+- cpuunits weights instead of a cpuset matrix; pin only the seat.
+
+* Dropped from the Nov 25 proposal
+- CT 106 workbench (no new container for the corpus)
+- The pueue/gpu-lease queue build and ephemeral Regis containers
+- The per-container cpuset matrix
+- The 7-phase migration program (replaced by: measure, then small
+  independent changes, each done when convenient)
+
+* Kept from the Nov 25 proposal (facts, not structure)
+- The RAM audit: the host is oversubscribed on paper (~33–36 GB of
+  demand vs 32 GB) because passthrough VMs pin their RAM.
+- Pixel passthrough by physical port, never VID:PID; never plug the
+  Pixel into the Wavlink dock; the dock's downstream USB ports do
+  not follow the DisplayLink chip (verify HID path once).
+- The RTX 3060 host-driver caution: if the 3060 is held by a live
+  host nvidia driver, do not force-unbind remotely (no-reboot rule).
+- Phase 0 survives only as a read-only measurement pass.
+
+* Status
+NOT approved yet — presented to Gustavo 2026-11-30 in the side chat
+"Saopaulo split — butanta as pure thin client". Nothing placed or
+moved until he approves.
+
+* Revision 2 — same day: merge the compute VMs (Gustavo)
+Gustavo pushed further: the Android platform and the AI machine do
+not need to be different VMs either. His argument: the jobs are
+independent and crest at different times; the AI services can pause
+or slow for the seconds an AVD needs; Android dev does not require
+resetting the machine (the emulator is a process, not a guest
+reboot); occasional slowdown of the online services is acceptable.
+Félix conceded: the restart-domain argument was overstated, and
+cooperative scheduling inside one guest (nice/cgroup weights,
+Ollama's own keep-alive unload) covers the crest problem.
+
+DIVISION v3 — two VMs + the existing CTs:
+1. VM 202 butanta — the seat (unchanged; hardware-shaped: its own
+   GPU + display stack, and the one box whose interactivity is the
+   product).
+2. ONE compute VM (VM 200, absorbing VM 201's role) — RTX 3060
+   services (Whisper/Ollama/Piper), LoRA training, Regis jobs
+   (restricted user), Android SDK + AVD emulator + adb, Pixel
+   harvests (labeled physical USB port moves to this VM), corpus
+   build and general batch. Organized internally by users,
+   directories and scheduling weights — not by guests.
+3. CTs unchanged (101/103/104/105; 102 stopped).
+
+Remaining real cost, stated honestly: the merged VM's RAM is all
+pinned (VFIO), so it must be sized for services + dev peak and that
+memory never floats. Starting point ~12 GB, settled by the
+measurement pass. VM 201 is retired once its roles have moved.
+
+Status: v3 presented to Gustavo 2026-11-30, awaiting his approval.
+Supersedes the three-VM division above.
+
+* Revision 3 — same day: the CT assortment (Gustavo)
+Gustavo questioned the containers: the assortment (frigate,
+jellyfin, dropbox, jobsearch) accreted one-service-per-container —
+the same habit as the rejected VM split, one layer down. His
+specific instinct: Dropbox feels like it belongs inside a VM, even
+in butanta; running it in a CT feels "closer to bare metal" than a
+user-identity sync service should be.
+Félix's answer: the instinct is right, the destination is the
+compute VM, not the seat. The seat is disposable and rebootable at
+his whim; a sync service other work depends on must not inherit the
+seat's downtime. Inside VM 200 the daemon gets a full VM boundary,
+stays up 24/7, and sits next to its consumers; butanta still reads
+the files over the network, which is all the seat ever needed.
+Sorting rule that falls out of his principle: CTs are for
+infrastructure daemons that want device proximity (frigate —
+/dev/dri decode/detection; jellyfin — iGPU transcoding).
+Identity/workload services (dropbox, jobsearch) fold into the
+compute VM as users/services. CT 104 retired if he approves the
+move; CT 105 jobsearch is the same shape — his call whether it
+folds too.
+Status: presented 2026-11-30, folded into the v3 decision.
+
+* Revision 4 — same day: Dropbox does not live on saopaulo at all
+Gustavo asked whether Dropbox should stay on saopaulo at all, or go
+to kecho — likely thanglong (the libvirt VM inside kecho that runs
+Paperless-ngx). Félix checked CT 104 live before answering:
+- /mnt/bulk/dropbox is 4.0K — EMPTY. rclone has NO remotes
+  configured; no sync/mount service runs in the CT. The one-time
+  OAuth authorize from the 2026-11-10 staging never happened.
+- So CT 104 is not a running service to relocate; it is a staged,
+  never-activated plan for a bulk-sync need that never materialized.
+- The Dropbox integration that actually exists and works is
+  thanglong's: scanner -> Dropbox /Scanner -> Paperless ingest,
+  verified live 2026-11-18.
+Conclusion presented: retire CT 104 outright (do NOT migrate an
+empty box into campinas); Dropbox stays at the edge in thanglong,
+where it already works. Bulk mirroring, if a real consumer ever
+appears, is a storage decision for saopaulo's bulk drive at that
+time — the data-gravity point, not a sync-point argument.
+Gustavo had already accepted: frigate/jellyfin CTs stay on the host;
+campinas is the workhorse and everything workload goes there
+(throttling is cheap and helps disk-access management).
+Status: consolidated recut presented 2026-11-30, awaiting approval.
+
+* Revision 5 — same day: a second Dropbox in campinas is fine
+Gustavo's resolution of the thanglong-vs-campinas question: keep
+thanglong's working Paperless ingest AND create a second Dropbox
+setup in campinas for the workload side. Félix's contention check:
+no real contention. Dropbox is designed for multi-machine sync.
+Two disciplines only: (1) each client owns its subtree — thanglong
+keeps /Scanner; campinas takes the workload folders — and neither
+two-way-syncs files the other is actively writing (that is the one
+real conflict source); (2) sane rclone poll intervals so the two
+clients stay comfortably under Dropbox API rate limits. On the
+machine: rclone in campinas is light and throttleable (bwlimit /
+ionice); the only shared physical resource is bulk-drive I/O with
+Frigate's recording writes, which are steady and tolerant while
+transfers are bursty. Plumbing bonus: CT 104's host folder
+(/mnt/bulk/dropbox) and its NFS export already exist — a campinas
+rclone can write to the same bulk folder. Only gate: Gustavo's
+one-time OAuth authorize, the step that never happened for CT 104.
+Recut amended accordingly: CT 104 still retired; Dropbox lives in
+thanglong (ingest) and campinas (workload) as separate setups.

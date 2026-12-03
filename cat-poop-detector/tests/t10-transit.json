@@ -1,0 +1,109 @@
+{
+ "baseline": "/home/hatch/workspace/cat-poop-2026-11-28/snaps/1795901919.724621-tjj6aj.jpg",
+ "current": "/home/hatch/workspace/cat-poop-2026-11-28/snaps/1795902044.925472-76vq3l.jpg",
+ "roi_set": "full_frame",
+ "frame": [
+  1080,
+  1920
+ ],
+ "global_median_shift": 2.0,
+ "rois": {
+  "gate_post": {
+   "verdict": "HOLD",
+   "reason": "recent Frigate event overlaps ROI",
+   "events": [
+    {
+     "label": "dog",
+     "sub_label": "Ada",
+     "start": 1795901967.323888,
+     "age_min": 1.5
+    },
+    {
+     "label": "dog",
+     "sub_label": "Symba",
+     "start": 1795901883.531876,
+     "age_min": 2.9
+    }
+   ]
+  },
+  "piano_pedals_right": {
+   "verdict": "HOLD",
+   "reason": "recent Frigate event overlaps ROI",
+   "events": [
+    {
+     "label": "dog",
+     "sub_label": "Ada",
+     "start": 1795902032.73062,
+     "age_min": 0.5
+    },
+    {
+     "label": "dog",
+     "sub_label": "Ada",
+     "start": 1795901967.323888,
+     "age_min": 1.5
+    },
+    {
+     "label": "dog",
+     "sub_label": null,
+     "start": 1795901960.608464,
+     "age_min": 1.7
+    },
+    {
+     "label": "dog",
+     "sub_label": "Ada",
+     "start": 1795901940.396161,
+     "age_min": 2.0
+    },
+    {
+     "label": "dog",
+     "sub_label": null,
+     "start": 1795901922.35713,
+     "age_min": 2.3
+    },
+    {
+     "label": "cat",
+     "sub_label": "Symba",
+     "start": 1795901919.724621,
+     "age_min": 2.3
+    },
+    {
+     "label": "cat",
+     "sub_label": "Symba",
+     "start": 1795901899.322973,
+     "age_min": 2.7
+    },
+    {
+     "label": "dog",
+     "sub_label": "Symba",
+     "start": 1795901897.123519,
+     "age_min": 2.7
+    },
+    {
+     "label": "cat",
+     "sub_label": "Symba",
+     "start": 1795901893.923882,
+     "age_min": 2.8
+    },
+    {
+     "label": "dog",
+     "sub_label": "Symba",
+     "start": 1795901883.531876,
+     "age_min": 2.9
+    }
+   ]
+  },
+  "front_door_purifier": {
+   "verdict": "HOLD",
+   "reason": "recent Frigate event overlaps ROI",
+   "events": [
+    {
+     "label": "cat",
+     "sub_label": "Symba",
+     "start": 1795902044.925472,
+     "age_min": 0.3
+    }
+   ]
+  }
+ },
+ "overall": "CLEAN"
+}

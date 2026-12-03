@@ -1,0 +1,275 @@
+{
+  "project": "Mudroom Enclosure vFINAL Rev A",
+  "summary": "Master Staging, Hardware Bagging & Tool Manifest for Pre-Assembly Kitting",
+  "crew_schedule": {
+    "total_evenings": 5,
+    "solo_hours_est": 11.5,
+    "pairs_windows": [
+      {
+        "window": "Window A",
+        "evening": "Evening 2",
+        "step": 2,
+        "title": "Standoff Wall Ledger (LG)",
+        "duration": "45 min",
+        "role_jimmy": "Hold 1760 mm 2x6 ledger level and plumb against siding standoffs while Gustavo drives 8x 5/16\"x5\" structural lags.",
+        "pre_reqs_solo": "Drill 8x 1\" clearance holes through vinyl siding only (spade bit in reverse); insert EMT sleeves and inject QUAD Max sealant."
+      },
+      {
+        "window": "Window B",
+        "evening": "Evening 2",
+        "step": 3,
+        "title": "Front Header Beam (BM) & Center Post (P5)",
+        "duration": "45 min",
+        "role_jimmy": "Assist lifting and clamping the 1760 mm 2x6 front beam atop front sister posts; steady P5 center post during initial framing angle drive.",
+        "pre_reqs_solo": "Sister posts FP-South and FP-North must be fully fastened and cap notches complete."
+      },
+      {
+        "window": "Window C",
+        "evening": "Evening 4",
+        "step": 7,
+        "title": "Translucent FRP Roof Sheets Overhead",
+        "duration": "60 min",
+        "role_jimmy": "Second set of hands on ladder to guide 2.4 m wind-sail FRP panels onto purlins without cracking or kinking under gust loads.",
+        "pre_reqs_solo": "Pre-drill 3/8\" oversized crest holes on the patio floor; install foam closure strips on all 4 purlin rows; install roof diagonal brace before climbing."
+      },
+      {
+        "window": "Window D",
+        "evening": "Evening 5",
+        "step": 8,
+        "title": "North Wall 2.4 m Corrugated Steel Panels",
+        "duration": "45 min",
+        "role_jimmy": "Hold full-height 29-ga steel sheets tight against North sister posts and roof rafter trim while driving perimeter EPDM screws.",
+        "pre_reqs_solo": "Cut steel sheets to 2419 mm on saw horses; wear cut-resistant gloves."
+      }
+    ],
+    "consolidation_note": "Optional 2-visit plan: If Gustavo finishes sister posts solo before Jimmy arrives, Window A + B merge into one 90-min session. Window C + D can merge into one 105-min session once framing and pre-drilled sheets are staged."
+  },
+  "bags": [
+    {
+      "id": "BAG-1",
+      "bag_number": 1,
+      "name": "Sister Posts & Wood Preservative",
+      "step": 1,
+      "evening": "Evening 1",
+      "crew": "SOLO (Gustavo)",
+      "crew_badge": "SOLO",
+      "summary": "Fastening four 2x4 sister posts to existing 4x4 railing posts below 920 mm handrail.",
+      "fasteners": [
+        "24x 5/16\" x 4\" Structural Screws (SPAX / Grip Fast, 6 per post)",
+        "1x Can PT End-Cut Wood Preservative + Foam Brush / Rag"
+      ],
+      "parts": ["FP-North", "FP-South", "RP-North", "RP-South"],
+      "tools_needed": ["Impact Driver", "5/16\" Hex Nut Driver", "2x Bar / Trigger Clamps", "48\" Spirit Level", "Oscillating Multi-Tool (Cap Notching)"]
+    },
+    {
+      "id": "BAG-2",
+      "bag_number": 2,
+      "name": "Wall Ledger & EMT Standoffs",
+      "step": 2,
+      "evening": "Evening 2",
+      "crew": "PAIRS (Jimmy + Gustavo - Window A)",
+      "crew_badge": "PAIRS",
+      "summary": "Mounting 1760 mm 2x6 ledger board to house header through vinyl siding standoffs.",
+      "fasteners": [
+        "8x 5/16\" x 5\" Heavy-Duty Structural Screws (4 pairs)",
+        "8x 22 mm EMT Conduit Sleeves (standoff spacers)",
+        "16x 5/16\" x 1-1/4\" Galvanized Fender Washers",
+        "1x Cartridge OSI QUAD Max Exterior Sealant"
+      ],
+      "parts": ["LG (2x6 @ 1760 mm)"],
+      "tools_needed": ["Cordless Drill", "1\" Spade Bit (RUN REVERSE)", "Impact Driver + 5/16\" Hex Driver", "Caulking Gun", "48\" Level", "Step Ladder"]
+    },
+    {
+      "id": "BAG-3",
+      "bag_number": 3,
+      "name": "Front Header Beam & Center Post",
+      "step": 3,
+      "evening": "Evening 2",
+      "crew": "PAIRS (Jimmy + Gustavo - Window B)",
+      "crew_badge": "PAIRS",
+      "summary": "Setting front beam BM at z=2000-2140 mm and divider post P5 at x=771-809 mm.",
+      "fasteners": [
+        "4x MiTek MPA1-TZ / Simpson A35Z Framing Angles",
+        "32x #9 x 1-3/8\" LumberLok Hex Head Screws",
+        "1x 5/16\" x 4\" Structural Screw (Top BM -> P5)",
+        "8x #9 x 3\" Exterior Deck Screws"
+      ],
+      "parts": ["BM (2x6 @ 1760 mm)", "P5 (2x4 @ 2140 mm)"],
+      "tools_needed": ["Impact Driver", "1/4\" or 5/16\" Magnetic Nut Driver", "T-25 Torx Bit", "2x Clamps", "Tape Measure"]
+    },
+    {
+      "id": "BAG-4",
+      "bag_number": 4,
+      "name": "Sloped Roof Rafter Ties",
+      "step": 4,
+      "evening": "Evening 3",
+      "crew": "SOLO (Gustavo with support cleat)",
+      "crew_badge": "SOLO",
+      "summary": "Securing four 1496 mm 2x4 rafters across LG and BM at 14.22° slope with hurricane ties.",
+      "fasteners": [
+        "8x MiTek RT7A-TZ Triple-Zinc Hurricane Ties",
+        "80x #9 x 1-3/8\" LumberLok Hex Head Screws"
+      ],
+      "parts": ["RF-1", "RF-2", "RF-3", "RF-4 (2x4 @ 1496 mm)"],
+      "tools_needed": ["Impact Driver + 1/4\" Hex Driver", "Speed Square", "Temporary 1x4 Rest Cleat / Clamps", "Hand Handsaw (Trim rear sisters flush)"]
+    },
+    {
+      "id": "BAG-5",
+      "bag_number": 5,
+      "name": "Side Struts, Mid-Blocking & Bay Brace",
+      "step": 5,
+      "evening": "Evening 3",
+      "crew": "SOLO (Gustavo)",
+      "crew_badge": "SOLO",
+      "summary": "Face-screwing side perimeter struts (z=2050), mid-blocks (z=1411), and ENG-7 diagonal brace.",
+      "fasteners": [
+        "28x #9 x 3\" Exterior Deck Screws (ACQ / G185 coated)"
+      ],
+      "parts": ["ST-North", "ST-South", "SB-North", "SB-South", "FB", "BRACE-BAY (2x4 @ 2438 mm)"],
+      "tools_needed": ["Impact Driver", "T-25 Torx Bit", "Bar Clamps", "Torpedo Level", "Tape Measure"]
+    },
+    {
+      "id": "BAG-6",
+      "bag_number": 6,
+      "name": "Roof Purlins Fasteners",
+      "step": 6,
+      "evening": "Evening 3",
+      "crew": "SOLO (Gustavo)",
+      "crew_badge": "SOLO",
+      "summary": "Fastening four 1x4 purlins flat across rafters at sloped marks 30, 500, 970, and 1430 mm.",
+      "fasteners": [
+        "32x #8 x 2\" SPAX T-Star Exterior Screws (2 per crossing)"
+      ],
+      "parts": ["PU-1", "PU-2", "PU-3", "PU-4 (1x4 @ 1860 mm)"],
+      "tools_needed": ["Impact Driver", "T-20 Bit", "Tape Measure", "Step Ladder"]
+    },
+    {
+      "id": "BAG-7",
+      "bag_number": 7,
+      "name": "FRP Roof Panels, Closures & Drip Edge",
+      "step": 7,
+      "evening": "Evening 4",
+      "crew": "STRICTLY PAIRS (Jimmy + Gustavo - Window C)",
+      "crew_badge": "PAIRS",
+      "summary": "Installing galvanized drip edge flashing, foam closures, and 3x translucent FRP roof sheets.",
+      "fasteners": [
+        "48x #10 x 1-1/2\" EPDM Washer Screws (Fasten on CRESTS ONLY)",
+        "10 ft Galvanized Drip Edge Flashing + EPDM Foam Tape",
+        "4x Packs Closed-Cell Corrugated Wave Foam Closure Strips"
+      ],
+      "parts": ["ROOF-1", "ROOF-2", "ROOF-3 (FRP @ 1536 mm)"],
+      "tools_needed": ["Cordless Drill + 3/8\" Brad Point Bit (Pre-drill on patio)", "Impact Driver + 5/16\" Hex Driver", "Aviation Tin Snips", "2x Step Ladders"]
+    },
+    {
+      "id": "BAG-8",
+      "bag_number": 8,
+      "name": "North Wall Corrugated Steel Diaphragm",
+      "step": 8,
+      "evening": "Evening 5",
+      "crew": "STRICTLY PAIRS (Jimmy + Gustavo - Window D)",
+      "crew_badge": "PAIRS",
+      "summary": "Mounting 2x full-height 29-ga corrugated galvanized steel sheets on North wall (brick side).",
+      "fasteners": [
+        "32x #10 x 1-1/2\" EPDM Hex Washer Screws"
+      ],
+      "parts": ["NORTH-1", "NORTH-2 (29-ga Steel @ 2419 mm)"],
+      "tools_needed": ["Impact Driver + 5/16\" Hex Driver", "Level", "Cut-Resistant Work Gloves (Level 4/5)"]
+    },
+    {
+      "id": "BAG-9",
+      "bag_number": 9,
+      "name": "Nook Battens & Lower Kick Panels",
+      "step": 9,
+      "evening": "Evening 5",
+      "crew": "SOLO (Gustavo with bottom support cleat)",
+      "crew_badge": "SOLO",
+      "summary": "Installing vertical battens BT-1/2 and fastening lower steel kick panels KICK-1, KICK-3, and FRP offcut.",
+      "fasteners": [
+        "6x #9 x 3\" Exterior Deck Screws (Battens)",
+        "28x #10 x 1-1/2\" EPDM Hex Washer Screws"
+      ],
+      "parts": ["BT-1 (1x4 @ 2100)", "BT-2 (1x4 @ 2100)", "KICK-1 (Steel @ 902)", "KICK-3 (Steel @ 902)", "FRP-LOWER (902)"],
+      "tools_needed": ["Impact Driver + 5/16\" Hex & T-25", "Clamps / Temporary Bottom Rest Cleat"]
+    },
+    {
+      "id": "BAG-10",
+      "bag_number": 10,
+      "name": "Upper Daylight FRP Wall Panels",
+      "step": 10,
+      "evening": "Evening 5",
+      "crew": "SOLO (Gustavo - wind < 25 km/h)",
+      "crew_badge": "SOLO",
+      "summary": "Mounting three upper translucent FRP wall panels above 920 mm railing line.",
+      "fasteners": [
+        "24x #10 x 1-1/2\" EPDM Hex Washer Screws (Snug, do not crush corrugation)"
+      ],
+      "parts": ["SOUTH-UPPER-1 (1359 mm)", "SOUTH-UPPER-2 (1359 mm)", "NOOK-UPPER (1220 mm)"],
+      "tools_needed": ["Cordless Drill + 3/8\" Bit", "Impact Driver + 5/16\" Driver", "Temporary 1x4 Ledger Cleat"]
+    },
+    {
+      "id": "BAG-11",
+      "bag_number": 11,
+      "name": "Door Carpentry, Cladding & Hardware Hanging",
+      "step": 11,
+      "evening": "Evening 5",
+      "crew": "SOLO (Gustavo with patio staging & threshold shims)",
+      "crew_badge": "SOLO",
+      "summary": "Assembling 1x4 door frame on flat ground, mounting KICK-2 & DOOR-UPPER, and hanging with 4\" T-hinges & pneumatic closer.",
+      "fasteners": [
+        "40x #8 x 2\" SPAX T-Star Door Frame Screws",
+        "4x #9 x 3\" Deck Screws (HJ spacer to FP-South)",
+        "16x #10 x 1-1/2\" EPDM Screws (Cladding)",
+        "2x 4\" Zinc-Plated Heavy Tee Hinges + Mounting Screws",
+        "1x Pneumatic Storm Door Closer + Wind Chain Kit",
+        "1x Heavy Duty Gate Hook / Padlock Latch"
+      ],
+      "parts": [
+        "HJ (1x4 @ 1980 mm)", "DS-1 (1x4 @ 1980 mm)", "DS-2 (1x4 @ 1980 mm)",
+        "DR-1 (702 mm)", "DR-2 (702 mm)", "DR-3 (702 mm)", "DD (1x4 @ 2100 mm)",
+        "KICK-2 (Steel @ 902 mm)", "DOOR-UPPER (FRP @ 1079 mm)"
+      ],
+      "tools_needed": ["Impact Driver + T-20, T-25, 5/16\"", "Drill Bits", "Threshold Wood Shims", "Tape Measure", "Pencil"]
+    }
+  ],
+  "tools_master": [
+    {
+      "category": "Power Tools",
+      "items": [
+        { "name": "Cordless Impact Driver (18V/20V)", "role": "Primary fastening tool for structural lags, LumberLok screws, and deck screws." },
+        { "name": "Cordless Drill / Driver", "role": "Pre-drilling 3/8\" thermal expansion holes in FRP and 1\" vinyl siding holes." },
+        { "name": "Circular Saw / Miter Saw", "role": "All 100% 90° square cuts across 2x6, 2x4, and 1x4 stock boards." },
+        { "name": "Oscillating Multi-Tool", "role": "Clean plunge notching of existing railing top caps beside the 4x4 posts." },
+        { "name": "Aviation Metal Snips (Straight & Offset)", "role": "Trimming 29-ga corrugated steel sheets, drip edge, and FRP panels." }
+      ]
+    },
+    {
+      "category": "Driver Bits & Hole Cutters",
+      "items": [
+        { "name": "1\" (25 mm) Spade Bit / Hole Saw", "role": "Drilling vinyl siding ONLY. MUST RUN DRILL IN REVERSE to prevent siding shatter." },
+        { "name": "5/16\" (8 mm) Magnetic Hex Nut Driver", "role": "Driving 5/16\" structural screws (Bags 1, 2, 3) and #10 EPDM washer screws (Bags 7-12)." },
+        { "name": "1/4\" Magnetic Hex Nut Driver", "role": "Driving #9 x 1-3/8\" LumberLok screws into hurricane ties and angles (Bags 3, 4)." },
+        { "name": "T-20 & T-25 Torx / Star Drive Bits", "role": "Driving SPAX 2\" purlin/door screws (T-20) and 3\" exterior deck screws (T-25)." },
+        { "name": "3/8\" (9.5 mm) Brad-Point Drill Bit", "role": "Pre-drilling oversized thermal expansion holes in FRP sheets on patio." }
+      ]
+    },
+    {
+      "category": "Layout, Clamping & Support Aids",
+      "items": [
+        { "name": "2x 12\" Heavy-Duty Bar / Trigger Clamps", "role": "ESSENTIAL for solo sister-post alignment, temporary rest cleats, and beam positioning." },
+        { "name": "48\" Spirit Level & 9\" Torpedo Level", "role": "Plumbing sister posts, leveling LG ledger, and setting rafter slope." },
+        { "name": "Speed Square & 25 ft Tape Measure", "role": "Quick 90° layout marks and checking diagonal squareness of portal frame." },
+        { "name": "6 ft A-Frame Stepladder", "role": "Overhead ledger fastening, rafter installation, and roof sheet positioning." },
+        { "name": "Standard Caulking Gun", "role": "Applying continuous bead of OSI QUAD Max sealant behind ledger washers and siding standoffs." },
+        { "name": "Threshold Wood Shims / Scrap 2x4 Spacers", "role": "Supporting door leaf at exact elevation during solo hinge attachment." }
+      ]
+    },
+    {
+      "category": "Personal Protective Equipment (PPE)",
+      "items": [
+        { "name": "Cut-Resistant Work Gloves (ANSI Level 4 or 5)", "role": "MANDATORY when handling sharp cut edges of 29-ga corrugated galvanized steel sheets." },
+        { "name": "Safety Glasses / Eye Protection", "role": "Eye protection while driving overhead fasteners and cutting wood/metal." },
+        { "name": "Dust Mask (N95)", "role": "Respiratory protection when cutting treated lumber (PT) or fiberglass (FRP)." }
+      ]
+    }
+  ]
+}

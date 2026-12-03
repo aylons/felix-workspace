@@ -1,0 +1,8 @@
+eBay leg — 2026-10-23 15:27 CDT run (TOAM/V2 paths deliberately not re-probed: legacy gone per Gustavo 2026-10-19, V2 being phased out — no further investment.)
+
+Web-search index fallback (discovery only; item pages 403 from VM, no verification possible):
+- Keen Home Smart Vent 4x10: NO buyable Keen listings in index — plain 4x10 registers + Quiet Register booster fan (not Keen, not Zigbee). Nothing qualifying.
+- CatGenie 120: NO used-120 eBay hits in index — litter refills, generic auto boxes only. Nothing qualifying.
+- Fantech ERV (ERV rotation this run): NO ERV hits — Fantech DBF110 dryer booster fans ($275–600 new) + ReVent bath fan. Nothing qualifying.
+
+Nothing qualifying on any target. Nothing reportable.

@@ -1,0 +1,35 @@
+{
+ "baseline": "/home/hatch/workspace/cat-poop-2026-11-23-evening/01-before-225415-clean.jpg",
+ "current": "/home/hatch/workspace/cat-poop-2026-11-23-evening/02-symba-crouch-225427.jpg",
+ "roi_set": "crop_test_1800x1000",
+ "frame": [
+  1000,
+  1800
+ ],
+ "global_median_shift": 1.0,
+ "rois": {
+  "front_door_purifier": {
+   "dark_px": 4708,
+   "dark_frac": 0.1437,
+   "cluster_px": 4320,
+   "bbox_px": [
+    48,
+    204,
+    16,
+    68
+   ],
+   "cluster_median_now": 85.0,
+   "cluster_median_base": 119.0,
+   "verdict": "HOLD",
+   "reason": "change too big for a poop (animal / moved object)"
+  },
+  "control_floor": {
+   "dark_px": 0,
+   "dark_frac": 0.0,
+   "cluster_px": 0,
+   "bbox_px": null,
+   "verdict": "CLEAN"
+  }
+ },
+ "overall": "CLEAN"
+}

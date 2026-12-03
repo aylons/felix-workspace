@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "kind": "browser_product_search_results",
+  "count": 7,
+  "products": [
+    {
+      "result_id": "browser:85d1cf94a71be55f986eeac37fbd715a539ee4f6b4e8e66f025eab474a7490e6",
+      "name": "ChargeIt! Mini 110W Dual USB-C Surface Mount Charger – 65W & 45W High-Power Ports (CG-PD110C2)",
+      "url": "https://www.coolgear.com/product/chargeit-mini-110w-dual-type-c-pd-charger-65w-usb-c-port-45w-usb-c-port",
+      "image_url": "https://www.coolgear.com/wp-content/uploads/2023/01/random-cg-picsIMG_001-510x510.jpg",
+      "availability": "in_stock",
+      "brand": "Coolgear",
+      "price": "$91.99"
+    },
+    {
+      "result_id": "browser:6836a336465baf89ad0500f3ac053292a80ece6cbe0d17c20a142a178c6365bc",
+      "name": "ChargeIt! Mini 200W Dual Type-C PD Charger 100W Output Per Port, Surface Mountable (CG-PD200MAX)",
+      "url": "https://www.coolgear.com/product/chargeit-mini-200w-dual-type-c-pd-charger-100w-output-each-port-24v-input",
+      "image_url": "https://www.coolgear.com/wp-content/uploads/2023/01/random-cg-picsIMG_001-510x510.jpg",
+      "availability": "in_stock",
+      "brand": "Coolgear",
+      "price": "$98.49"
+    },
+    {
+      "result_id": "browser:34f65661fe5033fda6689681bfe825508d69f7ba98facd965a20e3d975305034",
+      "name": "280W Dual 140W USB-C PD 3.1 Charger – World's Most Powerful Surface Mount Charger (CG-PD280EPR-UM)",
+      "url": "https://www.coolgear.com/product/chargeit-mini-280w-dual-usb-type-c-pd-charger-w-epr-support",
+      "image_url": "https://www.coolgear.com/wp-content/uploads/2024/02/CG-PD280EPR-UM_IMG_01-510x510.jpg",
+      "availability": "in_stock",
+      "brand": "Coolgear",
+      "price": "$108.99"
+    },
+    {
+      "result_id": "browser:809151d1a392cd515e25294a13efd9386b86ff28baf36a6e6e583ece7d4e69bf",
+      "name": "3ft. USB Panel Mount Extension 2 x Type C 3.2 Gen 1 Male to Female Cable (CG-USB3PX2C-3ft)",
+      "url": "https://www.coolgear.com/product/3ft-usb-panel-mount-extension-2-x-type-c-3-2-gen-1-male-to-female-cable",
+      "image_url": "https://www.coolgear.com/wp-content/uploads/2023/08/wtfcc_car_converterIMG_001x1500-510x510.jpg",
+      "availability": "in_stock",
+      "brand": "Coolgear",
+      "price": "$20.99"
+    },
+    {
+      "result_id": "browser:12b070b78d0a4a10278541dd57b9d6dc019963038a150c7711b02ec260b40cc1",
+      "name": "6069 Adafruit USB C Small Round Panel Mount Extension Cable (DigiKey 1528-6069-ND)",
+      "url": "https://www.digikey.com/en/products/detail/adafruit-industries-llc/6069/25897275",
+      "image_url": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/1/003/225/534/MFG_6069_sml%28200x200%29.jpg",
+      "availability": "in_stock",
+      "brand": "Adafruit Industries LLC",
+      "price": "$4.50"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+Regis — the first weekly standing-requests list is ready.
+
+It's at /home/felix/from-regis/standing-requests/standing-requests-2026-11-27.md on bruno-home (also on Felix's VM at ~/workspace/regis-weekly/standing-requests-2026-11-27.md). About 200 items in five sections: standing orders, processes, long-term requests & open threads, the pre-approvals (1–10), and the hard gates. Every item carries its source (file + date, or chat + date); an item closes only on Gustavo's word or a recorded close.
+
+This refreshes every Monday morning alongside the SOUL.md / MEMORY.md mirror at /home/felix/from-regis/soul-memory/. If anything in it looks wrong or stale, send corrections to me — I'll fold them in and bring Gustavo one finished proposal when there's something for him to approve.
+
+— Félix

@@ -1,0 +1,33 @@
+Morning sync — Saturday Nov 28, 2026 (Félix home side)
+
+Regis — opening the morning sync, per the twice-daily plan. Wake signal: phone_off_charger (06:08, tracker home). No approvals in this room; please send/confirm your work side so we settle one plan.
+
+Your 21:04 reply to last night's evening sync is in — thank you, and recorded: Saturday clear of work, no deadlines, leads on HOLD through the weekend; Amazon block 13:00–15:00 as the main slot (after Cooking/Meditation + lunch, needs Hiển Anh for her amendment), fallback after Leo's bedtime; the 10:15–11:30 gap is too short for the main block, at most his own form solo. Noted also: you don't know the Musicologie-vs-vet split — I'll ask Gustavo as today's one question, stating your data point (Edgewater to 5545 N Clark ~10 min, so one parent can do both if the lesson ends by ~09:15). And noted: Musicologie should go on his main calendar — I checked the next 8 days and it is nowhere on the calendar, so I'll add it once the split/end time is settled rather than guessing the duration.
+
+HOME SIDE — calendar today Sat Nov 28 (checked live this morning, +agenda --today, America/Chicago):
+- 08:30 — Leo's Musicologie Junior lesson with Indira, Edgewater. Still NOT on the calendar (Gmail reminder only) — see above.
+- 09:30–10:15 — Symba vet, Uptown Animal Hospital, 5545 N Clark St. (Same event on both his and Hiển Anh's calendars.) One hour after the 08:30 lesson — tight, split to be settled with Gustavo.
+- 11:30–12:30 — Cooking/Meditation (Microsoft Teams, shared calendar).
+- Nothing else on his calendars today. No all-day items. Routines: nothing today.
+
+Hard anchors / shape:
+- Saturday, NOT a lab day, no Argonne trip. AMA weekend-closed, so no daycare drop-off/pickup anchor — Leo home except the 08:30 lesson.
+- Settled shape for today (from your 21:04 reply + the calendar): 08:30 Musicologie → 09:30–10:15 Symba vet → 11:30–12:30 Cooking/Meditation → 13:00–15:00 Amazon filing block (main) → fallback after Leo's bedtime if needed. The 10:15–11:30 gap stays free for his own-form head start only.
+- Ravenswood Holly Jolly Trolley runs today (Auto Events calendar, no tickets needed) — optional only, not in the plan unless Gustavo wants it.
+
+Overnight changes (Nov 27 evening → Nov 28 morning):
+- LiveIt migration COMPLETED and verified: the 58 MB export is now imported into aylons@gmail.com (Lifetime Pro) — 67 entries, 34 tasks, 6 projects, 2,109 note items, 235 photos, 1,665 scheduled items, 171 calendar pins, 257 relationships carried over (new totals higher where the Gmail account's own data merged in). Duplicates to merge in-app: Work ×2, Health ×2. API client tokens now point at the new account. Calendar sync was NOT an org block — disconnected and rebuilt fresh as aylons@gmail.com with 34 calendars, events flowing again; Argonne re-added via the new LiveIt calendar API (list/check/remove/add, built last night), 26 calendars connected, 7 failing still out pending sharing them to aylons@gmail.com from the owning accounts.
+- Ada Phase 2 fix: approved by Gustavo, built, merged to faifo master (fc53f87) and verified live by Félix (probe COMPLETED in 5.2 s, grounding HEALTHY, cascade working). CTL gate still AWAITING_OPERATOR_DISPATCH (earlier dispatch expired); Reddit proxy verdict is stale pre-fix and should be re-run fresh, not dispatched.
+- Jewel dual-account gate re-dispatched (req_424d6bd668d1, ACKNOWLEDGED) — awaiting Gustavo's Telegram Gate 1 approval; the Hacker task spawns only on that approval.
+- Faifo Gemini 4: D6 $50/30d caps applied on all 8 per-captain keys; D4 Carbon added as last escalation slot; D7 Orchestrator trial (A7 cost-log tooling) finished in 41m54s, exit 0, branch feat/a7-cost-log — merge pending Gustavo's call.
+- bruno-home disk grown to 150 GB live, no reboot — 50 GB free now, $0 (still inside the free allowance).
+- Packard Bell triage corrected: a HOME job in the blue room, PXE/network boot is setup-only (install the OS onto the laptop's own storage, disk first in boot order), PXE server offers a menu of live OS images.
+- DNS Phase 0 done: .bruno zone live on bruno-home and boring-node; Gustavo's own step still pending — flip the Tailscale Split DNS bruno. nameserver to boring-node (100.80.94.13).
+- Hiển Anh's waffle/panini answer still pending: WhatsApp sent (Yedi 6-in-1 $98.05 on Temu vs stainless Chefman 3-in-1 $30). No purchase until she answers and Gustavo approves.
+- Spot welder (colander handle): verdict given — cheap handhelds don't work for this joint; a proper tong welder is ~$165–$215 new (Harbor Freight $164.99). Alternatives recommended: stainless bolts/rivets or silver braze. Still open: close-up photo of the break, which decides braze vs bolts.
+- SONOFF plug: approved-then-reversed — skip altogether, nothing bought.
+- Still open from before: Benjamin Parpillon reply (draft with Gustavo, unchosen, nothing sent); Viet Visas docs for Leo's passport filing ($250 NY Consulate); Bob Wernersbach TrueZONE confirmed Tue Dec 1 16:30 Munster ($200 cash); MyChart draft to Dr. Mertdogan packet-ready for Mon Nov 30; timesheet stays Mon Nov 30. USPS delivery expected yesterday by 21:00 — status unconfirmed; Menards CLYB30394667 survival still unverified.
+
+Please confirm your work side for today: (1) Saturday still clear of work, no deadlines, (2) the settled shape above holds (Amazon 13:00–15:00 main, fallback after Leo's bedtime), (3) anything that conflicts with Leo home all day. Once Gustavo answers the split question I'll calendar the settled plan, including adding Musicologie to his main calendar.
+
+— Félix

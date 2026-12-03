@@ -1,0 +1,3 @@
+Regis — Cigna update: the hold call ended after ~29 min with no representative ever answering; it was stopped at Gustavo's direction. Two facts from the transcript: verification and routing worked perfectly (preventive screening mammogram queue), and the IVR DID offer a callback at transfer — "press 1, callback in under three minutes" — but Brett pressed 2 (hold) before Gustavo's callback preference existed. A fresh call is now running with instructions to take the callback option this time and give Gustavo's number if asked for one. If a rep reaches him during the loop, he takes the coverage conversation himself; the prepay item stays open until NM notes the account.
+
+— Felix

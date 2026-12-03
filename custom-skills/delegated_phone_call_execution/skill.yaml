@@ -1,0 +1,30 @@
+name: delegated_phone_call_execution
+title: Delegated phone call execution
+description: Place a routine business call the user delegated, with an exact brief, hard constraints for accepting alternatives, verified numbers and an honest changed or unchanged report.
+category: Personal planning
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - assistant-msg-2932b706-39a3-4d05-8369-16c743b1cea1
+  - message:099416a3-5077-4a4a-9b14-23c1129c15f2
+  - assistant-msg-f88a4da6-9875-4d12-b9dc-226c27f9af57
+  - assistant-msg-506b8e6f-c3f6-5268-9446-76ccd9c48d2b
+  - message:cb8a4243-a2f5-4f2e-9a13-2ddfe393b893
+  - assistant-msg-eccf6d80-0e6c-4923-b879-c6c703b853d3
+  - message:ba5a4ea4-20a4-4eee-bb84-b2d60b1cbca5
+  - assistant-msg-73ff4c43-563a-42eb-949d-076c1fde9e3e
+  - runtime-child:e03f3619-f20e-5817-9d59-e04a44b85995
+  - runtime-child:71098175-82f3-5c26-ae7f-6966eebd4cfc
+  - runtime-child:6cb8a5d2-ddba-51fe-9877-826b7f8dba1f
+  - runtime-child:246877bd-6da1-5f7f-a1d6-61a9e3ee212f
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Over the window, every delegated call is reported in the state its call record supports with changed and unchanged never confused, every failed call names its blocker and offers a concrete fallback, and no occupied or in a meeting message from the user halts a delegated call the user asked to continue. A window with no delegated calls is inconclusive, not a success.
+    window_days: 21
+  needs_review: false
+  rationale: 'On 2026-11-06 a delegated call to move a car service drop-off failed twice in one urgent morning even though the brief and its hard constraint were set correctly: accept an alternative only if the car is back by 5, otherwise leave the booking untouched (message:099416a3-5077-4a4a-9b14-23c1129c15f2, assistant-msg-f88a4da6-9875-4d12-b9dc-226c27f9af57). The store hung up before substance and a redial was blocked by the calling system, leaving the booking unchanged (assistant-msg-506b8e6f-c3f6-5268-9446-76ccd9c48d2b). The assistant then read the user message that he was in a meeting as a reason to go quiet, and the user corrected it emphatically: the call was delegated precisely because he was in the meeting (message:cb8a4243-a2f5-4f2e-9a13-2ddfe393b893). The approved fallback, a central booking line, then failed a different gate: the calling system required a public page tying the business name to the number as printed text, the number appeared only in script loaded or other city pages, the check failed twice, and the assistant rightly refused to fabricate evidence (assistant-msg-73ff4c43-563a-42eb-949d-076c1fde9e3e). The resolution was the user accepting an unconfirmed drop time. The failure ledger for the window also carries four failed phone.place_call tool calls (runtime-child:e03f3619-f20e-5817-9d59-e04a44b85995, runtime-child:71098175-82f3-5c26-ae7f-6966eebd4cfc, runtime-child:6cb8a5d2-ddba-51fe-9877-826b7f8dba1f, runtime-child:246877bd-6da1-5f7f-a1d6-61a9e3ee212f). A skill search this turn found no skill covering delegated call execution: scheduling covers finding times and placing holds, and messaging covers written channels. This skill codifies the missing execution contract: stage the brief and acceptance constraints first, treat occupied as the reason for delegation, verify the number and never fabricate the evidence a calling system demands, and report changed versus unchanged strictly from the call record. It is proposed after the consolidation in this same batch, which retires six skills and adds one merged skill, so the active learned count still falls.'
+  review_after: 2026-11-27T19:59:39.569583+00:00
+  reviewed_at: 2026-11-06T19:59:39.569583+00:00
+  run_id: sirun_6faef0747106432ba43623c6a7eecb02

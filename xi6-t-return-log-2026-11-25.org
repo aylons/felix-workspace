@@ -1,0 +1,105 @@
+#+TITLE: Xfinity Xi6-T — return / activation attempt log
+#+DATE: Recorded 2026-11-25, from Gustavo's account of events
+
+* Device
+- Xfinity Xi6-T, Model TX061AEI
+- SN: TM10251X2704
+- Device MAC: F8:3B:1D:2D:A5:9F
+- Input: 5 V / 3 A (USB-C)
+- Label: "PROPERTY OF COMCAST. NOT FOR RESALE."
+- Condition: brand new, NEVER used, NEVER activated on any account.
+  Gustavo, 2026-11-25: the box was opened for the FIRST time ever on
+  2026-11-25, to take these photos. He had always assumed it was a
+  modem; it is a TV streaming box. USB-C cable and HDMI cable were in
+  the box (known to him from a manifest on the outside of the box).
+  The Xi6-T in the photos IS the device the tenants at the wrong
+  address handed to him — that is all he knows of its provenance
+  firsthand.
+
+* Gustavo's Naperville address (his only one there)
+- 865 Benedetti Dr, Apt 205, Naperville, IL 60563.
+  Corroborated in his mail by: Ventra order receipts (billing/shipping
+  address on file, repeatedly, 2024-2026), I-PASS auto-replenishment
+  notices (2024), a City of Naperville move-in/move-out request
+  (2022-12-08), and Windscape (the apartment complex) lease/move-out
+  mail (Dec 2022, forwarding to 3220 N Halsted, Chicago).
+- CONTRAST: the Xfinity Flex shipment email (2022-07-01) shows the
+  shipping address as "875 BENEDETTI DR, NAPERVILLE, IL 60563" — wrong
+  street number (875, not 865) and NO apartment number. That is the
+  wrong address, in Comcast's own writing, in his own mailbox.
+
+* History (Gustavo's account, 2026-11-25 — origin story FUZZY, his word)
+- Gustavo's reconstruction, details uncertain: the account was sold by
+  phone when he was moving to his old apartment in Naperville, and
+  Comcast recorded his address wrong. Paperless billing meant he did
+  not notice for over a year. One day his internet stopped; Comcast
+  insisted it was working at "his" address. A neighbour in a different
+  building of the complex called him — his phone number was on a
+  package delivered to them — and the tenants there handed him a modem
+  that was meant for him. His best understanding: when a new tenant at
+  the (wrongly recorded) address opened an account, Comcast dropped
+  his account and created theirs at that address, and equipment was
+  shipped into that confusion. Comcast reinstated his service and
+  corrected the details, and at some point tried to charge him an
+  early-termination-type fee over it. He told them throughout that he
+  had this equipment; they wanted to be sure he had it, but have never
+  actually taken it back.
+- Treat the above as a reconstruction, NOT established fact. The
+  earlier one-line version in this file ("delivered in error mid-plan
+  due to a clerical mistake, plan cancelled and reopened") was
+  Gustavo's first compressed telling and he himself flagged it as
+  possibly fuzzy on 2026-11-25.
+
+* Traces found in Gustavo's mail / Félix's records (checked 2026-11-25)
+- Félix's memory files: NO trace of this episode before this
+  conversation. The only hits are notes generated from this chat.
+- Gmail, both accounts, searched for Comcast/Xfinity + Naperville /
+  modem / termination: NO mail about the wrong-address episode, a
+  cancellation, or an early-termination charge. Consistent with a
+  phone-only saga.
+- HARD TRACE 1: 2022-07-01, Xfinity email "Your Xfinity Flex equipment
+  has shipped" — a Flex 4K streaming TV box (Xi6-class hardware)
+  shipped to GUSTAVO BRUNO, 875 BENEDETTI DR, NAPERVILLE, IL 60563,
+  UPS tracking 1Z5468W00321102875. No serial in the email, so this
+  does not PROVE the basement Xi6-T is that shipment — but it is a
+  plausible, dated origin for it, in Naperville.
+- HARD TRACE 2: 2024-05-23 and 2024-05-26, Xfinity order confirmations
+  for 4935 N KENMORE AVE, CHICAGO (account ending 1309), Connect More
+  300 Mbps, with the equipment line reading "Customer Owned
+  Equipment $0.00/mo" and a $0 Getting Started Kit delivery. This
+  corroborates the second-account story exactly: opened in Chicago in
+  May 2024, no equipment sent, his own modem used.
+- Gustavo tried to return it by mail: they would not send a label.
+- Gustavo tried to return it in store: the store could not give him
+  a receipt for it (no matching equipment record).
+- That first account was cancelled. Gustavo then spent years on RCN.
+- Years later Gustavo opened a new Xfinity account, in his name only.
+  At opening he told them about this box and said they did not need to
+  send him anything. He asked to use this Xi6-T instead — he preferred
+  it (smaller, nicer looking, USB-C powered) — and was told they could
+  not activate it. He used a different modem/device (the ARRIS unit in
+  the same basement photos) on that account instead.
+- Gustavo closed that second Xfinity account in 2026. The Xi6-T was
+  again not accepted / not taken back at closing.
+
+* Status as of 2026-11-25
+- No live Xfinity account.
+- Device never activated, so there is no account it was ever in
+  service on.
+- Multiple good-faith return / activation attempts, across two
+  separate accounts and several years, all refused or impossible
+  on Comcast/Xfinity's side.
+- Decision: no further return chasing. Keep boxed as a spare in case
+  a future Xfinity account will take it in person for a receipt, or
+  dispose of via responsible e-waste. Do not sell — Comcast property
+  per label, and a buyer could not activate it in any case.
+- UPDATE, 2026-11-25 (later the same evening): Gustavo elected to
+  keep the unit as a hardware-hacking bench specimen instead of
+  boxing/e-wasting it. Bench plan: xi6-hack-ladder-2026-11-25.org
+  (Rung 0 = network autopsy of a never-activated RDK box, on a
+  dead-end captured network ONLY — its virgin ~2022 factory firmware
+  is the specimen's value; it must never first-boot on open internet
+  or the auto-update destroys that). No service use, no activation,
+  no resale — unchanged.
+- This log + the 2026-11-25 label photos are the paper trail if an
+  unreturned-equipment charge ever surfaces.

@@ -1,0 +1,66 @@
+{
+ "bulb_zigbee_e26": [
+  {
+   "item_id": "v1|307181683398|0",
+   "title": "Smart Light Bulbs, Zigbee Hub Required, Works with Alexa and Smartthings, Voice",
+   "price": 22.97,
+   "shipping": 0.0,
+   "total": 22.97,
+   "seller": "dailydock",
+   "url": "https://www.ebay.com/itm/307181683398?_skw=Zigbee+E26+smart+bulb&hash=item47857482c6:g:YLYAAeSwXFlqqhl2"
+  }
+ ],
+ "nic_i226": [
+  {
+   "item_id": "v1|206700795607|0",
+   "title": "Dual Port 2.5GbE PCIe x1 Network Card Intel I226-V RJ45 LAN Low Profile",
+   "price": 76.68,
+   "shipping": 7.99,
+   "total": 84.67,
+   "seller": "multilinein_0",
+   "url": "https://www.ebay.com/itm/206700795607?_skw=Intel+I226-V+network+card+low+profile&hash=item302053d6d7:g:0CQAAeSwSmdqsTzy"
+  }
+ ],
+ "nic_i350t4": [
+  {
+   "item_id": "v1|860165233998|0",
+   "title": "Intel Low-Profile Bracket for E1G44ET, E1G44ET2, I340-T4, I350-T4 Quad Port",
+   "price": 3.2,
+   "shipping": 8.05,
+   "total": 11.25,
+   "seller": "xinrad",
+   "url": "https://www.ebay.com/itm/860165233998?_skw=Intel+I350-T4+low+profile&hash=itemc845d7dd4e:g:z8cAAeSwTC9rAczY"
+  }
+ ],
+ "plug_thirdreality": [
+  {
+   "item_id": "v1|940111603199|0",
+   "title": "THIRDREALITY Zigbee Smart Plug with Real-time Power Monitoring,15A White",
+   "price": 22.99,
+   "shipping": 0.0,
+   "total": 22.99,
+   "seller": "mh-onestopshop",
+   "url": "https://www.ebay.com/itm/940111603199?_skw=ThirdReality+Zigbee+smart+plug&hash=itemdae304a5ff:g:lsQAAeSwY2NrAckp"
+  }
+ ],
+ "smoke_zwave": [
+  {
+   "item_id": "v1|168799022721|0",
+   "title": "SMCO100 Battery-Operated 2-in-1 Smoke CO Alarm",
+   "price": 48.99,
+   "shipping": 0.0,
+   "total": 48.99,
+   "seller": "diddlydealsllc",
+   "url": "https://www.ebay.com/itm/168799022721?_skw=Z-Wave+smoke+CO+detector+First+Alert&hash=item274d34ae81:g:jNMAAeSwVYlq4e5Y"
+  },
+  {
+   "item_id": "v1|960079091839|0",
+   "title": "SMCO210 Sealed 10-Year-Battery 2-in-1 Smoke CO Alarm Slim Profile",
+   "price": 58.99,
+   "shipping": 0.0,
+   "total": 58.99,
+   "seller": "diddlydealsllc",
+   "url": "https://www.ebay.com/itm/960079091839?_skw=Z-Wave+smoke+CO+detector+First+Alert&hash=itemdf892c587f:g:QfYAAeSwvQ1q5y8z"
+  }
+ ]
+}

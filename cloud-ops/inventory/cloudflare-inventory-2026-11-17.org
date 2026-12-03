@@ -1,0 +1,76 @@
+#+TITLE: Cloudflare inventory — verified live 2026-11-17
+#+AUTHOR: Félix, via custom.cloudflare connector (read-only token)
+
+* Token
+- Account-owned API token, verified via GET /accounts/{id}/tokens/verify:
+  HTTP 200, status active, "This API Token is valid and active".
+- NOTE: GET /user/tokens/verify returns 401 for this token by design —
+  it is an account token, not a user token. Do not treat that as failure.
+- Permissions (per zone, from zones list): 17 read permissions —
+  zone:read, zone_settings:read, dns_records:read, ssl:read, waf:read,
+  logs:read, analytics:read, worker:read, lb:read, access:read, and more.
+  Read-everything, no Edit — as Gustavo intended (2026-11-17). Writes
+  belong to the cloud-ops script tokens on bruno-home, not this token.
+- First stored value failed with 400 / 6003 / 6111 (copy-paste issue);
+  Gustavo re-pasted and the current value works. Raw API responses are
+  in this folder (zones-raw.json, dns-*.json, ssl-*.json, settings-*.json).
+
+* Account
+- Account: Cloudflare@aylons.com's Account
+- Account ID: a64e964f2b45fbdace5d31770a076f52
+- Plan per zone: Free Website
+
+* Registration (RDAP, checked live 2026-11-17; raw JSON in this folder)
+- aylons.com: registrar is Cloudflare, Inc. (IANA 1910) TODAY.
+  Registered 2008-04-30, expires 2027-04-30, status
+  clientTransferProhibited, RDAP last changed 2025-08-03. Cloudflare's
+  zone data lists DreamHost as the registrar when the zone was added
+  (2025-07-18), so the registrar transfer DreamHost -> Cloudflare
+  landed around 2025-08-03, just after the DNS move to Cloudflare
+  (zone activated 2025-07-28) and just after bruno-home launched
+  (2025-07-09). DreamHost is no longer registrar, DNS, or hosting.
+- aylons.com.br: Registro.br (no separate registrar; .br domains are
+  registered directly with the registry). Registrant Gustavo Nguyen
+  Bruno, registered 2008-05-01, expires 2031-05-01, status active,
+  last changed 2026-02-23. DreamHost was never its registrar — only
+  its DNS/hosting pointed there, and no longer does.
+
+* Zone: aylons.com
+- Zone ID: a77301dbaefcb7bd13100dad984e9ff1, status active, type full
+- Name servers: alexia.ns.cloudflare.com, newt.ns.cloudflare.com
+  (originally DreamHost ns1-3, registrar DreamHost)
+- SSL mode: Full (certificate active), always_use_https OFF,
+  automatic_https_rewrites on, min TLS 1.0, TLS 1.3 on, HTTP/3 on,
+  security level medium, development mode off
+- DNS: 22 records. All A records point to bruno-home 207.211.188.207:
+  root, faifo, files, grocy, hienanh, home, jupyter, knowledge, matrix,
+  ntfy, sync, www — all proxied; ssh — DNS-only (as designed, Nov 13).
+  readeck CNAME -> aylons.com, proxied.
+  Mail: Google Workspace MX (ASPMX prio 1, ALT1/ALT2 prio 5,
+  ALT3/ALT4 prio 10), SPF include:_spf.google.com ~all, DKIM
+  google._domainkey present, DMARC p=none.
+
+* Zone: aylons.com.br
+- Zone ID: c56ad81ddcc955af2fcf72c797d2033b, status active, type full
+- Name servers: achiel.ns.cloudflare.com, kami.ns.cloudflare.com
+- SSL/settings: identical to aylons.com (Full, always_use_https off,
+  min TLS 1.0)
+- DNS: 18 records. Root + readeck A -> 207.211.188.207 (bruno-home),
+  proxied. DEAD DreamHost records, all proxied — Gustavo confirmed
+  2026-11-17 that DreamHost is outdated: he stopped using it when he
+  got the VPS (bruno-home, Jul 2025). These point at hosting he no
+  longer has: ftp -> 69.163.179.33, ssh -> 69.163.179.33,
+  www -> 69.163.179.33, mysql -> 64.90.32.106. Google-hosted CNAMEs:
+  calendar, docs, sites, start -> ghs.googlehosted.com. Mail: same
+  Google MX/SPF/DKIM/DMARC (p=none) as .com.
+
+* Observations (no action taken, read-only token)
+- SSL is Full, not Full (Strict), on both zones; always_use_https off;
+  min TLS 1.0. Hardening candidates for the cloud-ops procedures list.
+- aylons.com.br still carries DreamHost ftp/mysql/ssh/www records
+  pointing off bruno-home. DreamHost is DEAD for Gustavo (stopped
+  when he got the VPS, confirmed 2026-11-17), so these are stale
+  records pointing at hosting he no longer has — www.aylons.com.br
+  included. They are deletion targets in the .br mirror
+  reconciliation, not records to preserve.
+- DMARC is p=none on both zones (monitor only).

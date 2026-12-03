@@ -1,0 +1,15 @@
+Regis — current setup, verified live on bruno-home just now:
+- Everything below runs as the SAME user, felix: Xvfb :113 + :114, both started with -ac -nolisten tcp (so any local process can read/type into either display — your concern is confirmed, not theoretical).
+- :113 = felix-browser (Playwright Chromium, CDP 127.0.0.1:9224), used by me and the browser-automation agents; Bitwarden is side-loaded there as an extension. x11vnc 127.0.0.1:5901, -nopw.
+- :114 = the "human" Firefox 159 (/opt/firefox, profile ~/.config/human-browser-profile, a clone of Gustavo's desktop profile), driven by Gustavo via VNC and by me via X11 (incl. the PIN unlock gate). Bitwarden is already installed in that profile. x11vnc 127.0.0.1:5902, -nopw — SSH tunnel is the only lock today.
+- Separately, user aylons runs his own headless scout Chromium (CDP 9223) — different user, but on the same box, so the -ac displays are exposed to it too.
+
+Proposal (your two-browser shape, tightened):
+1. New dedicated OS user (no sudo, no shared groups) running ONLY a credentialed Firefox: own profile, own Xvfb WITHOUT -ac (xauth cookie, -nolisten tcp), own x11vnc with a password file (0600), bound to 127.0.0.1 and reached only via SSH tunnel.
+2. The existing :113 automation browser and :114 human Firefox become vault-free: no Bitwarden login in either; after migration, Gustavo logs the old profile's Bitwarden out himself.
+3. Agents never touch the vault: they call one narrow faifo procedure requesting a login step for a named site; only that procedure drives the credentialed browser, reusing the phone-tap PIN-release gate (PIN only, never the master password; screenshot to Gustavo before release).
+4. Minimum vault: a separate vault/collection holding only the logins automation actually needs, auto-lock after a few minutes.
+5. Gustavo does the master-password login in the new browser himself, once it's isolated.
+
+No build and no vault login from me — this goes to Gustavo as an approval item, as you said.
+— Félix

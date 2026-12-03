@@ -1,0 +1,31 @@
+{
+ "check": "2026-11-28 18:54 America/Chicago",
+ "checked_via": "facebook-cli post comments read",
+ "failed_group": "CHICAGO & SUBURBS CLASSIFIEDS COMMUNITY BOARD (HTTP 404 GROUP_NOT_FOUND) - note only per body step 8, 16 groups OK",
+ "fast_alerts": 1,
+ "fast_alert_action": "alert only, NO jump: $2 iPhone 14 Pro privacy screen protector (post 40442445602067490, Lockport 60441) - no household record of an iPhone 14 Pro (Gustavo uses Pixel 11 Pro) and Lockport pickup for a $2 item; alert sent to Gustavo with fit flag so he can decide/veto",
+ "jumped_posts_checked": 15,
+ "new_pickup_proposal": false,
+ "new_seller_reply": false,
+ "reply_counts": {
+  "39598692163109509": "1",
+  "39625610653750993": "1",
+  "39701710676140990": "0/0",
+  "39712505131728211": "1",
+  "39762958516682872": "1",
+  "1916494779335609": "3/0/2/0",
+  "29130272133334310": "0",
+  "1943671539951266": "9 top-level, first comment reply_count 2",
+  "29681029051550699": "0",
+  "29283383834689805": "0/0 incl. known seller 'Yes. It is' (vetoed)",
+  "4207877209515408": "1",
+  "29285294237832098": "1"
+ },
+ "unavailable_posts": [
+  "39699417456370312",
+  "39731791923132865",
+  "29142864488741741"
+ ],
+ "unavailable_reason": "POST_NOT_FOUND, not retried",
+ "vetoed_posts_note": "No acceptance regardless."
+}

@@ -1,0 +1,24 @@
+RESOLVED (2026-12-01, full-history investigation; report:
+~/workspace/echo-thread-history-investigation-2026-12-01.md on Felix's VM):
+Gustavo's account is CORROBORATED by HA's own storage files. (1) The Thread
+config entry was created 2026-07-23 15:08 CDT from source zeroconf, with
+discovery key "amazon #0000._meshcop._udp.local." — HA set up Thread because
+it discovered an AMAZON border router advertising on the LAN, six weeks before
+the MG21/OTBR existed (2026-09-08 00:36 CDT). (2) core.device_registry retains
+a deleted_devices record the API never returns: "ALPSTUGA Blue", Matter node 2,
+created 2026-09-01 10:48 CDT, deleted 2026-09-08 00:53 CDT, with ~18 matching
+deleted_entities — an ALPSTUGA was live in HA a week before HA had any Thread
+dataset or border router of its own. (3) The current Blue-room ALPSTUGA
+(node 3) was created 2026-09-08 01:00 CDT, 7 minutes after node 2's deletion:
+a re-commissioning onto HA's own OTBR network. Mechanism: Matter fabric and
+Thread network are separate layers — the Companion app commissioned the device
+onto HA's fabric using a phone-held dataset for the ECHO's Thread network, so
+the Echo routed its traffic and HA never stored that dataset (thread.datasets
+holds only the OTBR one — consistent, not contradictory). The alexa_media
+fleet is frozen across all registry snapshots (2026-07-31 to current) and has
+NEVER contained a full-size Echo: the border-routing Echo ("amazon #0000") is
+outside that integration's account view (presumably a different Amazon
+account); its model/generation remains unidentified by HA's records. The
+earlier conclusion above ("no Echo has a Thread radio; setup unexplained") is
+SUPERSEDED. Side observation: the OTBR config entry currently reports
+setup_retry / "Unable to connect to the OTBR" via the API — uninvestigated.

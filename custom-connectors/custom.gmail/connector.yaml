@@ -1,0 +1,29 @@
+id: custom.gmail
+title: Gmail
+description: Amendment to the Gmail connector requiring an explicit account on every call and the gustavo@aylons.com send-as identity on every outgoing draft and send, because no connected account is the default and the true aylons@gmail.com address must never show to recipients.
+include_in_prompt: false
+require_auth: true
+aliases:
+- Gmail account selection
+- Gmail send-as identity
+amends:
+  connector: gmail
+  reviewed_revision: 7c5cb3d1e23ba25b82f43e35e8593175eda87cf1c7fdd3bef38c85c055ddffdd
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - skill_inventory custom.gmail revision f47e184c4dadba66792e97133d6223f5abfae09d795eeb4ed7d6349ebba47ec3
+  - gmail base revision 7c5cb3d1e23ba25b82f43e35e8593175eda87cf1c7fdd3bef38c85c055ddffdd
+  - /opt/hatch/connectors/gmail/CONNECTOR.md
+  - /home/hatch/workspace/custom-connectors/custom.gmail/CONNECTOR.md
+  - evidence_gate wake_reason amendment_base_changed
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Over the window, no draft or sent message shows aylons@gmail.com as its From, signature or body contact address instead of gustavo@aylons.com, and the prior account rule still holds with no not-found report based on an account-less call. A window with no outgoing Gmail draft or send is inconclusive, not a success.
+    window_days: 21
+  needs_review: false
+  rationale: 'The gmail system base changed to 7c5cb3d1e23ba25b82f43e35e8593175eda87cf1c7fdd3bef38c85c055ddffdd while custom.gmail was reviewed against df8e4ea5ff09e5570521c33bab2e4ef268396480f6593a1da450fd2b2923a1a2. I read the current base in full: it still defaults to the default account unless --account is passed and still only documents --from without requiring the send-as identity or the From, signature and body check. The amendment is still needed unchanged, so only its reviewed_revision is renewed.'
+  review_after: 2026-12-23T19:59:42.136681+00:00
+  reviewed_at: 2026-12-02T19:59:42.136681+00:00
+  run_id: sirun_18f22c7b9a08461ab6d63c174ac65649

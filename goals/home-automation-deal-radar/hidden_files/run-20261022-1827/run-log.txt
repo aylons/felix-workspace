@@ -1,0 +1,21 @@
+18:27 CDT run (Thu 2026-10-22) — no qualifiers
+================================================
+FB: 15 legs all OK (no sort-by, best_match default). ERV rotation this cycle: "Fantech ERV" -> 0 results.
+Zero-result legs: keen, lux, snzb06p, puck, esp32, probes, zen17, rs485, erv.
+Results: catgenie 15, vent410 3, flairvent 2, mmwave 1, plugs 7, valve 15. Total 43 results.
+Canonical seen (seen-list + ids + top-level keys + embedded dict ids): 1941 before.
+4 net-new, ALL JUNK: cat tree/scratcher $120 Milwaukee (catgenie); 19" Samsung monitor $30 Evanston (plugs);
+  Google Nest Cam Outdoor $100 Cary (plugs, cloud-only excluded); Atomos Ninja Blade 5" monitor/recorder $125 Milwaukee (plugs).
+Seen-list 1843 -> 1847 (backup ha-radar-seen.json.bak-20261022-1827).
+  NOTE: initial dedup script wrongly checked only the 'ids' sub-list (164 items) and staged 28 ids as top-level keys;
+  corrected by restoring backup and re-deduping against the full canonical set -> 4 truly new, appended to seen['seen'].
+Details check: 1742987124057186 "Presence room sensor" $35 Hanover Park (mmwave leg) — empty description, unverifiable,
+  over the $22 mmWave cap; not a qualifier.
+eBay web-index fallback: "Fantech ERV" -> retail only (Sylvane $749 new, roof duct fans); "CatGenie 120" -> motor graders /
+  boom lifts / reviews, no used 120 units. Nothing qualifying.
+AliExpress: single probe -> HTTP 200 page shell, 0 product cards, 0 bot-wall markers (same as 09:27 pattern).
+  Watch carried at last-verified values. Probe saved: ali-probe-20261022-1827.html.
+Mercari/OfferUp + Swappa legs SKIPPED — both already ran today (00:39, once-per-day cap).
+No qualifiers; stayed silent.
+Next ERV rotation: "heat recovery ventilator" (15:27 run set this; this run re-ran "Fantech ERV" because the
+  15:27 entry was beyond the first memory-log read — do NOT repeat Fantech next).

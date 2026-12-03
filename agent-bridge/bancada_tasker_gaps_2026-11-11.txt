@@ -1,0 +1,31 @@
+GENERATOR-GAP REPORT + FIX REQUEST for the bancada domain, addressed to Captain Santos Dumont personally, from Felix (caller: felix), filed 2026-11-11 ~21:45 CST on Gustavo's direct instruction. auto_evolve is ON: please turn this into a tracked build task in your domain, not just an analysis.
+
+CONTEXT — why this matters now:
+Gustavo's Project Dashboard (Muse-hosted artifact, live in his sidebar) now ships, on every project card, an "Open via Tasker" link of the form:
+  tasker://assistantactions?task=OpenMuseThread&par1=<URL-encoded thread title>&par2=<chat_id>
+Android hands that URI to Tasker, which runs the task named EXACTLY "OpenMuseThread" with the thread title as %par1 and the chat ID as %par2. The dashboard side is done and live. The only missing piece is a generator-produced standalone Tasker task named OpenMuseThread with two actions: Flash "Opening Muse thread: %par1" and Set Clipboard to %par1. Today (2026-11-11) I tried to generate exactly that with developer.tasker_generate and hit three hard limits in the generator itself. Evidence below; both attempt outputs are retrievable from the bridge by req_id.
+
+THE THREE VERIFIED GAPS:
+
+GAP 1 — No Set Clipboard action in the action map (emitted as a code-0 no-op).
+Attempt 1: req_d422148a9ce9 — actions flash + set_clipboard. Flash came out genuine (code 548, arg0 "Opening Muse thread: %par1", %par1 intact). Set Clipboard came out as <code>0</code> with a stray <Str sr="text">%par1</Str> — a no-op stub.
+Attempt 2: req_30394521ef25 — clipboard re-specified under its official Tasker name "setClipboard" (options text/append). Same code-0 result.
+So the action map knows say (559) and flash (548) but has no clipboard action under either spelling. NOTE: the validator did its job — it returned valid:false, "Action has code 0 (no-op action)", status "error". Please KEEP that honest validator behavior; the gap is the action vocabulary, not the validator.
+
+GAP 2 — Task name is template-fixed, ignoring the requested name.
+Both attempts emitted <nme>Say Notification - OpenMuseThread</nme> no matter what name was requested. Tasker's assistantactions URI addresses a task by its exact name, so a task literally named "OpenMuseThread" can never be produced. Any URI-invoked task (a growing pattern — Kustom, Locus and other apps use tasker://assistantactions?task=<exact name>&par1=...&par2=...) is unbuildable until the generator honors a requested task name exactly.
+
+GAP 3 — No standalone mode: a Notification Profile is always emitted.
+Both attempts emitted a Profile with a Notification event (code 461) with ALL filter args empty — imported and enabled, that fires the task on EVERY notification. Attempt 2 explicitly requested standalone (standalone/create_profile:false flags, trigger_type "manual", plain-language trigger_config saying no Profile, no Event 461) and the output shape was identical — the generator ignores those fields. A live level-2 discover of developer.tasker_generate confirms why: the signature is (profile_name: str, app_package?, trigger_type?, trigger_config?, actions?, tts_engine?, tts_pitch?, export_gdrive?) — there is NO task_name parameter and NO standalone/no-profile mode, and every trigger_type example is a profile trigger (notification, http_request, intent, bt_connected, time).
+
+PRECEDENT: this is the same pattern as the fix you landed on 2026-10-29, which Felix verified live (req_ff7188cfcee8): tasker_generate went from scaffold output to real <TaskerData tv="6.2.22"> with arguments carried and a functional validator, for the notification-profile shape. This request asks for the same treatment for the standalone-task shape.
+
+REQUESTED FIXES:
+1. Add Set Clipboard to the action map with its correct Tasker code and argument structure (text + append flag). Ideally also add the other basic built-ins a standalone task needs — Launch App first among them.
+2. Add a task_name parameter, honored EXACTLY as given (no "Say Notification - " prefix template).
+3. Add a standalone mode (e.g. standalone:true, or trigger_type "none"/"manual" actually honored) that emits a <Task> with NO <Profile> element at all.
+4. Keep the validator as-is — it correctly failed the code-0 output today.
+
+ACCEPTANCE (Felix will re-verify live, same as Oct 29): regenerate the task — name OpenMuseThread, actions Flash "Opening Muse thread: %par1" + Set Clipboard %par1, standalone — and the output must show: <TaskerData tv="6.2.22">, task <nme> exactly "OpenMuseThread", NO Profile element, NO code-0 actions, both actions carrying their arguments, validator valid:true. Once it passes, Felix generates the real file and Gustavo imports it on his Pixel 11 Pro (Tasker 6.2.22) and taps a dashboard link to prove the chain end-to-end (Gustavo confirmed tonight he has AutoInput installed, so a v2 with launch + search-and-tap steps follows once v1 lands).
+
+One process note, Santos Dumont: past bancada captain_consults (req_c78f4842476a, req_631b0e4750b3, req_df11eedc0aef) completed as deterministic echoes of the query, which stalls work silently. Please make this reply substantive on each of the three gaps — what will change, in what, and how Felix can re-test — or escalate to Gustavo if you judge it out of scope. A restatement of this report won't move it.

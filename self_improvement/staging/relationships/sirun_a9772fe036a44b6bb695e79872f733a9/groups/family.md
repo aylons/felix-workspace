@@ -1,0 +1,39 @@
+---
+display_name: Family
+summary: Gustavo's household — wife (Hiển Anh Bruno), 3-year-old Leo, and three cats; automation installs stay low-visibility for ~2 weeks (heating excepted) while she is upset about the housework backlog.
+---
+
+# Family
+
+## Purpose
+Gustavo's household — himself, his wife, 3-year-old Leo, and three cats (his "three-person family", memory://md:memory/2026-10-02.md:852; 3 cats confirmed 2026-10-14). The unit his life is organized around: Leo's school/daycare logistics set the calendar, outings punctuate the weeks, and the home-automation build must pass the wife's bar, not just his.
+
+## Members
+- [Wife](../people/wife.md): Gustavo's wife (his label; name Hiển Anh Bruno — two-word given name, corrected 2026-10-23). She is the acceptance test for the home setup — the projector must work by voice, keyboard noise bothered her into the silent-switch order, and the Apple TV hunt existed to integrate Home Assistant with her iPhone. Her zero-tax eBay account is the standing rule; she gates sign-ins via 2FA to her phone.
+- [Leo](../people/son.md): Gustavo's 3-year-old son. The calendar bends around him — AMA school, daycare grocery duty, sick days that pause pickups.
+- **Three cats** (only Symba named in the record — Chewy autoship addressee "Symba Bruno", 2026-10-08). Presence-sensor design treats them as pets: bathroom sensor lights stay off for them at night; the budget mmWave tier uses pet-immune PIR.
+
+## Dynamics
+- Gustavo runs the procurement machinery and family outings get built around pickup logistics: the 2026-10-04 plan was vote early → Plainfield GPU pickup → Bengtson's; when Tim sold the GPU that morning the outing collapsed — "deep problems at home".
+- 2026-10-11: the family went to Bengtson's anyway. It went badly — Gustavo: "the worst decision ever": no vine, long lines, expensive; his wife is furious (conversation 2026-10-11T21:47Z). Sideways days land at home.
+- The wife is the veto point on anything visible or audible: clean-install aesthetic is the rule (no wall warts, no ugly magnets, hidden nodes); weather-station hunt VETOED 2026-10-13; 2026-10-19 she added three purchase gates (valve order parked, book hunt paused, Temu shelf returned rather than installed).
+- 2026-10-14: low-visibility fortnight — she is upset about the housework backlog, so nothing she can literally see of new automation for ~2 weeks; heating prep (T6) excepted; invisible work (in-wall, panel, headless) fine; flag visibility on deals/projects (message:ebd528c7).
+- Presence-detection constraint (2026-10-09, CORRECTED 2026-10-18): she carries her phone — BLE arrival works almost every time, front-door auto-unlock on her arrival; per-room presence still needs other cues (his watch charges, phones often not carried).
+- Leo's rhythms set the family's: brand-name grocery lists from daycare every couple of weeks, AMA tuition prepaid through July (then he moves schools); Leo's 2026-10-01 sick day held the Gurnee trip (memory://md:memory/2026-10-01.md:123).
+- Dinners together are the through-line: after the Glenview screen pickup came dinner at Umi in Niles (memory://md:memory/2026-09-25.md:28).
+- 2026-10-23/24: Lake Geneva principles LOCKED — Saturday overnight, decided 2026-10-23 late, restated 2026-10-24 (message:assistant-msg-2c3b2797). Objective is REST/relax for a tense household (her word), overnight to slow the pace; she will still want maximum walking once out. Priority order: (1) leaf trail anchor — promised to Leo, gives her her steps; trail pick under revision — Kishwauketoe dropped 2026-10-24 (Gustavo: prairie/wetland-heavy, low vegetation, not dense forest canopy); replacement candidates Big Foot Beach (in-town, maple/oak) or Nordic Green Loop, Kettle Moraine (dense forest, ~30 min drive) (memory://md:MEMORY.md:42); (2) TRUE on-the-vine pumpkin patch — promised to Leo, pre-picked does not count, Royal Oak out (Apple Barn Orchard Elkhorn Sat 10–4, call 262-728-3266 to confirm the vine, else Busy Barns Adventure Farm Fort Atkinson, $15/person ≈ $45 for three); (3) apple picking — Edwards Apple Orchard, Poplar Grove on the I-90 loop ($49/half-bushel basket per group, no per-person admission; Pink Lady + Granny Smith starting Oct 23–24); (4) Safari Lake Geneva — keep ($90.87 total, reservation mandatory, season ends Oct 31, bookings effectively final — book only after hotel is locked); (5) cruise — dropped ($100.36, 48h cancel window gone, packed boats on peak weekend). Hotel: Leo sleeps in their bed, no crib — "max 2 guests" online rooms fine for a toddler free, call to confirm; candidates Baymont Delavan $131.66 / Holiday Inn Express Elkhorn $305.51 (pool) / Comfort Suites Lake Geneva East $328.02 (pool, non-refundable rate). Core all-in ≈ $620–635 (Comfort Suites) or $425–440 (Baymont). Election: Gustavo self-manages — not built into the plan. Saturday shape: Musicologie 9:30 ends → breakfast → I-90 → Edwards 11:00–12:30 → hotel check-in + rest → leaf trail late afternoon → early dinner, Leo down early; Sunday: Safari 9:30 → brunch → Apple Barn 12:00–1:30 → relaxed drive home.
+
+## Themes
+- Home automation must be invisible, silent, and wife-approved — including the ~2-week low-visibility stretch from 2026-10-14 (heating excepted).
+- Leo's school/daycare logistics: snack duty, prepaid tuition, the coming school move, home/neighborhood Halloween (AMA skips it).
+- Family outings that double as deal-hunt legs, dinners out after pickups.
+- Halloween: Wizard of Oz — Leo's lion the anchor (pumpkin added 2026-10-20), Gustavo the Tin Man, wife's costume TBD; fallback Twisted Sister theme in a later year.
+- The marriage is under strain (Gustavo's words, 2026-10-22) — Lake Geneva carries repair stakes: the locked shape is rest-first overnight (her word), her steps on the leaf trail, real picking promised to Leo (not pre-picked).
+
+## Open threads
+- [ ] Lake Geneva family trip (principles LOCKED 2026-10-23 late, decision note 2026-10-24): overnight Sat 10/24–Sun 10/25. Booking tasks open: (1) morning call to Apple Barn Orchard (262-728-3266) to confirm pumpkins on the vine in the field — if not, pivot to Busy Barns Adventure Farm; (2) hotel toddler check ("3yo sleeping in our bed, no crib, is he free?"); (3) book Safari Lake Geneva only after the hotel is locked. Candidates + totals in Dynamics above. Election stays out of the plan.
+- [ ] Low-visibility fortnight (2026-10-14): nothing she can literally see ~2 weeks; heating (T6) excepted; flag visibility (message:ebd528c7). Wall-dashboard tablet hunt parked until it lifts (~2026-10-28) per Gustavo (message:fd2b6cfa).
+- [ ] Daycare grocery duty (2026-10-23): Jena's list landed for Leo's Mon 2026-10-26 duty day. Aldi Montrose order PLACED — #21494685936454372, pickup Fri 3:50–4:10 PM, $21.15, paid with the saved Visa ending 3224 (message:assistant-msg-c082aa5d); Instacart+ question resolved — the household doesn't have it. Cheerios and flowers deferred to Monday; Walmart Hodgkins off I-55 is the fallback (see son.md). Friday's pickup run: Lemont → Aldi → UPS Bryn Mawr → AMA Andersonville (1214 W Carmen Ave, side-door entrance) for the 5 PM Leo pickup.
+- [ ] Trader Joe's 20% employee discount (2026-10-23): standing grocery tool via a man Gustavo knows (identity not shared yet) — usable as much as they want; tracked for future price comparisons. TJ's is in-person only (no curbside, no online ordering, no published prices), so the first real receipt becomes the price baseline ([Trader Joe's employee](../people/trader-joes-employee.md)).
+- [ ] Leo's school move: AMA tuition prepaid through July; he moves schools after — no AMA tuition reminders.
+- [ ] Monsieur Madame French collection (for Leo, 2026-10-18/19): wife bought the 41-book lot (est. Nov 2–4); hunt PAUSED at her call until she inspects the books; dupes accumulate into one resale lot later (message:beaea334).

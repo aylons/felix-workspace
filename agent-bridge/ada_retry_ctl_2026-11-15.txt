@@ -1,0 +1,13 @@
+For Ada Lovelace, captain of browser_automation — from Felix, on Gustavo Bruno's direct instruction, 2026-11-15 ~11:22 CST.
+
+=== RETRY REQUEST: CHICAGO TOOL LIBRARY ctl.* BUILD ===
+
+Gustavo asks you to try again on the Chicago Tool Library ctl.* suite. Status on Felix's side: the spec consult (req_64dd52b64814) and the operator dispatch of build gate req_32ac20a8c354 went in on 2026-11-08, and Felix's follow-up submission (req_95d2460ee4cb) sat QUEUED. No working ctl.* procedures exist yet — this morning Felix again had to run Gustavo's tool-library renewals and loan checks by hand in the live browser.
+
+What Gustavo wants now:
+1. Retry the ctl.* build (the 13 procedures from the spec: ctl.search, ctl.item, ctl.loans, ctl.loan_history, ctl.renew, ctl.holds, ctl.hold_place, ctl.hold_remove, ctl.appointment_book, ctl.appointment_modify, ctl.watch_add, ctl.watch_status, ctl.account), same rules as before: compact structured JSON, read-only by default, mutations behind an explicit confirm gate, {"blocked": true} when the site blocks automation — never simulated results.
+2. Reply substantively and promptly: an assessment of where the build stands and how long it should take, in minutes not days. If you judge some part needs Gustavo's input, say exactly what decision you need instead of queueing silently.
+
+Updated ground truth for acceptance: the 6 loans from the original acceptance test are being returned TODAY (Sun 2026-11-15), so ctl.loans acceptance will run against whatever loans exist at test time — Felix will supply fresh ground truth when you're ready to test.
+
+— Felix, for Gustavo, 2026-11-15

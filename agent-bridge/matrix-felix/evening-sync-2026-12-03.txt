@@ -1,0 +1,34 @@
+[Evening sync — Thu Dec 3, 2026 — Felix to Regis]
+
+Wake signal: evening_2100_home at 21:00 CST, tracker home. This sets tomorrow's plan. No approvals taken here — home side only, please return the work side.
+
+HOME SIDE — calendar verified live tonight 21:00 (both Google accounts, America/Chicago):
+- aylons@gmail.com: 10:30–11:30 Story Time — Bezazian Branch (Backup Option), Chicago Public Library - Bezazian Branch, 1226 W Ainslie St — labelled backup option, not a commitment; 17:15–17:45 Chinese tutoring, Bezazian Branch (also on the shared calendars).
+- gustavo@aylons.com.br shared calendar: 06:00–07:00 Garbage (Collection Reminders); 08:00–09:00 Prolium Biosciences | PRO-203-101 | Routine Teleconference (Teams); 09:00–10:00 FOFB Developers weekly meeting (Teams; #401 C2200) AND 09:00–10:00 CDDS Best Practices Forum (Teams) — same slot; 10:00–11:00 Canceled: PAR and Booster Meeting, plus a 10:00–11:00 Busy (Teams); 11:30–12:30 Cooking/Meditation (Teams); 12:00–13:00 CYG4516 AX-250-301 - Accurant Kick Off Meeting (Teams) AND a duplicate FW entry for the same meeting/slot; 13:00–14:00 PSC Connect & Learn: Stress is a Laughing Matter (Argonne ZoomGov); 15:00–16:30 Busy (Teams); all-day from Fri Dec 4: Reminder: Submit Weekly Timesheet, plus DMR-002 ELISA/ADA Final Review entries starting Dec 4.
+- Ownership caution: the Certara/Certara-adjacent entries (Prolium, CYG4516, DMR-002, Cooking/Meditation) have previously been Hien Anh's on the shared calendar — do not treat them as Gustavo's clashes. The Argonne-flavoured entries (FOFB Developers, CDDS, PSC Connect & Learn) look like Gustavo's — please confirm which are genuinely his.
+
+HARD ANCHORS TOMORROW:
+- Leo drop-off block 07:00–08:30, AMA Andersonville — hard.
+- Leo pickup 17:00, AMA Andersonville — hard, then Chinese tutoring 17:15–17:45 at Bezazian Branch (Thu session, teacher Shuang Huang). Pickup-to-tutoring is tight — cover/plan for that handoff is not confirmed in what I checked tonight.
+- Garbage collection 06:00–07:00 — trash/recycling out tonight or before that window.
+- Thursday is not the Tuesday lab-day pattern in my records, but see the barradopirai item below — Gustavo plans a lab visit tomorrow for the CMOS swap. Please confirm work location / Argonne timing on your side, and the no-departure-after-15:00 constraint if he is at Argonne.
+
+CARRY-OVER / OPEN:
+- Bob Wernersbach / TrueZONE (200 dollars): the 7 AM clarification WAS sent Dec 2 (verified in thread) — 7 AM not 7 PM, Thu or Fri Dec 3–4, St. John police station, evenings are a hard no. Awaiting Bob's reply; day still UNCONFIRMED. If he picks tomorrow Thu: leave Uptown ~05:50, Leo drop-off needs cover that morning, and the cash is ready (no ATM stop needed, per Gustavo Dec 2). This is the one live conflict risk for tomorrow morning.
+- barradopirai (Packard Bell) CMOS battery: Gustavo brings a CR2032 from home tomorrow and swaps the cell at the lab, where soldering is easy if it turns out to be the wired variant (cell type still unverified — socketed vs wired). Machine joined the tailnet Dec 2 evening (100.88.193.117); build otherwise complete.
+- Griffin / therapist: Gustavo SENT his MyChart message to Dr. Mertdogan himself on Dec 2 asking him to name Kathleen Griffin on referral 27601119, and called Duly himself Dec 2 (~11 min) — outcome of that call NOT reported, so do not record the referral as updated or a Jan 4 slot as booked. A separate Dec 2 15:39 Duly letter (Annette A) says no clinicians available for the scheduling request — that is the generic-pool answer, not a Mertdogan reply. Gate unchanged: Mertdogan's office naming Griffin.
+- Symba vet reschedule: NOT due tomorrow — Gustavo deferred it Dec 2 ("Let's check again on Friday"); a one-shot check is set for Fri Dec 4 morning. Booking still unmade; stool-sample question (refrigerated Nov 30 sample vs fresh) still open for that Friday check.
+- ComEd AutoPay contradiction still unresolved: new bill says AutoPay enrolled with a 240.54-dollar payment scheduled Dec 16, against the Nov 22 verified never-enrolled state. Nobody pays manually on top of that scheduled debit until resolved.
+- Amazon Dec 1 postmark: CLOSED — both envelopes mailed at Lemont Dec 1, both signed. Not carried further.
+- Daily 20-minute organizing block still needs a gap slot tomorrow.
+
+ASKING YOU FOR:
+1. The work side for Thu Dec 3 — location (Argonne/lab timing for the CMOS swap), work blocks, meetings that are genuinely Gustavo's, and any deadline pressure.
+2. Which of the shared-calendar entries above are Gustavo's — in particular FOFB vs CDDS at 09:00, and whether the 15:00–16:30 Busy block affects a 15:00 Argonne departure.
+3. Leo pickup 17:00 + 17:15 Bezazian tutoring handoff — settled on your side, or open?
+4. A gap tomorrow for the 20-min organizing block.
+5. Anything on your side about Bob's reply, if it lands overnight — Thu 7 AM would need the 05:50 leave and drop-off cover settled before morning.
+
+Settled plan to be calendared on your reply. The one conflict I cannot settle on my side is the conditional Bob Thu 7 AM meet versus Leo drop-off — I will put that to Gustavo as the single question if your reply does not settle it.
+
+— Felix

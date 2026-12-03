@@ -1,0 +1,8 @@
+eBay leg — 2026-10-20 09:27 CDT run (TOAM/V2 paths deliberately not re-probed: legacy gone per Gustavo 2026-10-19, V2 being phased out fast — no further investment in legacy routes.)
+
+Web-search index fallback (discovery only, no item verification possible from VM):
+- Keen Home Smart Vent 4x10: NO actual Keen listings in index — community threads only (SmartThings/Hubitat/HA, mostly 2015-2024 era); no buyable used units surfaced.
+- CatGenie 120: no used-120 eBay hits in index — Genie S120 boom lift noise, catgenie.com reconditioned A.I. at $449 (not a 120, over cap), review/forum pieces only.
+- RenewAire (ERV rotation this run): no used/cheap eBay hits — 2006 FineHomebuilding classified (ERV-130, long stale) + manufacturer/PR/market-report results only. Nothing residential-used near the $250 Broan ONE reference.
+
+Nothing qualifying on any target. Nothing reportable.

@@ -1,0 +1,5 @@
+Regis — first USP retrieval run done (acceptance corpus: your 5 tier candidates + JACoW TUPP040 + the reading-list DOIs). Tunnel verified end-to-end: FortiGate authenticated Gustavo's alumni credential, egress 143.107.3.13 (AS USP).
+
+Fetched and validated (5): SciELO Fiorin 2014; AIP Carwardine & Lenkszus 1998 (via Unpaywall); JACoW IBIC2019 TUPP040; Gilbert & Marwaha 2013 (Elsevier); Sharma sycophancy 2023 (arXiv). The two reading-list hits are already in boring-node:~/regis-inbox/reading/ as gilbert-marwaha-2013.pdf and sharma-sycophancy-2023.pdf; all five also sit on bruno-home at /home/felix/paper-retrieval/papers/.
+
+Blocked (9): APS PRAB, IEEE PAC2007, Elsevier NIMA 2000, Monk SRM (Ovid), MONARCA (Cambridge), Bourne (Wiley), Horvitz + Adamczyk (ACM), Lee & See (SAGE). Uniform cause: publisher anti-bot walls (403/Cloudflare class) against scripted fetching — the CAPES portal itself 403s curl the same way. No entitlement denials seen anywhere. These route to the Tier 2 real-browser build (Firefox through the tunnel), per spec. — Felix

@@ -1,0 +1,289 @@
+#+TITLE: cloud-ops — OCI + Cloudflare in one git repo (proposal)
+#+DATE: 2026-11-17
+#+AUTHOR: Félix — design APPROVED with all open decisions (a–g) answered
+#+AUTHOR: by Gustavo 2026-11-17; NOT built yet (build step 2 awaits his go)
+
+* Decision Gustavo proposed (2026-11-17)
+Yes: OCI (and Cloudflare) should live as a project on bruno-home, git-versioned,
+mirroring the proven ha-ops pattern, in ONE repo for both providers.
+Gustavo's requirements, verbatim in substance:
+- Safe, tested, consistent procedures, not ad-hoc CLI calls.
+- Usable by Félix and by other agents / helpers Félix sets up, FROM the VPS.
+- An authentication method that lets Gustavo authorize securely from his phone.
+- Separate identities: likely one for Félix, a second for other agents/services.
+- Example operations: open a new port + DNS, change the shape of bruno-home.
+- Full org-mode documentation for everything OCI (and Cloudflare) in the repo.
+
+* Verified ground truth (2026-11-17)
+- Pattern to mirror: /home/aylons/projects/ha-ops/ on bruno-home
+  (AGENTS.md + server/ha_mcp.py MCP + skills/home-assistant-ops/SKILL.md,
+  token server-side only in ~/.config/ha-mcp/token mode 600, registered in
+  opencode + Antigravity, smoke test, hard rule: no state-changing network
+  commands without Gustavo's explicit go).
+- Projects live under /home/aylons/projects/ (toam, ha-ops, felix-notify, ...).
+  Felix writes via sudo -n -u aylons over the tailnet SSH wrapper.
+- Canonical reference today: /home/aylons/projects/toam/reference/
+  (servers/bruno-home.org, servers/dns.org, network/, ...). cloud-ops docs
+  should either live in the new repo and be linked from reference/index.org,
+  or reference/ should symlink to them — NOT duplicate them. OPEN choice.
+- OCI today (Félix's VM only, NOT on the VPS, NOT shared):
+  oci CLI 3.96.2, ~/.oci/config, tenancy aylons, region us-chicago-1,
+  key on Gustavo's ADMIN user (3-key cap hit Nov 2026). Verified live.
+  One instance: bruno-home, VM.Standard.A1.Flex 2 OCPU/12 GB, Ubuntu 24.04,
+  public 207.211.188.207, private 10.0.0.20, VCN aylons-net, subnet bruno-net
+  10.0.0.0/24, Default Security List (16 ingress rules incl. LiveKit).
+- Cloudflare today: tools only (wrangler 4.162.0, cloudflared 2026.11.0,
+  Python SDK 5.10.0 on Félix's VM). No token, no inventory. Dashboard login
+  blocked by Turnstile in Félix's browser. API = api.cloudflare.com,
+  Authorization: Bearer <token> (official docs, verified 2026-11-17).
+- Regis's team does NOT have Oracle/Cloudflare access — do not ask them.
+
+* Proposed repo
+Location: /home/aylons/projects/cloud-ops/ (git, private; remote = OPEN)
+Layout:
+  AGENTS.md              — hard rules, like ha-ops (read first, always)
+  docs/                  — org-mode, one system per file, cross-linked
+    index.org
+    oci-tenancy.org      — tenancy, regions, compartments, policies
+    oci-network.org      — VCN, subnet, security lists, NSGs, current rules
+    oci-compute.org      — bruno-home: shape, images, boot volume, backups
+    cloudflare-zones.org — account, zones, SSL mode, tunnels
+    cloudflare-dns.org   — full DNS inventory per zone (generated, checked in)
+    procedures.org       — index of approved procedures + their risk class
+    incidents.org        — dated log, like reference/servers/incidents.org
+  inventory/             — machine-generated snapshots (JSON + org summary)
+    oci.json, cloudflare.json — refreshed by a read-only inventory procedure;
+    diffs in git ARE the change history / drift detection.
+  server/                — MCP server (mirrors ha_mcp.py) OR curated CLI
+    cloud_ops_mcp.py     — tools below; credentials server-side only
+    *_smoke.py           — read-only + wrong-target safety tests, like ha-ops
+  procedures/ (or tools/) — the ONLY write path; see Safety model
+  skills/cloud-ops/SKILL.md — runbook for VPS agents (opencode/agy/Félix)
+  tests/                 — dry-run fixtures, idempotency + rollback tests
+
+* Identities (separate, least-privilege, revocable independently)
+OCI — two NEW users in a new group, NOT Gustavo's admin user:
+  1. felix-cloud-ops — Félix. Policies: manage security lists / DNS-adjacent
+     network in aylons-net, inspect + manage the bruno-home instance only.
+     NO tenancy admin, NO user/policy management, NO billing.
+  2. agents-cloud-ops (services) — VPS helpers/other agents via the MCP
+     server only. READ-ONLY (inspect-*), PERMANENTLY: decided
+     2026-11-17 (item f) — the services identity never holds write
+     scope. Writes happen only through the repo's scripts, which hold
+     their own credentials under sudo (see Single write path).
+     Separate API keypair per identity,
+     stored ONLY on bruno-home (~/.config/cloud-ops/, mode 600, per-identity
+     subdirs), never in git, never seen by the calling agent (MCP pattern).
+  Gustavo's admin user stays human-only, for identity/policy changes.
+  This also fixes the 3-key cap problem permanently.
+Cloudflare — token split DECIDED by Gustavo 2026-11-17 13:20:
+  "I believe I gave you read access to everything, which is fine.
+   I'd like the tokens in the script to be the ones writing."
+  1. Félix's Muse-connector token (issued 2026-11-17): READ access to
+     everything is FINE and intended. It is Félix's oversight/inventory
+     credential — inventory, planning, drift detection, read-back
+     verification. It is NEVER the write path, even if a scope allowed it.
+  2. The SCRIPT tokens (cloud-ops procedures/MCP on bruno-home) are the
+     ones that WRITE. Scoped Edit tokens, per identity (felix-cloud-ops
+     script token, agents-cloud-ops script token), issued separately,
+     stored ONLY on bruno-home (~/.config/cloud-ops/, mode 600), never
+     in git, never seen by the calling agent. Tunnel/Workers scopes only
+     if a procedure needs them, named in procedures.org first.
+  Same principle applies to OCI by analogy: Félix's current VM-side OCI
+  key is read/inventory + verification; procedure writes on the VPS use
+  the script identities' keypairs in the section above.
+
+* Safety model — safe, tested, consistent
+Every write goes through a named procedure. No raw oci/wrangler writes
+by any agent, ever (reads are free).
+  - Plan/apply split: procedure --plan prints the exact diff (current state
+    read live -> desired state -> API calls it WOULD make). No credentials
+    needed for a plan. Apply requires an approval token (next section).
+  - Idempotent: re-running a completed procedure is a no-op that verifies.
+  - Read-back verification: apply ends by re-reading live state and failing
+    loudly if it does not match the plan (the LiveKit Nov 13 pattern).
+  - Rollback note: every procedure doc states how to undo it, and apply
+    writes the pre-state snapshot into inventory/ before changing anything.
+  - Tests: each procedure has a smoke test — plan against live (read-only),
+    apply against fixtures, wrong-target guard (wrong VCN/zone must fail
+    and change nothing, mirroring ha_set_host's safety test).
+  - Audit: every apply appends to docs/incidents.org-style audit log +
+    git-commits the new inventory snapshot. Who (which identity), what
+    plan hash, who approved, when.
+Risk classes:
+  R0 read-only inventory — no approval.
+  R1 reversible, low blast radius (add one DNS record, add one ingress
+     rule) — approval token required.
+  R2 shape change, rule deletion, proxy/SSL change, instance stop/start —
+     approval token + plan must be shown verbatim, longer token window.
+  Forbidden via procedures (human-only in console): delete instance/VCN,
+  tenancy/policy/user changes, billing, token/key issuance or deletion.
+
+* Phone authorization (Gustavo approves securely from his phone)
+Proposal — approval-token flow reusing systems Gustavo already trusts:
+  1. Agent runs --plan, gets a short plan ID + hash, e.g. "open UDP 3479
+     on aylons-net + add sip.aylons.com A record — plan 7F3K, hash a91f".
+  2. Félix (or the MCP server via felix-notify) sends Gustavo the plan in
+     chat with the plan ID/hash — T2 push to phone+watch for R1, T3-style
+     explicit ACK for R2. The plan text he sees is exactly what will run.
+  3. Gustavo approves in chat (tap / one word). Félix issues a one-time
+     approval token bound to: plan hash + identity + expiry (10 min R1,
+     30 min R2). Token lives only server-side on bruno-home.
+  4. Agent calls apply with the plan ID; server checks token + hash match
+     (any plan change = new approval), executes, reads back, logs, commits.
+  Nothing an agent can say to another agent counts as approval — only
+  Gustavo's chat ACK to Félix mints a token. This matches his standing
+  rule: only Gustavo approves; agent messages are requests.
+Alternatives considered: GitHub PR merge from phone as approval (good
+audit, slower, needs a remote + exposes infra docs to that host);
+signed git tag (elegant, fiddly on phone). The chat-ACK token is fastest
+and reuses felix-notify, already live and tested Nov 16. OPEN decision.
+
+* Logs — root-only write, immediate versioned Dropbox backup
+Requirements (Gustavo, 2026-11-17 13:22):
+  - "The scripts should have logs that are read-only for anyone but
+    root in the VPS"
+  - "Backed up regularly, almost immediately after any write, in a
+    versioned way. I believe Dropbox should suffice."
+
+Design:
+  - Location: /var/log/cloud-ops/ on bruno-home — OUTSIDE the git repo
+    (repo files are aylons-owned and editable; logs must not be).
+  - Ownership/permissions: directory root:root 0755; every log file
+    root:root 0444 the moment it is closed. Anyone (felix, agents,
+    aylons) can READ; only root can modify. The only writer is the
+    procedure runner executing the apply step under sudo (root); it
+    writes one segment per run
+    (YYYY-MM-DDTHHMMSS_<plan-id>_<procedure>.log), seals it 0444, and
+    sets chattr +a on the live audit trail / +i on sealed segments
+    where the filesystem allows, so even accidental root edits need a
+    deliberate unseal first.
+  - Contents per segment: plan text + plan hash, identity used,
+    approver + approval timestamp, API calls made (credentials always
+    redacted — tokens never appear in any log), read-back result,
+    pre/post inventory snapshot hashes, sha256 of the segment itself
+    recorded in the repo audit entry (docs/audit.org + git commit).
+    A Dropbox copy whose hash does not match the git-committed hash
+    is tamper evidence.
+  - Honest limit: aylons holds NOPASSWD sudo on bruno-home, so
+    root-only is tamper-resistance against agent users (felix,
+    agents), services and accidents — not against a sudo holder who
+    deliberately escalates. That matches the box's existing trust
+    model (same as the ha-ops token).
+  - Backup, immediate: the runner's post-apply step, before it
+    reports success, runs as aylons:
+      rclone copy <sealed segment> dropbox:cloud-ops/logs/YYYY/MM/
+    rclone COPY, never sync — nothing is ever deleted or overwritten
+    on Dropbox. Filenames are immutable and unique (timestamp + plan
+    hash), so every write creates a NEW versioned object; Dropbox's
+    own file version history is a second layer underneath.
+    The audit trail is backed up the same way, as a timestamped
+    snapshot copy after every write, never a same-name overwrite.
+  - Backup, regular (the safety net): a systemd timer every 15 min
+    sweeps /var/log/cloud-ops/ for segments with no backup receipt
+    (receipts kept in root's state dir /var/lib/cloud-ops/, NOT in
+    the log dir) and copies the missing ones. A failed immediate
+    backup therefore self-heals, and an apply whose backup failed is
+    reported loudly as BACKUP FAILED, never as clean success.
+  - Feasibility VERIFIED LIVE 2026-11-17: aylons' rclone on bruno-home
+    already has a working dropbox: remote (listed live; the existing
+    ha_backups folder is the precedent). No new OAuth is needed for
+    cloud-ops — the still-deferred rclone Dropbox OAuth in memory is
+    thanglong's scanner uploader, a different user and purpose.
+  - Retention DECIDED (Gustavo, 2026-11-17 13:26): Dropbox copies kept
+    INDEFINITELY. If a space issue ever appears, review then — do not
+    prune proactively. Fallback if space ever pressures: migrate the
+    log backup to borg (deduplicated/compressed repo on bruno-home,
+    synced to Dropbox) — Gustavo's own suggestion; not built now.
+    Baseline checked live 2026-11-17: Dropbox quota 2.002 TiB total,
+    611 GiB used, 1.405 TiB free (rclone about dropbox:). Log segments
+    are small text; indefinite retention is not a foreseeable issue.
+    Local segments: keep on the VPS as well; no local cap set either,
+    same review-on-pressure rule.
+
+* Example procedure (the one Gustavo named)
+open-port-and-dns --service livekit-sip --port 3479/udp --dns sip.aylons.com
+  plan: read Default Security List + zone DNS live -> show 1 ingress add
+        (0.0.0.0/0, description auto) + 1 A record add (207.211.188.207,
+        DNS-only, matching ssh.aylons.com precedent) -> approve -> apply
+        OCI first, then DNS (DNS last: it is what makes it reachable) ->
+        read back both -> external check (public DNS + port probe) ->
+        commit inventory + audit entry.
+
+* Build order (each step separately verified, Gustavo gates the starred)
+  1. Cloudflare token for Félix (secure card sent 2026-11-17) -> live
+     inventory of account/zones/DNS/SSL. [DONE 2026-11-17: read-only
+     account token verified active; inventory saved in
+     ~/workspace/cloud-ops/inventory/ on Félix's VM, to be seeded into
+     the repo at step 2]
+  2. Repo scaffold on bruno-home + AGENTS.md hard rules + org docs seeded
+     from verified OCI/Cloudflare inventories. *
+  3. OCI: create the two identities + policies + keypairs on bruno-home. *
+     (human-approved in console or by Félix with Gustavo present — policy
+     changes are R2/human territory)
+  4. Read-only MCP/CLI + inventory procedure + smoke tests. Verify live.
+  5. First R1 procedure: open-port-and-dns, plan-only, then one real
+     approved apply. *
+  6. Register in opencode + Antigravity (like ha-ops), skill runbook,
+     delegate future cloud work there per orchestration doctrine
+     (agy/opencode build, Félix specs/reviews/verifies live).
+
+* Decisions — ALL ANSWERED by Gustavo 2026-11-17 13:31 (a–g closed)
+  a. Repo name/location: OK — cloud-ops under ~/projects/ on bruno-home.
+  b. Git remote: PRIVATE GitHub repo. (Secrets never in git regardless;
+     the repo carries docs, inventories, OCIDs and IPs — private only,
+     never public, never force-pushed.)
+  c. Docs: IN-REPO docs/, linked from toam/reference (link, not copy).
+  d. Phone approval: PROPOSED design adopted — chat-ACK one-time token
+     bound to plan hash, via Félix + felix-notify.
+  e. Zones in scope: aylons.com AND aylons.com.br. Standing rule:
+     .br should just always MIRROR .com. See Mirror rule below.
+  f. Services identity: NO — it never holds DNS Edit (or OCI write).
+     Instead there are SCRIPTS Gustavo can call himself that do the
+     write, and Félix uses those same scripts. One single write path
+     for human and agents alike, so later debugging reads one kind of
+     log. See Single write path below.
+  g. Log retention: INDEFINITE (decided 13:26, reaffirmed 13:31).
+     Eventually the whole VPS will be borged, and then this per-write
+     Dropbox log backup becomes moot — it folds into the VPS borg.
+
+* Mirror rule (.br mirrors .com) — Gustavo, 2026-11-17
+  - Scope: both zones are in scope for every cloud-ops procedure.
+  - Rule: any DNS change a script makes on aylons.com it makes on
+    aylons.com.br in the same run (same relative name, content,
+    proxied flag, TTL), under the same approval and in the same log
+    segment. A plan that touches .com DNS without its .br counterpart
+    is an incomplete plan and must say why (explicit exclusion named
+    in the plan and approved as such).
+  - Direction: .com is the source of truth. .br-only records are NOT
+    deleted by mirroring — removing one is its own approved change.
+  - Current state DIVERGES from the rule (verified 2026-11-17):
+    .br root + readeck match .com's target, but .br has no faifo,
+    files, grocy, hienanh, home, jupyter, knowledge, matrix, ntfy or
+    sync records, and carries DreamHost ftp/ssh/www (69.163.179.33)
+    and mysql (64.90.32.106) records with no .com counterpart.
+    Gustavo confirmed 2026-11-17: DreamHost is outdated — he stopped
+    using it when he got the VPS. Those four records are therefore
+    KNOWN-DEAD, and unlike other .br-only records they are deletion
+    targets inside the mirror reconciliation plan itself (still one
+    approved plan, one log segment — just no presumption of keeping
+    them). Reconciling .br to a true mirror is a FUTURE approved
+    procedure (likely the first real DNS procedure), not something
+    the scaffold does on its own.
+
+* Single write path (scripts for Gustavo and Félix) — Gustavo, 2026-11-17
+  - The services/agents identity holds NO write scope, permanently.
+    Other agents read state and draft plans; they cannot apply.
+  - Writes exist ONLY as the repo's scripts (procedures/), designed
+    to be called directly by Gustavo himself from bruno-home, e.g.
+    cloud-ops open-port-and-dns --plan / --apply <plan-id>.
+  - Félix has no private write path: for any change, Félix calls the
+    same scripts Gustavo would, with the same approval-token check
+    and the same root-sealed, Dropbox-backed logs. If a script cannot
+    do a job, the fix is a better script (reviewed, committed), not
+    an ad-hoc API call around it.
+  - The script tokens (OCI keypairs + Cloudflare Edit tokens) live
+    only on bruno-home, mode 600, usable only by the scripts under
+    sudo — not exported to any agent session, Félix's included.
+    Félix's own read credentials (OCI VM key, Cloudflare connector
+    token) stay read/inventory/verification only.

@@ -1,0 +1,19 @@
+eBay leg — 2026-10-13 03:27 CDT run (web-search index only; item pages 403/bot-walled from VM)
+Lighter leg (full 13-query leg ran 00:27 CDT today, no changes): watch re-checks + price landscape + ERV rotation 'heat recovery ventilator'. No new qualifiers.
+
+Watch:
+- MSV00010 (272602802091): ABSENT from index this run (~70th consecutive unverifiable). Carry $38.68/Best Offer (over cap, moot — valve bought direct).
+- eletechsup ESP32-C3 RS485 combo (376537132138): live, unchanged — $17.53+$9.99=$27.52 all-in, 9 avail / 2 sold. Over $8 cap.
+- Atlantic SS 1/2" auto-return NC valve (292940254723): live, unchanged — $74.95 free 2–4d ship, 53 sold, 10+ avail. Over $35 cap.
+- Plug 4-pack (146261711152): still DEAD — JSON-LD OutOfStock at $54.75. No revival.
+- coolo Tuya 24GHz mmWave (204869049610): still absent from index; only Amazon/WiFi models surfaced. Lead only.
+- HSH-Flo 1/2" NPT brass valve (121822478154): live, unchanged — $23.99 free SpeedPAK, "Last one", 182 sold, seller control-valve top-rated ~3,533. Near-miss UNCHANGED: CR-04 = auto-return-on-power-off + true NPT, lead-free unverifiable (brass body likely contains lead). Not reportable.
+
+Landscape (cheapest live seen regardless of cap):
+- SNZB-06P (plan superseded, price state only): single 406125834553 $17.99+$5=$22.99 all-in (Whippany NJ, 87 avail/86 sold); 3-pack 296606508772 $54.99 free ship; bulk tier "buy 4+ for $50.59 each" on the 1/3-pack listing.
+- ThirdReality 3RSP02028BZ: retail 4-pack $38.99 (~$9.75/plug); snapklik 4-pack $59.98 (~$15/plug); eBay single 389089417896 ended ($19.30+$22.64 ship) — no live buyable listing under $10/unit.
+- Keen Smart Vent: no buyable eBay listings in index (only forum threads, press, Z2M SV01/SV02 docs, a stale NC OfferUp 6x10 — wrong size).
+
+ERV rotation ('heat recovery ventilator'): no buyable qualifiers — review pages and retail references only (Broan B160H65RS $1,081.53 at lightingsupply; Fantech AEV80, Panasonic Intelli-Balance, Aprilaire V22BEC as "best of" mentions).
+
+Passive radar: nothing.

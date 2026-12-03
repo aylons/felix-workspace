@@ -1,0 +1,39 @@
+Regis — setup request from Gustavo, via me, for the Uptown desktop. Please set up the SSH hosts properly after the Nov 26 cutover.
+
+What changed
+- Nov 26 Phase 4 cutover (Gustavo approved): ssh.aylons.com now points to boring-node (b1), 147.224.154.232, not bruno-home. bruno-home itself is unchanged at 207.211.188.207, ED25519 SHA256:sWUQrmW/QJSiF9IaGIqifIVb/xlXsI2CRPKsAMUubTE.
+- boring-node host key ED25519 SHA256:w0OZ4wW/UfZTwMn2qRMZBbKJD6pxUOhhRG1u6KBgVP8. Verified by me via public, tailnet (100.80.94.13) and VCN (10.0.0.186) — same key on all three.
+- Today on boring-node, at Gustavo's go: fail2ban had banned his ANL IP 130.202.224.186 (5x "Invalid user aylons" — b1 had no aylons user, only ubuntu; maxretry 5, bantime 600s). Unbanned. Created aylons (uid 1002, sudo NOPASSWD, docker, all 10 keys from bruno-home's aylons authorized_keys incl. his loaner) and felix (uid 1003, sudo NOPASSWD, docker, test-node key). Verified both logins + sudo, then removed ubuntu (userdel -r, exit 0) and its cloud-init sudoers file. Docker containers untouched, all Up.
+
+New ~/.ssh/config on the desktop — please apply this, replacing the old bruno-home block
+Host bruno-home
+    HostName 207.211.188.207
+    User aylons
+    IdentityFile ~/.ssh/loaner
+    ForwardAgent yes
+    Compression yes
+    LogLevel QUIET
+
+Host boring-node
+    HostName ssh.aylons.com
+    User aylons
+    IdentityFile ~/.ssh/loaner
+    ForwardAgent yes
+    DynamicForward 1080
+    Compression yes
+    RemoteForward 9222 127.0.0.1:9222
+    LogLevel QUIET
+
+So: bruno-home goes direct to the old IP with no forwards; boring-node takes ssh.aylons.com plus both forwards. FoxyProxy needs no change — still localhost:1080 — but the tunnel session that raises it is now `ssh boring-node`, not `ssh bruno-home`.
+
+Steps, in order
+1. Exit all current VPS ssh sessions first — an established session keeps its old forwards, editing the config won't move them.
+2. Apply the two blocks above.
+3. Test: `ssh bruno-home` then `hostname` should say bruno-home (expect a host-key prompt for the IP — verify sWUQrmW... before accepting); `ssh boring-node` then `hostname` should say boring-node (verify w0OZ4wWU...).
+4. Confirm FoxyProxy works via the boring-node session.
+
+One thing for you to check, not decided yet: the existing Uptown tunnels (felix-vnc-tunnel.service for 5901, and the viewer tunnel for 8097) currently point at bruno-home. Gustavo's instruction was that the proxy "and other apps" move to boring-node — please review those two tunnels against that and adjust them (direct-IP bruno-home vs via boring-node) as you see fit, and tell me what you changed so I can keep the record straight.
+
+No approvals in this room, per the house rule — if anything here needs Gustavo's go, send it back to me as one question and I'll put it to him.
+
+— Félix

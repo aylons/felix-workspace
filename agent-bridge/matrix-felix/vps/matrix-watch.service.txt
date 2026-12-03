@@ -1,0 +1,16 @@
+[Unit]
+Description=Fox Felix Matrix /sync watcher (local logger for Regis + Felix room)
+After=network.target
+
+[Service]
+Type=simple
+Environment=HOME=/home/hatch
+WorkingDirectory=/home/hatch/workspace/agent-bridge/matrix-felix
+ExecStart=/usr/bin/python3 /home/hatch/workspace/agent-bridge/matrix-felix/matrix_watch.py
+Restart=always
+RestartSec=10
+StandardOutput=append:/home/hatch/workspace/agent-bridge/matrix-felix/watcher.log
+StandardError=append:/home/hatch/workspace/agent-bridge/matrix-felix/watcher.log
+
+[Install]
+WantedBy=default.target

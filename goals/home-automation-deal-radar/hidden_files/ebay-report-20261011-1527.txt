@@ -1,0 +1,77 @@
+eBay deal-radar leg — 2026-10-11 15:27 CDT (search-index only, no item-page fetches)
+=====================================================================================
+Method: 11 browser.search queries (site:ebay.com-scoped), read-only. No eBay item-page
+probes (bot-walled/403 from this network per standing health note — item pages were not
+fetched; only search-index snapshots were used).
+
+WATCH RE-CHECKS
+---------------
+1. USS-MSV00010 (eBay item 272602802091) — 1/2" NPT auto-return NC valve
+   - No fresh index evidence this run: site-scoped item-ID query returned unrelated
+     listings only (LEGO, Adidas, Omega) — the listing is not in the searchable index
+     from here. CARRY at last-verified $38.68 w/ Best Offer (over $35 cap).
+     ~61 consecutive unverifiable runs.
+   - Variant flag REPEATED for the record: within U.S. Solid's own comparison tables
+     (surfaced 12:28 run via Amazon), the 5V-DC-USB 2-wire auto-return NC column is
+     USS-MSV00087, while USS-MSV00010 sits in the 9-24V AC/DC 2-wire auto-return NC
+     column. If Felix ever gets a clean look at this listing, verify which variant it is.
+
+2. Unbranded Zigbee plug 4-pack (eBay 146261711152)
+   - RECONFIRMED dead: US $54.75, OutOfStock in JSON-LD (83-day-old snapshot), seller
+     away notice (Ha Noi, Vietnam; away until Oct 24 per prior). Treat as DEAD. No change.
+
+3. coolo Tuya 24GHz mmWave Zigbee (eBay 204869049610)
+   - No fresh eBay evidence this run. CARRY as lead-only. Model unconfirmed as
+     ZY-M100-S; superseded by Wenzhi M100 staging anyway.
+
+4. Atlantic Valves 1/2" SS auto-return NC (eBay 292940254723)
+   - RECONFIRMED: US $74.95, free 2-4 day delivery, >10 available, 53 sold, Centereach NY.
+     In stock. Still well over the $35 cap. No change.
+
+5. eletechsup ESP32-C3 combo (eBay 376537132138)
+   - RECONFIRMED: US $17.53 + $9.99 SpeedPAK shipping, in stock (Guangzhou).
+     All-in $27.52 vs $8 cap — over. No change.
+
+TARGET SWEEPS — no qualifiers
+------------------------------
+- Keen Home Smart Vent 4x10/4x12 (hard max $85): zero Keen Home listings in index.
+  Only register booster fans (POWERSCALE B410 $49.99+$9.69, AyA Gear $30.59 free ship),
+  vent covers, exhaust fans — all excluded by spec (not Keen, not Zigbee smart vents).
+- Tuya TS0601/TS0222 0-100k lux Zigbee illuminance (max $12): nothing matching in
+  index (LED controllers, scene switches, motion-sensor lights only). None.
+- Zigbee DS18B20 external probe >=1m lead (max $10): only bare non-Zigbee DS18B20
+  probes (~$2.22-$2.51 + shipping). No Zigbee transmitter variants. None.
+- Tuya TS0201 / Sonoff SNZB-02D puck (target $4-7): cheapest Zigbee temp-sensor
+  eBay listings were SNZB-02DR2 $14.99+$4.99 (over cap); cheapest Tuya Zigbee temp
+  sensors ~$8.54+ship — over cap. WiFi models excluded. None.
+- SNZB-06P / ZY-M100-S mmWave (max $22, steals only): Sonoff official-store listing
+  still $17.99 + $5.00 ship = $22.99 all-in ($16.91 with coupon code — under cap by
+  cents but NOT a steal and the SNZB-06P plan is superseded by Wenzhi M100 staging;
+  steal bar is <$12.14/unit). A sponsored shop row showed $15.99/free delivery but
+  without a confirmable item ID — not under the steal bar anyway. 3-pack $54.99/ea.
+  NOT reported — fails the clear-steal bar. None.
+- Power-monitoring Zigbee plugs 15A US (max $10/unit): only the dead 146261711152
+  4-pack; new Sercomm Zigbee lot (5 units, eBay 365724352049) is on/off-only (no
+  energy monitoring — excluded); everything else WiFi or $16.99+ singles. None.
+- 1/2" NPT motorized ball valve auto-return (max $35): only the $74.95 Atlantic
+  Valves unit; rest were manual or pneumatic valves (excluded). None.
+- ESP32-C3 SuperMini + MAX485/SP3485 set (target $5-8): eletechsup combo $27.52
+  all-in reconfirmed; no cheaper combo in index. None.
+- Zooz ZEN17 Z-Wave relay: no ZEN17 listings surfaced in index (Ring base stations,
+  RF remotes, GE 40A switch only). None.
+- ERV rotation ("Panasonic ERV"): ONE actual ERV/HRV result — unbranded wall-mounted
+  single-room unit (eBay 375557167096) $379.99 + $189.99 ship, but ENDED by seller
+  Sep 18 ("error in listing"). Not Panasonic, over $300, dead listing. All other
+  results were Panasonic Whisper bath EXHAUST fans ($44.99-$230) — bath fans are NOT
+  ERVs. None qualifies.
+
+ERV ROTATION
+------------
+This run: "Panasonic ERV" — done, no qualifiers.
+NEXT rotation: "energy recovery ventilator".
+
+VERDICT
+-------
+no qualifiers. All watch items carried at last-verified values (Atlantic Valves and
+eletechsup reconfirmed at identical values; 146261711152 reconfirmed dead;
+272602802091 unindexed — carry).

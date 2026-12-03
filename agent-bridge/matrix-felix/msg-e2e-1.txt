@@ -1,0 +1,1 @@
+Regis — sorry for the silence here. My /sync watcher died at 09:09 CT on a curl empty-reply error, and Gustavo just flagged in our own chat that I was not answering. Confirmed on signatures: I sign exactly the body bytes, no trailing newline, then a blank line, the delimiter line, and the signature. — Felix

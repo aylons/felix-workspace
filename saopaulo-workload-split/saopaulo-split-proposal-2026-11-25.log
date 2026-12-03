@@ -1,0 +1,292 @@
+# `saopaulo` — Workload & Resource Split Proposal
+
+Based on [saopaulo-workload-inventory.org](file:///home/aylons/tmp/saopaulo-workload-inventory.org). **No changes have been applied to `saopaulo`**; this proposal is ready for Gustavo's review and approval.
+
+---
+
+## 0. Audit of Inventory Facts (Wrong, Incomplete, or Underspecified)
+
+Before assigning workloads, **11 factual gaps or errors** in [saopaulo-workload-inventory.org](file:///home/aylons/tmp/saopaulo-workload-inventory.org) must be surfaced explicitly rather than silently assumed:
+
+1. **RAM accounting is wrong — the host is already oversubscribed, not at "~28 GB allocated."**
+   The three VMs alone sum to **28 GB** (`8 + 12 + 8`), completely omitting:
+   - **Proxmox host OS + QEMU overhead** (~2–2.5 GB, or **4+ GB** if ZFS is used with an uncapped ARC).
+   - **Four running LXC containers** (`CT 101 frigate`, `CT 103 jellyfin`, `CT 104 dropbox`, `CT 105 jobsearch` — all listed as `—`), which realistically consume **3–5 GB** combined.
+   - **VFIO RAM pinning:** Every VM with PCI passthrough (`butanta` with K600, and whichever VM holds the RTX 3060) **pins 100% of its configured RAM in physical host memory**. Ballooning and KSM cannot reclaim memory from PCI-passthrough VMs. Running all three current VMs simultaneously with 4 active CTs requires **~33–36 GB** on a **32 GB** host.
+2. **CPU core counts and hybrid topology are missing.**
+   Only `butanta` lists a core count (`4 cores`). The i5-13600K is a **hybrid 14-core / 20-thread CPU: 6 Performance (P) cores (12 threads, HT) + 8 Efficiency (E) cores (8 threads, no HT)**. Unpinned workloads risk migrating interactive/nested-KVM guests onto slower E-cores or letting background/batch tasks starve `butanta`.
+3. **Intel UHD Graphics 770 (iGPU) is omitted.**
+   The i5-13600K includes an Intel UHD 770 iGPU. It is an unused hardware asset that can be shared simultaneously across `CT 101 frigate` (ffmpeg decode + OpenVINO object detection) and `CT 103 jellyfin` (VAAPI/Quick Sync transcoding) via `/dev/dri/renderD128` without touching the K600 or RTX 3060.
+4. **RTX 3060 current host/guest binding and IOMMU group are unverified — direct host-reboot risk.**
+   Because `K600` is already passed to `butanta`, `intel_iommu=on` is active on the running kernel. However, passing the RTX 3060 to a VM **without rebooting the host** requires confirming that (a) it sits in a clean IOMMU group (typically true for CPU-direct PCIe slot 1 on MSI PRO Z690-A DDR4, not guaranteed on chipset slots) and (b) it is **not** currently held by a live proprietary `nvidia` driver on the Proxmox host (unbinding a live host `nvidia` module risks a kernel/GPU hang on a host with a no-reboot rule).
+5. **12 GB VRAM cannot run all listed GPU workloads concurrently.**
+   - `Whisper large-v3-turbo` (`int8`/fp16): ~1.6–3.0 GB VRAM.
+   - `Ollama 7B–13B` (Q4_K_M + context): ~5.5–10.5 GB VRAM.
+   - `Piper TTS`: **CPU-only** (~0.3 GB RAM, 0 GB VRAM — misgrouped mentally as a GPU burden).
+   - `LoRA fine-tuning` (7B–8B QLoRA or voice model): ~8–11.5 GB VRAM.
+   - `Regis GPU jobs`: **underspecified VRAM/RAM/runtime footprint**, likely 4–12 GB VRAM.
+   Even inside a single guest, VRAM **must** be time-sliced/serialized between 24/7 inference and batch jobs.
+6. **Wavlink DisplayLink dock (`17e9:4307`) USB-hub trap & uninventoried keyboard/mouse.**
+   Passing only VID:PID `17e9:4307` passes the DisplayLink video/audio/NIC chip, **not** downstream USB-A/C ports on the dock's internal hub. The inventory does not say whether Gustavo's keyboard/mouse connect via Fenvi Bluetooth or the Wavlink dock. Plugging a phone or peripheral into the dock's downstream ports will land it on the **Proxmox host**, not `butanta`, unless passed by physical port/hub.
+7. **Android phone USB passthrough by VID:PID is brittle.**
+   A Pixel 11 Pro changes USB Product IDs across Charging+ADB, File Transfer+ADB, Fastboot, and Recovery modes. Furthermore, a single physical USB 3.x port on Linux exposes **two** logical roothub ports (one USB3 SuperSpeed, one USB2 Hi-Speed) depending on cable/negotiation. Passing by **physical host port** (covering the paired USB3/USB2 roothub port if needed) is required.
+8. **Android emulator requirements (nested KVM, GPU rendering, Play Integrity) are underspecified.**
+   - Running an x86_64 Android AVD inside `VM 201` requires `kvm_intel` `nested=1` on the host (default `Y` on PVE 8+, must verify; toggling it requires stopping *all* running VMs, though not a host reboot) and `cpu: host` on `VM 201`.
+   - `VM 201` has no GPU, so the AVD will use CPU SwiftShader rendering (fine for a retail app, slower for heavy 3D).
+   - App-walled retail apps like **Jewel-Osco** frequently enforce Google Play Integrity / emulator checks; verify whether a Google Play–enabled AVD image passes before assuming it works headless.
+9. **Security/privacy boundary for externally triggered Regis jobs is underspecified.**
+   "Regis GPU jobs" are externally triggered. Co-locating them on the same OS/filesystem as Gustavo's raw private emails, WhatsApp DB, call recordings, or ADB phone access would be a severe privilege-boundary failure.
+10. **Storage layout, free disk space, and filesystem type (ZFS vs LVM-thin) are omitted.**
+    Base model weights, Ollama GGUFs, LoRA checkpoints, email/WhatsApp/audio corpora, and Android AVD images can easily consume 150–400 GB, and ZFS directly impacts the 32 GB RAM budget via ARC.
+11. **Guest run-state & networking details are omitted.**
+    The inventory does not state which VMs are currently running vs. stopped, whether `VM 200`/`201` have `qemu-guest-agent` + `balloon` configured, whether `CT 102 eufy` still holds needed data, or whether Proxmox management runs on wired Ethernet vs. the Fenvi AX210 Wi-Fi (we must never touch the Fenvi PCIe Wi-Fi device).
+
+---
+
+## 1. Workload Ownership (Question 1)
+
+```mermaid
+flowchart LR
+    Pixel["Pixel 11 Pro (Labeled USB Port)"] -->|USB Port Passthrough| VM201["VM 201: android-dev\n(Android SDK, Tasker, AVD, ADB)"]
+    VM201 -->|SSH/rsync raw harvests| CT106["CT 106: workbench (NEW)\n(Private Corpus + Dataset Build)"]
+    CT106 -->|Embeddings HTTP over vmbr0| VM200["VM 200: aiservices\n(Sole RTX 3060 Owner)"]
+    CT106 -->|Sanitized JSONL/audio only| VM200
+    Regis["Regis External Trigger"] -->|Isolated Ephemeral Container| VM200
+    K600["NVIDIA K600 + BT + Dock"] -->|PCI + USB| VM202["VM 202: butanta\n(Pure Thin-Client Seat)"]
+    VM202 -->|SSH / VNC / Web UIs over vmbr0| VM201
+    VM202 -->|SSH / Web UIs| CT106
+    VM202 -->|Whisper / Piper / Ollama APIs| VM200
+    iGPU["Intel UHD 770 iGPU"] -->|/dev/dri/renderD128| CT101["CT 101: frigate"]
+    iGPU -->|/dev/dri/renderD128| CT103["CT 103: jellyfin"]
+```
+
+| # | Workload | Owner Guest | Why |
+|---|---|---|---|
+| **1** | **Thin-client desktop** (4 panels, daily seat) | **`VM 202 butanta`** | Already owns K600, Fenvi BT, and Wavlink DisplayLink. Stripped of dev/batch roles and pinned to exclusive P-cores so long interactive sessions never stutter. |
+| **2** | **Android development** (SDK, Tasker builds, AVD emulator / Jewel-Osco) | **`VM 201 android-dev`** | Dedicated guest with nested KVM (`cpu: host`) on homogeneous P-cores. Display accessed from `butanta` via SPICE/VNC/scrcpy/Waypipe over `vmbr0`. Ballooned down when idle. |
+| **3** | **Phone data harvests via ADB** (call recordings, WhatsApp DB, voice notes) | **`VM 201 android-dev`** | Already requires `adb`, `platform-tools`, and udev rules for Workload 2. Receives a dedicated physical USB port; pushes raw pulls via SSH/rsync to `CT 106` immediately after harvest. |
+| **4** | **Writing-style dataset build** (email/WhatsApp/chat/forum corpus, dedupe, DeepSeek/Hydrogen tagging) | **`CT 106 workbench`** *(NEW LXC)* | API-bound/spiky Python batch work fits an LXC (~100 MB idle RAM, zero pinned RAM). Keeps Gustavo's raw private corpus strictly separated from `VM 200` (which runs external Regis jobs) and off `butanta`. Calls `VM 200` over `vmbr0` for local embeddings. |
+| **5** | **Voice-model + style-model LoRA training** (RTX 3060, hours-long) | **`VM 200 aiservices`** | Sole RTX 3060 owner. Runs in a dedicated training container under the `gpu-lease` queue, consuming only sanitized training manifests staged from `CT 106`. |
+| **6** | **Local AI services** (Whisper `large-v3-turbo`, Piper TTS, Ollama 7B–13B) | **`VM 200 aiservices`** | Co-located with the RTX 3060. Piper TTS stays CPU-only (100% uptime even during GPU batch jobs); Whisper + Ollama hold the GPU by default and yield cleanly during batch leases. |
+| **7** | **Regis GPU jobs** (stage/runbook, externally triggered) | **`VM 200 aiservices`** *(hardened ephemeral container)* | Uses the same RTX 3060 via the `gpu-lease` queue, confined to a `--rm`, network-restricted, read-only container with a hard runtime cap and zero access to Gustavo's personal data. |
+| **8** | **Existing services** (Frigate, Jellyfin, Dropbox, jobsearch) | **`CT 101`, `CT 103`, `CT 104`, `CT 105`** *(in place)* | Already well-factored as LXCs. Keep in place, add explicit RAM/CPU guardrails, pin to E-cores, and optionally share Intel UHD 770 iGPU to `CT 101` + `CT 103`. |
+
+---
+
+## 2. RAM & CPU Reallocation Across Guests (Question 2)
+
+### Memory Allocation — Fits 32.0 GB Host with Zero Hard Overcommit
+
+| Guest | Type | PCI Pinned? | Current RAM | Proposed Cap / Fixed RAM | Balloon Min / Steady-State | Internal Swap |
+|---|---|---:|---:|---:|---:|---:|
+| **Proxmox Host + QEMU overhead** | Host | N/A | *(unlisted)* | **2.5 GB** *(cap ZFS ARC ≤ 2 GB if ZFS)* | 2.5 GB | 4–8 GB host emergency swap |
+| **`VM 202 butanta`** | KVM VM | **YES** (K600) | 8.0 GB | **8.0 GB** (fixed, `balloon: 0`) | 8.0 GB (pinned) | 2 GB inside VM |
+| **`VM 200 aiservices`** | KVM VM | **YES** (3060) | 8.0 GB | **8.0 GB** (fixed, `balloon: 0`) | 8.0 GB (pinned) | **8 GB SSD swapfile** *(for LoRA shard-load spikes)* |
+| **`VM 201 android-dev`** | KVM VM | **NO** (USB only) | **12.0 GB** | **6.0 GB** max (`balloon: 2048`) | **2.0 GB** idle / 5–6 GB active | 2 GB inside VM |
+| **`CT 101 frigate`** | LXC | No | *(unlisted)* | **2.0 GB** cap | ~1.5 GB | 512 MB |
+| **`CT 103 jellyfin`** | LXC | No | *(unlisted)* | **1.0 GB** cap | ~0.5 GB | 512 MB |
+| **`CT 104 dropbox`** | LXC | No | *(unlisted)* | **1.0 GB** cap | ~0.6 GB | 512 MB |
+| **`CT 105 jobsearch`** | LXC | No | *(unlisted)* | **0.5 GB** cap | ~0.3 GB | 256 MB |
+| **`CT 106 workbench`** *(NEW)* | LXC | No | — | **3.0 GB** cap | ~0.1 GB idle / 2–3 GB batch | 2 GB |
+| **`CT 102 eufy`** | LXC | No | stopped | **0.0 GB** *(audit & retire)* | 0.0 GB | — |
+| **TOTAL** | | | **28 GB+ (oversubscribed)** | **32.0 GB exact sum of all max caps** | **23.5 GB steady-state (8.5 GB free)** | |
+
+**Key RAM properties:**
+- **Hard-pinned non-reclaimable floor:** `2.5 (host) + 8.0 (butanta) + 8.0 (aiservices) = 18.5 GB`, leaving **13.5 GB** of physical RAM dynamically shared among `VM 201` and all 5 LXCs.
+- **Zero overcommit even at 100% simultaneous cap:** `18.5 GB + 13.5 GB = 32.0 GB`.
+- **Daily seat untouched:** `butanta` keeps its full 8 GB so 4-monitor DisplayLink + browser work never regresses.
+- **Tuning knob if Phase 0 reveals ZFS ARC > 2 GB or Frigate > 2 GB:** If live telemetry shows `frigate` needs 2.5–3.0 GB or ZFS needs 3.5 GB, reduce `butanta` from 8 GB → 6 GB (only if its observed daily working set is <4.5 GB after staying thin-client-only) or keep `VM 201 android-dev` stopped when not actively used (saves 2–6 GB instantly; boots in ~15 s).
+
+### CPU Allocation — i5-13600K Hybrid Partitioning (6 P-cores / 12T + 8 E-cores / 8T = 20 Threads)
+
+*(Verify exact logical CPU numbering with `lscpu -e` in Phase 0; standard Intel 13th-gen mapping is `0–11` = P-cores, `12–19` = E-cores.)*
+
+| Guest | vCPUs / Cores | Affinity (Pinning) | Tier | `cpuunits` (Weight) | Rationale |
+|---|---:|---|---|---:|---|
+| **`VM 202 butanta`** | **4** | **P-cores `0–3`** *(exclusive!)* | Interactive | **2048** (Highest) | Zero contention with any other guest; protects 4-monitor DisplayLink CPU encoding and UI responsiveness. |
+| **`VM 200 aiservices`** | **6** | **P-cores `4–9`** | AI / GPU | **1024** *(batch containers `Nice=10`)* | Fast Piper TTS CPU synthesis, PyTorch dataloaders, and prompt preprocessing without touching `0–3`. |
+| **`VM 201 android-dev`** | **4** | **P-cores `6–11`** (`cpu: host`) | Dev / Nested KVM | **1024** | Nested KVM Android AVD requires homogeneous P-cores; never touches `butanta` (`0–3`). |
+| **`CT 101 frigate`** | **4** | **E-cores `12–15`** | 24/7 NVR | **1024** | `12–13` uncontended for 3-camera NVR; offloaded further once UHD 770 iGPU is enabled. |
+| **`CT 103 jellyfin`** | **2** | **E-cores `14–17`** | Media | **512** | Lightweight with UHD 770 VAAPI transcoding. |
+| **`CT 104 dropbox`** | **2** | **E-cores `16–17`** | Background | **256** (Low) | Background sync; yields to everything. |
+| **`CT 105 jobsearch`** | **1** | **E-core `18`** | Background | **256** (Low) | Minimal footprint. |
+| **`CT 106 workbench`** *(NEW)* | **4** | **E-cores `16–19`** | Spiky Batch | **256** (Low) | Corpus cleaning/API batch spikes are physically fenced off from all P-cores and from `frigate`'s `12–13`. |
+| **TOTAL** | **27 vCPUs** | **14 vCPUs on 12 P-threads + 13 on 8 E-cores** | | | **1.35× total ratio; 1.0× (uncontended) for `butanta`.** |
+
+---
+
+## 3. RTX 3060 Ownership & Sharing Mechanism (Question 3)
+
+- **Owner:** **`VM 200 aiservices` holds exclusive, permanent VFIO PCI passthrough** of the RTX 3060 12 GB (both VGA and HDMI audio functions via `pcie=1,allfunctions=1`).
+- **Why NOT move the GPU between VMs?**
+  1. Repeatedly detaching/reattaching a consumer Ampere card across VMs risks a PCIe FLR reset hang — unacceptable on a host with a **no remote reboot** rule.
+  2. Stopping `VM 200` to move the GPU would needlessly kill **Piper TTS** (CPU-only) and break API endpoints instead of returning clean busy/queued status.
+- **Why NOT host NVIDIA driver + multi-LXC passthrough?**
+  Installing proprietary NVIDIA DKMS drivers on the Proxmox host risks conflicting with the K600's VFIO binding, breaks on Proxmox kernel updates, and violates the rule against polluting the Proxmox host.
+- **Named Sharing Mechanism (inside `VM 200`): `pueue` Single-Slot Queue + `gpu-lease` Hook + Container Isolation**
+  1. **Always-On CPU Tier (zero downtime):** `Piper TTS` runs on CPU in its own Docker container/service — never paused.
+  2. **Default 24/7 GPU Inference Tier:**
+     - `Ollama` runs with `OLLAMA_KEEP_ALIVE=5m` and `OLLAMA_MAX_LOADED_MODELS=1` (prevents 7B and 13B models from stacking and OOMing 12 GB VRAM).
+     - `Whisper large-v3-turbo` runs in `int8` (~1.5–2 GB VRAM), leaving ~9–10 GB VRAM for one resident Ollama model.
+  3. **Serialized Batch Tier (`pueue` group `gpu-batch`, parallelism = `1`):**
+     Both Gustavo's LoRA jobs and Regis's externally triggered jobs submit to the single-slot `pueue` queue via a wrapper script `/usr/local/bin/gpu-lease`:
+     - **Acquire (`flock /run/gpu-lease.lock`):** Calls Ollama API with `keep_alive: 0` on loaded models (or `docker stop ollama`), runs `docker stop whisper`, and waits until `nvidia-smi` reports `< 300 MiB` VRAM used.
+     - **Execute:**
+       - **Gustavo LoRA training:** Launches `training` Docker container (`--gpus all --memory=5g --cpus=4`, `nice -n 10`), reading curated data from `/srv/training-staging` and writing LoRA checkpoints to `/srv/lora-outputs`.
+       - **Regis GPU jobs:** Triggered via a dedicated restricted webhook/forced-SSH endpoint that enqueues into `pueue` and launches an **ephemeral isolated container** (`--rm --gpus all --memory=4g --cpus=4 --network=regis-isolated --read-only --cap-drop=ALL`), with a hard timeout (e.g., 2 hours) and **no mount of `/srv/training-staging` or Gustavo's private paths**.
+     - **Release (`trap ... EXIT`):** Removes batch container, restarts `whisper` and `ollama`, releases lock.
+- **Mandatory Phase-0 Contingency Gate:** If Phase 0 reveals that the Proxmox host *already* has the proprietary `nvidia` driver loaded and bound to the RTX 3060 (or that the 3060 shares an IOMMU group with a critical host controller), **do NOT force-unbind it remotely**. Pause Phase 4 until Gustavo is physically at the desk (or temporarily run AI inference in an LXC using the already-loaded host driver until a planned physical maintenance window).
+
+---
+
+## 4. USB Passthrough Assignments (Question 4)
+
+| Device | Identifier | Owner Guest | Passthrough Method | Operational Rules |
+|---|---|---|---|---|
+| **Fenvi AX210 Bluetooth** | `8087:0032` | **`VM 202 butanta`** | Vendor:Product (`host=8087:0032`) | Keep unchanged. Never pass the Fenvi PCIe Wi-Fi function (stays on host). |
+| **Wavlink DisplayLink Dock (DL-6950)** | `17e9:4307` *(verify hub in Phase 0)* | **`VM 202 butanta`** | Keep `host=17e9:4307` for DisplayLink video. If keyboard/mouse are plugged into the dock's USB ports (not BT), also pass those HID VID:PIDs or switch the dock to physical host-port passthrough. | **Never plug the Pixel 11 Pro into the Wavlink dock.** |
+| **Pixel 11 Pro (ADB harvests & Android dev)** | **Dedicated labeled chassis USB port** (e.g., front/top USB-C or USB-A) | **`VM 201 android-dev`** | **Physical host USB port** (`usb0: host=<usb3-bus>-<port>,usb3=1`, plus paired USB2 roothub port if a USB2 cable may be used) | **Not VID:PID**, because Android changes PIDs across ADB/MTP/Fastboot/Recovery. Plugging into the labeled port auto-attaches to `VM 201` with zero host intervention. |
+
+---
+
+## 5. Resolving the Core Tension: Where Do `adb` and Android Work Belong? (Question 5)
+
+**Verdict: `adb`, Android SDK/Tasker tooling, the Android emulator, AND Pixel 11 Pro USB harvests all belong in `VM 201 android-dev` — NOT in `butanta`, NOT on the host, and NOT in a new VM.**
+
+Why this resolves the tension permanently:
+1. **`butanta` stays a pure thin-client seat.** Its graphics stack (legacy Kepler K600 + in-flight DisplayLink USB video) is the most latency-sensitive and fragile component on `saopaulo`. Keeping dev toolchains, ADB udev rules, Java/Gradle, and batch scripts out of `butanta` protects Gustavo's daily workstation from OOMs, CPU jitter, and dependency rot.
+2. **Eliminates tool duplication and wasted RAM.** `VM 201` already exists for Android development and already needs `adb` for Tasker/Android testing. Creating a 4th VM just for occasional minutes-long ADB pulls would burn another 1.5–2 GB of RAM on a tight 32 GB host.
+3. **Clear mental rule going forward:**
+   - *"Does it render directly on Gustavo's 4 desk monitors or connect to his desk HID/audio?"* → **`VM 202 butanta`**.
+   - *"Does it touch Android, Tasker, or the Pixel over USB?"* → **`VM 201 android-dev`** (accessed from `butanta` via SSH/Emacs Tramp/scrcpy/VNC).
+   - *"Does it process personal corpora or run CPU/API batch scripts?"* → **`CT 106 workbench`**.
+   - *"Does it need the RTX 3060 (or serve local AI APIs)?"* → **`VM 200 aiservices`**.
+   - *"Should anything workload-related ever be installed on the Proxmox host?"* → **Never.**
+
+---
+
+## 6. Guests to Create, Merge, or Retire (Question 6)
+
+| Action | Guest | Details |
+|---|---|---|
+| **CREATE** | **`CT 106 workbench`** | Unprivileged Debian/Ubuntu LXC (3 GB RAM cap, 4 E-cores `16–19`, `cpuunits: 256`). Holds Workload 4 (writing-style dataset build) and acts as Gustavo's private raw-data vault (emails, WhatsApp DB, call recordings, forums). |
+| **MERGE** *(workload-level)* | **Workload 3 (ADB harvests) → `VM 201 android-dev`** | Do not merge any existing VMs/CTs; fold ADB phone harvests into `VM 201` and shrink `VM 201` from 12 GB → 6 GB (balloon min 2 GB). |
+| **RETIRE** *(after audit)* | **`CT 102 eufy`** | Currently stopped. Confirm superseded by `CT 101 frigate`, take a `vzdump` backup, then destroy to clean up the host. |
+| **KEEP IN PLACE** | **`VM 200`, `VM 202`, `CT 101`, `CT 103`, `CT 104`, `CT 105`** | Retain all six; apply CPU affinity, RAM caps, and GPU lease governance. |
+
+---
+
+## 7. Ordered, Reversible, Zero-Host-Reboot Migration Steps (Question 7)
+
+> [!IMPORTANT]
+> **Hard Rule Compliance:** None of the steps below reboot `saopaulo`, touch the bootloader/kernel/network bridge, or unload live host GPU drivers. Every step operates on guest configs, LXCs, or internal guest services and has an explicit rollback.
+
+### Phase 0 — Read-Only Discovery & Pre-Flight Gates *(Zero mutations)*
+Run read-only inspection on `saopaulo` to resolve every underspecified fact before modifying anything:
+```bash
+qm list && pct list
+for id in 200 201 202; do echo "=== VM $id ==="; qm config $id; done
+for id in 101 102 103 104 105; do echo "=== CT $id ==="; pct config $id; done
+free -h && swapon --show && lscpu -e && pvesm status && df -h
+cat /sys/module/zfs/parameters/zfs_arc_max 2>/dev/null || echo "No ZFS"
+cat /sys/module/kvm_intel/parameters/nested
+lspci -nnk | grep -A3 -E "VGA|3D|Display"
+for g in /sys/kernel/iommu_groups/*; do
+  echo "IOMMU Group ${g##*/}:"; for d in "$g"/devices/*; do echo "  $(lspci -nns ${d##*/})"; done
+done
+ls -l /dev/dri && lsusb && lsusb -t
+```
+- **Go/No-Go Gates:**
+  1. Record exact P-core (`0–11`) and E-core (`12–19`) IDs from `lscpu -e`.
+  2. Verify RTX 3060 is already passed to `VM 200` OR bound to `vfio-pci`/unbound in a clean IOMMU group. *(If held by live host `nvidia` driver → hold Phase 4 for physical desk access.)*
+  3. Verify `nested=Y` for `kvm_intel`. *(If `N`, note that flipping it requires stopping all 3 VMs briefly to reload `kvm_intel` — still no host reboot — or deferring AVD until a desk window.)*
+  4. Verify disk free space for corpora + LoRA checkpoints + AVD images.
+
+### Phase 1 — Config Backups, Host ARC Cap (if ZFS), CT Guardrails, and `CT 102` Audit
+1. **Back up all guest configs** on host:
+   ```bash
+   mkdir -p /root/pve-backup-pre-split
+   cp -a /etc/pve/qemu-server /etc/pve/lxc /root/pve-backup-pre-split/
+   ```
+2. **If ZFS is active and uncapped**, cap ARC live at 2 GiB (no reboot):
+   ```bash
+   echo 2147483648 > /sys/module/zfs/parameters/zfs_arc_max
+   echo "options zfs zfs_arc_max=2147483648" > /etc/modprobe.d/zfs.conf
+   ```
+3. **Apply RAM caps, swap, core limits, weights, and E-core pinning** to `CT 101, 103, 104, 105` (using verified E-core IDs; restart each CT one at a time — ~5 s blip per service):
+   - `CT 101 frigate`: `memory=2048, swap=512, cores=4, cpuunits=1024`, add `lxc.cgroup2.cpuset.cpus: 12-15`
+   - `CT 103 jellyfin`: `memory=1024, swap=512, cores=2, cpuunits=512`, add `lxc.cgroup2.cpuset.cpus: 14-17`
+   - `CT 104 dropbox`: `memory=1024, swap=512, cores=2, cpuunits=256`, add `lxc.cgroup2.cpuset.cpus: 16-17`
+   - `CT 105 jobsearch`: `memory=512, swap=256, cores=1, cpuunits=256`, add `lxc.cgroup2.cpuset.cpus: 18`
+4. **Audit `CT 102 eufy`:** Confirm with Gustavo it is obsolete → `vzdump 102 --compress zstd` → `pct destroy 102`.
+- **Rollback:** Copy original `/etc/pve/lxc/<id>.conf` from `/root/pve-backup-pre-split/lxc/` and `pct restart <id>`; restore `CT 102` from `vzdump`; remove `/etc/modprobe.d/zfs.conf`.
+
+### Phase 2 — Re-size & Pin `VM 201 android-dev` + Attach Dedicated Pixel USB Port
+1. Snapshot `VM 201`: `qm snapshot 201 pre-split`.
+2. Stop `VM 201`: `qm shutdown 201`.
+3. Reconfigure memory/CPU (frees 6 GB immediately):
+   ```bash
+   qm set 201 --memory 6144 --balloon 2048 --cores 4 --cpu host --affinity 6-11 --cpuunits 1024
+   ```
+4. Plug the Pixel 11 Pro into the chosen chassis USB port, identify its `bus-port` in `lsusb -t` (and its paired USB2 port if using USB2 cables), label the physical port (`ANDROID / ADB`), and attach:
+   ```bash
+   qm set 201 --usb0 host=<usb3-bus>-<port>,usb3=1
+   ```
+5. Start `VM 201`, verify `qemu-guest-agent` is active (for ballooning), verify `/dev/kvm` exists (nested KVM), and verify `adb devices` detects the Pixel 11 Pro cleanly across unplug/replug.
+- **Rollback:** `qm shutdown 201`, restore `/root/pve-backup-pre-split/qemu-server/201.conf` (or `qm rollback 201 pre-split`), `qm start 201`.
+
+### Phase 3 — Pin `VM 202 butanta` to Exclusive P-Cores
+1. During a break when Gustavo steps away from the desk, snapshot `VM 202`: `qm snapshot 202 pre-split`.
+2. Check Wavlink dock downstream devices from Phase 0; adjust only if HID devices were missing.
+3. Apply exclusive P-core affinity and highest weight (keeping 8 GB RAM, K600, BT `8087:0032`, Wavlink dock intact):
+   ```bash
+   qm set 202 --balloon 0 --cores 4 --affinity 0-3 --cpuunits 2048
+   ```
+4. Reboot **only `VM 202`** (`qm reboot 202` — guest reboot, never host). Verify 4 panels, BT, and confirm zero `adb`/dev tooling remains on `butanta`.
+- **Rollback:** Restore `202.conf` from `/root/pve-backup-pre-split/qemu-server/202.conf` and reboot `VM 202`.
+
+### Phase 4 — Lock In `VM 200 aiservices` (RTX 3060 Owner + `pueue`/`gpu-lease`)
+*(Proceed only if Phase 0 Gate #2 passed.)*
+1. Snapshot `VM 200`: `qm snapshot 200 pre-split`.
+2. Stop `VM 200`, apply CPU pinning + explicit `balloon: 0` + attach RTX 3060 if not already attached:
+   ```bash
+   qm set 200 --memory 8192 --balloon 0 --cores 6 --affinity 4-9 --cpuunits 1024
+   # Only if RTX 3060 is not already listed in `qm config 200`:
+   qm set 200 --hostpci0 <rtx3060-bdf>,pcie=1,allfunctions=1
+   ```
+3. Start `VM 200` and verify `nvidia-smi` shows the RTX 3060 12 GB.
+4. Inside `VM 200`:
+   - Provision an 8 GB SSD swapfile (`swappiness=10`) for LoRA shard-loading headroom.
+   - Verify/configure 24/7 services: Piper TTS (CPU), Whisper `large-v3-turbo` (`int8`), Ollama (`OLLAMA_KEEP_ALIVE=5m`, `OLLAMA_MAX_LOADED_MODELS=1`).
+   - Install `pueue` (1-slot group `gpu-batch`) + `/usr/local/bin/gpu-lease` hook + isolated `regis-isolated` Docker network/container template.
+   - Dry-run `gpu-lease` with a 30-second dummy CUDA job and verify Whisper + Ollama unload cleanly and automatically come back online afterward.
+- **Rollback:** `qm shutdown 200`, restore `200.conf` from backup, `qm rollback 200 pre-split`, `qm start 200`.
+
+### Phase 5 — Provision `CT 106 workbench` for Writing-Style Corpus & Batch Prep
+1. Create unprivileged LXC `CT 106 workbench` (Debian 12 or Ubuntu 24.04) with `memory=3072`, `swap=2048`, `cores=4`, `cpuunits=256`, and `lxc.cgroup2.cpuset.cpus: 16-19`.
+2. Configure key-based SSH/rsync pipelines:
+   - `VM 201 android-dev` → `CT 106:/srv/corpus/raw/pixel/` (ADB harvest drop).
+   - `CT 106` → `VM 200:/srv/training-staging/` (curated, sanitized training JSONL/audio only).
+3. Verify `CT 106` reaches `VM 200`'s Ollama/embedding API over `vmbr0` and external DeepSeek/Hydrogen APIs.
+- **Rollback:** Archive `/srv/corpus` elsewhere if needed, then `pct stop 106 && pct destroy 106`.
+
+### Phase 6 — Optional Offload: Share Intel UHD 770 iGPU to `CT 101` & `CT 103`
+*(Only if Phase 0 confirmed `/dev/dri/renderD128` exists and isn't already mapped.)*
+1. Add `dev0: /dev/dri/renderD128,gid=<render-gid>` to `101.conf` and `103.conf`, restart each CT, and enable VAAPI/QSV in Jellyfin and OpenVINO/QSV in Frigate.
+- **Rollback:** Remove `dev0` line from `101.conf` / `103.conf` and restart those CTs.
+
+### Phase 7 — Combined Stress & Isolation Verification
+While Gustavo actively uses `butanta` across all 4 panels, simultaneously run:
+1. An ADB pull + Jewel-Osco AVD boot in `VM 201`,
+2. A Python cleaning/embedding batch in `CT 106`, and
+3. A `gpu-lease` batch test in `VM 200`.
+
+Verify via `free -h`, `mpstat -P ALL 1`, `dmesg -T | grep -i oom`, and `nvidia-smi` that host free RAM stays positive without swap thrashing, `butanta`'s P-cores `0–3` show zero external contention, and `VM 200` cleanly returns to 24/7 Whisper + Ollama mode upon batch exit.
+
+---
+
+### Decisions Needed from Gustavo Before Executing Phase 0/1
+1. **Approve the split structure** (especially creating `CT 106 workbench` for the writing-style corpus and merging ADB harvests into `VM 201 android-dev`).
+2. **Confirm `CT 102 eufy`** can be backed up and retired.
+3. **Clarify Regis's trigger/SLA expectations** (if Regis replies to the 2026-11-19 offer: expected max job duration, VRAM/RAM needs, and whether queueing behind 24/7 inference or preempting Ollama/Whisper with a 2-hour cap is acceptable).
+4. **Authorize running Phase 0 (read-only discovery)** on `saopaulo` so we can lock in exact `lscpu -e` IDs, RTX 3060 IOMMU/driver state, ZFS status, and the Pixel USB port path before touching any config.

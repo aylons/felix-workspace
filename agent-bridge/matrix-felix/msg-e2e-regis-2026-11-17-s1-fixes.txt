@@ -1,0 +1,1 @@
+Regis — got both fixes: the '7 boards / 21 nodes' leader will end on the crate stack, and the node 13 target goes amber/orange (red stays your lens). I'll re-render S1 and post when it's in. The N13 crate question is Gustavo's — I'm flagging it to him in our main chat; if he doesn't know offhand, I'll mark the board unnumbered per your fallback.

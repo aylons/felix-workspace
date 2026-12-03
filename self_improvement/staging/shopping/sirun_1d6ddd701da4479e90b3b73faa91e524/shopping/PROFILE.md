@@ -1,0 +1,84 @@
+# Shopping Profile
+
+## Brand preferences
+- CatGenie: only the 120 (full unit or head), hacked to run without SaniSolution — cartridges are never a purchase item; verify listing photos, titles can be mislabeled (2026-10-13/14).
+- Label printers: 58mm-class portable Bluetooth thermal, continuous over pre-cut labels — Phomemo-class or white-label BT (PT-210 bought 2026-10-19); rejects desktop Brother-class.
+- Remote start for the 2015 Honda Fit: Fortin EVO-ONE (~$100–105 on eBay), T-harness fitment unverified; purchase deferred — don't push.
+
+## Retailer preferences
+- Swappa: used-tech price-truth for selling; deal-sweep leg for tablets, mini PCs, streaming boxes; SFF desktops are a ghost town — eBay stays the venue (2026-10-16).
+- Open to Facebook Marketplace finds; local pickup around Chicagoland is fine.
+- Tech tools (e.g. USB-C soldering iron): AliExpress or Banggood over Temu; open-source tools (e.g. Pinecil V2) direct from the project (2026-10-05/08).
+- Daycare-class groceries: bulk at Aldi or Jewel-Osco; Costco rarely works (packages too big); odd items at Walmart/Amazon (2026-10-05).
+- Milktooth (keyboard parts): free shipping over $49; guest checkout supported (2026-10-04).
+- Interim 4x10 floor-register vents: local hardware store, not Temu; no smart 4x10 on AliExpress/Alibaba/Temu, no Keen 4x10 on eBay (2026-10-14).
+
+## Product preferences
+- Wife's next iPhone: small (not thin), a genuine upgrade over her 13 — no current model qualifies; he's waiting (2026-10-16).
+- Budget-conscious: prefers deals and low prices over premium brands; open to used/open-box.
+- OK with over-engineering and over-measuring, not overpaying; welcomes cheap sensing/measurement suggestions.
+- Picks the exact-fit product over cheaper substitutes; show alternatives with trade-offs.
+- Keyboard switches: prefers a steeper tactile; liked the installed Milktooth Shrimp switches — most noise is gone (2026-10-17).
+- Sensor/actuator nodes (jamb, purge loop, lux, Navien bridge): Zigbee over Wi-Fi; Wi-Fi reserved for voice/sound/video jobs (2026-10-17/18).
+- Zigbee node boards: ESP32-C6 for the Zigbee tier; ESP32-H2 cleaner at $6.50/board parity — bench-test one 5-pack each, 11th board of the winner; buys PAUSED 2026-10-22 (stocked, don't push).
+- Plastic welder: 100W cordless hot-stapler gun, USB charging, ≤~$5 premium over wired; eBay $24.99–29.99 — on the backburner.
+- Presence sensors: premium 24G mmWave (living, blue, garage); budget 5.8G Zigbee (e.g. wenzhi M100) elsewhere; cheap pet-immune PIR for the rest; SNZB-06P rejected as overpriced.
+- Residential-sized ERV/HRV wanted; commercial units are out.
+- Lux sensors: wide range (~90k lux+); wired VEML7700 modules on ESP32 nodes via ESPHome; 1k-clamp Zigbee pucks rejected.
+- Reference mic for HA voice satellites: INMP441 I2S on ESP32-S3 (3.3V, quiet rooms, no beamforming); $0.94 at AliExpress Advanced Tech (2026-10-15).
+- Door/window sensing: DIY wired — plunger/lever microswitch hidden in the jamb, nothing on the door/window; reed, Hall, packaged sensors rejected (ugly magnets, 2026-10-05).
+- Door/window sensor wiring: white 22/2 alarm wire in jambs, flat paintable ghost wire on visible runs (2026-10-17).
+- Hidden sensor-node placements (e.g. under sinks): cheapest per-board price wins (2026-10-08).
+- Sensor-node power: in-wall USB (cover-plate chargers, in-box modules) over wall warts; in-box pick: Hi-Link HLK-5M05 (5V/1A); eventually one in every outlet, starting with three (2026-10-05/22).
+- Home-automation installs must look clean — nothing visible: no wall warts, no magnets, hidden nodes (spouse-approval constraint).
+- Interim floor-register vents: cheapest acceptable wins while temporary — plastic 1-way bought over steel 2-way (2026-10-21).
+- For in-wall Ethernet termination, easiest option wins: factory-terminated cables with coupler keystones over wire-by-wire jacks (2026-10-23).
+- Wall-entry hardware: robust screwed-down fixtures (LB conduit body); rejects flimsy snap-in bushings (2026-10-23).
+
+## Requirements and compatibility
+- Smart-home devices must work with Home Assistant over WiFi/Zigbee/BT/Z-Wave; RF bridges and weather stations must be local-only; owns a Zigbee IR blaster (projector covered).
+- Water-heater serial bridge: 3.3V-native RS485 (MAX3485/SP3485-based); 5V MAX485 declined — no level-shifting hacks.
+- CO2 sensing is a definite requirement for the air-purifier projects (2026-09-28).
+- Floor registers are 4"x10" (re-measured 2026-10-14); only 3 openings need interim vents — bulk lots are overkill (2026-10-21).
+- Dell Pro Max 16 Plus MB16250 work laptop (discrete RTX PRO): 280W USB-C PD 3.1 (492-BFCX/LA280PM240); no barrel port — reject barrel adapters incl. 280W 7.4mm-barrel (2026-10-21).
+
+## Checkout and fulfillment preferences
+- Ruthless on returns: cancels or returns when a better deal appears — sunk cost never keeps something; still follows store policy (cut/modified items aren't returnable).
+- On AliExpress/Temu/eBay, verify the exact variant — listings hide accessory/paper-only variants behind bait prices; cross-check Temu/AliExpress items on the other platform, re-check at checkout.
+- Always use his wife's zero-sales-tax eBay account — his gets charged tax.
+- First-touch on a good-fit listing goes immediately, no approval; bids, purchases, checkouts need explicit approval (2026-10-02).
+- Capital One Shopping: fresh profile, only C1 extension + Bitwarden; open the offer link from the email (2026-10-13).
+- Capital One eBay: "up to 45%" is eBay Live only (regular 14.5%, Best Offer excluded); gift-card rewards take 30–90 days — never count one in deal math (2026-10-14/15).
+- Temu: coupon tiers are a flat 20% ladder (never buy filler to reach a higher tier); seller-shipped items don't count toward thresholds (2026-10-05).
+- Temu: re-issued coupons are usually weak — better ones arrive after a purchase gap or a Temu mistake; phone-only deals the browser can't see (2026-10-08/19).
+
+## Value and buying habits
+- Deal watches: early-morning sweep (~6 AM) with a market snapshot (cheapest ~5 listings regardless of gate) — bad thresholds must not hide the market (2026-10-12).
+- Deal prices are shipping-inclusive delivered totals.
+- Holiday/seasonal decor: only shops when he asks (2026-10-05).
+- Doesn't scout or buy parts for undefined projects, however cheap — 24VAC transformers off the radar until the damper/zone project is real (2026-10-16).
+
+## Projector screen hunt (Sep 2026)
+- Hunt closed 2026-09-25: used 110" Homegear motorized 16:9 screen, $60 (Glenview pickup), motor confirmed working; cap ~$100 — shipping-inflated and Amazon rejected.
+
+## Apple TV hunt (Oct 2026)
+- Hunt closed 2026-10-14: Apple TV 4K 1st gen (A1842), $74.99 eBay; $50-off coupon didn't apply. Moonlight receiver over wired Ethernet; karaoke with his own videos and audio (2026-10-10).
+
+## SFF deal hunt
+- Hunt closed 2026-10-14: HP ProDesk 600 G4 SFF (i7-8700/16GB) $98.17 shipped + ovolink dual-port i226 $40 — watch fully off.
+
+## Label printer hunt (Oct 2026)
+- Temu's $1.02 58mm BT printer was a coupon-applied phantom — real price $21.02 (2026-10-14).
+- Hunt closed 2026-10-19: seller cancelled the Mercari D30 ($18.48 refund pending); bought the PT-210 58mm ESC/POS receipt printer on Temu.
+- PT-210 was the desk pick over the Phomemo M102 (left in his Temu cart): native QR commands; the $3.99 cat mini is Leo's.
+
+## Weather station hunt (Oct 2026)
+- Deal-driven, no fixed specs or budget — wife-vetoed 2026-10-13, deferred not dead (target: eBay WS90+GW2000 kit).
+
+## Smart home shopping
+- Thermostat hunt closed: Honeywell T6 Pro Z-Wave, $34.99 on eBay 2026-10-14; dual-fuel house (heat pump + gas backup, balance -10°C/14°F), C-wire blue on C; Z-Wave needs 24VAC power.
+- DIY ESP32 sensor nodes may also host flux, air-quality, and temp sensors (2026-09-28).
+- HA wall-dashboard tablet hunt PARKED until the low-visibility fortnight lifts (~2026-10-28); wall panels are visible installs (2026-10-17).
+
+## Selling on marketplaces
+- On Mercari he raises list prices to cover fees so sales net his targets (2026-10-02).

@@ -1,0 +1,4 @@
+# Secrets and captured account data — never commit these.
+config.local.json
+captures/
+*.har

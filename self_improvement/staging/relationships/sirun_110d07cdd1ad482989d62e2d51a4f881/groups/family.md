@@ -1,0 +1,33 @@
+---
+display_name: Family
+summary: Gustavo's household — his wife and 3-year-old son Leo; installs, outings, and deal hunts all run through them.
+---
+
+# Family
+
+## Purpose
+Gustavo's three-person household: himself, his wife, and their 3-year-old son Leo. This is the unit his life is organized around — the school and daycare logistics that set the calendar, the dinners and outings that punctuate the weeks, and the home-automation build that has to pass their bar, not just his. Gustavo described it as "the three-person family" when planning Halloween (memory://md:memory/2026-10-02.md:852); he has a wife and a son (memory://md:memory/2026-09-25.md:28).
+
+## Members
+- [Wife](../people/wife.md): Gustavo's wife — his label, not mine. She is the acceptance test for the home setup: the projector must work by voice ("turn on the projector" should drop the screen), keyboard noise that bothers her drove the silent-switch order, and the Apple TV hunt exists so Home Assistant integrates with her iPhone. Her zero-tax eBay account is the standing account for all eBay work, so she gates every sign-in with 2FA codes to her phone.
+- [Leo](../people/son.md): Gustavo's 3-year-old son (memory://md:memory/2026-10-02.md:674). The calendar bends around him — AMA school, whole-class daycare grocery duty, sick days that pause deal-hunt pickups.
+- **Symba**: the family cat (shipping addressee "Symba Bruno" on the Chewy autoship order, 2026-10-08). Presence-sensor design already treats him as pet-relevant: bathroom sensor lights stay off for him at night, and the budget mmWave tier uses pet-immune PIR.
+
+## Dynamics
+- Gustavo runs the procurement and deal-hunt machinery, and family outings get built around pickup logistics: the 2026-10-04 Sunday plan was vote early → Plainfield GPU pickup → Bengtson's Pumpkin Farm with the family. When the GPU seller sold online that morning the outing collapsed; Gustavo said Bengtson's was "likely not happening today" — "deep problems at home" (see wife.md).
+- The wife is the veto point on anything visible or audible in the house. Clean-install aesthetic is the standing rule because spouse-approval is a real design constraint: no wall warts on outlets, no ugly magnets on doors/windows, sensor nodes hidden (MEMORY.md, 2026-10-05). Her expectation that the projector work by voice turned the screen controller into a must-buy-now item on 2026-09-27 (see wife.md).
+- Presence detection has a hard constraint from her (2026-10-09): she doesn't like to carry anything on her body, so BLE arrival detection won't cover her — identity needs a token like a smart-lock code. Gustavo carries a watch (sometimes left charging); per-room phone-based presence is unreliable since they often don't carry phones (message:d082f203-2124-4b9c-88aa-7081e2e985e1, 2026-10-09T21:22:40Z).
+- Leo's rhythms set the family's: the daycare sends a brand-name grocery list for the whole class every couple of weeks and Gustavo buys the bulk (a daily Gmail watch is active so the distilled brief lands before he reads the original); AMA tuition is prepaid through July, after which Leo moves schools; when Leo was sick on 2026-10-01 the Gurnee thermostat pickup trip was held (memory://md:memory/2026-10-01.md:123).
+- Dinners together are the through-line: after the Glenview screen pickup the plan was dinner at Umi in Niles with his wife and son (memory://md:memory/2026-09-25.md:28).
+
+## Themes
+- Home automation that must be invisible, silent, and wife-approved — every install decision is weighed against the clean-install bar.
+- Leo's school and daycare logistics: snack duty, tuition, the coming school move, Halloween costume (home/neighborhood only — AMA skips it).
+- Family outings that double as deal-hunt legs, and dinners out after pickups.
+- Halloween as a family unit: the lead concept is Wizard of Oz — Leo reuses his existing lion costume, the wife is Dorothy, Gustavo is the Tin Man; the alternate is a Twisted Sister band theme with Leo as Dee Snider (memory://md:memory/2026-10-02.md:852).
+
+## Open threads
+- [ ] Dorothy costume (Halloween): scouting a gingham dress + ruby slippers (~$16 used pair, Riverside/Woodridge) — blocked on the wife's dress and shoe sizes (see wife.md).
+- [ ] Daycare grocery duty: next brand-name list arrives via Jena (school admin) in ~2 weeks; daily Gmail watch active and the distilled brief goes to Gustavo before he reads the original (MEMORY.md).
+- [ ] Leo's school move: AMA tuition prepaid through July; he moves schools after — no AMA tuition reminders (MEMORY.md).
+- [x] The Apple TV hunt (cheap used unit for Home Assistant integration with the wife's iPhone): Burbank $40 lead DEAD (sold 2026-10-04); Melrose Park $60 fallback DEAD 2026-10-08 (sold/delisted; no message sent); Glenview Apple TV 4th-gen (A1625, tvOS) $68 lead CLOSED 2026-10-09 — Gustavo passed (Glenview trip too far, top-of-market price), polite decline sent. Hunt continues on the HA deal radar.

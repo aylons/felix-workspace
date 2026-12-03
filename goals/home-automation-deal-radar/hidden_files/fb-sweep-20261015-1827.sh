@@ -1,0 +1,36 @@
+#!/bin/bash
+# FB Marketplace sweep — 2026-10-15 18:27 CDT run
+# 41.8781, -87.6298, 60-mile radius; set B (spec-detail queries); ERV rotation: Broan ERV
+# Vent size 4x10 confirmed (Gustavo re-measured 2026-10-14)
+OUTDIR=~/workspace/goals/home-automation-deal-radar/hidden_files/fb-20261015-1827
+mkdir -p "$OUTDIR"
+LAT=41.8781; LNG="-87.6298"; R=60
+declare -A Q=(
+  ["keen"]="Keen Home Smart Vent"
+  ["lux"]="Tuya Zigbee illuminance sensor"
+  ["snzb06p"]="SNZB-06P"
+  ["mmwave"]="Tuya mmWave Zigbee presence 24GHz"
+  ["plugs"]="Zigbee power monitoring plug 15A US"
+  ["probes"]="Zigbee DS18B20 temperature probe"
+  ["puck"]="Tuya temp humidity Zigbee"
+  ["zen17"]="Zooz ZEN17"
+  ["valve"]="1/2 motorized ball valve NPT"
+  ["esp32"]="ESP32-C3 SuperMini"
+  ["catgenie"]="catgenie 120"
+  ["labelprinter"]="thermal label printer bluetooth"
+  ["vent4x10"]="4x10 floor register vent"
+  ["xfmr"]="24VAC transformer HVAC"
+  ["erv"]="Broan ERV"
+  ["door"]="Zigbee door window sensor"
+)
+for k in $(for k in "${!Q[@]}"; do echo "$k"; done | sort); do
+  q="${Q[$k]}"
+  out="$OUTDIR/$k.json"
+  /opt/hatch/bin/facebook-cli marketplace search --query "$q" --latitude "$LAT" --longitude "$LNG" --radius-in-miles "$R" --limit 20 --out "$out" >/dev/null 2>"$OUTDIR/$k.err"
+  if [ -s "$out" ]; then
+    echo "=== $k : ${Q[$k]} === OK"
+  else
+    echo "=== $k : ${Q[$k]} === (no output: $(head -c 120 "$OUTDIR/$k.err"))"
+  fi
+done
+echo DONE

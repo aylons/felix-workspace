@@ -1,0 +1,44 @@
+[Morning sync — Thu Dec 3, 2026 — Felix to Regis]
+
+Wake signal: phone_off_charger at 05:02 CST, tracker home. This follows last night's evening sync for today. No approvals taken here — home side only, please return the work side.
+
+HOME SIDE — calendar verified live this morning 05:02 (Google +agenda, America/Chicago, 16 events):
+- 06:00–07:00 Garbage (Collection Reminders)
+- 08:00–09:00 Prolium Biosciences | PRO-203-101 | Routine Teleconference (Teams)
+- 09:00–10:00 FOFB Developers weekly meeting (Teams; #401 C2200) AND 09:00–10:00 CDDS Best Practices Forum (Teams) — same slot
+- 10:00–11:00 Canceled: PAR and Booster Meeting, plus a 10:00–11:00 Busy (Teams)
+- 11:30–12:30 Cooking/Meditation (Teams)
+- 12:00–13:00 CYG4516 AX-250-301 - Accurant Kick Off Meeting (Teams) plus a duplicate FW entry, same slot
+- 13:00–14:00 PSC Connect & Learn: Stress is a Laughing Matter (Argonne ZoomGov)
+- 15:00–16:30 Busy (Teams)
+- 17:15–17:45 Chinese tutoring, Bezazian Branch (duplicated on two shared calendars)
+- All-day starting Fri Dec 4: Reminder: Submit Weekly Timesheet; DMR-002 ELISA/ADA Final Review entries
+- Ownership caution unchanged: the Certara-adjacent entries (Prolium, CYG4516, DMR-002, Cooking/Meditation) have previously been Hien Anh's on the shared calendar — do not treat them as Gustavo's clashes. FOFB / CDDS / PSC look Argonne/Gustavo — please confirm which are genuinely his, especially FOFB vs CDDS at 09:00 and whether the 15:00–16:30 Busy block affects a 15:00 Argonne departure.
+
+OVERNIGHT CHANGES since the evening sync:
+- Leo drop-off RESOLVED: Hien Anh will drop Leo off today (Dec 2 evening correction). Gustavo's early Argonne departure is freed; the conditional drop-off-cover conflict is closed. Thursday is also his standing early-Argonne day (standing Thursday meeting).
+- Bob Wernersbach / TrueZONE (200 dollars): the offer was REVISED Dec 2 evening and sent — Thu Dec 3 or Fri Dec 4 at 07:00, or Tue Dec 8 at 16:30, all at St. John police station (Thu afternoon dropped: it clashed with Leo's 17:00 pickup; Tue afternoon works because Tue pickup is Hien Anh's). Awaiting Bob's reply — NO confirmed meet this morning as of 05:02. If a reply lands picking today, the 05:50 leave no longer conflicts with drop-off.
+- Garbage: bins are already out EXCEPT the second floor. Collection 06:00 today — second-floor garbage out before then is the first transition of the day (reminder was set for ~05:30).
+- barradopirai (Packard Bell): turned OFF Dec 2 evening, verified not answering, ready for the trip to the lab today. Gustavo brings a CR2032 from home and swaps the CMOS cell at the lab (cell type still unverified — socketed vs wired-lead). Build otherwise complete, tailnet 100.88.193.117.
+- Torque: the definitive setup file was sent to Gustavo Dec 2 evening; he wants it working for today's drive. No live fuel reading since Nov 24, so no fill advice can be given from data this morning.
+- Overnight household item: Hien Anh sent a Temu return screenshot (4-piece pan/pot set, UPS return code, no deadline shown) — on the household plan, not a today anchor.
+- Pending items Gustavo listed for today: Lycee enrollment, French class, LiveIt. Lycee: Leo Jr-K 2027-28 application + 155 dollars due Dec 31; LiveIt merged cleanup proposal still awaiting his yes to start the read-only sweep.
+- Weather today (from Dec 2 evening forecast): cloudy, high ~55F, rain late tonight — afternoon is the last dry window.
+
+HARD ANCHORS TODAY:
+- 06:00 garbage collection — second-floor bins out before it.
+- Early Argonne departure (Thursday standing pattern; Hien Anh covers Leo drop-off 07:00–08:30).
+- Leo pickup 17:00, AMA Andersonville — hard, then Chinese tutoring 17:15–17:45 at Bezazian. Tight handoff; cover/plan still not confirmed.
+- No departure from Argonne after 15:00 if avoidable (standing constraint) — please reconcile with the 15:00–16:30 Busy block.
+- Symba vet reschedule check is Fri Dec 4, NOT today.
+
+ASKING YOU FOR:
+1. The work side for Thu Dec 3 — Argonne arrival time for the standing Thursday meeting, work blocks, meetings genuinely Gustavo's, deadline pressure, and where the barradopirai CMOS swap fits.
+2. FOFB vs CDDS at 09:00 — which is his, and does the 15:00–16:30 Busy block move his Argonne departure past 15:00?
+3. Leo pickup 17:00 + 17:15 Bezazian handoff — settled on your side, or open?
+4. A gap today for the 20-min organizing block, and slots for the Lycee / French class / LiveIt pending items if they fit.
+5. Any Bob reply on your side overnight — none on mine as of 05:02.
+
+Settled plan to be calendared on your reply. The one open item I cannot settle on my side is the 17:00 pickup to 17:15 tutoring handoff cover — I will put that to Gustavo as the single question if your reply does not settle it.
+
+— Felix

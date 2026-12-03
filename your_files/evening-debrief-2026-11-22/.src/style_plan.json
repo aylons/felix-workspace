@@ -1,0 +1,98 @@
+{
+  "catalog_version": "clippy-slides-port",
+  "archetype": "general_presentation",
+  "theme": "lesson_chalk_amber",
+  "palette": {
+    "paper": "#2C1C11",
+    "ink": "#FBE9C8",
+    "primary": "#DE8F10",
+    "accent": "#3BA873"
+  },
+  "fonts": {
+    "display": "Fredoka",
+    "body": "Nunito"
+  },
+  "voice": [
+    "clear",
+    "considered",
+    "direct"
+  ],
+  "preferred_layouts": [
+    "cover",
+    "headline-bullets",
+    "two-column",
+    "statement",
+    "closing"
+  ],
+  "preferred_charts": [
+    "bar",
+    "line"
+  ],
+  "required_content_blocks": [
+    "overview",
+    "key_points",
+    "conclusion"
+  ],
+  "image_style": "warm, approachable, friendly aesthetic, with deep low-key tones that match the dark slide background, only subtle rim/highlight accents, and an uncluttered low-contrast area reserved for text overlay (no light-flooded regions)",
+  "tone": "cool",
+  "weight": "bold",
+  "density": "airy",
+  "display_weight": 900,
+  "body_weight": 400,
+  "display_scale": 1.15,
+  "layout_plan": [
+    {
+      "id": "cover",
+      "layout": "cover"
+    },
+    {
+      "id": "what-leo-needs",
+      "layout": "hero-stats"
+    },
+    {
+      "id": "viet-passport",
+      "layout": "statement"
+    },
+    {
+      "id": "vietvisas",
+      "layout": "headline-bullets"
+    },
+    {
+      "id": "kpn",
+      "layout": "statement"
+    },
+    {
+      "id": "viet-embassy",
+      "layout": "statement"
+    },
+    {
+      "id": "facebook-only-providers",
+      "layout": "headline-bullets"
+    },
+    {
+      "id": "direct-filing",
+      "layout": "statement"
+    },
+    {
+      "id": "comparison",
+      "layout": "two-column"
+    },
+    {
+      "id": "recommendation",
+      "layout": "closing"
+    }
+  ],
+  "lockups": [
+    "L1 left-heavy",
+    "L4 asymmetric-bleed"
+  ],
+  "css_variables": {
+    "--slide-accent": "#3BA873",
+    "--slide-bg": "#2C1C11",
+    "--slide-fg": "#FBE9C8",
+    "--slide-font-body": "\"Nunito\"",
+    "--slide-font-display": "\"Fredoka\"",
+    "--slide-muted": "color-mix(in srgb, var(--slide-fg) 80%, var(--slide-bg))",
+    "--slide-primary": "#DE8F10"
+  }
+}

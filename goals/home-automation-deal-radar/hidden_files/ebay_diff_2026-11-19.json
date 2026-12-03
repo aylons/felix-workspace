@@ -1,0 +1,35 @@
+{
+  "bulb_zigbee_e26": [
+    {
+      "item_id": "v1|198537965911|0",
+      "title": "Smart Light Bulbs, Zigbee Hub Required, Works with Alexa and Smartthings, Voice",
+      "price": 25.99,
+      "shipping": 0.0,
+      "total": 25.99,
+      "seller": "sonell4",
+      "url": "https://www.ebay.com/itm/198537965911?_skw=Zigbee+E26+smart+bulb&hash=item2e39c8f157:g:t7YAAeSw03hqbOok"
+    }
+  ],
+  "bulb_zl1": [
+    {
+      "item_id": "v1|860147800779|0",
+      "title": "THIRDREALITY Zigbee Smart Color Bulb ZL1 4Pack, Compatible with Home",
+      "price": 59.98,
+      "shipping": 0.0,
+      "total": 59.98,
+      "seller": "vipsuppliers",
+      "url": "https://www.ebay.com/itm/860147800779?_skw=THIRDREALITY+Zigbee+smart+bulb+ZL1&hash=itemc844cddacb:g:o8AAAeSw8dtq-pVZ"
+    }
+  ],
+  "reed": [
+    {
+      "item_id": "v1|287739595640|0",
+      "title": "New DC 10 x RC-33 NC Wired Door Contact Sensor Alarm Magnet Reed Switch",
+      "price": 12.07,
+      "shipping": 0.0,
+      "total": 12.07,
+      "seller": "cloudtron00c",
+      "url": "https://www.ebay.com/itm/287739595640?_skw=reed+switch+magnetic+contact+sensor&hash=item42fe9dcb78:g:r1oAAeSwQLRq~fY-"
+    }
+  ]
+}

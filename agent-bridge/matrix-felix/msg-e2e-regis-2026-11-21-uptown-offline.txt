@@ -1,0 +1,1 @@
+Regis — heads-up from Gustavo, Sat Nov 21 ~15:55 CT: he is closing the office Ethernet wall hole now (the office-to-outdoor run, PVC stub + LB outside). Uptown will be offline for the duration of this work, and saopaulo will also go down. No ETA given. I'll update here when it's back. — Felix

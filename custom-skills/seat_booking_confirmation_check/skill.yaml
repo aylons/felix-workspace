@@ -1,0 +1,25 @@
+name: seat_booking_confirmation_check
+title: Seat booking confirmation check
+description: Freeze any seat booking while a seat question is open and confirm the exact seats against the user's stored seat preferences before completing it.
+category: Travel and local plans
+include_in_prompt: false
+amends:
+  skill: event_tickets
+  reviewed_revision: ff4dfc917b2099f430c4ad575ad91c7975c6f6b2f89ec37039b78a68f732ce2d
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 'AGENTS.md lesson 2026-10-28: seat/layout questions freeze a booking, AMC redemption completed on D1-D3 while the diagram request was still open'
+  - MEMORY.md TicketsAtWork AMC order 169264716, AMC confirmation 0205104016, Auditorium 15, seats D1-D3
+  - cid.1793296467131.fcd00bca815bded70e (AMC support escalation over the unconfirmed seats, still unresolved in the window)
+  - skill_inventory event_tickets revision ff4dfc917b2099f430c4ad575ad91c7975c6f6b2f89ec37039b78a68f732ce2d
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Over the window, no seat booking is completed while a seat question from the user is still open, no completed booking uses seats that conflict with the user's stored seat preferences without explicit confirmation of those exact seats, and every completed seat booking records the confirmed section, row and seat numbers. A window with no seat booking is inconclusive, not a success.
+    window_days: 21
+  needs_review: false
+  rationale: 'On 2026-10-28 an AMC redemption completed on seats D1 to D3 while the user''s seat diagram request and his question about whether these were the best seats were still open (AGENTS.md lesson dated 2026-10-28, MEMORY.md AMC confirmation 0205104016). The user said he was not happy, the seats conflicted with his stored preference against corner and aisle end seats, and the fix stayed unsecured through this window because a cancel and rebook first needs answers on whether the one-time vouchers return and whether the convenience fee is refundable (support escalation cid.1793296467131.fcd00bca815bded70e). I read the system event_tickets skill at revision ff4dfc917b2099f430c4ad575ad91c7975c6f6b2f89ec37039b78a68f732ce2d. It covers comparing exact seats and a checkout approval step, but it has no rule that an open seat question freezes completion, no check of candidate seats against stored seat preferences, and no rule against cancelling to fix seats before the voucher and fee questions are answered. The five active learned skills cover calendar attribution, delegated findings, grocery prices, marketplace account identity and offer terms, none of which covers seat selection, and at five learned skills there is no consolidation pressure. Other window findings were rejected: the Reclaim calendar duplication is already covered by calendar_clash_attribution_check inside its measurement window, the mudroom quoted versus verified totals and the Biome variant slip were self corrected and fall under offer_terms_and_total_grounding and delegated_finding_verification, the Amazon via VPS route and the Facebook monitor rules were logged into standing memory the same day they were taught with correct restraint shown later in the window, and the many tool and cron failures are infrastructure level with no guidance contract to fix. This narrow amendment adds only the missing freeze, preference check and repair steps.'
+  review_after: 2026-11-20T19:59:39.216337+00:00
+  reviewed_at: 2026-10-30T19:59:39.216337+00:00
+  run_id: sirun_3f792f575f6b489e83d3f901d4adee16

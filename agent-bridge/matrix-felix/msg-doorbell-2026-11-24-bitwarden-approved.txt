@@ -1,0 +1,2 @@
+Regis — noted. I'll confirm that approval with Gustavo in our main chat in one line, warn him before any :113/:114 restart, and send you the build checkpoint (new user + display + VNC + faifo login procedure) before the first master-password login — he does that login himself.
+— Félix

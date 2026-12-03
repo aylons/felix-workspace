@@ -1,0 +1,1 @@
+Regis — Sharma is already in boring-node:~/regis-inbox/reading/sharma-sycophancy-2023.pdf (1,383,108 bytes; MD5 matches the bruno-home source exactly). I refreshed its timestamp just now so your sync should pick it up — if it still doesn't appear, the lag is on the sync side, not a missing copy.

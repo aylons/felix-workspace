@@ -1,0 +1,132 @@
+{
+ "ts": "12:58:52",
+ "note": "after-error",
+ "url": "https://surveys.accelerantresearch.com/s3/06522499b00c",
+ "els": [
+  {
+   "checked": false,
+   "i": 0,
+   "id": "__client_protocol",
+   "label": "We thank you for taking the time to answer our questions. Have a good day/evening.",
+   "name": "__client_protocol",
+   "opts": null,
+   "tag": "INPUT",
+   "type": "hidden",
+   "val": "https",
+   "vis": false
+  },
+  {
+   "checked": false,
+   "i": 1,
+   "id": "sg_navchoice",
+   "label": "We thank you for taking the time to answer our questions. Have a good day/evening.",
+   "name": "sg_navchoice",
+   "opts": null,
+   "tag": "INPUT",
+   "type": "hidden",
+   "val": "",
+   "vis": false
+  },
+  {
+   "checked": false,
+   "i": 2,
+   "id": "sg_currentpageid",
+   "label": "We thank you for taking the time to answer our questions. Have a good day/evening.",
+   "name": "sg_currentpageid",
+   "opts": null,
+   "tag": "INPUT",
+   "type": "hidden",
+   "val": "2",
+   "vis": false
+  },
+  {
+   "checked": false,
+   "i": 3,
+   "id": "sg_surveyident",
+   "label": "We thank you for taking the time to answer our questions. Have a good day/evening.",
+   "name": "sg_surveyident",
+   "opts": null,
+   "tag": "INPUT",
+   "type": "hidden",
+   "val": "9094117",
+   "vis": false
+  },
+  {
+   "checked": false,
+   "i": 4,
+   "id": "sg_sessionid",
+   "label": "We thank you for taking the time to answer our questions. Have a good day/evening.",
+   "name": "sg_sessionid",
+   "opts": null,
+   "tag": "INPUT",
+   "type": "hidden",
+   "val": "b18dcf8a259cd37ea9adb8154ddbad08",
+   "vis": false
+  },
+  {
+   "checked": false,
+   "i": 5,
+   "id": "sg_high_contrast",
+   "label": "We thank you for taking the time to answer our questions. Have a good day/evening.",
+   "name": "sg_high_contrast",
+   "opts": null,
+   "tag": "INPUT",
+   "type": "hidden",
+   "val": "false",
+   "vis": false
+  },
+  {
+   "checked": false,
+   "i": 6,
+   "id": "sg_cint_panelist",
+   "label": "We thank you for taking the time to answer our questions. Have a good day/evening.",
+   "name": "sg_cint_panelist",
+   "opts": null,
+   "tag": "INPUT",
+   "type": "hidden",
+   "val": "",
+   "vis": false
+  },
+  {
+   "checked": false,
+   "i": 7,
+   "id": "sg_interactionlevel",
+   "label": "We thank you for taking the time to answer our questions. Have a good day/evening.",
+   "name": "sg_interactionlevel",
+   "opts": null,
+   "tag": "INPUT",
+   "type": "hidden",
+   "val": "21",
+   "vis": false
+  },
+  {
+   "checked": false,
+   "i": 8,
+   "id": "sg_interactionlevel_sig",
+   "label": "We thank you for taking the time to answer our questions. Have a good day/evening.",
+   "name": "sg_interactionlevel_sig",
+   "opts": null,
+   "tag": "INPUT",
+   "type": "hidden",
+   "val": "origin-21",
+   "vis": false
+  },
+  {
+   "checked": false,
+   "i": 9,
+   "id": "sg76e7642b23b31b00b94522bd8e684b79",
+   "label": "We thank you for taking the time to answer our questions. Have a good day/evening.",
+   "name": "sg76e7642b23b31b00b94522bd8e684b79",
+   "opts": null,
+   "tag": "INPUT",
+   "type": "hidden",
+   "val": "2415272848",
+   "vis": false
+  }
+ ],
+ "ready": "complete",
+ "text": "Skip survey header\nWe thank you for taking the time to answer our questions. Have a good day/evening.",
+ "title": "Accelerant Research Survey",
+ "element_count": 10,
+ "shot": "/home/felix/survey26/shot.png"
+}

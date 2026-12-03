@@ -1,0 +1,158 @@
+{
+ "active": [
+  {
+   "id": "488767792108322",
+   "kind": "free",
+   "name": "BUY NOTHING Uptown/Buena Park (Chicago)"
+  },
+  {
+   "id": "590343741862044",
+   "kind": "buy_sell",
+   "name": "Uptown Chicago Neighborhood Marketplace"
+  },
+  {
+   "id": "1640684066011907",
+   "kind": "buy_sell",
+   "name": "Uptown (Buena Park) Chicago"
+  },
+  {
+   "id": "816709315067944",
+   "kind": "buy_sell",
+   "name": "Easy buy/sell-Lemont, Bolingbrook, Romeoville Area"
+  },
+  {
+   "id": "722359104939535",
+   "kind": "mixed",
+   "name": "CHICAGO & SUBURBS CLASSIFIEDS COMMUNITY BOARD"
+  },
+  {
+   "id": "1568526406755024",
+   "kind": "free",
+   "name": "Uptown Parents - Chicago",
+   "note": "Group rules ban sales posts; free giveaways only."
+  },
+  {
+   "id": "1307339800660004",
+   "kind": "free",
+   "name": "Chicago Buy Nothing",
+   "note": "Joined 2026-10-26 via browser task."
+  },
+  {
+   "id": "865991793438051",
+   "kind": "free",
+   "name": "Free Stuff Chicago (IL)",
+   "note": "Joined 2026-10-26 via browser task."
+  },
+  {
+   "id": "872425651486972",
+   "kind": "free",
+   "name": "Free Stuff Lincoln Park & Wicker Park",
+   "note": "Joined 2026-10-26 via browser task."
+  },
+  {
+   "id": "365393730228616",
+   "kind": "buy_sell",
+   "name": "Orland Park/Mokena/Tinley/Frankfort/Manhattan No Drama Buy Sell Trade",
+   "note": "Joined 2026-11-13 via browser task at Gustavo's direction."
+  },
+  {
+   "id": "1232639504788784",
+   "kind": "free",
+   "name": "Naperville free and curb alerts",
+   "note": "Joined 2026-11-13 via browser task at Gustavo's direction."
+  },
+  {
+   "id": "454632648229780",
+   "kind": "free",
+   "name": "Brookfield, IL Free Swap",
+   "note": "Joined 2026-11-13 via browser task at Gustavo's direction."
+  },
+  {
+   "id": "1614059148850939",
+   "kind": "buy_sell",
+   "name": "Naperville Garage Sales",
+   "note": "Joined 2026-11-13 via browser task at Gustavo's direction."
+  },
+  {
+   "id": "1276511060696035",
+   "kind": "free",
+   "name": "Orland Park & Nearby Free Finds",
+   "note": "Joined 2026-11-13 via browser task at Gustavo's direction."
+  },
+  {
+   "id": "313569093768046",
+   "kind": "free",
+   "name": "Buy Nothing/Sell Nothing Joliet, Morris, Wilmington & in between Freecycle",
+   "note": "Joined 2026-11-13 via browser task at Gustavo's direction."
+  },
+  {
+   "id": "681783835276520",
+   "kind": "buy_sell",
+   "name": "Buy, Sell, Trade in Montgomery, Oswego, Yorkville and surrounding areas",
+   "note": "Joined 2026-11-13 via browser task at Gustavo's direction. Substitute for 'Montgomery Trading Post' (both exact-name groups are in Mount Sterling, KY)."
+  },
+  {
+   "id": "napervilletrades",
+   "kind": "buy_sell",
+   "name": "Naperville, IL - Buy, Sell & Trade: $10+",
+   "note": "Membership pre-existing; verified 2026-11-13 (34.4K members). Vanity slug used as id; facebook-cli accepts it."
+  }
+ ],
+ "blocked": [
+  {
+   "id": "640778617278373",
+   "name": "Chicago Girls Buy/Sell/Trade",
+   "reason": "Confirmed women-only; no join attempted. Stays off the list until Gustavo creates a separate profile for his wife and hands over access (not yet done)."
+  }
+ ],
+ "excluded": [
+  {
+   "id": "310765095773595",
+   "name": "Edgewater Neighborhood",
+   "reason": "TRAP: this is Edgewater in Lawrenceville, GEORGIA, not Chicago Edgewater. Never suggest or monitor it for Gustavo (2026-10-26)."
+  }
+ ],
+ "notes": "Active groups are the only ones the sweep reads. Pending groups move to active only after join confirmation. Excluded/blocked groups are never read.",
+ "pending": [
+  {
+   "id": "966903377440498",
+   "name": "Chicago BUY NOTHING - Pilsen - Loop - Bridgeport and Surrounding Areas",
+   "status": "pending admin approval since 2026-10-26"
+  },
+  {
+   "id": "976892913512396",
+   "name": "Buy Nothing Norwood Park / Edison Park",
+   "status": "pending admin approval since 2026-10-26"
+  },
+  {
+   "id": "1094572764646884",
+   "name": "Hacienda Buy & Sell (Edgewater)",
+   "status": "pending admin approval since 2026-10-26"
+  },
+  {
+   "id": "586576204838983",
+   "name": "Downers Grove Area FREE Items",
+   "status": "pending admin approval since 2026-11-13"
+  },
+  {
+   "id": "406911162845920",
+   "name": "Oak Lawn, Chicago Ridge, Alsip Buy/Sell/Trade",
+   "status": "pending admin approval since 2026-11-13"
+  },
+  {
+   "id": "455272274648972",
+   "name": "Free Items Joliet, Crest Hill, Plainfield, Shorewood, Grundy, Will",
+   "status": "pending admin approval since 2026-11-13"
+  },
+  {
+   "id": "1075747939146071",
+   "name": "It's free in Homer Glen and Lockport and surrounding areas",
+   "status": "pending admin approval since 2026-11-13"
+  },
+  {
+   "id": "245804776093862",
+   "name": "Give Freely- Plainfield/Joliet",
+   "status": "pending admin approval since 2026-11-13"
+  }
+ ]
+}

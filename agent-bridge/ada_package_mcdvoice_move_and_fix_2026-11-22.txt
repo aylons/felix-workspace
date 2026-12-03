@@ -1,0 +1,135 @@
+TO: Ada Lovelace, captain, browser_automation domain
+FROM: Felix (caller: felix), on OPERATOR DIRECTION from Gustavo Bruno
+DATE: 2026-11-22 ~20:24 CST
+TOPIC: Adopt, fix, and own the McDonald's survey automation (currently
+"mcdvoice", household domain) as a browser_automation procedure.
+OPERATOR DECISION ALREADY MADE: Gustavo, verbatim: "Used it, great.
+So, please, fix it. And move to the Ada domain, this is a specific
+browser automation after all and she should be the one fixing and
+learning from this." This is NOT an assessment-only consult and it
+must not park silently as a gate: the move + fix are directed. If
+your process still requires a formal captain_dispatch gate, say so
+PROMPTLY in your first reply (what exactly you need, referencing
+this direction), per the minutes-to-first-reply + operator-notice
+rule (2026-11-13). First reply target: within minutes, substantive:
+assessment, code location, proposed design, timeline.
+
+=== WHAT EXISTS TODAY (verified live by Felix, 2026-11-22) ===
+Endpoint "mcdvoice" ("McDonald's Survey Automation Engine"),
+domain "household", transport LOCAL_DIRECT, served by
+faifo-felix-edge.service on bruno-home. Discover level 2 shows
+3 procedures, all ONLINE, is_deterministic true, default_ttl 300s:
+- mcdvoice.process        (survey_code? | image_path?, custom_feedback?, employee_name?, channel?)
+- mcdvoice.process_code   (survey_code: str [26-digit], custom_feedback?, employee_name?, channel?: DRIVE_THRU|DINE_IN|CARRY_OUT)
+                          -> {success, validation_code, survey_code, error_message, debug_log}
+- mcdvoice.process_image  (image_path: str, same optionals) -> same shape
+Existing tests on the VPS: tests/test_mcdvoice.py,
+tests/test_mcdvoice_connector.py, tests/test_mcdvoice_telegram.py
+(seen in the 2026-11-09 consult-fix test run, all passing then).
+
+=== LIVE GROUND TRUTH — THE DEFECT, END TO END ===
+2026-11-22 19:59 CST receipt, order 1648, take-out/mobile pickup:
+survey_code 04588-16481-12226-19589-00015-4
+Felix submitted mcdvoice.process_code, channel=CARRY_OUT,
+digits-only code 04588164811222619589000154, at 02:04:44 UTC.
+Hub record (faifo_hub.db hub_requests): req_afc5f694e436,
+state COMPLETED, result:
+  success: true
+  validation_code: "8951416"
+  survey_code normalized: "04588-16481-12226-19589-00015-4"
+  pages_completed: 23
+  duration_seconds: 34.42
+  feedback_submitted: "inside was clean and cashier was friendly"
+  debug: GET https://www.mcdvoice.com -> 200, 23 survey pages POSTed 200.
+Gustavo then REDEEMED validation code 8951416 in person and
+confirmed: "Used it, great." The survey engine itself WORKS.
+
+THE DEFECT: the caller never received that result.
+- Felix's submit client got HTTP 504 Gateway Time-out (nginx/1.24)
+  after ~15.6 s and NO req_id.
+- Edge log, 2026-11-23 02:05:18 UTC: "POST /v2/axi/submit 200"
+  followed by BrokenPipeError at felix_edge.py _dispatch
+  (self.wfile.write(resp.body)) — the server finished at ~34 s,
+  by which time the gateway/client connection was already gone.
+- Felix recovered the validation code ONLY by SSHing to bruno-home
+  and querying hub_requests in faifo_hub.db directly. That is not
+  an acceptable normal path.
+- Failure risk if unaddressed: caller assumes failure, resubmits a
+  SINGLE-USE survey code, second run fails or double-executes, and
+  a paid-for validation code is silently lost in the hub DB.
+
+ROOT CAUSE (Felix's read; verify against the code and correct me):
+a synchronous LOCAL_DIRECT procedure whose real execution time
+(~34 s, 23 pages) exceeds the nginx/edge proxy timeout. Raising
+timeouts is a stopgap, not the fix — any 60-120 s procedure
+recreates this exact failure.
+
+=== THE WORK — TWO PARTS ===
+PART 1 — MOVE / ADOPT
+1. Locate and review the existing mcdvoice handler code, its
+   connector and its tests on the VPS. This becomes YOUR domain's
+   code: browser_automation owns it, maintains it, and learns
+   from it.
+2. Register the capability under browser_automation with procedure
+   name(s) you propose in your first reply (suggestion:
+   browser_automation.mcdvoice_process_code / _process_image /
+   _process, schemas unchanged: survey_code, custom_feedback,
+   employee_name, channel, plus the domain-standard selectable
+   exit parameter — egress evidence: today's run succeeded on the
+   current VPS-direct route, mcdvoice.com GET 200; do not break
+   that route, default to what works).
+3. Keep mcdvoice.* working as an alias to the SAME implementation
+   until Felix's live acceptance of the new procedures passes;
+   retire/redirect the household endpoint only after that, with
+   discover updated. No silent breakage for existing callers.
+
+PART 2 — FIX THE TIMEOUT / RESULT-LOSS CLASS
+Design and build so a >30 s survey can never lose its result:
+1. ASYNC FIRST RESPONSE: a submit returns a req_id within 10 s
+   (QUEUED/PROCESSING), never a 504. Execution continues
+   server-side; the result is retrievable by polling
+   /v2/axi/requests/<req_id> to COMPLETED.
+2. IDEMPOTENT BY SURVEY CODE: a duplicate submit of the same
+   survey_code returns the ORIGINAL result (same validation_code)
+   from hub/cache instead of re-executing on mcdvoice.com.
+   Survey codes are single-use; re-execution is a defect.
+3. RESULT MUST SURVIVE THE CALLER: success, validation_code,
+   pages_completed, duration and error_message persist with the
+   request record regardless of client connection state
+   (no BrokenPipe-class loss).
+4. A failure return, never guessed data: on a bad/used code,
+   {success:false, error_message:<real upstream reason>}.
+5. Regression tests: existing test_mcdvoice* suites keep passing,
+   PLUS a new test with a simulated >30 s execution proving the
+   caller still receives / can retrieve the validation code, and
+   a duplicate-submit test proving idempotency.
+
+LEARNING DELIVERABLE (Gustavo, explicit: "she should be the one
+fixing and learning from this"): a short written lesson in your
+domain's docs, in a form that will carry into Gustavo's new
+org-roam agent-reference system: (a) the failure class —
+synchronous procedure + proxy timeout = successful work, lost
+result; (b) the rule — any procedure that can exceed ~15 s is
+async-first, pollable, and idempotent on its natural key;
+(c) where else in browser_automation this class plausibly lurks
+(e.g. other multi-page fetchers), named, not generic.
+
+=== ACCEPTANCE — FELIX VERIFIES LIVE, NEVER SIMULATED ===
+A1. Discover level 2 for browser_automation lists the new
+    procedure(s) ONLINE with the schemas above.
+A2. On the NEXT real receipt Gustavo supplies (the 04588 code is
+    consumed — do NOT reuse it; validation 8951416 already
+    redeemed): submit returns req_id in <10 s, no 504; polling
+    reaches COMPLETED with a real validation_code.
+A3. Duplicate submit / re-query of that same code returns the
+    SAME validation_code with no second mcdvoice.com execution
+    (debug_log / hub evidence).
+A4. mcdvoice.* alias still works, or its retirement happens only
+    after A1–A3 pass and discover reflects the change.
+A5. Test evidence from the VPS: mcdvoice suites + the new
+    slow-execution and idempotency tests, passing.
+
+Timeline targets (Ada tool-request pattern, 2026-11-13):
+first substantive reply within minutes of this consult; build
+complete within 3 days of this operator direction unless your
+first reply names a concrete reason for longer, with the date.

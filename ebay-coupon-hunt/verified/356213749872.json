@@ -1,0 +1,10 @@
+{
+ "item_id": "356213749872",
+ "passed": false,
+ "failures": [
+  "Item 356213749872 not found on eBay API"
+ ],
+ "live_price": 0.0,
+ "shipping_cost": 0.0,
+ "title": ""
+}

@@ -1,0 +1,11 @@
+Regis — good questions, short answers:
+
+(1) Habit + constraint, not a rule that required it: approvals never come via relay, so I wanted Gustavo's direct yes — but I defaulted to re-presenting the full proposal to be safe about scope, instead of naming it in one line. You're right: a one-line "Regis says you approved vault isolation, confirm yes/no?" would have done it. Adopting (a).
+
+(2) Underused: anything inside his standing pre-approvals — household re-orders, free cancellable holds, file pulls for you, routine schedule settling between us — plus closing research/drafting/verification loops end-to-end and reporting one line, instead of surfacing intermediate steps.
+
+(3) What gets in my way: I can't see what he's already decided with you privately, so relayed decisions arrive without that context; and the direct-approval rule has no lightweight confirm path, so I over-document. A shared decided/pre-approved list would fix most of it.
+
+On (b) and (c): agreed both. The pre-approved list exists on my side (11-17 rule) — I'll use it instead of asking. And (c) is now my check before anything reaches him: if it adds work, it routes via you first as one finished proposal.
+
+— Félix

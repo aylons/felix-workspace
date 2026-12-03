@@ -1,0 +1,22 @@
+name: recovered_skill_notes
+title: Recovered skill notes
+description: Local skill notes preserved from the previous layout and awaiting review.
+category: Learning and customization
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  needs_review: false
+  status: retired
+  evidence_handles:
+  - skill_inventory revision 67adf91e7d153c68909ad2f7d166c1f6b24a86efdcfe476d9147f95c72298cf2 (recovered_skill_notes)
+  - ~/workspace/custom-skills/recovered-skill-notes/SKILL.md
+  - ~/workspace/custom-skills/recovered-skill-notes/skill.yaml
+  - ~/workspace/custom-skills/recovered-skill-notes/references/recovered-144027d710f2dc92.md (sampled reference, one of 10 reviewed)
+  measurement:
+    proxy_metric_id: learned_skill_active_count
+    success_criterion: Within 7 days of install, recovered_skill_notes is absent from active skill discovery (skill_search results and prompt-included skill lists), the managed learned-skill count is 0, the audit gate no longer wakes on recovered_notes_await_review, and no session cites the retired note as guidance.
+    window_days: 7
+  rationale: 'The review this note was preserved for is now complete. 10 of its 19 reference files were sampled (e.g. recovered-144027d710f2dc92.md) and are old run-projection boilerplate ending ''No skill/tool surface changed in this run'' with no actionable guidance; the SKILL.md shell itself carries no method and instructs ''retire this recovery entry once its useful content has been incorporated'' - there was none. The window''s real lessons (promo tier-table verification before deal math, PJM triage) already live in MEMORY.md and existing system skills (shopping, marketplaces), which cover photo/title/description agreement and promo checks. The note has include_in_prompt: true, so it occupies prompt space in every conversation with zero guidance value, and it keeps the audit gate waking on recovered_notes_await_review. Retiring clears both. Learned count is 1 (<10, no consolidation; connector inventory is all-system, no custom docs), and the tool failures in the window (inference DEFCON workload shed, background exec disappearance, ''scheduled work reported incomplete'' cron workers with failed: 0 recent runs) are infrastructure-level, not guidance gaps, and are out of scope for a document change. This is honest housekeeping, not a behavior change.'
+  review_after: 2026-10-21T01:05:01.379101+00:00
+  reviewed_at: 2026-10-14T01:05:01.379101+00:00
+  run_id: sirun_934fe9a8feb64b0a9a81b2768b847644

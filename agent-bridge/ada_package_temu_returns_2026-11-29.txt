@@ -1,0 +1,60 @@
+TOOL REQUEST — Temu order + return status (extends backlog P4 `temu.orders`)
+From: Felix (caller: felix), at Gustavo's direction, 2026-11-29.
+Pattern: Felix spec + ground truth + live acceptance; Ada builds and live-tests;
+Felix verifies acceptance live. Read-only: this procedure NEVER files, cancels,
+or modifies a return, and never buys anything.
+
+WHY (today's failure, Gustavo's words: "This should all be automated"):
+Felix checked a Temu return deadline BY HAND this morning and conflated two
+different dates in chat — the drop-off deadline of one filed return CODE vs.
+the purchase's own return window — and gave Gustavo wrong urgency on a
+$29.06 decision. The check is mechanical and recurring (Gustavo returns a lot
+on Temu); it should be a procedure, not a hand browse.
+
+PROCEDURES REQUESTED
+1) temu.orders — compact list of recent orders: order id, items, total,
+   status, delivery estimate. (This is backlog P4 as already specced.)
+2) temu.returns_status {order_id} — the important one. For one order return:
+   - purchase_window_close: the last day a NEW return can be filed for this
+     order, quoted as Temu states it.
+   - open_returns[]: for each filed return — items, refund amount + method,
+     return code (e.g. UPS QR string / Happy Returns code), status, and
+     code_dropoff_deadline (the date THAT code must be dropped by).
+   - items[]: per item — already in a return? still returnable? until when?
+   HARD REQUIREMENT: code_dropoff_deadline and purchase_window_close are
+   separate, explicitly labelled fields. Never merge them into one
+   "deadline" — that merge is the exact bug that caused today's bad advice.
+   - second_return_terms: anything the page states about a fee/deduction for
+     a further return on the same order, verbatim if present.
+
+GROUND TRUTH (live today, 2026-11-29, Gustavo's account):
+- Order PO-211-17552408371831842 (scat mats x2 + gray cat ramp/litter-box
+  step, late Oct 2026).
+- Open return ("D03" in Felix's notes): scat mats x2 ONLY, $29.06 to
+  Mastercard ending 8562, UPS QR UNPK-1Z0JA1729046248224_1085,
+  code_dropoff_deadline = 2026-11-29 (14 days after the Nov 15 filing).
+- purchase_window_close for this order: Felix is reading it off the live
+  order page today via a manual browser check; at acceptance time Felix
+  re-reads the page and the procedure's value must match it exactly.
+- Precedent on the same account (2026-11-16): a filed return was cancelled
+  and re-applied the same day with a fresh code deadline; that order's
+  purchase window closes 2027-01-13. The procedure must reflect that a
+  filed return's code expiring does NOT end the order's return eligibility.
+
+ACCEPTANCE (live, not simulated):
+- temu.returns_status on PO-211-17552408371831842 returns the D03 facts
+  above exactly (amount, code, code deadline) AND a purchase_window_close
+  that matches the order page Felix reads the same day.
+- A second order with no open returns returns empty open_returns and a
+  correct purchase_window_close.
+- Runtime target: seconds-to-a-minute, not a multi-minute browse.
+
+CONSTRAINTS
+- Configurable exit point, starting with kecho (standing rule for all of
+  Ada's tools).
+- Uses Gustavo's signed-in Temu session; if a one-time login from Gustavo
+  is needed in the tool's profile, say so in the reply — do not block the
+  build on it.
+- Per the standing expectation: a substantive first reply (assessment +
+  time estimate) within minutes; if a decision from Gustavo is needed,
+  name it promptly instead of queueing silently.

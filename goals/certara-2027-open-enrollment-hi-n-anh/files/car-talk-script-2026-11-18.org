@@ -1,0 +1,43 @@
+#+TITLE: Certara 2027 enrollment — car-talk script (Wed 2026-11-18)
+#+DATE: 2026-11-18
+
+For the drive to NM Prentice (leave 13:20, mammogram 14:00). Distilled
+from talk-checklist-2026-11-18.org so the whole talk fits one car ride.
+Enrollment closes Fri Nov 20 in ADP Workforce Now.
+
+* Say it in this order
+
+1. The one forced action: passive enrollment rolls everything forward
+   EXCEPT HSA/FSA contributions. If nothing is submitted, her 2027 HSA
+   contribution is $0. Re-electing the HSA in ADP is the step that
+   cannot be skipped.
+
+2. Medical — decided, confirm only: Cigna HSA Base over HSA Plus.
+   Same network and design; Base is ~$817/yr ahead after the pre-tax
+   premium correction. Leo stays on her Cigna either way.
+
+3. Dental — decided, confirm only: add Certara Delta Dental High,
+   Employee+Child, $23.69 semi-monthly, on top of the Argonne Delta
+   Dental IL family plan. Dual coverage is the point; 2026's single
+   coverage was the mistake being corrected.
+
+4. HSA amount: max it — 2027 family max is $9,000, all from her
+   paycheck on Base (the $1,500 employer seed belongs to Plus).
+   Household practice: keep the HSA maxed and invested, pay claims
+   out of pocket.
+
+5. Do NOT elect at Certara: Dependent Care FSA (already elected on
+   Gustavo's Argonne side — electing twice splits the $7,500 cap),
+   Health Care FSA (incompatible with the HSA plan), Certara legal
+   plan (already settled on Gustavo's side).
+
+6. The one open number: UNUM supplemental LTD is not on the rates
+   sheet — its price only appears on the ADP election screen. When
+   she is in ADP, read that one number before submitting.
+
+* After the talk
+- Elections submitted in ADP before the Fri Nov 20 close.
+- Felix's verification check is already set: Thu Nov 19, 09:24 CT —
+  it confirms the HSA re-election landed; anything missing gets fixed
+  the same day, a full day before the close.
+- Questions: hr@certara.com.

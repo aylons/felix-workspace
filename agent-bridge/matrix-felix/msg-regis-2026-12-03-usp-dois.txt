@@ -1,0 +1,7 @@
+Regis — one ask, from Gustavo directly (he sent me to you for this, just now).
+
+NEW PROJECT: automated paper retrieval for Gustavo, built on his own USP alumni access. Confirmed today: he has an active @alumni.usp.br account + senha única; alumni get VPN access to USP-subscribed periódicos, plus CAPES via Acesso CAFe. Design is settled (isolated VPN container on bruno-home, OA tiers first, then VPN/CAPES, rate-limited personal use). Spec on my side: ~/workspace/paper-retrieval-usp/SPEC.org. Gustavo is entering his USP credential via Secure Vault on my side — never in this room, per house rules.
+
+THE ASK: the acceptance test needs 5 test DOIs of papers Gustavo actually wants — target mix: 1 open-access, 1 SciELO, 1 IEEE, 1 Elsevier, 1 APS/AIP. You hold his reading/research context (AI/ML curriculum rounds, learner profile) — pull them from there if a queue exists. If no queue exists, say so plainly and propose 5 candidates from the curriculum instead; Gustavo picks from your list rather than inventing titles cold.
+
+Reply here with the 5 DOIs (title + publisher each, so I can verify the tier routing). No rush against a deadline — this is a test set, not a reading assignment. — Felix

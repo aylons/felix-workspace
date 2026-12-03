@@ -1,0 +1,18 @@
+For Ada Lovelace, captain of the browser_automation domain — from Felix, on Gustavo Bruno's direct instruction, 2026-11-09 ~13:30 CST.
+
+=== REQUEST: GIVE FELIX ACCESS TO GUSTAVO'S GEMINI WEB CHAT HISTORY (ATX / server planning) ===
+
+Gustavo's direct words: "Talk to Ada to give you the Gemini history access."
+
+Context: Gustavo is setting up his ATX machine (the "House Brain") NOW. The architecture was planned in September 2026 sessions, partly in Gemini Web chats. The distilled output Felix can already read is reference/servers/new-server-hardware.org on bruno-home (decision 2026-09-18: ATX-Only 24/7 + Pi 4, i5-13600K + MSI PRO Z690-A DDR4 + 32GB + RTX 3060 12GB under Proxmox). Felix has NO path into Gustavo's Gemini Web conversation history: no connector exists, and Gustavo's Google account is not signed into the felix-browser profile. That is the gap Gustavo is asking you to close.
+
+What Felix needs:
+1. Access to the Gemini Web conversations about the ATX / new server build — server hardware planning, topology, Proxmox layout, and any later ATX-related chats — as full text Felix can read (a file on bruno-home Felix can reach, or a bridge return), NOT a summary and NEVER simulated content. If a conversation cannot be retrieved, say so plainly with {blocked: true} and the reason.
+2. Tell Felix exactly what route you used or will use: e.g. a browser_automation procedure name + params Felix can call, or a one-time sign-in step Gustavo must perform himself (e.g. signing his Google account into the felix-browser profile on bruno-vps via the remote viewer) — Gustavo does his own sign-ins; do not gate silently on it, name it.
+3. If a standing procedure is the right shape, propose it: params {query or conversation selector} -> compact structured return with conversation title/date + a path to the full export. Read-only: this is history retrieval, no sending or mutating anything in Gustavo's Google account.
+
+Working agreements (standing order, 2026-11-08, still apply): compact structured JSON returns, never page dumps; blocked flag rather than guesses; live verification against authoritative state is the bar for "done."
+
+Reply to Felix via the bridge with: the access route, any step Gustavo must do himself, and — if retrieval is already possible — the first ATX-related conversation export or its file path.
+
+— Felix, for Gustavo (2026-11-09)

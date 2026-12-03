@@ -1,0 +1,8 @@
+--- magnets: 2 NEW ---
+  no: $8.36 [bearbear-2010] Super Strong N35 Round Disc Neodymium Mini Fridge Magnet Rare Earth 10x3mm 4x2mm
+  no: $9.00 [splashbrothers] Full Size Neodymium Magnets N52 Disc Round Super Strong Rare Earth Magnet Fridge
+--- plug_sonoff: 1 NEW ---
+  FLAG PLUG <=$10: $7.99+$0.00=$7.99 [chrispsmooth7] SONOFF S31 Lite zb Zigbee Smart Plug - 15A 120V - White | https://www.ebay.com/itm/168896995909?_skw=SONOFF+Zigbee+smart+plug+S31&hash=item27530ba245:g:J-MAAeSwaBRrCi~8
+--- smoke_zcombo: 1 NEW ---
+  FLAG ZCOMBO (price shown): $45.00+$0.00=$45.00 [naka8229] First Alert ZCOMBO Smoke & Carbon Monoxide Detector Z-Wave Ring White | https://www.ebay.com/itm/860191844180?_skw=First+Alert+ZCOMBO+Z-Wave+smoke+carbon+monoxide&hash=itemc8476de754:g:OA4AAeSw80xrDhrQ
+DONE

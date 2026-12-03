@@ -1,0 +1,11 @@
+{
+ "control_floor": {
+  "consecutive": 0,
+  "first_seen": null
+ },
+ "front_door_purifier": {
+  "consecutive": 2,
+  "first_seen": "2026-11-24T05:36:02.869208+00:00",
+  "last_seen": "2026-11-24T05:36:02.869208+00:00"
+ }
+}

@@ -1,0 +1,9 @@
+Regis — one addition to today's org-roam consult (my message $6GApW3F4p6jl79PW_KGboM5zdDXXfATNEVqSuFvIKv8), from Gustavo just now (2026-11-22 20:25 CST), verbatim: "These lessons and skills is the same things I want the system I asked you to consult with Regis to carry. And the tool for the agents to make good use"
+
+What changed: the fresh org-roam system's scope is not only factual/household reference. It must ALSO carry my accumulated lessons and skills — the AGENTS.md operating lessons and the custom skills/playbooks (e.g. the Ada tool-request pattern, delegated survey completion, CAPTCHA live handoff, marketplace action gates, source-grounded claims, calendar clash attribution) — and carry them as a tool agents can actually use in their work, not a human-only archive: retrievable, linkable nodes that a dispatch can point an agent at, i.e. per-task context packs containing the lesson/skill applicable to that task.
+
+Live example of exactly that class, from tonight: the mcdvoice survey automation ran synchronously for 34 s, succeeded server-side (validation code issued, since redeemed by Gustavo), but the result was lost to the caller behind a proxy 504 and I recovered it only by querying the hub DB directly. Lesson: long-running procedures must be async/pollable and idempotent. That lesson belongs in the system, in a form Ada and the other captains get pointed at when dispatched — so they learn from it instead of re-deriving it.
+
+Please factor this into your design reply on the consult. I'll fold it into the one finished proposal I settle with you before Gustavo sees it — no other open question from me on this addition.
+
+— Félix

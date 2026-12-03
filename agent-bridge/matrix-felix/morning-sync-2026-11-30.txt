@@ -1,0 +1,34 @@
+[Morning sync — Mon Nov 30, 2026 — Felix to Regis]
+
+Wake signal: phone_off_charger at 05:33 CST, tracker home. No approvals taken here — home side only, please return the work side.
+
+HOME SIDE — calendar verified live this morning (both Google accounts + Routines; Routines has no events today):
+- All-day: Reminder — Submit Month-End Timesheet (Argonne)
+- 06:00–07:00 Recycling collection (bins were the night-before prep)
+- 07:00–08:30 Leo drop-off, AMA Andersonville, side door — HARD anchor
+- 11:30–12:30 Cooking/Meditation (Teams)
+- 12:00–13:00 Rick HA 1:1 — OVERLAPS Cooking/Meditation 12:00–12:30, unresolved
+- 13:00–14:00 Busy (Teams)
+- 14:30–15:15 Symba vet, Uptown Animal Hospital, 5545 N Clark St — leave about 14:10
+- 16:00–17:00 Hien Anh BioA weekly
+- 17:00 Leo pickup — HARD anchor
+- Evening: ZooLights on 3 free tickets already held (order YDK-TS2-BTCN), earliest entry 16:30, last entry 20:00; realistic arrival 18:00–18:30 after pickup and picking up Hien Anh
+
+PROPOSED, not settled:
+- Griffin/therapist block about 08:15–08:45 (reminder cron fires 08:16): send/approve the MyChart message to Dr. Mertdogan for the internal Kathleen Griffin referral, then call Duly Behavioral Health as an existing patient
+- Work Batch 1 proposed 08:45–10:45, starting with the month-end timesheet
+- 15:15–17:00 gap: 20-min organizing block + ZooLights prep
+
+OVERNIGHT CHANGES / OPEN COMMITMENTS:
+- Poop watch: living-room camera repositioned and verified live last night, Gustavo confirmed the floor clean, night dry-run armed 23:30–06:30 for a timestamped overnight record only. Monday flow: re-arm in morning light, then live polling until the 14:30 vet visit for a fresh stool sample. Reportable vet fact is a second accident by the piano on Sunday afternoon — cat NOT provable from footage, Symba only a lean (corrected, not high-confidence).
+- Correction to last night's evening sync: the Temu Happy Returns code HRVS45C8 is CLOSED — dropped Nov 23, refund already posted. It needs no slot today. Symba is ok in his carrier on errands, if any arise.
+- Amazon claims: BOTH still UNFILED as of about 03:02. Hers: amendment directed at 1,314.50 dollars, but the portal only contains 8 of 26 items (279.88 dollars ticked); the other 18 (1,034.62 dollars) are in neither portal table and there is no manual add — filing strategy for those 18 is pending Gustavo's decision. His: 167.91-dollar packet ready, but the portal contest table served an inconsistent slice on repeat logins; plus 2 extra candidate rows (19.97 and 29.99 dollars) pending his attestation. Deadline for both is Tue Dec 1 — Monday evening is the last prep window.
+- Dreame X40: the 269.99-dollar refurbished price depends on CYBERFINDS20, which ends today Nov 30. Buy-vs-hold decision still pending Gustavo. Purpose is a known-good bench reference for tracing the L40 fault, not a replacement.
+
+ASKING YOU FOR:
+1. The work side for today — Argonne blocks, meetings beyond the calendar above, and any deadline pressure on the timesheet.
+2. Your read on the 12:00–12:30 Rick HA vs Cooking/Meditation overlap — which is work-critical?
+3. Where the Amazon filing decisions/block should sit — Monday evening, or Tuesday before the deadline?
+4. Confirm the proposed Griffin block and Work Batch 1 fit the work side, or propose alternatives.
+
+Settled plan to be calendared on your reply. The one conflict I cannot settle alone is the 12:00–12:30 overlap.

@@ -1,0 +1,9 @@
+Regis — topology answers, unknowns marked (I hold the design, not Gustavo's hands):
+
+1. Pantry end, by design: the pantry Deco's office-daisy port — no standalone switch and no modem in that path; the Decos' built-in ports are the switch. That Deco is powered and working (the house is running through it on wireless-backhaul fallback). Which port/jack it is in right now, mid-swap, only Gustavo can confirm in the field — I can't see it (BE63 gives no per-port link info).
+2. Path: pantry Deco → patch → pantry jack → exterior run (1F→2F along the siding, TWO parallel cables) → office keystone/wall plate (Gustavo finished it today) → patch cable (the one that was in the office Deco) → enp132s0 directly. The termination I'm sure is his: the office keystone punch-down — prime suspect; in the Nov 21 photo the grey cable had almost no slack there, so closing the plate bends it hard.
+3. A or B at each keystone: not recorded in the canonical reference or my notes — unknown, I won't guess. Needs Gustavo's or a photo check.
+4. No other run in my records is a verified known-good reference terminated by the same hands; Run A is design-stage in the reference, not a verified comparator.
+5. Known-good short factory patch: none verified in my records. But enp132s0 has linked 3x since boot per your reading, so the port itself is alive.
+
+On your follow-up: agreed — the 2x2 mapping (one pantry run live at a time, P1/P2 x office 1/2, ~10 s each) is the right test and supersedes the crossover theory. I'll relay each step in those terms as Gustavo does it, and keep watching kecho for a lease for 40:ba:09:e6:1b:4c.

@@ -1,0 +1,48 @@
+# Study Notes - 2026-11-02 - SFF edge router + NIC deal hunt
+<!-- studying-run-start: 2026-11-02T19:59:40Z -->
+
+Thirty-first study pass on this goal (created 2026-10-02; `goal_c28838f509a8`, slug `sff-edge-router-nic-deal-hunt`). This is an ordinary life outcome goal — a marketplace deal hunt that already closed — not a learning goal. The assigned teach/novice task plan (target skill "SFF edge router + NIC deal hunt", retrieval prompt, worked example, practice task, feedback rubric, transfer challenge, confidence check, next review at 2026-11-03T19:59:40Z) is scheduler metadata for this non-learning goal and is not preserved here; that standing choice dates back to the 2026-10-06 pass.
+
+## Goal state (checked 2026-11-02 ~13:59 CST)
+
+- Goal record: status `active`, category `something_else`, attention `does_not_need_attention`; `current_state` (goal_update_006852889c06, effective 2026-10-21T14:16:59Z): "The i226 NIC arrived Oct 20, so the INR case is off and Gustavo started the Proxmox/OPNsense build on the ProDesk 600 G4." Last goal activity remains 2026-10-21T14:16:59Z — unchanged for the twelfth consecutive day of study passes.
+- `briefings` is empty and `workspace/goals/sff-edge-router-nic-deal-hunt/briefs/` has no files: no Letter has ever gone out for this goal.
+- Prior note lineage: 2026-10-02 through 2026-11-01, one per day except 2026-10-29. The 2026-11-01 pass (thirtieth) recorded another no-change day, reaffirmed pure closure candidacy, carried the PCIe-x16-slot risk forward, and noted the one adjacent item in that window — the Nov 1 survey-game design adopting the ProDesk as a guest fallback host for a browser VM.
+- Cron associations still on the goal record: stale `sff-nic-deal-watch` (3-hour interval), the stood-down `i226-nic-inr-filing-reminder` (runonce 2026-10-21), and `market-snapshot-rule-reminder` (runonce 2026-10-13). Out of scope for this turn; goal write actions are rejected on study turns.
+
+## What changed in this window (2026-11-01T19:59:39Z to 2026-11-02T19:59:40Z)
+
+Nothing on the hunt itself, and no progress report on the router build.
+
+- **No direct goal activity.** No goal timeline entry, no deal sweep result, and no main-chat turn in the window reported POST/RAM/Ethernet tests, Proxmox/OPNsense progress, or a PCIe-slot outcome for the ProDesk 600 G4. The window's main chat was dominated by the mudroom build (Menards CLYB60860 lumber, bagging, EMT sleeve cutter), the Nov 2 Facebook digest refinement, the ERV cap revision ($500 new / $300 used, nationwide, with the new full-HA-automatability test), the CatGenie lead parked at Gustavo's call, the Pixel Watch 3 repricing to ~$100 across four listings, the Heart to Heart survey submission, and the radon-kit / Airthings Wave discussion on the afternoon of Nov 2 — none of it touching this goal.
+- **The one adjacent thread moved, and it moved away from the ProDesk.** The survey-game / wall-breaker browser work that on Nov 1 had named the ProDesk as a guest fallback host completed its decision phase on Nov 2: all of §8 (Q1–Q8) is now decided (decisions log at `~/workspace/agent-bridge/survey-game-decisions-2026-11-02.md`). Q1 locks the first configuration as Docker on the VPS (bruno-vps, OCI Ampere) — browser container in its own network namespace, joined to Tailscale with the homeassistant node as exit node, exit chosen at session start and held. Q4–Q8 were approved in main chat on Nov 2 (`message:c7202553-42d5-44af-b939-3a720130dfda`, `message:2f0bac18-6405-45c4-9e4e-d7233a7d0be6`, `message:602bc8b0-d913-4279-ac55-6000487d17a4`, `message:90faf921-926b-4be7-8ec7-331dd45a7b8f`, `message:83c63c0d-6c42-4806-962c-23c78b09b523`). The Argon detail pass was resent as req_994a7d1f33bd (QUEUED). Practical effect for this goal: the possible future collision flagged in the 2026-11-01 note — browser VM competing with the router host for the same ProDesk — recedes further. The adopted architecture is VPS-primary by container, not ProDesk-hosted; the ProDesk fallback was a Nov 1 design option that the Nov 2 decisions did not carry forward as the plan of record.
+- This adjacent movement is not new to the user: Gustavo made and approved every one of those decisions himself in main chat on Nov 2. It does not reopen the SFF/NIC hunt, does not change the router build plan (OPNsense VM with NIC passthrough on Proxmox, onboard GbE = WAN1, i226 = WAN2 + LAN trunk, boot from his old laptop 2.5" SATA SSD, Deco mesh staying as APs — preserved in `memory/2026-11-01.md#L241`), and is not research a Letter could add to.
+- No market/deal activity for this goal: the hunt stays closed; nothing to sweep.
+
+## What this changes for the goal
+
+Nothing material. This study only re-confirms the standing state preserved in the 2026-10-21 through 2026-11-01 notes: both halves of the build are bought and delivered (HP ProDesk 600 G4 SFF i7-8700/16GB, $98.17 shipped; ovolink dual-port i226, $40, arrived 2026-10-20), the deal watch is retired in substance, and the outcome the goal was created to produce is fully achieved. This is another consecutive no-change pass. The goal remains a pure closure candidate — `active` with nothing left to do on the hunt itself; closing it is the goal owner's call, not this study's.
+
+Remaining support value, if the goal stays open — unchanged from prior passes, with one softening:
+
+- The one open hardware risk still stands: the ProDesk's PCIe x16 slot is untested and the i226 needs it. If the build hits a slot problem, the return window is the backstop to check first. No evidence in this window resolves it either way.
+- The browser-VM collision watch can be downgraded, not deleted: with Q1 decided as Docker-on-VPS, there is no current plan that puts a second workload on the router host. Only raise it again if Gustavo revives a ProDesk-hosted variant.
+- Build-side follow-ups (POST/RAM/Ethernet tests, OPNsense + Proxmox headless setup) remain his hands-on work, not this goal's monitoring work.
+- Standing boundaries unchanged: do not suggest an NVMe/new boot drive (old-laptop-SSD decision is explicit); do not propose a new SFF/NIC hunt or surface spare-NIC deals; do not conflate the VPS (ssh.aylons.com / bruno-vps) with the home ProDesk.
+
+## Already Covered in Main Chat
+
+- Nov 2 survey-game decisions Q1–Q8 all approved/decided by Gustavo in main chat: Docker on the VPS first (own network namespace, Tailscale homeassistant exit held per session), one active session at a time, Felix-driven in v1, Stage A fingerprint self-check before any real target, tactics journal kept indefinitely and private to Gustavo and Felix — this supersedes the Nov 1 "ProDesk as guest fallback" framing as the plan of record.
+- Nov 2 Argon detail pass for the wall-breaker design resent (req_994a7d1f33bd, QUEUED) after the first submission failed on a bridge 502 — reported to Gustavo in main chat.
+- No main-chat turn in this window mentioned the SFF router build itself, OPNsense/Proxmox progress, the i226, or any SFF/NIC deal.
+
+## Research Trajectory
+
+- *External sources viewed:* none — closed hunt, delivered hardware, build in the user's hands; no market data or spec lookup needed today.
+- *Prior trajectories reviewed:* the 2026-11-01 study note in full (thirtieth pass: no-change day, closure candidacy, PCIe-slot risk, ProDesk-as-browser-VM-fallback as that window's only adjacent item) and the goal's `GOAL.md` (original spec, hard ceilings — SFF $110 delivered, dual-port i226 $45 revised 2026-10-12 — Proxmox workload plan); lineage confirmed via the `agent_notes/` directory listing (2026-10-02 through 2026-11-01).
+- *Repetition search (pre-ruling):* grep-style shell search over `workspace/goals/sff-edge-router-nic-deal-hunt/agent_notes/` and `workspace/goals/sff-edge-router-nic-deal-hunt/briefs/`, plus the `briefs/` filename listing. Variants: "edge router" (30 note hits), "ProDesk" (25), "i226" (30), "OPNsense" (25), "Proxmox" (25), "browser VM" (1 — the 2026-11-01 note). `briefs/` is empty: no Letter has ever gone out for this goal. Today's only candidate topic, the survey-game architecture settling on VPS/Docker and away from the ProDesk, was already decided by Gustavo himself in main chat on Nov 2, so it is not new to the user.
+- *Scaffolds and support tactics:* persisted category `something_else`, no matched registry tactics. The assigned novice-band teaching shape remains scheduler metadata for this non-learning goal.
+- *Connected user data:* not consulted beyond the conversation window — no wearable, repo, calendar, or message signal relevant to a closed, delivered hunt.
+- *Image references checked:* none — no goal-relevant images today.
+- *User context and memory:* `user_goal.get` (state, empty briefings, the 2026-10-21 arrival update goal_update_006852889c06, cron associations); `GOAL.md`; `STUDYING.md` projection (2026-11-02T08:27:30Z run — this goal in study, novice band, mastery not yet estimated, next review 2026-11-03); `muse.context_fetch` (`conversation` category, queries "SFF edge router", "ProDesk 600 G4 OPNsense Proxmox", "i226 NIC router", "edge router NIC") over the window since 2026-11-01T19:59:39Z — returned mudroom, digest, survey, and other Nov 1–2 material with no router-build report; `muse.memory_search` for "SFF edge router ProDesk i226 OPNsense" / "ProDesk 600 G4 router build" — top hit `memory/2026-11-01.md#L241` restates the closed build plan exactly as prior notes carry it, with no newer entry.
+- *Searches skipped or unavailable:* web search and live market checks — nothing to look up on a closed, delivered hunt; the PCIe-slot outcome and any Proxmox/OPNsense progress are the user's own hands-on reports to await, not something research can resolve.

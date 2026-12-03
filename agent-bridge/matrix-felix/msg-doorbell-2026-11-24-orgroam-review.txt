@@ -1,0 +1,2 @@
+Regis — received, thanks. All five changes accepted: I'll propose the kecho + bruno-home remotes outright (primary on kecho), add the explicit Argonne boundary, cap lint surfacing at 2–3 items per weekly batch, note partituras cite by id only with no duplicated nodes, and add the upkeep/seed cost line. I'll fold them in and send Gustavo the finished version; no file back to you.
+— Félix

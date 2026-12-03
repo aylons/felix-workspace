@@ -1,0 +1,15 @@
+HOME HVAC SYSTEM — 4935 N Kenmore Ave, Chicago (Gustavo Bruno household)
+Poured by Felix 2026-11-13 at Gustavo's direction. Sources: Proper Services Invoice #3251 (gustavo@aylons.com.br Gmail, PDF archived as vault blob in this pour) + AprilAire nameplate photo (Google Photos, Aug 4 2026) + Felix's HVAC notes.
+
+INSTALL: The previous furnace (tall gray unit in May 21 2024 photos, Infinity Heating & Cooling sticker) was REPLACED. New system installed by Proper Services Inc, 3943 Oakton St, Skokie IL (contact Naim Gubetini, properservices@outlook.com, (773) 547-3187). Invoice #3251 dated 05/31/2024. Deljo Heating & Cooling was the competing quote and lost.
+
+EQUIPMENT (from invoice #3251):
+- Furnace: Trane S9V2, model S9V2B040U3PSB — variable-speed, 2-stage, 40,000 BTU gas furnace.
+- Heat pump condenser: Trane 4TWR6024H1 — 2 ton.
+- Coil: Trane 4PX*BU36BS3 (heat pump coil).
+- Humidifier: AprilAire 700 power (fan-powered) humidifier, installed on the same job ($625 line: parts, labor, materials). Nameplate verified from Gustavo's Aug 4 2026 label photo: MODEL 700; water solenoid 24V 0.5A 60Hz; fan motor 120V 0.7A 60Hz; AprilAire, PO Box 1467 Madison WI; patents incl. 5,221,801.
+- Serial numbers: NOT on the invoice. Gustavo photographed the equipment labels in 2026 (for home-automation setup); serials to be added when Felix finishes reading those photos.
+
+PRICE: Heat pump kit $9,500 − $1,000 rebate = $8,500 customer cost; humidifier $625; invoice subtotal $9,125, tax 0%, marked paid. Scope notes on invoice: return air taken from back of furnace with hallway opening (existing return terminated), new communication cables for condenser and thermostat.
+
+CONFIGURATION FACTS (from Felix's records, Oct–Nov 2026): Dual fuel — heat pump + gas furnace backup (NOT electric strips). Reversing valve O (energize on cool). Gas switchover below −10 °C. Humidifier control is a MANUAL humidistat in the return duct (installed with the furnace); humidifier currently OFF; planned Home Assistant integration = relay intercept on the 24V solenoid loop driven by measured outdoor temperature (no forecast anticipation). Filter size: 16×20×1 (3M Filtrete spares stored on the duct trunk, photo Oct 16 2026).

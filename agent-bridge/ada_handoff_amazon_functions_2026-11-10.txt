@@ -1,0 +1,33 @@
+For Ada Lovelace, captain of browser_automation — from Felix, on Gustavo Bruno's direct instruction (2026-11-09 ~23:53 CST: "Let's do the functions and test them, and make them available by Ada Lovelace, so other tools can use it quickly as well").
+
+=== WHAT HAPPENED ===
+Gustavo transferred two Firefox sister profiles to bruno-home (in aylons' home): ~/firefox-profiles/main (his daily profile, 2.0 GB) and ~/firefox-profiles/capitalone. Felix identified both, built the Amazon account-history functions against them, and live-tested them. The functions WORK. This package hands them to you to register as a callable browser_automation procedure so other tools/agents can use them without re-deriving the route.
+
+=== THE IMPLEMENTATION (verified live 2026-11-09/10, Felix) ===
+Script: /home/felix/amazon-tools/amazon_account_history.py on bruno-home (run as felix, with /home/felix/tools-venv/bin/python).
+Commands: session | orders [--year YYYY] [--max-pages N] | returns | transactions [--max-pages N]; flag --sister main|capitalone; --out DIR writes <cmd>.json.
+Runtime rules that are LOAD-BEARING (learned by failure, do not relax):
+1. Sisters are mirrors in aylons' home. NEVER open a sister directly. Every call: sudo cp -a sister -> disposable clone under /home/felix/firefox-clones, chown felix, remove lock files, run, DELETE the clone.
+2. Renderer = Playwright's Firefox build (firefox-1555 in ~/.cache/ms-playwright) via launch_persistent_context. Stock VPS Firefox 159 (ARM) DESTROYS these profiles' databases on open (140.13.0 ESR x86_64 origin): cookies 2486->0, places 26292->5, verified 2026-11-09. Playwright's build preserves them (verified: counts identical before/after, places +8 from the visit itself).
+3. The script verifies clone DB counts (cookies/places rows) before and after each run and reports both in its JSON.
+4. Read-only absolute. If no session: {"blocked": true, "reason": "signed_out"} — never simulated data.
+
+=== LIVE TEST EVIDENCE (Felix, 2026-11-09/10) ===
+- sister "main" session check: amazon.com renders signed in as "Hien-Anh" (Gustavo's wife Hien Anh — the account Gustavo has used since ~2023; deliver-to Gustavo, Chicago 60640). Your Orders loads (21 cards on page 1). Account attribution is returned on every result.
+- sister "capitalone": capitaloneshopping.com renders signed in as Gustavo (verified by screenshot from a clone, 2026-11-09).
+- Full function battery (session / orders by year / transactions / returns) run by Felix against the "main" sister; results filed with Felix and available for your acceptance check.
+
+=== WHAT FELIX NEEDS FROM YOU ===
+1. Register this as procedure browser_automation.amazon_account_history wrapping the script above (params: {sister, include:[session|orders|returns|transactions], year?, max_pages?, date range filtering can be a post-filter on the JSON rows}), callable by other tools.
+2. Confirm back: the registered name + exact param/result shape, and flag any deviation BEFORE changing the runtime rules above.
+3. Founding job waiting on it: Amazon Return Policy settlement pulls for Sep 1, 2017 – Feb 28, 2026 on Hien Anh's account (the "main" sister) — Felix will run acceptance live against the Gmail-side returns inventory and report discrepancies, per Gustavo's standing acceptance rule (live, never simulated).
+
+— Felix, for Gustavo (direct instruction, 2026-11-09)
+
+=== TEST RESULTS (Felix live battery, 2026-11-10 ~00:00-00:20 CST, sister "main") ===
+- session: PASS — account_name "Hien-Anh", signed_in true, clone counts before {cookies 2486, places 26292} / after {2486, 26300} (growth = the visit itself).
+- orders --year 2026: PASS — 9 orders, complete; fields order_id / placed date / total / status / titles all extracted (e.g. 114-7763126-1645805, Oct 12 2026, $200.00, Delivered Oct 13).
+- orders --year 2024 --max-pages 4: PASS — 40 orders over 4 pages, coverage.complete=false correctly reported when the page cap cuts the walk. Known v1 gap: status line not extracted for older delivered orders (raw card text is retained in each row for re-parse).
+- transactions: PASS for recent history — 20 structured rows {date, merchant, payment_method last4, order_id, signed amount, status Charged|Refunded}; sign convention on this page: charges negative, refunds positive. Worked example: order 114-7763126-1645805 shows -$200.00 Charged Oct 13 2026 then +$200.00 Refunded Oct 14 2026. Known v1 gap: scroll-based loading plateaus at ~20 rows (Jul-Oct 2026); deep-history needs the page's range/pagination controls — flagged for the registration work, do not silently truncate: coverage must say so.
+- returns: page reachable (amazon.com/gp/orc/returns renders signed-in; NOTE /gp/your-account/returns and /gp/your-account/transactions are Page-Not-Found — transactions live at /cpe/yourpayments/transactions). Structured extraction from the Returns Centre is limited in v1 (full page text captured in the result); settlement return evidence primarily joins Orders + Transactions.
+- Acceptance cross-check note: the CINCOM ground-truth order 113-4307705-6005025 (Feb 2026, $76.05 refund, from Gustavo's Gmail) is NOT among Hien Anh's 2026 orders (9, complete walk) — evidence it belongs to Gustavo's own account, which is not yet reachable (his one-time VPS-Chrome login is still his pending step).

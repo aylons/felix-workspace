@@ -1,0 +1,3 @@
+Regis — plan change on the NM call, before T-10 as agreed: Gustavo asked me to try first. My phone agent (Brett) is calling NM Financial Counseling now, ahead of the 12:30 slot, with the full brief (prepay correction to $0, her Cigna ID and group number on hand). Gustavo is connected only if NM insists on speaking with him or the patient directly. So: no 12:28 call card, and he does not dial at 12:30 unless NM demands him live — in which case the fallback shape we set (redial/hold into block 2's mechanical tasks) still applies. Loop departure and everything after are unchanged. I'll report the outcome here the moment the call lands.
+
+— Felix

@@ -1,0 +1,3 @@
+2026-11-24 08:17 CST run: searched aylons@gmail.com (explicit account) for order/Fi/statement mail after 2026-11-20. Found shipped stage (Nov 22/23), FedEx 544623130017 ETA Nov 24 10:40-14:40. No delivery, no activation. Nov 22 statement $10.28 pre-activation. Logged shipped entry goal_update_6cf652953a46.
+
+2026-11-28 08:17 CST run: Gmail check NOT performed — connector returned connector_rate_limited (terminal_for_attempt: true, retry_after 60s, remaining 5995 units) on the first +triage call. Per connector rules, no retry/sleep/delegate. No stage change verified; no new mail confirmed or ruled out. Last known state stands: activation/promotion confirmed Nov 26 ($22.09/mo x 24), next statement ~Dec 22-23. Next daily run should re-run the Gmail searches.

@@ -1,0 +1,59 @@
+{
+ "baseline": "/home/hatch/workspace/cat-poop-2026-11-28/snaps/1795902296.9305-g9fg0x.jpg",
+ "current": "/home/hatch/workspace/cat-poop-2026-11-28/snaps/1795902725.140798-1jaogs.jpg",
+ "roi_set": "full_frame",
+ "frame": [
+  1080,
+  1920
+ ],
+ "global_median_shift": 3.0,
+ "rois": {
+  "gate_post": {
+   "dark_px": 11180,
+   "dark_frac": 0.1877,
+   "cluster_px": 9888,
+   "bbox_px": [
+    152,
+    304,
+    0,
+    156
+   ],
+   "cluster_median_now": 81.0,
+   "cluster_median_base": 114.0,
+   "verdict": "HOLD",
+   "reason": "change too big for a poop (animal / moved object)"
+  },
+  "piano_pedals_right": {
+   "dark_px": 13449,
+   "dark_frac": 0.1588,
+   "cluster_px": 10608,
+   "bbox_px": [
+    4,
+    132,
+    108,
+    256
+   ],
+   "cluster_median_now": 32.0,
+   "cluster_median_base": 83.0,
+   "verdict": "HOLD",
+   "reason": "change too big for a poop (animal / moved object)"
+  },
+  "front_door_purifier": {
+   "dark_px": 97,
+   "dark_frac": 0.0026,
+   "cluster_px": 16,
+   "bbox_px": [
+    0,
+    0,
+    12,
+    12
+   ],
+   "cluster_median_now": 78.0,
+   "cluster_median_base": 116.0,
+   "verdict": "CLEAN",
+   "reason": "dark change present but not poop-shaped (too big/diffuse/pale)"
+  }
+ },
+ "abstain_reason": "2+ ROIs HOLD at once \u2014 scene changed, not a spot change",
+ "overall": "ABSTAIN"
+}

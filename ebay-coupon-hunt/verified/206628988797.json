@@ -1,0 +1,41 @@
+{
+ "item_id": "206628988797",
+ "passed": false,
+ "failures": [
+  "Price $79.99 exceeds standard ceiling $75.00"
+ ],
+ "title": "DJI Mic Mini (2 TX + 1 RX + Charging Case) Wireless Microphone for Iphone/Camera",
+ "live_price": 79.99,
+ "shipping_cost": 0.0,
+ "total_landed": 79.99,
+ "delivery_est": "2026-11-19T10:00:00.000Z to 2026-11-21T10:00:00.000Z",
+ "delivery_estimate": "2026-11-19T10:00:00.000Z to 2026-11-21T10:00:00.000Z",
+ "aspects": {
+  "Color": "Black",
+  "MPN": "CP.RN.00000433.01",
+  "Materials sourced from": "China",
+  "Product Dimensions": "3.78 x 2.32 x 1.61 inches",
+  "FCC ID Receiver": "2ANDR-DMMR01",
+  "Brand": "DJI",
+  "Form Factor": "Lavalier/Lapel",
+  "Manufacturer Warranty": "1 Year",
+  "Polar Pattern": "Omnidirectional",
+  "FCC ID": "2ANDR-DMMT01",
+  "Manufacturer": "DJI",
+  "Model": "DMMR01/ DMMT01",
+  "Style": "Mic Mini (2 TX + 1 RX + Charging Case)",
+  "Connectivity": "Wireless, Wireless Standard",
+  "Features": "Noise-Cancelling",
+  "Item Weight": "6.3 ounces",
+  "Country of Origin": "China",
+  "UPC": "190021116559"
+ },
+ "seller": {
+  "username": "titan.deals",
+  "feedbackPercentage": 100.0,
+  "feedbackScore": 27715
+ },
+ "seller_rating": 100.0,
+ "feedback_score": 27715,
+ "url": "https://www.ebay.com/itm/206628988797"
+}

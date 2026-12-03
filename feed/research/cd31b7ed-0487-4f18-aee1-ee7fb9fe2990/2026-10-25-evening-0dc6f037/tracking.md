@@ -1,0 +1,6 @@
+Beat: tracking
+Angle: Tracking's Gmail source serves the reader's broad interests in deliveries, selling and deals, and its last two picks both printed, so it is the best bet for a useful story this hour.
+
+## Five AliExpress orders will be marked complete soon
+[Five AliExpress orders](https://www.aliexpress.com/p/order/detail.html?orderId=8215400441192736&edm_log_data=edm-order-details-v2.order-details-v2-log-link&tracelog=rowan&rowan_id1=buyer_accept_goods_timeout_202602270330_1_en_US_2026-10-25&rowan_msg_id=2736821540044119$ee4fbe8da0eb479bb36c707b47e0b01e&ck=in_edm_other&mem_info=eOUlkLIaFXJuY2SCmei0oA==-1002-buyer_accept_goods_timeout_202602270330-c6mnEnXlSPEaOT4JMYNVeDoMEGpGoasSq215eq5bJHo=) will be marked as completed soon. If any hasn't arrived or isn't as described, apply for a return or refund as soon as possible.
+- https://www.aliexpress.com/p/order/detail.html?orderId=8215400441192736&edm_log_data=edm-order-details-v2.order-details-v2-log-link&tracelog=rowan&rowan_id1=buyer_accept_goods_timeout_202602270330_1_en_US_2026-10-25&rowan_msg_id=2736821540044119$ee4fbe8da0eb479bb36c707b47e0b01e&ck=in_edm_other&mem_info=eOUlkLIaFXJuY2SCmei0oA==-1002-buyer_accept_goods_timeout_202602270330-c6mnEnXlSPEaOT4JMYNVeDoMEGpGoasSq215eq5bJHo= (published 2026-10-25)

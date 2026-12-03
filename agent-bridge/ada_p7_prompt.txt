@@ -1,0 +1,27 @@
+You are implementing code in the faifo repository. Work ONLY in this directory: /home/aylons/projects/faifo/.worktrees/fix-ada-phase2-grounding (branch fix/ada-phase2-grounding). Do not touch the main checkout at /home/aylons/projects/faifo.
+
+CONTEXT: Priorities 1, 2, 3, and 4 of the same spec are already implemented in this worktree (grounding wiring, verdict semantics, 70 s budget + timeout retune + fallback reconciliation, observability) and their tests pass. Do NOT redo them. This worktree also includes Phase 3 (commit 66e6c82, intent precedence) — preserve its behavior; tests/test_consult_intent.py must keep passing.
+
+TASK: Implement Priority 7 ONLY of the specification file /home/aylons/tmp/ada-phase2-fix-spec-2026-11-27.md — the section titled "Priority 7 — Hygiene: Fix Latent DomainCaptain TypeError & faifo-felix-edge SIGTERM Deadlock". Follow that section exactly: the verified defects, the exact files and functions to change, and the acceptance criteria. Background is in /home/aylons/tmp/ada-phase2-assessment-2026-11-27.md — read both files first, and read the Priority 1 code already in this worktree (especially resolve_domain_capsule_dir() in services/scout/faifo/captain.py, which you will reuse — do NOT redefine it).
+
+Summary of Priority 7 (the spec section is authoritative where they differ):
+7a. Missing capsule_dir latent TypeError (TWO sites):
+   1. services/scout/faifo/captain.py — DomainCaptain.__init__: change capsule_dir to Optional with default None (keeping parameter order so existing positional calls DomainCaptain(domain, capsule_dir, broker) remain 100% backward-compatible); when capsule_dir is None, auto-resolve via resolve_domain_capsule_dir(domain, self.repo_root).
+   2. services/scout/core/axi_worker_relay.py — main._universal_on_task_settled (line 1095): import resolve_domain_capsule_dir and pass capsule_dir=resolve_domain_capsule_dir(domain, root) explicitly.
+   3. services/scout/operator/dispatcher.py — Gate 1 callback handler (line 795): import resolve_domain_capsule_dir and pass capsule_dir=resolve_domain_capsule_dir(domain) explicitly.
+7b. faifo-felix-edge SIGTERM deadlock:
+   1. services/scout/api/felix_edge.py — define _ReusableThreadingHTTPServer(ThreadingHTTPServer) with allow_reuse_address = True and daemon_threads = True; use it in FelixEdgeDaemon.start_server.
+   2. In main(): start the HTTP server in its background listener thread (daemon.start_server(blocking=False)); use a threading.Event stop loop on the main thread exactly as the spec spells out (signal handler only sets the event; daemon.stop() runs on the main thread after the loop exits). Ensure FelixEdgeDaemon.stop() is idempotent.
+
+HARD CONSTRAINTS:
+- Modify ONLY the files listed in Priority 7 (plus test files for the acceptance cases). Do not touch any other service, file, model list, LiteLLM key, or config.
+- Do NOT commit anything. Do NOT run git add, git commit, or git push.
+- Do NOT alter /etc/systemd/system/faifo-felix-edge.service. Do NOT change /v2/axi authentication, routes, or broker SQLite schema. Do NOT change model families or keys.
+- Do NOT dispatch anything, do NOT restart any service, do NOT touch the live edge on :8472.
+
+VERIFICATION (run in this worktree when the code is written):
+- python3 -m pytest tests/test_captain_grounding.py tests/test_axi_worker_relay.py -v
+- Also run python3 -m pytest tests/test_captain_key_resolution.py tests/test_llm_fallback.py tests/test_consult_intent.py -q to confirm no regressions.
+- If any test fails, diagnose, fix, and re-run until green. The live graceful-restart verification from the spec's acceptance criteria is intentionally NOT run here (it needs the deployed restart — a later step).
+
+FINISH by printing a concise summary: files changed (with one line each on what changed), the full pytest output for the grounding + relay suites, and anything in the spec you could not implement as written and why.

@@ -1,0 +1,3 @@
+Regis — review accepted; adding (c) to the proposal: the :114 clone gets trimmed to only the sessions automation needs.
+a) Checked live just now: :113 Chromium's Bitwarden has no extension storage at all — never logged in there. :114 Firefox: extension installed and the vault site visited, but the unlock state isn't confirmable from the profile files; I have never logged it in, and on Nov 21 it was still awaiting Gustavo's own sign-in. I'm flagging it to Gustavo in our main chat now, to confirm and log it out today if he ever signed in.
+b) Restarting Xvfb :113/:114 without -ac would kill both live browsers and their sessions, so I'm treating that as part of Gustavo's approval item rather than doing it unilaterally.

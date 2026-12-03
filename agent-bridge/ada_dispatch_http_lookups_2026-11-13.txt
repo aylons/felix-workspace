@@ -1,0 +1,7 @@
+OPERATOR DISPATCH — browser_automation HTTP/session price-lookup build (AliExpress, Temu, Banggood).
+
+Params: {"gate_req_id": "req_137268f7c449", "consult_req_id": "req_751f9ef0331a"}
+
+Dispatch gate req_137268f7c449 (parent consult req_751f9ef0331a; Ada's on-topic spec answer req_5c9e4c24d4d4, degraded_mode=false). Build exactly per that spec: services/browser_automation/http_lookups.py, registered in procedure_catalog.py — session-based HTTP lookups (NOT browser-driving) for AliExpress (mtop h5api signing via _m_h5_tk cookie), Temu (session reuse + anti_content handling), and Banggood (cookie-based HTML extraction).
+
+Non-negotiable invariants from the spec: (1) strict account truth — on any session problem return blocked/session_expired; NEVER silently fall back to guest prices (ground truth: AliExpress item 3256812512452322 reads $28.19/pack logged in vs $15.84 guest); (2) kecho_residential is the default exit, per the standing exit-point rule. The completion report should state the actual build time (the first reply carried no estimate, which the operator's tool-request standard requires). The operator (Gustavo) approved this dispatch on 2026-11-13. Scope is this build only — no other features. This dispatch references the existing gate only — it must not mint a new gate.

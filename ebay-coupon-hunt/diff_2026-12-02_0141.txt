@@ -1,0 +1,20 @@
+--- catgenie: 2 NEW ---
+  no: $25.00 [aliciamichelletreasures] Catgenie Bowl Scrubber. OEM Model 120 and A.I. Compatible.
+  no: $25.00 [aliciamichelletreasures] Catgenie Scooper. OEM Model 120 and A.I. Compatible.
+--- dji_micmini: 1 NEW ---
+  no: $11.34 [eshopfine2] 5000mAh Battery Grip Handle for DJI Osmo Pocket 4P 4 3 Camera MIC Charging Dock
+--- dreame_l40_white: 3 NEW ---
+  no: $16.98 [primeglow_shop] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40
+  no: $16.99 [ad-179670] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40
+  no: $17.64 [co_848365] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40
+--- dreame_x40_white: 3 NEW ---
+  no: $15.50 [stsh-8905] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40
+  no: $15.55 [pmcdw-16] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40 Ultr...
+  no: $16.00 [shop-foryou36] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40 Ultr...
+--- dreame_x50_white: 3 NEW ---
+  no: $15.50 [stsh-8905] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40
+  no: $15.55 [pmcdw-16] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40 Ultr...
+  no: $16.00 [shop-foryou36] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40 Ultr...
+--- smoke_zcombo: 1 NEW ---
+  FLAG ZCOMBO (price shown): $49.99+$0.00=$49.99 [phtr_3302] First Alert ZCOMBO Z-Wave Plus Smoke & Carbon Monoxide Alarm Ring NEW | https://www.ebay.com/itm/900138865088?_skw=First+Alert+ZCOMBO+Z-Wave+smoke+carbon+monoxide&hash=itemd1947511c0:g:FEcAAeSwbDlrD1~p
+DONE

@@ -1,0 +1,67 @@
+You are performing a READ-ONLY diagnostic assessment (plan mode). Do NOT propose a fix, do NOT write a fix spec, do NOT edit anything. Your deliverable is a cause ranking with evidence.
+
+CONTEXT
+Felix (an agent) sent a tool-request consult to the browser_automation domain captain "Ada Lovelace" in the faifo codebase on this machine (/home/aylons/projects/faifo). The consult handler's turn-1 reply came back in degraded mode and mis-templated the request. This degraded pattern has recurred across captains. I need to know WHY the handler degraded on this input, grounded in the actual code and any logs you can read.
+
+THE CONSULT (req_19dc3c618258, sent 2026-11-23 07:14:40 CST, completed 07:16:55 CST, ~135 s)
+---
+TOOL REQUEST — reddit-proxy.aylons.com (read-only Reddit route for Felix)
+From: felix (per the standing Ada tool-request pattern). Requester decisions already made by Gustavo (2026-11-23) are marked DECIDED — build to them.
+
+WHY: Felix's cloud browser is walled by Reddit (anonymous datacenter scraping hurdles). On 2026-11-23 the daily news digest's Reddit half produced no usable output at all; only the Facebook half ran. Felix needs a Reddit route he can actually read.
+
+PRECEDENT (research first, per pattern): redlib and similar open-source Reddit frontends already solve much of this — evaluate redlib (or an equivalent maintained frontend) as the base BEFORE writing a custom fetcher, and say in your first reply which base you recommend and why.
+
+DESIGN — Gustavo's decisions:
+1. DECIDED: the proxy holds the logged-in Reddit session SERVER-SIDE (account: aylons). Cookies/credentials never transit Felix's browser.
+2. DECIDED: proxy egress FOLLOWS the domain's current exit-node setting (the standing configurable-exit rule applies; kecho is the first exit option). The exit is a setting, not hard-coded to the host's IP.
+3. DECIDED: this is an OPTION, not a replacement. Felix's internal browser remains the primary route where its automation is better; the proxy serves the cases where the browser is walled — v1 is read-only.
+
+SCOPE v1 (read-only):
+- Serve clean, readable HTML or JSON at https://reddit-proxy.aylons.com for: the account's front page and a configured subreddit set (the set lives in Felix's daily-news-digest goal; Felix supplies it on request).
+- ALSO drop each fetch as raw files the digest pipeline can consume and VERIFY.
+- Rewriting/redirect handling sufficient that Felix's browser is never bounced back to reddit.com itself.
+
+LIVE ACCEPTANCE (Felix verifies personally, no simulation): (a) browser reads a subreddit listing via the proxy while direct reddit.com stays walled; (b) digest test run yields Reddit items in saved output files; (c) exit node configurable and follows the domain setting; (d) no Reddit credentials transit Felix's browser.
+
+FIRST REPLY (standing rule): substantive assessment within minutes — base software recommendation, build estimate, and any decision you need from Gustavo named explicitly, not silently queued.
+---
+
+THE DEGRADED RESULT (verbatim fields from the bridge record of the consult and of the consult_result req_d644b347f51b)
+- intent_classification: "BUILD_SPECIFICATION"  (note: the classifier got the intent RIGHT)
+- degraded_mode: true
+- runner_response.degraded: true
+- runner_response.degraded_reason: "DETERMINISTIC_FALLBACK"
+- runner_response.is_defect: true
+- runner_response.spec_title: "Repair browser_automation.service"
+- runner_response.analysis: "Defect diagnosed in 'browser_automation.service': caller reported service failure or degraded behavior ([QUERY_ECHO: TOOL REQUEST — reddit-proxy.aylons.com ...]). Root cause investigation initiated."
+- runner_response.hacker_prompt: "Investigate and repair defect in browser_automation.service. Address root cause: [QUERY_ECHO: ...]"
+- runner_response.target_files: ["services/browser_automation/"]
+- runner_response.functional_qa_cmd: "python3 -m pytest tests/ -k 'not live'"
+- gap_detected: true
+- technical_analysis.feasibility_verdict: "REQUIRES_HACKER_BUILD"
+- gate_status: "DEGRADED_LLM_UNAVAILABLE"
+- gate_req_id: null
+- proposed_action.spawned_req_id: null
+- hacker_task: null
+- clarification_questions: []
+- build_offer: null
+- status: "REVIEWED", action_taken: "ANSWER_COMPLETE"
+
+So: a correctly-classified BUILD_SPECIFICATION produced NO base-software recommendation, NO build estimate, NO decision ask, NO gate and NO spawned build — instead a canned defect-repair template naming the captain's own service.
+
+PRIOR HISTORY (treat as hypotheses to verify or refute against the code, not as conclusions)
+- A 2026-11-18 acceptance run of a separate execution-lane fix found a residual defect with the same shape: a build consult landing during a captain's degraded window was swallowed by the degraded fallback and mis-templated as a "Repair <service>" defect. That follow-up was logged but never fixed.
+- A 2026-11-09 captain fix shipped with caveats: degraded fixtures env-gated rather than deleted; response synthesis neutered rather than removed.
+- Captains share a common captain layer; per-domain code lives under services/ (e.g. services/browser_automation/, services/scout/). The captains call an LLM via a local LiteLLM router (http://127.0.0.1:4000/v1) in other tooling on this box — check whether the captain layer does the same.
+
+QUESTIONS TO ANSWER
+1. Why did the consult handler enter degraded mode on this input at 2026-11-23 ~07:14–07:17 CST? (LLM endpoint unreachable/erroring? timeout? env gate forcing fixtures? exception in the LLM-response parser?) What evidence in code, config, or service logs (journalctl for the faifo edge/captain services around that window, if readable) supports each candidate?
+2. Given degraded mode, why does the deterministic fallback produce a DEFECT template ("Repair browser_automation.service", is_defect=true) for an input the classifier already labelled BUILD_SPECIFICATION? Where in the captain layer does the fallback choose its template, and does it ever consult the intent classification?
+3. Why did the degraded path still stamp gap_detected=true and feasibility REQUIRES_HACKER_BUILD yet mint no gate (gate_status=DEGRADED_LLM_UNAVAILABLE, gate_req_id=null) and spawn nothing?
+4. What evidence would distinguish the remaining candidate causes (e.g. a specific log line, a config flag, a code path that can be exercised read-only)? Name the exact files/lines/log queries.
+
+DELIVERABLE FORMAT
+- A ranked list of candidate causes (most likely first), each with: the mechanism, the code/config/log evidence for it, and what would refute it.
+- A short section: "Evidence still missing" — what you could not check from here and why.
+- NO fix proposal, NO spec, NO code changes.

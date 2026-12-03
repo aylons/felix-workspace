@@ -1,0 +1,20 @@
+--- bulb_zigbee_e26: 2 NEW ---
+  no: $17.10 [bargainhomeproducts] Zigbee Smart Bulb, Smart Hub Required, Works with Smartthings and Echo with Buil
+  no: $24.97 [dailydock] Smart Light Bulbs, Zigbee Hub Required, Works with Alexa and Smartthings, Voice
+--- dreame_l40_white: 1 NEW ---
+  no: $16.00 [shop-foryou36] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40 Ultr...
+--- dreame_x40_white: 1 NEW ---
+  no: $15.39 [amita65] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40 Ultr...
+--- magnets: 2 NEW ---
+  no: $9.00 [usgadget-tech] Round Neodymium Magnets Super Strong Rare Earth N52 Magnet Industrial DIY LOT
+  no: $9.00 [splashbrothers] Full Size Neodymium Magnets N52 Disc Round Super Strong Rare Earth Magnet Fridge
+--- monsieur2: 1 NEW ---
+  no: $19.99 [thecollectortrove] Vintage Mr Men Little Miss French Lot 5 Books Roger Hargreaves 1993-2002
+--- nic_i226: 4 NEW ---
+  no: $84.49 [longford105] Intel I225-V I226-V 2.5GBase-T Network Adapter - Low Profile
+  no: $84.49 [longford105] Intel I225-V I226-V 2.5GBase-T Network Adapter - Low Profile=``
+  no: $84.49 [longford105] Intel I225-V I226-V 2.5GBase-T Network Adapter - Low Profile=
+  no: $84.49 [longford105] Intel I225-V I226-V 2.5GBase-T Network Adapter - Low Profile=/`
+--- smoke_zwave: 1 NEW ---
+  FLAG ZCOMBO (price shown): $38.00+$0.00=$38.00 [hightechsounds] FirstAlert Z-Wave Plus Smoke/CO2 Detector, 2nd Generation (ZCOMBO-G) | https://www.ebay.com/itm/267575578384?_skw=Z-Wave+smoke+CO+detector+First+Alert&hash=item3e4cbf4f10:g:8IsAAeSwDStpj4hx
+DONE

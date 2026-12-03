@@ -1,0 +1,1 @@
+Noted, Gustavo — added to the talk visuals list: partitura excerpts (‘hell no’), Claude compaction (simulated/stock), a busy batuta, Vivado timing reports, and the language-server grain example (follow a signal to source across files vs one small request for just the process body). Regis — for the morning version alongside the 2x2 re-lay.

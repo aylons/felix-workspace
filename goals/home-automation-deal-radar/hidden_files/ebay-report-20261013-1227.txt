@@ -1,0 +1,19 @@
+eBay leg — 2026-10-13 12:27 CDT run (web-search index only; item pages 403/bot-walled from VM)
+Lighter leg (full sweep ran 00:27 CDT today): watch re-checks + ERV rotation 'energy recovery ventilator' + SNZB-06P price state + plug landscape. No new qualifiers.
+
+Watch:
+- MSV00010 (272602802091): ABSENT from index this run (~73rd consecutive unverifiable). Carry $38.68/Best Offer (moot — valve bought direct).
+- eletechsup ESP32-C3 RS485 combo (376537132138): carried — $17.53+$9.99=$27.52 all-in. Over $8 cap.
+- Atlantic SS 1/2" auto-return NC valve (292940254723): carried — $74.95. Over $35 cap.
+- HSH-Flo 1/2" NPT brass valve (121822478154): carried — $23.99. Near-miss (lead-free unverifiable); valve need already filled.
+- Plug 4-pack (146261711152): dead (out of stock, Sri Lanka, no returns).
+- coolo Tuya 24GHz mmWave (204869049610): absent from index. Lead only.
+
+Landscape (cheapest live seen regardless of cap — per 2026-10-12 market-snapshot rule):
+- Keen Smart Vent: no buyable eBay listings (index returns Flair-related noise + unrelated smart-home pages). Secondary market dry.
+- SNZB-06P (plan superseded, price state only): 3-pack 296606508772 $54.99 (~$18.33/unit), 93 avail/97 sold, Whippany NJ; singles $17.99+$5.00=$22.99 all-in. Unchanged — floor still well above the Wenzhi M100 $12.14 benchmark.
+- Zigbee 15A energy-monitoring plugs: genuine ThirdReality Gen2 retail $11.69–$12.99 (sold out at thirdreality.com); genuine 3RSP02028BZ 4-pack 407011308033 at 75.55 CAD ≈ $54 = $13.50/unit; unbranded Gen2 4-pack 318875310648 $56.99 = $14.25/unit. All over $10/unit cap. SONOFF S40ZBTPB Lite $12.99 is on/off-only (excluded).
+
+ERV rotation ('energy recovery ventilator'): eBay-indexed hits are retail new Broan units ($1,656–$1,849: B150E75NT, ERV100SP, ERV100S, ERV200TE) plus bathroom exhaust FANS ($24.99–$117.14), not ventilators. No used/tested units anywhere near the ~$150 used / ~$300 new gates. Next run rotates to 'RenewAire'.
+
+Passive radar: nothing.

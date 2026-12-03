@@ -1,0 +1,50 @@
+# eBay sweep raw evidence — run 2026-10-07 21:27 CDT (ha-deal-radar eBay leg)
+Method: browser.search site:ebay.com queries (web-search index; eBay item pages 403-blocked from VM, none fetched).
+Seen-list check: ebay:296606508772 already in reported_ids; ebay:272602802091, ebay:204869049610 already tracked (watch); 146261711152 confirmed dead earlier — not re-checked.
+
+## Query results (raw condensed)
+
+### Q1: site:ebay.com Keen Home smart vent Zigbee
+NO genuine Keen listings. Hits: Zen Ecosystems ZEN-01 thermostat plates (317425032033); Zigbee plug 4-pack 146261711152 JSON-LD OutOfStock $54.75=$13.69/unit (dead, known); Sonoff Dongle Max ended; Tuya TRV 396600893269; CE bathroom fan 136945253586; EGLO bulb 306615170952; Sercomm lot-of-5 Zigbee plugs 365724352049 on/off-only (known FP, no energy monitoring).
+
+### Q2: site:ebay.com TS0601 lux sensor Zigbee
+NO TS0601 lux sensors. Hits: Philips Hue outdoor sensor used $40+$9.30 ship Aurora CO (177565722356); CO alarm; eBay Home noise; SNZB-06P 3-pack 296606508772 $54.99/ea free ship Whippany NJ (97 sold, 93 avail, buy-4+ $50.59); Aqara P1 $19.99 (PIR, excluded); SNZB-06P single 406125834553 $17.99 (was $22.99, 22% off) $16.91 w/ coupon + $5 ship Bordentown NJ (86 sold, 87 avail); Philips Hue outdoor product page; Aeotec IM6001 sold Feb 20.
+
+### Q3: site:ebay.com SNZB-06P
+Same two listings as Q2: 406125834553 single $17.99/$16.91 coupon + $5 ship; 296606508772 3-pack $54.99 free ship (=$18.33/unit). Rest: Chanel/Citizen watch noise.
+
+### Q4: site:ebay.com ZY-M100 zigbee mmwave
+NO ZY-M100 listings. Hits: Mighty Mule gate kit; mini switch; RF book; PoE Z-Wave/Zigbee controller; MOES gateway; Sonoff Dongle Max; Tuya bridge.
+
+### Q5: site:ebay.com 3RSP02028BZ
+NO ThirdReality plugs. Hits: RS Taichi leather suit; Mazda trailing arm; Nike sunglasses; Richard Mille watch; Bell & Ross; Ressence; G-Shock; Vertini wheels; Rotary watch GBP74.
+
+### Q6: site:ebay.com "Zigbee" DS18B20 temperature probe waterproof
+NO Zigbee probes — bare cables only: 364903334227 $2.22 (known); 397463954620 EUR2.24+$7.84 ship Shenzhen (known); Tuya TRV; Z-Wave temp sensor product page; SNZB-05P water leak; pool thermometer.
+
+### Q7: site:ebay.com SNZB-02D temperature humidity
+SONOFF official 295591711626 JSON-LD $59.99 (multi-pack offer, per-unit price not surfaced); SNZB-02DR2 AirGuard 406469732477 (no price surfaced); Tuya WIFI hygrometer 187721697789 (WiFi excluded); desktop hygrometers; Inkbird ended; BALDR weather station. Nothing in $4-7.
+
+### Q8: site:ebay.com Panasonic ERV energy recovery ventilator
+NO ERV units. Hits: wall-mounted mini ERV/HRV 375557167096 ENDED Sep 18 (error) $379.99 + $189.99 SpeedPAK, 220-240V China — excluded; Panasonic bath fans only (FV-0511VQL1, RG-M79A $59.99, FV-11VQL5 sold $230, FV-0511VQC1 $228.82). All exhaust fans, not ERVs.
+
+### Q9: site:ebay.com Zooz ZEN17 universal relay
+NO ZEN17. Hits: truck 4-gang switch panels; 315MHz/433MHz RF relay receivers (no HA path — excluded); automotive relay tester; Installer Depot store; 1ch RF relay $21.10+$14.68 ship Renton WA; Potter & Brumfield lot (dead); dstfuy RF relay.
+
+### Q10: site:ebay.com ESP32-C3 SuperMini MAX3485 RS485
+eletechsup 376537132138 ESP32-C3 SuperMini + RS485 relay board $17.53 + $9.99 SpeedPAK = $27.52 all-in (relay module, not plain 3.3V RS485; over $5-8 cap). Rest: ESP32-S3 box $65.75; MaxStream RF modem; Waveshare Pi5/RPi CM4 boards; M5Stack StickC Plus2 $34.20 ended; LilyGo T-Embed.
+
+### Q11: site:ebay.com 272602802091 valve (watch: U.S. Solid MSV00010 — informational, Gustavo bought direct)
+Item NOT surfaced in index (43rd+ consecutive unverifiable run). Only unrelated PCV/valve noise. Carried at $38.68/Best Offer, informational.
+
+### Q12: site:ebay.com 204869049610 mmwave (watch: coolo Tuya 24GHz mmWave Zigbee lead)
+Item NOT surfaced in index. Noise: iPhone 17 mmWave, AT&T plans, Inovelli dimmer (ended), Aqara FP2 $58 open box, Honda radar part, radio transmitters. Lead carried, model still unconfirmed — not reportable.
+
+### Q13: site:ebay.com 292940254723 valve (watch: Atlantic SS auto-return)
+Item-ID query didn't hit; targeted ball-valve query Q14 confirmed: 292940254723 live — Atlantic Valves BVS4CE-XR22-J, 1/2" NPT SS, 9-24V AC/DC auto-detect, 2-wire auto-return, NC, potable water, $74.95 free ship 2-4 day, Centereach NY, >10 avail, 53 sold. Over $35 cap — informational.
+
+### Q14: site:ebay.com motorized ball valve 1/2 NPT 12V auto return stainless
+292940254723 $74.95 free ship (over cap, informational). Others: pneumatic 1/2" $70/$56 coupon (air-operated — excluded); manual SS valves $12.98 2-pack, $84.99 (manual — excluded); Everbilt gas ball valve (manual); EFIELD push-fit 12-pack $54.99 (manual); homebrew bulkhead (manual). Nothing motorized under $35.
+
+## Summary
+No new qualifiers. SNZB-06P single 406125834553 = $21.91 all-in with coupon (coupon availability unconfirmed; AliExpress Wenzhi M100 $12.15/unit plan supersedes) — near-miss/carry, not reported as deal. 3-pack 296606508772 already in reported_ids. All watch items carried as instructed. No passive steals.

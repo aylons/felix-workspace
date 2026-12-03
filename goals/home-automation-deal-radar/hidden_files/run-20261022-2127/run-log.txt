@@ -1,0 +1,15 @@
+21:27 CDT run (Thu 2026-10-22) — no qualifiers
+================================================
+FB: 14 legs all OK (no sort-by, best_match default). ERV rotation this cycle: "heat recovery ventilator" -> 0 results.
+6 net-new, ALL JUNK: Interactive Cat Laser Toy $15 Chicago (catgenie); Keen toddler sandals $10 Lombard (keen);
+  Amazon Smart Plug $10 Greendale WI (plugs, cloud-only excluded); Intex PureSpa hot tub $650 Milwaukee (plugs);
+  1994 Ford Probe $4500 Chicago (probes); Floor AC register 21x4.5in $5 Franklin WI (vent410, wrong size).
+Seen-list 1847 -> 1853 (backup ha-radar-seen.json.bak-20261022-2127).
+eBay web-index fallback: "heat recovery ventilator" used -> no results; "CatGenie 120" -> litter refills +
+  smart litter boxes only, no used 120 units. Nothing qualifying.
+AliExpress: single probe -> 301 redirect (80 bytes) bot-wall; watch carried at last-verified values.
+  Probe saved: ali-probe-20261022-2127.html.
+Mercari/OfferUp + Swappa legs SKIPPED — both already ran today (00:39, once-per-day cap).
+No qualifiers; stayed silent.
+Next ERV rotation: "Fantech ERV" (cycle: Broan -> Panasonic -> energy recovery -> RenewAire -> Fantech -> heat recovery).
+Raw: fb-20261022-2127/.

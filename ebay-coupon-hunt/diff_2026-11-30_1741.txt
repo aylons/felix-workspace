@@ -1,0 +1,5 @@
+--- badge_reel2: 1 NEW ---
+  no: $6.99 [consolehaven8] 1 Retractable Badge Reel ID Card Holder With clip lany Key Ring Heavy Duty Metal
+--- mmwave_tuya: 1 NEW ---
+  no: $32.04 [health.life] Tuya Zigbee 24GHz mmWave Human Presence Sensor Luminance Temp Humidity Alexa App
+DONE

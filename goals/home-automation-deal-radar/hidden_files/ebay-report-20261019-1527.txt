@@ -1,0 +1,27 @@
+eBay leg — 2026-10-19 15:27 CDT run (Scout V2 /v2/federation/roster still 404 as of this run; bridge /v1/health 200 — upgrade window continues since 10-16; VPS SSH host key still pending Gustavo's re-accept (10-16 change) so no edge-proxy check; fell back to web-search index only; eBay item pages still 403/bot-walled from VM)
+
+FB leg (fb-20261019-1527, ERV rotation "RenewAire"): clean. Exact-phrase queries all returned EMPTY (FB quirk, same as 12:27 run) — re-ran with broader terms which returned real results.
+- catgenie leg (broader "catgenie"): 15 results, 9 new — all noise (Litter Genie pails/boxes, Diaper Genie). No CatGenie 120.
+- Keen leg (broader "smart vent"): attic-fan motor $40 (not a register vent), dryer-vent fittings, Dreo tower fan. No Keen 4x10.
+- ERV rotation "RenewAire" (phrase): 0 results. Broader "ERV": 9 new, all service spam (garage-door/appliance repair). "Fantech": commercial dehumidifiers parts-or-repair $250, radon fan $199. No ERV/HRV units.
+- mmWave (broader "presence sensor"): TPMS/automotive pressure sensors only.
+- lux (broader "zigbee light sensor"): LED night lights, motion lights. No Zigbee lux sensors.
+- probe (broader "temperature probe zigbee"): microwave probe only.
+- plugs (broader "smart plug zigbee"): all WiFi (TENTEN, TP-Link, Kasa KP401, Feit, HS-100) + spark plugs — WiFi excluded per spec.
+- valve: phrase "motorized ball valve stainless NPT 12V" empty; broader "electric ball valve": 14 new, all manual ball valves / solenoids excluded / noise.
+- registers (phrase "4x10 floor register vent"): 4 results, all previously seen. Palatine 2x brown "vent covers" $15 (1072178652466426, details re-checked): brown decorative, one knob broken, size unconfirmed — REJECTED (spec wants metal 4x10 standard-louver interim).
+- printers: 8 new — KNAON $35, generic label printer $30, K-Sun PEARLabel 270 $30 (thermal transfer desktop-class), Brother/Canon/HP inkjet/laser (excluded), Dymo LabelWriter 400 Turbo $14.95 (desktop-class excluded), Dymo labels. Nothing wide-class; Gustavo's printer decision is his own project now (M102 $21.59 staged) — nothing reportable.
+- puck (broader): wood clock only.
+Merged 67 new IDs; seen list now 1550. No qualifiers.
+
+eBay index sweeps (Scout down; web index fallback):
+- Keen Home Smart Vent 4x10: no Keen listings — decorative 4x10 register (Orlando), AC Infinity AIRTAP T4 4x10 booster fan $59.99 (BT app, not Zigbee smart vent — not spec).
+- CatGenie 120: no used 120 hits — generic self-cleaning boxes ($240+) only.
+- RenewAire ERV (rotation): no eBay listings in index — HVAC-supply store page only.
+- 1/2" stainless motorized ball valve 12V NPT NC: manual valves, Belimo 12" butterfly $1000, 3" Johnson Controls $500, solenoids (excluded). Nothing under cap.
+
+AliExpress: single probe → HTTP 302 bot-wall redirect persists; watch items carried at last-verified values. Valve purchase remains parked per Gustavo.
+
+Mercari/OfferUp/Swappa legs: skipped — swept 00:27 CDT today (once/day rule).
+
+No qualifiers → silent per mode rules.

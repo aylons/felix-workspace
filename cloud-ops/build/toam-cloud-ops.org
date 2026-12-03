@@ -1,0 +1,23 @@
+#+TITLE: cloud-ops — OCI + Cloudflare operations
+#+STARTUP: overview
+
+The single write path for OCI and Cloudflare changes (DNS, VCN
+security lists) is the cloud-ops project on bruno-home:
+
+- Project: =/home/aylons/projects/cloud-ops/= (git, private remote
+  pending). Rules: =AGENTS.md= in the project root. Docs:
+  =docs/index.org= in the project (design, OCI inventory,
+  Cloudflare inventory — live-verified 2026-11-17).
+- Procedure =add-service=: plan -> Gustavo approval -> apply ->
+  read-back. OCI auth is the bruno-home instance principal
+  (dynamic group =cloud-ops-bruno-home=, policy =cloud-ops-scripts=,
+  security lists in aylons-net only; no OCI secret on the VPS).
+  Cloudflare script token: =/etc/cloud-ops/cloudflare.token=
+  (root-only). Run logs: =/var/log/cloud-ops/=, backed up to
+  =dropbox:cloud-ops/logs/=, indefinite retention.
+- DNS mirror rule: aylons.com changes mirror to aylons.com.br in
+  the same run. DreamHost is fully out (registrar/DNS/hosting);
+  aylons.com registrar is Cloudflare (expires 2027-04-30),
+  aylons.com.br is Registro.br direct (expires 2031-05-01).
+- Félix's own OCI key and Cloudflare read token are inventory and
+  verification only, never the write path.

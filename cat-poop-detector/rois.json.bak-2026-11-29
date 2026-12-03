@@ -1,0 +1,12 @@
+{
+  "_comment": "Normalized [x0,y0,x1,y1] in the Frigate living_room full frame (1920x1080). Sources in README.",
+  "full_frame": {
+    "gate_post":        [0.00, 0.74, 0.16, 0.92],
+    "piano_pedals_right": [0.09, 0.58, 0.26, 0.82],
+    "front_door_purifier": [0.54, 0.48, 0.69, 0.60]
+  },
+  "crop_test_1800x1000": {
+    "front_door_purifier": [0.20, 0.52, 0.33, 0.66],
+    "control_floor":       [0.45, 0.55, 0.65, 0.68]
+  }
+}

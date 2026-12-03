@@ -1,0 +1,9 @@
+# 2026-11-30 digest working notes
+- FB: all 15 groups fetched (NEW_POSTS + MOST_RECENT_ACTIVITY, min-ts 1795947840 = Nov 29 04:24 CST). 57 unique posts created in window; most were sale listings, service ads, cleaning ads, housing — skipped per rules. Zero-return groups included Ainslie Winmore, NUNA, Uptown Parents, Neighborhood Watch, Sheridan Park.
+- FB used:
+  * Ravenswood attempted car break-in, 4400 block Ashland (Sunnyside→Montrose), Sun Nov 29 22:00-22:15, alarm thwarted, poster seeking camera footage — single post, phrased reported/unverified.
+  * Ravenswood Light Up Nights Festival + Holiday Market — FB Ravenswood post on Wicked Drawl set; corroborated via organizer/Chamber listings: Sat Dec 5 2026, 15:00-19:00, Wilson Ave Ravenswood-Hermitage, tree lighting 17:30, Santa photos, Wicked Drawl 18:00-19:00 at All Saints Episcopal.
+  * Magnolia Malden Game Night Sun Dec 6 @ Emerald City Coffee, 1224 W Wilson, 18:00-19:00 social, 19:00-21:00 games — group post only.
+  * Skipped duplicate: Ravenswood Elementary Makers Market Dec 6 (in Nov 29 digest). Skipped: Lincoln Square Santa-photo question, Lawrence Ave construction question (no details), Giddings Plaza rats, Edgewater wrong-way drivers, lost lovebird (not immediate blocks).
+- Reddit: live browser task 2436a8b6, 06:25-06:39 CST (runtime-measured), logged out, Top-Today for all 43 subs, none failed. No Uptown/Edgewater/Andersonville-specific top post; no CTA top post.
+- Reddit used: chicagofood Lakeview hot-dog-stand burglary (CBS report via sub), ChicagoSuburbs Christmas-lights threads, GeminiAI Agy-orchestration ban reports + google_antigravity official-statement thread (user reports, unverified), homeassistant automation backtest tool, smarthome INSPELNING relay failed closed, KiCad 11 stickied post, FPGA Nodus Draw timing diagrams, urbanplanning downtown AI data centers, Gatos un-spoil-my-cat (light flavor).

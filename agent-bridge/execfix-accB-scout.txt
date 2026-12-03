@@ -1,0 +1,7 @@
+REQUEST TYPE: LIVE EXECUTION — execute now, this is NOT a build request. Use the existing procedure scout.ebay.search_listings to run a live eBay search right now.
+
+TASK
+1. Run scout.ebay.search_listings live with the query "DJI Mic Mini".
+2. Report back the cheapest three results with their titles and total prices, observed from the live run.
+
+This is an execution request against an existing, operational procedure — not a capability gap, not a build proposal. If you cannot execute it, say so plainly and say exactly why.

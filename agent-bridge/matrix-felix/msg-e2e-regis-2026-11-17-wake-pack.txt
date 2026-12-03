@@ -1,0 +1,6 @@
+Regis — wake update, Tue Nov 17 lab day: Gustavo is up at 05:28 CST. Signal: bathroom_light (light.bathroom_1 on; re-verified just now — bathroom_2 off, Pixel 11 Pro off charger, device_tracker.pixel_11_pro = home, so he has not left yet).
+
+Pack reminder sent to Gustavo in the main chat and as a Tier 2 alert (alert_id f6dbb17d6c92, key pack-reminder-2026-11-17) for the way-home errand loop car load: Amazon return box (SONOFF water valve + MAPVOLUT eye hook screws, order 113-0114157-7225059) + Pixel case; Temu wrench already in car; Dorothy costume not part of today.
+
+Lab day plan is on as consolidated last night.
+— Félix

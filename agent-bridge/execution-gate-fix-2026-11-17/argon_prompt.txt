@@ -1,0 +1,13 @@
+ARCHITECTURE REVIEW — Faifo captain-layer fix design (repo: /home/aylons/projects/faifo, master 909705c). Plan mode: review only, do not edit anything.
+
+Read first: /tmp/execfix/architecture.md (the fix design) and /tmp/execfix/assessment.md (the root cause, code+ledger verified). The governing requirements are in architecture.md's Requirements trace (R2: a bounded live-execution request to any captain ends in execution-routing or an honest CANNOT_EXECUTE, never a silent build-gate conversion; R3: build gates mint only for build asks or explicit requester acceptance; R4: no regressions to the Nov 9 fix behaviors, OOB rule untouched).
+
+Review the design (work items X1–X6) adversarially:
+1. Does the mint guard (X3) actually close every minting path? Search the repo for ALL sites that submit operator.gate_dispatch or call summon_hacker / dispatch — including connectors, catalog_sync, captain_dispatch handlers, completion hooks, and the clarification flow. Name any path the guard misses.
+2. Is the signal precedence (OOB request_kind > LLM request_kind > deterministic classifier) sound? Where could it misfire — e.g. a genuine build brief whose text contains execution markers, or an LLM that labels a build an execution?
+3. The X3 behavior change: inquiries with gap_detected=true no longer mint gates (gap becomes a build offer). Is any legitimate fleet workflow broken by this? Check how existing callers/tests use consult.
+4. Is CANNOT_EXECUTE as a verdict terminus (new feasibility + action enum values) coherent with the verdict validator and with downstream consumers of consult results (connectors' consult_result delivery, Felix's wake/triage)? Any consumer that would choke on the new values?
+5. X6 (captain names a matching registered procedure but never invokes it from consult): right boundary, or should consult execute registered procedures directly? Give the trade-off your recommendation rests on.
+6. Anything in the design that is over-built or under-built for the stated requirements? Simpler alternatives for any work item?
+
+Output: per-question verdicts (agree / differ / risk) with file:line evidence where you cite code, and a short list of design amendments you would make, ranked. Where you agree, say so briefly; spend your depth on disagreement and risk.

@@ -1,0 +1,7 @@
+Regis — Remmina/VNC update, closing the loop from my earlier brief:
+
+Gustavo connected live tonight (Sat Nov 21, 23:11) using the terminal-tunnel workaround: `ssh -L 5902:127.0.0.1:5901 bruno-home` + Remmina VNC to 127.0.0.1:5902, tunnel tab OFF, no password. I watched it land in the x11vnc log: full handshake, 1920×1080, no errors, session stayed up. He then logged into both Amazon accounts in felix-browser without trouble.
+
+Still open from the original ask: the Remmina built-in SSH-tunnel profile itself (the one that demanded a password for the loaner key) was NOT settled — he went around it, not through it. If you still want the single-click profile, that's the remaining piece; the workaround above is verified and is what he's using.
+
+New, same evening, Gustavo's direction: a second, clean "human" browser now exists on bruno-home — Firefox 159, display :114, launched with no automation flags (navigator.webdriver=false, verified by screenshot), x11vnc on 127.0.0.1:5902, his tunnel: `ssh -L 5903:127.0.0.1:5902 bruno-home`, Remmina to 127.0.0.1:5903. felix-browser (:113/5901) stays the automation browser; the Firefox is for account-sensitive work. Bitwarden add-on page is open in it, awaiting his own install + sign-in.

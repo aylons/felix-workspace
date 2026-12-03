@@ -1,0 +1,26 @@
+[
+ {
+  "condition": "Used (like new)",
+  "creation_date": "2026-09-27T11:14:37-07:00",
+  "description": "Specs:\n- Intel Core i5 vPro 8th Gen (i5-8500)\n- 8GB DDR4\n- 500GB SSD (SATA)\n\nNo OS installed but I can install Windows 10 Home by request.\n\nGreat for home/office use. Also great for home labs/servers! ",
+  "distance": "41 mi",
+  "image_url": {
+   "withheld": "signed photo URL, withheld because a copied one breaks. To show it, pass the file from --out <file> to shopping.resolve_results; rerun with --out if you had none. Do not read that file or write an image link."
+  },
+  "listing_created_at": {
+   "user_local": "2026-09-27T13:14:37.000-05:00",
+   "user_timezone": "America/Chicago",
+   "utc": "2026-09-27T18:14:37.000Z"
+  },
+  "listing_id": "1067118556127329",
+  "listing_status": "Available",
+  "location": "Chesterton, IN",
+  "mileage": null,
+  "price": "$100",
+  "product_url": "https://www.facebook.com/marketplace/item/1067118556127329",
+  "seller_id": "61592413930482",
+  "title": "HP EliteDesk 800 G4 SFF",
+  "transmission": null,
+  "year": null
+ }
+]

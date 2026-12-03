@@ -1,0 +1,14 @@
+INDEPENDENT ROOT-CAUSE ASSESSMENT — Faifo captain layer (repo: /home/aylons/projects/faifo, master 909705c). Plan mode: assess only, do not edit anything.
+
+INCIDENT: On 2026-11-17, a caller submitted browser_automation.consult with a bounded LIVE EXECUTION request: run a Walmart product fact-check in the live browser (guest checkout, stop before payment), return four observed facts (shipping fee, all-in total, delivery ETA, return terms). The captain (Ada Lovelace, DomainCaptain) classified it BUILD_SPECIFICATION / REQUIRES_HACKER_BUILD, minted an operator build gate, and executed nothing.
+
+The incident query text is at /tmp/execfix/incident_query.txt. The coordinator's draft assessment is at /tmp/execfix/assessment.md — your job is to VERIFY OR REFUTE it from the code, not to repeat it.
+
+Answer from code evidence with file:line citations:
+1. Trace the incident query through the consult path (services/browser_automation/connector.py → services/scout/faifo/captain.py consult() → services/scout/faifo/captain_conversation.py classify_consult_intent + synthesize_meaningful_verdict). At each step state what the code does with this query. Where does BUILD_SPECIFICATION come from? Where is the gate minted and on what condition?
+2. Does ANY execution path exist — in the captain layer, or in services/browser_automation/runner.py — that performs a real live task (actual browser/network I/O)? Cite the code that settles this.
+3. What role does the live-LLM consult prompt's output schema (captain.py _live_llm_consult / _parse_captain_llm_json) play? Check the gap_detected handling carefully.
+4. Is the coordinator's root-cause statement correct and complete? (assessment.md, "Root cause, stated for the record" + Q1–Q4.) Name anything missed: other conversion points, other captains affected differently (developer connector, scout catalog_sync handlers, uncle_ho connector), or places where the draft overstates.
+5. Does the Nov 9 fix (git log df078b1) bear on execution requests at all?
+
+Output: a structured assessment — confirmed findings, refuted/corrected findings, additional findings — each with file:line citations. Be specific and adversarial; a rubber stamp is a failed assessment.

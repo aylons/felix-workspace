@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "kind": "browser_product_search_results",
+  "count": 4,
+  "products": [
+    {
+      "result_id": "browser:23fa0f14bada0adb37de23e4cd0dddd13dd34971101ff008ef8da6d8798590b8",
+      "name": "Scanstrut Flip Pro Max SC-USB-F3",
+      "url": "https://www.scanstrut.com/marine/power/usb/flip-pro/sc-usb-f3",
+      "image_url": "https://www.scanstrut.com/file/image/medium/upload/USB_Chargers/SC-USB-F3/Power-USB-SC-USB-F3-ImagePreview.webp",
+      "availability": "in_stock",
+      "brand": "Scanstrut",
+      "price": "$74.99"
+    },
+    {
+      "result_id": "browser:474c37b5f31fdd554db718e269c8ad8e5367eaf0a49cab44782e9ab370534b8a",
+      "name": "Scanstrut Flip Pro Multi SC-MULTI-F1",
+      "url": "https://www.scanstrut.com/marine/power/usb/flip-pro/sc-multi-f1",
+      "image_url": "https://www.scanstrut.com/file/image/medium/upload/USB_Chargers/SC-MULTI-F1/SC-MULTI-F1-ImagePreview.webp",
+      "availability": "in_stock",
+      "brand": "Scanstrut",
+      "price": "$96.99"
+    },
+    {
+      "result_id": "browser:208d445fcd9bfa5c7bfbdda34bf76136b482bbf8bd9325eb14840ff323bf804a",
+      "name": "Anker Nano 75W Car Charger",
+      "url": "https://www.anker.com/products/a2738",
+      "image_url": "https://cdn.shopify.com/s/files/1/0493/9834/9974/files/A27380A1_A27380A1_Rich_image_TD01_US_V1.png?v=1773221871&width=1600",
+      "availability": "in_stock",
+      "brand": "Anker",
+      "price": "$29.99"
+    },
+    {
+      "result_id": "browser:e002ee29296c8c458f086720bfaa89e4780fb915b4832d7bb42801be9aa3e2c0",
+      "name": "Anker Nano Car Charger (167.5W, 3 Ports)",
+      "url": "https://www.anker.com/products/a2737",
+      "image_url": "https://cdn.shopify.com/s/files/1/0493/9834/9974/files/B27370A1_29c0ef29-c680-457e-b009-50e4e1d53a03.png?v=1728527108&width=1600",
+      "availability": "in_stock",
+      "brand": "Anker",
+      "price": "$53.99"
+    }
+  ]
+}

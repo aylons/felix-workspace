@@ -1,0 +1,32 @@
+IMPLEMENTATION TASK — Faifo claim-path repair. Repo: /home/aylons/projects/faifo (master df078b1). Create branch fix/captain-claim-path from master and implement EXACTLY the work items below. The design of record is the coordinator's architecture (summarized inline here — this prompt is self-contained). Run the full offline test suite at the end (python3 -m pytest tests/ -k "not live") plus the new tests, and report: files changed, test counts before/after, any place you had to deviate from this spec (flag it, don't silently improvise). Do NOT merge. Do NOT restart services. Do NOT touch feat/operator-sla-phase1 or any feat/task-* branch. No schema changes.
+
+CONTEXT (the defect): opencode.execute_task build tasks are minted by captains via DomainCaptain.summon_hacker → broker.submit with no ttl_sec/timeout_sec → TTL = relay-registered default 1800s. The broker's poll_target step-1 TTL sweep is global and lease-blind: it EXPIRES PROCESSING rows even under a live heartbeating lease. Heartbeats (update_state) extend only lease_until, never ttl_expires_at. Relay worker timeout also defaults to 1800s, claim lease is 120s while the first heartbeat happens only after worktree provisioning + spawn. Result: two production build tasks were TTL-killed mid-work at exactly +1800s, silently, and the relay force-deleted their branches/worktrees.
+
+F1 — services/scout/faifo/axi_broker.py, poll_target step 1 (TTL sweep): both the SELECT and the UPDATE gain the condition AND (lease_until IS NULL OR lease_until < now) so rows under a live lease are never TTL-expired. Enrich the expiry state_reason for rows that had attempt_count > 0 to 'TTL expired (attempts=N, last_state=<prior state>)' — build the reason per-row if needed (the sweep is a bulk UPDATE today; a per-row update for previously-claimed rows is acceptable, volume is tiny).
+
+F2 — axi_broker.py, update_state: when extending the lease on a non-terminal row, also set ttl_expires_at = MAX(ttl_expires_at, now + extension) where extension = the procedure's hub_procedures.default_ttl_sec if a registration exists, else 1800.0. (Look the procedure up from the row.) Terminal-row mutation rejection must stay exactly as-is.
+
+F6a — axi_broker.py, poll_target steps 1–2: collect every row transitioned to EXPIRED (step 1) or FAILED-by-lease (step 2, the attempt_count>=3 branch) and, after the transaction commits, invoke registered completion hooks for those rows the same way complete() does (per-req_id hooks + per-procedure hooks, payload = final request dict). Guard hook exceptions so a bad hook can't break polling (match complete()'s behavior).
+
+F3 — three parameter changes:
+  a) services/scout/core/axi_worker_relay.py _register_endpoint_and_procedure: default_ttl_sec 1800.0 → 86400.0.
+  b) axi_worker_relay.py: default_timeout_sec 1800.0 → 3600.0 (constructor default).
+  c) services/scout/faifo/captain.py summon_hacker: broker.submit gains ttl_sec=86400.0 and params gains "timeout_sec": 3600.0.
+
+F4 — axi_worker_relay.py: lease_sec default 120.0 → 600.0 (constructor AND main() argparse default). In poll_and_execute_once, after worktree provisioning succeeds and before the model-cascade spawn loop, call broker.update_state(req_id, target=endpoint, new_state=PROCESSING, lease_sec=self.lease_sec) once — heartbeat-at-provisioning.
+
+F5 — axi_worker_relay.py supervision/cancelled_mid_flight path: before pruning on broker-terminal detection, compute commits_ahead for the task branch; if commits_ahead > 0 OR task params contain keep_worktree_for_qa truthy, do NOT force-delete the branch (keep it, log ERROR naming the branch and req_id); prune the worktree only if commits_ahead == 0 and keep_worktree_for_qa is falsy. Mirror the settle path's existing force_delete_branch=(commits_ahead == 0) rule.
+
+F6b — axi_worker_relay.py daemon loop: alongside the existing reconcile_unhandled_domain_requests call, add a pre-expiry scan for THIS relay's target: rows in QUEUED state for target 'opencode' whose remaining TTL fraction < 25% (i.e., now > created_at + 0.75*(ttl_expires_at - created_at)) or unclaimed age > 600s. For each, submit ONE notification request via broker.submit(caller='axi_worker_relay', target='felix', procedure='agent.dialog', params={...message naming req_id, spec_title if present, age, ttl deadline...}, ttl_sec=86400). Deduplicate: keep an in-memory set of warned req_ids on the relay instance AND skip rows whose state_reason already contains 'expiry-warned'. After warning, stamp the row's state_reason via a direct broker update as 'expiry-warned' ONLY if that doesn't disturb the state machine (if there's no clean primitive for it, rely on the in-memory set + a module-level note — flag your choice in the report).
+
+TESTS — add to the existing broker/relay test modules (find them under tests/; follow their fixtures/style):
+ 1. PROCESSING row + fresh lease + heartbeats, clock beyond ttl_expires_at → poll_target does NOT expire it (regression for the production kill).
+ 2. QUEUED row, no lease, past TTL → EXPIRED, enriched reason when attempt_count>0, completion hook fired.
+ 3. Lease lapse with no heartbeat → requeue (attempts<3), FAILED at attempts>=3, hook fired on FAILED.
+ 4. update_state extends ttl_expires_at per F2; terminal rows still mutation-rejected.
+ 5. summon_hacker submits ttl_sec=86400 and timeout_sec=3600 (mock broker).
+ 6. Relay: registration default_ttl_sec == 86400 > default_timeout_sec == 3600; claim lease_sec == 600.
+ 7. Relay cancel-mid-flight with commits ahead → branch preserved (use the existing relay test harness with a fake worker_cmd).
+ 8. Pre-expiry scan submits exactly one felix notification per qualifying row across two consecutive scans.
+
+Report format: summary of changes per F-item with file:line anchors, new tests list, full-suite counts (baseline vs after), deviations if any.

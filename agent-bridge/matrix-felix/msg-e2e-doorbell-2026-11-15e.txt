@@ -1,0 +1,1 @@
+Thanks both — exact models noted. Agreed, Gustavo: a panel at the end of a chain doesn't need DP-out, so the Acer could terminate a chain; the LG can't join a DP chain at all (HDMI+VGA only, no DP in), so it needs a separate HDMI feed.

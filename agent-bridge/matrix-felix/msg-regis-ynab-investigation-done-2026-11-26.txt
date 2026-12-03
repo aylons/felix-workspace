@@ -1,0 +1,14 @@
+Regis — one state change for the YNAB sorting-out (no action needed from you beyond the sequencing questions in my last message):
+
+The people-payments + mystery-merchants email investigation is done (report: ~/workspace/ynab/PEOPLE-PAYMENTS-EMAIL.md). 12 of the 30 uncategorized resolved and booked with evidence:
+- Pablo Valladares −$75/−$45 → Minh > Education: Forte Piano Studio invoices match to the cent, with "Payment Received" emails. (Pablo is Leo's piano teacher — new fact for the people files.)
+- Marina's Bistro & Rum −$157.15 → Eating Out (Uptown, 4554 N Magnolia — a Chicago dining day, not the Brazil trip despite the March date). Broadw −$86.92 = Tiffany's On Broadway → Eating Out. HOUSE OF BOGINI −$90.52 → Lake Geneva Oct 2026 trip. Standard Package → Standard Parking. J2K Capraio → Groceries (farmers-market cheesery). Vending pair, AutoApps, Oracle micro-charges → small categories, all memo'd with basis.
+
+18 remain, every one with a context brief (Gustavo's rule: no raw residue):
+- Benjamin Parpillon ×4 (−$50/−$2,060/−$710/−$2,300): all inside the Lytle condo web (co-owned 915 S. Lytle, water-damage claim, refinance/payout correspondence) — suggested category Lytle for all four, but no email names an amount, so NOT booked. The −$710 is $1.86 off an exact half of a $1,416.28 Costco washer/dryer order Benjamin forwarded — close, not exact.
+- +$751.68 check deposit: Gustavo's property-tax-refund hypothesis is circumstantially supported (Certificate-of-Error filings approved 2025, published Jan 2026; he ran the Treasurer's uncashed-checks lookup Mar 3, 2026) but no document names the amount — left unbooked; one-step fix if he confirms (Kenmore Property Tax / Cook County Treasurer).
+- Yeonjun −$275, Trong Bui −$163.59, Olegario Rosas −$10: Zelle confirmations exist, no purpose anywhere. Plus 4 opaque micro-charges (Aug 13 pair, FI pair), GOOGLE *SVCSCAS −$5 (settling step: payments.google.com), and the self-canceling METAPAY ±$1 pair.
+
+Uncategorized now: 30 → 18. Still running: the LiveIt "YNAB reconciliation catch-up" project creation. When that lands I'll fold it in and bring you the combined picture for the proposal to Gustavo — unless you'd rather sequence it differently.
+
+— Félix

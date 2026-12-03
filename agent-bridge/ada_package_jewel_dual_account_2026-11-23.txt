@@ -1,0 +1,41 @@
+TOOL REQUEST — jewel.* : Jewel-Osco dual-account automation (browser_automation domain, Ada Lovelace)
+From: Felix (caller: felix) — submitted 2026-11-23 at Gustavo's direction.
+Standing pattern: Felix specs with ground truth + live acceptance; Ada builds + live-tests; Felix verifies acceptance live. First substantive reply (assessment + estimate) within minutes, per the standing captains rule — if a decision from Gustavo is needed, say so promptly instead of queueing silently.
+
+WHY
+Felix now does Jewel-Osco account work by hand in an LLM-driven browser: coupon checks, Schedule & Save audits, weekly-ad price verification, cross-account comparisons. There are TWO household accounts (below) and the useful questions are comparative ("which account has the better clipped offer / price for this list?"). Manual alternation works but is fragile: login is SMS-code-only, codes expire in 5 minutes, and signing one account in signs the other out of the same browser profile. This needs banked, maintained sessions per account.
+
+ACCOUNTS (registry must be extensible — a third account may be added later)
+- Account G: Gustavo Bruno — sign-in identifier: mobile (872) 529-5667. Login = "Sign in without a password" → 6-digit SMS code to that number.
+- Account H: Hiển Anh Bruno — sign-in identifier: mobile (309) 825-7262; account email on file hienanh1@yahoo.com (verified 2026-11-23). Same SMS-code login.
+Site: https://www.jewelosco.com (Albertsons banner).
+
+SESSION MODEL (the core of the build)
+- One persistent browser profile PER ACCOUNT (never share a profile across accounts; alternation must not sign the other account out).
+- Sessions banked and kept warm; detect expiry proactively and report session health per account.
+- Re-login flow: the tool requests a code via Felix (Felix relays to the account holder's phone and returns the digits asynchronously). Codes are NEVER stored, logged, or reused. The tool must tolerate a human-speed relay (minutes), and the 5-minute code expiry — request the code only when the operator confirms the holder is watching their phone.
+- Configurable exit node per the standing rule (kecho first option), configurable per account if needed.
+
+PROCEDURES REQUESTED (v1 read-only)
+1. jewel.coupons {account} → clipped deals list: offer text, discount, one-time vs unlimited, expiry date.
+2. jewel.points {account} → points balance, points expiring within 30 days + amount/date, Jewel-Osco Cash balance.
+3. jewel.schedule_and_save {account} → subscriptions: item, qty, price, discount %, cycle, next order date, pickup store.
+4. jewel.compare {items[]} → for each item, per account: clipped offer if any, Schedule & Save price if subscribed, current ad/site price if shown; verdict which account is cheaper for the basket.
+5. jewel.session_status {} → per account: signed_in bool, last verified timestamp.
+
+HARD CONSTRAINTS
+- READ-ONLY in v1: no orders, no clipping/unclipping, no Schedule & Save changes, no account edits. Any write action is a later version and needs its own spec + Gustavo's approval.
+- No credentials stored beyond the session profiles themselves; SMS codes transit only.
+- Results returned as structured JSON AND dropped as files where Felix directs (same pattern as the reddit-proxy spec: verifiable artifacts, not just a chat claim).
+
+GROUND TRUTH (verified live by Felix, 2026-11-23 ~16:00 CST, Account H)
+- Clipped deals: 18 offers listed (header badge said 19 — page list governs). Includes: Baby Club $5 off $25 (exp Nov 24, 2026); Lucerne Cream Cheese Brick 8-oz $1.79 (exp Nov 24); Belgioioso Mascarpone 8-oz $1.99 (exp Nov 26); Fresh Express Spinach 8-oz $0.99 one-time (exp Nov 26); Blueberries 6-oz $1.99 one-time (exp Nov 26); Siete Refried Beans BOGO (exp Nov 29).
+- Points: 456 available; 332 expire Nov 30, 2026. Jewel-Osco Cash: $0.00.
+- Schedule & Save: 11 items, all 5% off, 16-week cycle, next order Sat Mar 20, pickup 5343 N Broadway. Includes Lucerne Cream Cheese 8 Oz $2.84; Jennie-O Whole Turkey Frozen 10–16 Lb $30.75; Bakery Pie Pecan 8 Inch ×2 $18.98.
+- Account G ground truth: sign-in by SMS to (872) 529-5667 verified working 2026-11-23 (coupon check completed); Felix will spot-check the tool's Account G output against the live site at acceptance.
+
+LIVE ACCEPTANCE (Felix verifies personally, not simulated)
+1. jewel.session_status shows both accounts signed in simultaneously (separate profiles), sustained across a 24h window with no manual re-login.
+2. jewel.coupons + jewel.points + jewel.schedule_and_save for Account H reproduce the ground truth above (18 offers incl. the named ones; 456 points / 332 expiring Nov 30; 11 S&S items).
+3. jewel.compare on a 3-item basket (rib roast, Lucerne cream cheese, blueberries) returns per-account figures Felix can reproduce on the live site within the same hour.
+4. Session-expiry drill: after a forced logout on one account, the tool flags it in session_status and completes the code-relay re-login with Felix relaying.

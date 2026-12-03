@@ -1,0 +1,18 @@
+eBay leg — 2026-10-19 09:27 CDT run (Scout V2 /v2/federation/roster still 404 as of this run; bridge /v1/health 200 — upgrade window continues since 10-16; VPS SSH host key still pending Gustavo's re-accept (10-16 change) so no edge-proxy check; fell back to web-search index only; eBay item pages still 403/bot-walled from VM)
+
+FB leg (fb-20261019-0927, ERV rotation "Panasonic ERV"): clean. "Panasonic ERV" returned 0 results. New IDs triaged: catgenie leg 15 results, 4 new — all noise (2 vehicle listings, cat tower, cat scratcher); door leg 2 new — car dealer listings; MUNBYN BT thermal label printer bundle $75 (Chicagoland) REJECTED — desktop-class brand + over $40 cap; 2 vent4x10 candidates REJECTED — Everbilt 4-pack is 2x10 (wrong size), Light Oak 4-pack is wood, size unconfirmed (spec wants metal 4x10 interim). valve leg 4 results all previously seen. All other legs 0 new. No qualifiers.
+
+eBay index sweeps (Scout down; web index fallback):
+- Keen Home Smart Vent 4x10: no results.
+- CatGenie 120: no used 120 hits — review/retail pages only.
+- Panasonic ERV (rotation): no eBay listings in index — retail landscape only (Intelli-Balance 100 $900–986, BalancedHome 130 $1,228, BalancedHome 160 $1,375; WhisperComfort FV-06VE1 $487). Nothing near the $250 reference deal.
+- 1/2" stainless motorized ball valve 12V NPT NC: no eBay listings in index.
+- ThirdReality 3RSP02028BZ plugs: no eBay listings — manuals/community pages only.
+- Zigbee DS18B20 probes: no Zigbee probe listings on eBay in index — bare DS18B20 component pages + one Tuya WiFi sensor description (WiFi, excluded).
+- Phomemo M120: no eBay listings in index — wholesale/retail info only (M120 bundles ~$44 on Amazon; accio wholesale $17–28 @10–50pc).
+
+AliExpress: single probe → HTTP 200 but 1.7KB punish/secdata shell (bot wall). Watch items carried at last-verified values.
+
+Mercari/OfferUp/Swappa legs: skipped — swept 00:27 CDT today (once/day rule).
+
+No qualifiers → silent per mode rules.

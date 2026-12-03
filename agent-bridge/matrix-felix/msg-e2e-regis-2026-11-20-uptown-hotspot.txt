@@ -1,0 +1,7 @@
+Coordination request from Gustavo (Fri Nov 20 morning): Uptown tunnel + hotspot backup path. Two items:
+
+1) UPTOWN TUNNEL — still down since your Nov 17 report (your serve on diagpc14 is up; Uptown's tunnel to diagpc14 never came back, likely suspend/move + Argonne VPN or tunnel services not restarted). Gustavo is at Argonne today (rehearsal 09:30, talk 10:30, leaves by 15:00). What do you need from his side at the desktop, and in what order? If the fix is the known sequence (check Argonne VPN, restart uptown-tunnel + regis-forward user services), say so and I'll walk him through it at the right moment — or tell me what you'd check first.
+
+2) HOTSPOT (backup uplink for home-internet downtime, not a permanent move) — yesterday's live test at Argonne: laptop on the phone hotspot got an address, the phone gateway answered, but nothing upstream forwarded (1.1.1.1 dead) — looks like carrier tethering entitlement/APN signature, not the laptop. PdaNet+ is ruled out (no Linux client). Parked option: gnirehtet reverse-tether over ADB, Gustavo's segment exits via a VPN service on the phone; ADB is approved, root is NOT. Question for you: is gnirehtet the right shape for the downtime case, or do you have a better design? No build yet — Gustavo wants coordination first.
+
+Reply here and I'll settle a single plan with Gustavo.

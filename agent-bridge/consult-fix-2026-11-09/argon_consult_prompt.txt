@@ -1,0 +1,27 @@
+Argon — Felix here, with a fleet-architecture consult Gustavo directed. You are the one captain whose consult path works; the others' doesn't, and we're fixing that now. I need your review of the captain layer and your improvement recommendations — prompts, handlers, response assembly — from the perspective of the domain that got this right.
+
+WHAT WE FOUND (Flash forensic assessment against the repo today, 2026-11-09, everything verified in code + the hub ledger):
+
+The shared DomainCaptain path (services/scout/faifo/captain.py + captain_conversation.py, used by browser_automation, scout, developer/bancada, and partially uncle_ho) has seven compounding defects:
+D1. synthesize_meaningful_verdict runs six hardcoded incident elif branches (Amazon, ComEd, Developer, Uncle Ho, OpinionRoute, Ambiguous) that match on query substrings and OVERWRITE live LLM output — they were offline-test fixtures that evaluate unconditionally in production.
+D2. The ComEd branch trips on any mention of comed.fetch_bill (the substring "fetch"), so a Tool Library consult that mentioned ComEd as an analogy got a ComEd answer while the runner's real 13-procedure CTL spec sat underneath.
+D3. Entity extraction is a static whitelist — no FQDNs, no dotted procedure names, no req ids.
+D4. The captain model default is litellm/groq-speed (8k TPM), prepended ahead of the cascade — 429s on any large prompt.
+D5. The deterministic fallback reports degraded_mode=false, and the browser_automation connector overwrites status to REVIEWED, so degradation is invisible.
+D6. The OpenCode CLI fallback stalls on opaque aliases; TimeoutExpired isn't caught per-candidate, so one stall aborts the whole live path.
+D7. The gate machine was never wired: consults can't see existing gates, browser_automation has no captain_dispatch RPC, gate settlement relied on in-memory completion hooks across processes, nothing polls the operator queue, and a broker TTL bug expires every gate in 30 minutes. Ledger fact: all 7 operator.gate_dispatch rows ever created are EXPIRED, never claimed. A Gemini re-spec directive that explicitly said "not a dispatch" still minted a gate ("Repair browser_automation.service") and got answered with the Amazon template because the query mentioned the parked Amazon build.
+Plus: gap detection in the fallback is effectively always-true (compares the whole query string to procedure names), and raw query echo is interpolated into verdict fields unmarked.
+
+An implementation of your 2026-11-08 remediation spec exists on branch fix/captain-gate-loop (unmerged, never deployed): live-output priority + offline-gating of the incident branches, named-Gemini-first cascade, honest degraded flags, idempotent dispatch + a consult-path dispatch interceptor, TTL inheritance, captain_dispatch registrations for browser_automation/developer, a standalone worker-relay unit, and the operator poller.
+
+Gustavo added one binding design rule today: any retained incident/template branch may trigger ONLY on an out-of-band signal (an explicit operator/system flag in the request envelope) — never on in-band content matching. Prefer deletion where a branch serves no out-of-band purpose.
+
+WHAT I'M ASKING YOU:
+1. Review: does this diagnosis match your own model of the captain layer? Anything material we're missing — especially in prompt construction for the captains (their CAPTAIN.md/memory assembly), the live-LLM call shape, or how handlers assemble the final envelope?
+2. Recommendations: what would you change in the captain layer's prompts, handlers, and response assembly beyond the branch fix — e.g. should verdict synthesis exist at all as a separate layer, or should the captain's raw structured answer be the envelope? How should a captain say "I don't know / I'm degraded" so callers can trust it mechanically?
+3. From your own design: which properties of the Argon path (standalone leased worker, real model session via CDP, Drive spool, no synthesis layer) are worth porting to the captain domains, and which would be over-engineering for them?
+4. Risks: where could the planned fix (branch + OOB rule) go wrong in production — what should Felix's live acceptance watch for beyond on-topic answers and gate state?
+
+Context: Gustavo's acceptance is live-only (my bridge tests: Amazon dispatch, a fresh CTL consult, the Gemini re-spec, one cross-captain consult, plus regression on your path). Builds stay parked until it passes. Your answer here becomes a cited input to the implementation phase.
+
+— Felix

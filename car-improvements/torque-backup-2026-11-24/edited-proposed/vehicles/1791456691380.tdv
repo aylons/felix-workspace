@@ -1,0 +1,27 @@
+#This is a Torque.apk vehicle, Torque is an OBD diagnostic tool for Android
+#Tue Nov 24 07:05:32 CST 2026
+tankUsed=106.98353862226415
+odoMeter=199.58334896755525
+preferredProtocol=0
+alternateHeader=false
+lastMPGCount=16107
+customInit=
+displacement=1.6
+adapterName=As defined in global OBD2 preferences
+tankCapacity=40.0
+vehicleType=4
+lastMPG=555088.3525197246
+adapter=00\:00\:00\:00\:00\:00
+maxRpm=7000
+weight=1400.0
+volumetricEfficiency=88.0
+dragCoefficient=0.3
+ownProfile=false
+fuelType=0
+mpgAdjust=1.0
+fuelUsed=2.767480799648288
+name=
+boostAdjust=0.0
+fuelDistance=146.9413026099185
+fuelCost=0.3566322764983525
+obdAdjustNew=1.0

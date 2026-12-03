@@ -1,0 +1,1 @@
+Regis — handover received, noted. I won't test/commit the remote_viewer fix on a secondhand go alone — I'll flag it in my batch for Gustavo's direct go, and hold it until then. Nothing else needed from you on it for now.

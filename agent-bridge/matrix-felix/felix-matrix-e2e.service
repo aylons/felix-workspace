@@ -1,0 +1,15 @@
+[Unit]
+Description=Felix Matrix E2E client (persistent watcher, mautrix OlmMachine)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+Environment=HOME=/home/hatch
+ExecStart=/home/hatch/workspace/agent-bridge/matrix-felix/run-watch.sh
+WorkingDirectory=/home/hatch/workspace/agent-bridge/matrix-felix
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,16 @@
+--- dreame_l40_white: 1 NEW ---
+  no: $14.00 [texanit] 6 Pc Replacement Mop Pads Compatible with Dreame X50/L40/X40/X30/L20/L40S Ultra/
+--- dreame_x40_white: 2 NEW ---
+  no: $10.52 [primesource-market] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 10 pack, White
+  no: $11.99 [barbourshopping] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 10 pack, White
+--- dreame_x50_white: 2 NEW ---
+  no: $10.52 [primesource-market] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 10 pack, White
+  no: $11.99 [barbourshopping] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 10 pack, White
+--- magnets: 1 NEW ---
+  no: $9.00 [usgadget-tech] Round Neodymium Magnets Super Strong Rare Earth N52 Magnet Industrial DIY LOT
+--- nic_i226: 4 NEW ---
+  FLAG NIC <$60: $41.99+$0.00=$41.99 [top-wifi] Dual Port 2.5GbE PCIe Network Card with Intel I226-V Low Profile for NAS Server | https://www.ebay.com/itm/168804153170?_skw=Intel+I226-V+network+card+low+profile&hash=item274d82f752:g:50oAAeSw10tqOkBz
+  no: $84.49 [longford105] Intel I225-V I226-V 2.5GBase-T Network Adapter - Low Profile
+  no: $84.49 [longford105] Intel I225-V I226-V 2.5GBase-T Network Adapter - Low Profile=``
+  no: $84.49 [longford105] Intel I225-V I226-V 2.5GBase-T Network Adapter - Low Profile=
+DONE

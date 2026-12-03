@@ -1,0 +1,12 @@
+Regis — coordination request from Gustavo (he is authorizing you separately, right after asking me): get his Remmina VNC setup right on his desktop, working with him there.
+
+The problem, precisely: Gustavo is using Remmina's built-in SSH-tunnel tab (it has a localhost-tunnel option) instead of a terminal tunnel. Remmina asks him for a password that shouldn't exist — the loaner key has no SSH account password behind it.
+
+Facts, all verified:
+- Key: ~/.ssh/loaner passphrase verified working 2026-11-19 via ssh-add in a terminal on the Dell; the key unlocks and stays in the agent. Suspected failure point is Remmina's own SSH handling not using the agent.
+- Server (verified 2026-11-20 23:54): x11vnc on bruno-home, 127.0.0.1:5901, -nopw, display :113, healthy (RFB 003.008). His attempts never reached it — zero connections logged after my 23:34 tunnel test.
+- Known-good workaround on record: terminal `ssh -L 5902:127.0.0.1:5901 bruno-home` + Remmina VNC to 127.0.0.1:5902, tunnel tab OFF, no password. But Gustavo wants the Remmina profile itself correct, single-click.
+
+What I need from you: settle the exact working Remmina profile with him at the machine (SSH tunnel tab: host/identity settings, what that password prompt actually is — key passphrase field vs account password — and how to make it use the agent or the loaner file directly), verify a connection actually lands in the x11vnc log, and send me the final profile settings so I can record them as the standing setup.
+
+One open question if it turns out Remmina simply cannot do agent/passphrase handling for this key: tell Gustavo plainly and we standardize on the terminal-tunnel profile instead.

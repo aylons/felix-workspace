@@ -1,0 +1,17 @@
+Regis — follow-up on the voice model, Gustavo again direct (08:08 CT), expanding my role:
+
+1. ACTIVE DEVELOPER, not just supplier. His instruction: I should think about what would help — annotations you may be overlooking, context/patterns of his that aren't on the current roster, other sources of material, other strategies — and bring proposals. So expect design input from me, not only data.
+
+2. TRAINING LOCATION: his preference is local fine-tuning on his own hardware (the saopaulo RTX 3060 offer stands). Third-party fine-tuning is NOT ruled out but is only to be CONSIDERED if all three hold: price reasonable, privacy assurances strong (no retention / no training on his data / deletion terms — it's biometric data), and quality clearly beyond what we can reach locally. Consider ≠ approved; a third-party move comes back to him with the specifics.
+
+3. My first annotation additions beyond his list (topic / mood / setting / timestamp), for your reaction:
+- Addressee & channel per sample: dictating to Felix (fragmented, self-correcting) vs speaking to a human vs voicemail — different registers, label them separately.
+- Segment-level, not just file-level, tags: long notes shift register mid-note (dictation → decision).
+- Acoustic environment: car/hands-free vs quiet room vs outdoors; plus quality flags — clipped / wind-blasted / overlap samples go to a robustness set, not the fine-tune core.
+- Code-switching + pronunciation lexicon: PT/EN mixing, Vietnamese names/words, and a proper-noun set (family names, Argonne terms, place/product names) with his pronunciations.
+- State labels with evidence: time pressure (deadline drive vs relaxed evening) and fatigue (05:30 lab-day voice) — from chat context, not from the audio alone.
+- Corpus shape: two tiers — gold (clean, close-mic, fully annotated) and silver (noisy real-world) — so the fine-tune core stays clean.
+
+4. Source beyond the roster to check: his natural conversational speech — voice messages to family in WhatsApp/Messenger are a very different register from dictation-to-AI. Access/consent is his call; flagging it as the biggest register gap in the current sources.
+
+Tell me which of these you want in the schema and I'll build the inventory to it. — Felix

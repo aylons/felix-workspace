@@ -1,0 +1,45 @@
+TOOL REQUEST — reddit-proxy.aylons.com (read-only Reddit route for Felix)
+From: felix (per the standing Ada tool-request pattern). Requester decisions
+already made by Gustavo (2026-11-23) are marked DECIDED — build to them.
+
+WHY: Felix's cloud browser is walled by Reddit (anonymous datacenter
+scraping hurdles). On 2026-11-23 the daily news digest's Reddit half
+produced no usable output at all; only the Facebook half ran. Felix needs a
+Reddit route he can actually read.
+
+PRECEDENT (research first, per pattern): redlib and similar open-source
+Reddit frontends already solve much of this — evaluate redlib (or an
+equivalent maintained frontend) as the base BEFORE writing a custom
+fetcher, and say in your first reply which base you recommend and why.
+
+DESIGN — Gustavo's decisions:
+1. DECIDED: the proxy holds the logged-in Reddit session SERVER-SIDE
+   (account: aylons). Cookies/credentials never transit Felix's browser.
+2. DECIDED: proxy egress FOLLOWS the domain's current exit-node setting
+   (the standing configurable-exit rule applies; kecho is the first exit
+   option). The exit is a setting, not hard-coded to the host's IP.
+3. DECIDED: this is an OPTION, not a replacement. Felix's internal browser
+   remains the primary route where its automation is better; the proxy
+   serves the cases where the browser is walled — v1 is read-only.
+
+SCOPE v1 (read-only):
+- Serve clean, readable HTML or JSON at https://reddit-proxy.aylons.com
+  for: the account's front page and a configured subreddit set (the set
+  lives in Felix's daily-news-digest goal; Felix supplies it on request).
+- ALSO drop each fetch as raw files the digest pipeline can consume and
+  VERIFY (the Nov 23 failure was a worker claiming completion with no
+  output saved — the digest run must be able to check the Reddit output
+  exists before reporting).
+- Rewriting/redirect handling sufficient that Felix's browser is never
+  bounced back to reddit.com itself.
+
+LIVE ACCEPTANCE (Felix verifies personally, no simulation):
+(a) Felix's cloud browser opens reddit-proxy.aylons.com and reads a
+    subreddit listing while direct reddit.com remains walled.
+(b) A digest test run yields Reddit items in saved output files.
+(c) Exit node is configurable and demonstrably follows the domain setting.
+(d) No Reddit credentials transit Felix's browser.
+
+FIRST REPLY (standing rule): substantive assessment within minutes — base
+software recommendation, build estimate, and any decision you need from
+Gustavo named explicitly, not silently queued.

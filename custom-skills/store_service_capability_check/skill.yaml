@@ -1,0 +1,26 @@
+name: store_service_capability_check
+title: Store service capability check
+description: Verify that a specific store actually offers a service a plan or order depends on, such as cutting sheet goods, before building the plan or cart around it.
+category: Shopping
+include_in_prompt: false
+amends:
+  skill: shopping
+  reviewed_revision: f35177e3f9a39b735e73d517ccf1c98d84c915847f630da00d09c306dd799bb3
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - skill_inventory shopping revision f35177e3f9a39b735e73d517ccf1c98d84c915847f630da00d09c306dd799bb3
+  - skill_inventory store_service_capability_check revision c394987df4727f0c9ae454ad8f0130abc444532f61df6b6769b36e0ca2d143cd
+  - /opt/muse/skills/shopping/SKILL.md
+  - /home/hatch/workspace/custom-skills/store_service_capability_check/SKILL.md
+  - evidence_gate wake_reason amendment_base_changed
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Over 21 days, no plan, cart or schedule is built on a store service that a later check shows the store does not offer, and every plan that depends on a store service names its verification source or marks the service unverified before any total is presented for approval. A window with no store service dependent plan is inconclusive, not a success.
+    window_days: 21
+  needs_review: false
+  rationale: 'The shopping system base changed to f35177e3f9a39b735e73d517ccf1c98d84c915847f630da00d09c306dd799bb3 while store_service_capability_check was reviewed against e5b5147dda017ca8984dbd1bc27c7e389b3bef3de918ec8eb1afb3dbe60889d1. I read the current shopping base in full: it verifies products, prices, availability, reviews and checkout, but has no step verifying a store-provided service at a specific location before building a plan around it. The amendment is still needed unchanged, so only its reviewed_revision is renewed. Other Dec 1-2 findings were rejected as already covered or out of scope: the entries-add staging miss and Echo-style source-silence miss fall under source_grounded_claims_and_actions inside its window to 2026-12-22, the Duly published-versus-direct number distinction is already in delegated_phone_call_execution, the value-assessment rule is already in MEMORY.md, the vault-browser v2 decision is pending with the user, and the 120 terminal tool failures carry no new instruction contract.'
+  review_after: 2026-12-23T19:59:42.136681+00:00
+  reviewed_at: 2026-12-02T19:59:42.136681+00:00
+  run_id: sirun_18f22c7b9a08461ab6d63c174ac65649

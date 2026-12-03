@@ -1,0 +1,85 @@
+=== ALL REFS ===
+refs/heads/axi_docs e94ab4d 2026-10-16
+refs/heads/feat-authorize-wife-whatsapp 95bbc87 2026-10-27
+refs/heads/feat/ai-router-captain fbfa60a 2026-10-20
+refs/heads/feat/browser-automation 367c472 2026-11-02
+refs/heads/feat/captain-meaningful-consult 1c4343b 2026-11-08
+refs/heads/feat/deploy-responsive-captains e6263d1 2026-10-29
+refs/heads/feat/felix-vps-browser 50d24b7 2026-10-29
+refs/heads/feat/mudroom-navigator ebde1c6 2026-11-02
+refs/heads/feat/operator-sla-phase1 1ea6ef3 2026-10-28
+refs/heads/feat/phase5-4-live-loop e7eacac 2026-10-20
+refs/heads/feat/responsive-captains 50043a1 2026-10-29
+refs/heads/feat/task-req_1a853e42727b d93f40a 2026-10-28
+refs/heads/feat/task-req_6cb969da127a 04bfa06 2026-10-28
+refs/heads/feat/task-req_91c7db851c1b 6a057a7 2026-10-28
+refs/heads/feat/task-req_b7605fd64676 1b48dce 2026-10-28
+refs/heads/feat/task-req_dad6552dc77f 7a1f90a 2026-10-28
+refs/heads/feat/task-req_faf481330626 6f2c737 2026-10-28
+refs/heads/feat/thermal-printer b56c96d 2026-11-01
+refs/heads/feature-whatsapp-faifo-bot 38c180d 2026-10-15
+refs/heads/fix-whatsapp-bot-persona 6f71da2 2026-10-16
+refs/heads/fix/argon-gdrive-spool d082440 2026-11-06
+refs/heads/fix/captain-gate-loop 0296cff 2026-11-09
+refs/heads/fix/remote-viewer-typing d6f15d6 2026-11-01
+refs/heads/master 446b2e7 2026-11-08
+refs/heads/spec/argon-captain-stall b7aaef5 2026-10-30
+refs/heads/spec/developer-domain 5b183e4 2026-10-27
+refs/heads/spec/domain-captain-conversational-verdict 0713c2a 2026-11-06
+refs/heads/spec/operator-conv-stratification 9e535b5 2026-10-28
+
+=== PER-BRANCH vs master ===
+BRANCH axi_docs ahead=0 behind=203
+  keyfiles: none
+BRANCH feat-authorize-wife-whatsapp ahead=0 behind=84
+  keyfiles: none
+BRANCH feat/ai-router-captain ahead=0 behind=138
+  keyfiles: none
+BRANCH feat/browser-automation ahead=0 behind=10
+  keyfiles: none
+BRANCH feat/captain-meaningful-consult ahead=0 behind=7
+  keyfiles: none
+BRANCH feat/deploy-responsive-captains ahead=0 behind=47
+  keyfiles: none
+BRANCH feat/felix-vps-browser ahead=0 behind=56
+  keyfiles: none
+BRANCH feat/mudroom-navigator ahead=11 behind=33
+  keyfiles: none
+BRANCH feat/operator-sla-phase1 ahead=7 behind=62
+  keyfiles: services/scout/faifo/axi_broker.py services/scout/faifo/captain.py 
+BRANCH feat/phase5-4-live-loop ahead=0 behind=146
+  keyfiles: none
+BRANCH feat/responsive-captains ahead=0 behind=56
+  keyfiles: none
+BRANCH feat/task-req_1a853e42727b ahead=1 behind=77
+  keyfiles: tests/test_captain_hacker.py 
+BRANCH feat/task-req_6cb969da127a ahead=1 behind=77
+  keyfiles: services/scout/faifo/captain.py 
+BRANCH feat/task-req_91c7db851c1b ahead=1 behind=77
+  keyfiles: tests/test_captain_hacker.py 
+BRANCH feat/task-req_b7605fd64676 ahead=1 behind=77
+  keyfiles: tests/test_captain_hacker.py 
+BRANCH feat/task-req_dad6552dc77f ahead=1 behind=77
+  keyfiles: tests/test_captain_hacker.py 
+BRANCH feat/task-req_faf481330626 ahead=1 behind=77
+  keyfiles: tests/test_felix_edge_axi.py 
+BRANCH feat/thermal-printer ahead=0 behind=29
+  keyfiles: none
+BRANCH feature-whatsapp-faifo-bot ahead=0 behind=225
+  keyfiles: none
+BRANCH fix-whatsapp-bot-persona ahead=0 behind=221
+  keyfiles: none
+BRANCH fix/argon-gdrive-spool ahead=0 behind=7
+  keyfiles: none
+BRANCH fix/captain-gate-loop ahead=4 behind=0
+  keyfiles: services/browser_automation/connector.py services/developer/captain.py services/scout/core/llm_fallback.py services/scout/faifo/axi_broker.py services/scout/faifo/captain.py services/scout/faifo/captain_conversation.py services/scout/operator/dispatcher.py services/scout/operator/edge.py tests/test_captain_meaningful_response.py tests/test_llm_fallback.py 
+BRANCH fix/remote-viewer-typing ahead=0 behind=33
+  keyfiles: none
+BRANCH spec/argon-captain-stall ahead=0 behind=41
+  keyfiles: none
+BRANCH spec/developer-domain ahead=2 behind=103
+  keyfiles: none
+BRANCH spec/domain-captain-conversational-verdict ahead=1 behind=8
+  keyfiles: docs/architecture/domain_captain_conversational_verdict.org 
+BRANCH spec/operator-conv-stratification ahead=0 behind=62
+  keyfiles: none

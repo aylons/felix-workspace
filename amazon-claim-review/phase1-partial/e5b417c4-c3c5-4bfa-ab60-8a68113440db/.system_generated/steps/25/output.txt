@@ -1,0 +1,62 @@
+Created At: 2026-12-01T14:25:02Z
+Completed At: 2026-12-01T14:25:05Z
+Command exited with code 1.
+
+Command output:
+####################################################################################################
+FULL ACCOUNT RECONCILIATION OVERVIEW: GUSTAVO
+####################################################################################################
+Total distinct orders in OH=766, RS=192, RD=189, RS|RD=206
+Orders in RS or RD missing from Order History: 0 -> []
+2025 long-lag / remediation refunds: 1
+  REM2025: ('112-3148275-9309069', '2023-07-25', '2023-07-29', '2025-05-06T04:41:35.483Z', '17.68', ['Account adjustment'])
+Other >30-day return-to-refund lags: 21
+  LATE: ('111-0620953-1650611', '2022-10-25', '2022-10-27', '2022-11-29', 33, '10.07')
+  LATE: ('111-3633138-0263432', '2025-03-04', '2025-03-08', '2025-04-17', 40, '101.25')
+  LATE: ('111-6793915-5756249', '2023-07-02', '2023-07-05', '2023-08-07', 33, '66.14')
+  LATE: ('112-0974136-3846667', '2023-06-01', '2023-06-06', '2023-07-10', 33, '49.6')
+  LATE: ('112-0974136-3846667', '2023-06-01', '2023-06-06', '2023-07-15', 39, '49.6')
+  LATE: ('112-2684399-9793035', '2023-08-07', '2023-08-13', '2023-09-20', 38, '22.04')
+  LATE: ('112-2896674-4750616', '2023-09-13', '2023-09-22', '2023-11-18', 56, '42.35')
+  LATE: ('112-4144552-1046620', '2023-09-16', '2023-09-25', '2023-11-19', 54, '15.3')
+  LATE: ('112-4924169-4539454', '2023-08-07', '2023-08-12', '2023-09-19', 38, '43.88')
+  LATE: ('112-5802333-4490650', '2024-07-24', '2024-08-06', '2024-09-19', 43, '45.11')
+  LATE: ('112-5989874-6859424', '2023-07-26', '2023-07-30', '2023-09-20', 52, '14.69')
+  LATE: ('112-6420317-1494618', '2023-07-06', '2023-07-09', '2023-08-15', 36, '48.59')
+  LATE: ('112-6420317-1494618', '2023-07-06', '2023-07-09', '2023-09-05', 57, '48.59')
+  LATE: ('112-7130133-7745033', '2023-08-07', '2023-08-12', '2023-09-19', 38, '55.09')
+  LATE: ('112-8080924-8613807', '2023-08-10', '2023-08-13', '2023-09-20', 38, '16.53')
+  LATE: ('113-1605236-9700261', '2023-07-12', '2023-08-07', '2023-09-20', 44, '26.89')
+  LATE: ('113-3322923-3571426', '2024-09-04', '2024-09-07', '2024-10-15', 38, '8.69')
+  LATE: ('113-4846281-2858643', '2026-10-01', '2026-10-14', '2026-11-16', 33, '27.51')
+  LATE: ('113-5122035-7393825', '2026-10-03', '2026-10-14', '2026-11-17', 33, '51.38')
+  LATE: ('114-0019622-5902675', '2023-06-17', '2023-07-09', '2023-09-20', 73, '12.62')
+  LATE: ('114-2840413-6612203', '2025-07-06', '2025-07-08', '2025-08-09', 32, '6.59')
+Interesting / anomalous orders count: 56
+  Flag combo ('REC_NA', 'NO_REFUND_T1'): 16
+  Flag combo ('NO_REFUND_T1',): 12
+  Flag combo ('SUM_DIFF',): 8
+  Flag combo ('REC_EXPIRED',): 6
+  Flag combo ('REC_NA', 'NO_REFUND_T1', 'SUM_DIFF'): 2
+  Flag combo ('RETROCHARGE', 'REC_EXPIRED', 'SUM_DIFF'): 2
+  Flag combo ('REC_WAITING', 'NO_REFUND_T1'): 2
+  Flag combo ('REC_NA', 'SUM_DIFF'): 2
+  Flag combo ('REC_NA', 'NO_REFUND_T1', 'EXCHANGE'): 1
+  Flag combo ('EXCHANGE', 'REPL_REC', 'SUM_DIFF'): 1
+  Flag combo ('RETROCHARGE', 'REC_EXPIRED', 'NO_REFUND_T1', 'EXCHANGE', 'REPL_REC', 'SUM_DIFF'): 1
+  Flag combo ('NO_REFUND_T1', 'SUM_DIFF'): 1
+  Flag combo ('REC_CANCELLED', 'NO_REFUND_T1', 'EXCHANGE', 'REPL_REC', 'SUM_DIFF'): 1
+  Flag combo ('REC_EXPIRED', 'SUM_DIFF'): 1
+####################################################################################################
+FULL ACCOUNT RECONCILIATION OVERVIEW: HIENANH
+####################################################################################################
+Total distinct orders in OH=1168, RS=411, RD=425, RS|RD=460
+Orders in RS or RD missing from Order History: 1 -> ['105-1674075-5912214']
+Traceback (most recent call last):
+  File "/home/aylons/.gemini/antigravity-cli/brain/e5b417c4-c3c5-4bfa-ab60-8a68113440db/scratch/inspect_all_anomalies.py", line 93, in <module>
+    rdb_sum = sum(Decimal(x[1]) for x in rdb if x[5] == "Completed" and x[1] not in ("Not Applicable", "Not Available"))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/aylons/.gemini/antigravity-cli/brain/e5b417c4-c3c5-4bfa-ab60-8a68113440db/scratch/inspect_all_anomalies.py", line 93, in <genexpr>
+    rdb_sum = sum(Decimal(x[1]) for x in rdb if x[5] == "Completed" and x[1] not in ("Not Applicable", "Not Available"))
+                  ^^^^^^^^^^^^^
+decimal.InvalidOperation: [<class 'decimal.ConversionSyntax'>]

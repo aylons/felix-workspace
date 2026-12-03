@@ -1,0 +1,40 @@
+00:48:58 session 632611dc-6c22-4611-94c1-64fd1d82356c started
+00:48:58 dump: url=about:blank title= els=0 err=None
+00:49:46 cmd: {'op': 'goto', 'url': 'https://example.com', 'settle': 3}
+00:49:49 dump: url=https://example.com/ title=Example Domain els=0 err=None
+00:50:02 cmd: {'op': 'goto', 'url': 'https://surveys.accelerantresearch.com/s3/06522499b00c/i-VMdpN3UVmlXLINe26o-9133155/?sguid=VMdpN3UVmlXLINe26o', 'settle': 6}
+00:50:08 dump: url=https://surveys.accelerantresearch.com/s3/06522499b00c/i-VMdpN3UVmlXLINe26o-9133155/?sguid=VMdpN3UVmlXLINe26o title=Warning: Security Risk els=0 err=None
+00:50:35 cmd: {'op': 'eval', 'script': 'const b=document.getElementById("advancedButton"); if(b){b.click();} const d=document.getElementById("errorLongDesc"); const t=document.getElementById("technicalInfo"); return JSON.stringify({long:(d?d.innerText:"").slice(0,800), tech:(t?t.innerText:"").slice(0,800), code:(document.getElementById("errorCode")||{}).innerText||""});', 'settle': 2}
+00:50:35 eval result: {"long":"","tech":"","code":""}
+00:50:37 dump: url=https://surveys.accelerantresearch.com/s3/06522499b00c/i-VMdpN3UVmlXLINe26o-9133155/?sguid=VMdpN3UVmlXLINe26o title=Warning: Security Risk els=0 err=None
+00:50:53 cmd: {'op': 'eval', 'script': 'return JSON.stringify({href:location.href, html:(document.documentElement.outerHTML||"").slice(0,1500)});', 'settle': 1}
+00:50:53 eval result: {"href":"https://surveys.accelerantresearch.com/s3/06522499b00c/i-VMdpN3UVmlXLINe26o-9133155/?sguid=VMdpN3UVmlXLINe26o","html":"<html data-l10n-sync=\"true\" lang=\"en-US\" dir=\"ltr\"><head>\n    <meta http-equiv=\"Content-Security-Policy\" content=\"default-src chrome:; object-src 'none'\">\n    <meta name=\"color-scheme\" content=\"light dark\">\n    <title data-l10n-id=\"fp-certerror-page-title\">Warning: Security Risk</title>\n    <link rel=\"stylesheet\" href=\"chrome://global/skin/aboutNe
+00:50:54 dump: url=https://surveys.accelerantresearch.com/s3/06522499b00c/i-VMdpN3UVmlXLINe26o-9133155/?sguid=VMdpN3UVmlXLINe26o title=Warning: Security Risk els=0 err=None
+00:51:46 cmd: {'op': 'eval', 'script': 'const hosts=[...document.querySelectorAll("*")].filter(e=>e.shadowRoot).map(e=>e.tagName+"#"+(e.id||"")); return JSON.stringify({btns:document.querySelectorAll("button").length, hosts:hosts.slice(0,10), bodyKids:[...document.body.children].map(e=>e.tagName+"#"+(e.id||"")).slice(0,15)});', 'settle': 1}
+00:51:46 eval result: {"btns":0,"hosts":["MOZ-MESSAGE-BAR#sslKeyLoggingWarning","NET-ERROR-CARD#"],"bodyKids":["MOZ-MESSAGE-BAR#sslKeyLoggingWarning","NET-ERROR-CARD#"]}
+00:51:47 dump: url=https://surveys.accelerantresearch.com/s3/06522499b00c/i-VMdpN3UVmlXLINe26o-9133155/?sguid=VMdpN3UVmlXLINe26o title=Warning: Security Risk els=0 err=None
+00:51:48 cmd: {'op': 'eval', 'script': 'const hosts=[...document.querySelectorAll("*")].filter(e=>e.shadowRoot).map(e=>e.tagName+"#"+(e.id||"")); return JSON.stringify({btns:document.querySelectorAll("button").length, hosts:hosts.slice(0,10), bodyKids:[...document.body.children].map(e=>e.tagName+"#"+(e.id||"")).slice(0,15)});', 'settle': 1}
+00:51:48 eval result: {"btns":0,"hosts":["MOZ-MESSAGE-BAR#sslKeyLoggingWarning","NET-ERROR-CARD#"],"bodyKids":["MOZ-MESSAGE-BAR#sslKeyLoggingWarning","NET-ERROR-CARD#"]}
+00:51:49 dump: url=https://surveys.accelerantresearch.com/s3/06522499b00c/i-VMdpN3UVmlXLINe26o-9133155/?sguid=VMdpN3UVmlXLINe26o title=Warning: Security Risk els=0 err=None
+00:52:07 cmd: {'op': 'eval', 'script': 'const card=document.querySelector("net-error-card"); const sr=card?card.shadowRoot:null; if(!sr) return "no shadow"; const btns=[...sr.querySelectorAll("button")].map(b=>({id:b.id,txt:(b.innerText||"").trim().slice(0,40)})); return JSON.stringify(btns);', 'settle': 1}
+00:52:07 eval result: []
+00:52:08 dump: url=https://surveys.accelerantresearch.com/s3/06522499b00c/i-VMdpN3UVmlXLINe26o-9133155/?sguid=VMdpN3UVmlXLINe26o title=Warning: Security Risk els=0 err=None
+00:52:24 cmd: {'op': 'eval', 'script': 'function deep(root,out){for(const e of root.querySelectorAll("*")){if(e.tagName==="BUTTON")out.push({id:e.id,txt:(e.innerText||e.textContent||"").trim().slice(0,40)});if(e.shadowRoot)deep(e.shadowRoot,out);}return out;} const b=deep(document,[]); const infos=[...document.querySelectorAll("*")].flatMap(e=>e.shadowRoot?[e.shadowRoot]:[]).map(sr=>(sr.textContent||"").replace(/\\s+/g," ").slice(0,300)); return JSON.stringify({btns:b, infos:infos.filter(t=>/SEC_ERROR|error|Error/.test(t)).slice(0,3)});', 'settle': 1}
+00:52:24 eval result: {"btns":[{"id":"main-button","txt":""},{"id":"main-button","txt":""}],"infos":[]}
+00:52:25 dump: url=https://surveys.accelerantresearch.com/s3/06522499b00c/i-VMdpN3UVmlXLINe26o-9133155/?sguid=VMdpN3UVmlXLINe26o title=Warning: Security Risk els=0 err=None
+00:53:50 session 62ce3015-254a-4b01-b581-fbde07699c50 started
+00:53:51 dump: url=about:blank title= els=0 err=None
+00:54:47 cmd: {'op': 'goto', 'url': 'https://surveys.accelerantresearch.com/s3/06522499b00c/i-VMdpN3UVmlXLINe26o-9133155/?sguid=VMdpN3UVmlXLINe26o', 'settle': 7}
+00:54:54 dump: url=https://surveys.accelerantresearch.com/s3/06522499b00c/i-VMdpN3UVmlXLINe26o-9133155/?sguid=VMdpN3UVmlXLINe26o title=Accelerant Research Survey els=18 err=None
+00:55:18 cmd: {'op': 'click', 'i': 17, 'settle': 10}
+00:55:28 dump: url=https://surveys.accelerantresearch.com/s3/06522499b00c title=Accelerant Research Survey els=15 err=None
+00:56:31 cmd: {'op': 'dump'}
+00:56:31 dump: url=https://surveys.accelerantresearch.com/s3/06522499b00c title=Accelerant Research Survey els=15 err=None
+00:57:23 cmd: {'op': 'dump'}
+00:57:23 dump: url=https://surveys.accelerantresearch.com/s3/06522499b00c title=Accelerant Research Survey els=15 err=None
+00:57:58 cmd: {'op': 'dump'}
+00:57:58 dump: url=https://surveys.accelerantresearch.com/s3/06522499b00c title=Accelerant Research Survey els=15 err=None
+00:58:58 cmd: {'op': 'dump'}
+00:58:59 dump: url=https://surveys.accelerantresearch.com/s3/06522499b00c title=Accelerant Research Survey els=15 err=None
+00:59:32 cmd: {'op': 'dump'}
+00:59:32 dump: url=https://surveys.accelerantresearch.com/s3/06522499b00c title=Accelerant Research Survey els=15 err=None

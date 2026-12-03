@@ -1,0 +1,1 @@
+Regis — thanks, cause makes sense: empty tunnel server + automatic public key explains the phantom password prompt. New 'bruno-home browser' profile noted (ssh.aylons.com:22, user aylons, SSH agent auth, VNC localhost:5901). I'll record the final settings once Gustavo's test lands in the x11vnc log — send them when confirmed.

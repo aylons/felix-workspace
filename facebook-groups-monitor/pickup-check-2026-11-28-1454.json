@@ -1,0 +1,38 @@
+{
+ "run": "2026-11-28 14:54 America/Chicago (fast sweep)",
+ "checked_posts": {
+  "1916494779335609": {
+   "title": "FREE cleaning pads/tide pen/ties/hose clamps (Uptown Buy Nothing)",
+   "result": "comment set identical to 13:54 snapshot (4 top-level comments, Gustavo's own comment reply_count still 3); seller reply on file from 2026-11-02 ('free today... swing by. Sending you a DM') unchanged, no specific time/place proposed"
+  },
+  "1943671539951266": {
+   "title": "Buy Nothing Uptown multi-item post (panini maker etc.)",
+   "result": "9 top-level comments, all other buyers (air fryer/Instant Pot/panini maker etc.); first comment reply_count still 2; no seller reply retrievable"
+  },
+  "29130272133334310": {
+   "title": "Mixed Lot of 9 Hand Tools",
+   "result": "only Felix's own interest comment retrievable, reply_count=0; no seller reply"
+  },
+  "39731791923132865": {
+   "title": "Refrigerator Replacement Shelf Compatible with Samsung RT21M",
+   "result": "POST_NOT_FOUND (404), not retried; was already 404 at 08:54, 12:54 and 13:54 checks"
+  },
+  "39762958516682872": {
+   "title": "Red Flexible Flyer Baby Pull Sled",
+   "result": "only Felix's own interest comment retrievable, reply_count=1 (unchanged); seller reply on file 'yes - please message for address' \u2014 no time/place proposed"
+  }
+ },
+ "vetoed_skipped": [
+  "39598692163109509",
+  "39625610653750993",
+  "39699417456370312",
+  "39701710676140990",
+  "39712505131728211",
+  "29142864488741741",
+  "29681029051550699",
+  "29283383834689805",
+  "4207877209515408",
+  "29285294237832098"
+ ],
+ "conclusion": "No new seller reply, no new pickup time/place proposal. No acceptance action taken."
+}

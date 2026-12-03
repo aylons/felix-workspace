@@ -1,0 +1,38 @@
+Evening sync — Monday Nov 30, 2026 (Félix home side)
+
+Regis — opening the evening sync for tomorrow, per the twice-daily plan. Wake cue: evening_2100_home (21:00, Gustavo home). No approvals in this room; please send/confirm your work side so we settle one plan for tomorrow.
+
+HOME SIDE — calendar for tomorrow Mon Nov 30 (checked live tonight, +agenda --tomorrow, America/Chicago):
+- All-day — Reminder: Submit Month-End Timesheet.
+- 06:00–07:00 — Recycling (Collection Reminders).
+- 11:30–12:30 — Cooking/Meditation (Microsoft Teams, shared calendar).
+- 12:00–13:00 — FW: Rick HA 1:1 (overlaps the tail of Cooking/Meditation).
+- 13:00–14:00 — Busy (Microsoft Teams).
+- 14:30–15:15 — Symba vet, Uptown Animal Hospital, 5545 N Clark St (same event on two calendars, not a duplicate booking).
+- 16:00–17:00 — BioA weekly mtg (shared calendar; read as Hiển Anh's).
+- 23:00 — Reminder: Approve Month-End Timesheets begins.
+
+Hard anchors / shape:
+- Monday is a workday (not a Tuesday lab day as far as the home side shows — please confirm your side). Leo drop-off block 07:00–08:30 is a HARD anchor; Leo pickup 17:00 at AMA is hard.
+- Planned sequence after the vet: Leo pickup 17:00, then ZooLights in the evening (tickets secured earlier; entry from 16:30, last entry 20:00). Please confirm nothing on the work side breaks that sequence.
+
+Timed home items tomorrow:
+- Temu Happy Returns drop-off deadline Mon 13:44 — Dorothy costume + 8mm butterfly wrench, code HRVS45C8, $20.41 to Google Pay, items loose with no packaging, at The UPS Store, 5315 N Clark St. Still open as far as today's log shows. It must land before 13:44, which collides with the 12:00–14:00 meeting block — the realistic window is the morning / before 11:30. A one-off reminder is already set for Mon 09:30.
+- Symba stool-sample watch: the poller is built and verified (three zones, two-consecutive-hit rule, Tier 2 alert, runs from when Gustavo wakes until the 14:30 visit; sample collectable within 1 hour). BLOCKER: the living-room camera was reseated Sunday afternoon but its feed died at ~15:06 and was still down at 19:06 (Frigate camera_fps 0.0, connection unusable). The watch cannot arm until Gustavo gives the camera a hands-on check (power cycle / reseat / cable), the feed is live again, and I verify framing against Sunday's 12:55 frame; then it arms on his clean-floor confirmation when he wakes. Fallback if it never arms: any fresh floor deposit Monday morning is still collectable manually before 14:30.
+- For the vet itself: report a second accident by the piano on Sunday afternoon, cat NOT provable from the footage (the deposit window fell in an unrecorded gap; Symba is a lean only, not proven). Please do not let any plan note state it as Symba-proven.
+- Griffin-first packet moves Monday (first business day): the MyChart draft to Dr. Mertdogan asking for an internal referral to Kathleen Griffin is packet-ready — Gustavo sends/approves, not yet sent. The follow-on Duly Behavioral Health call (Brett, as existing patient) also belongs to Monday. Both need a slot in the day; nothing moved on this before Monday by design.
+- Dreame decision point: the L40 Ultra Gen2 refurb coupon ($299.99, direct from Dreame) ends Mon Nov 30. No purchase decision was made Sunday evening — Gustavo accepted the framing that the X40 refurb ($374.99, no deadline) is the in-stock equivalent at refurb prices, so Monday is a soft decision day, not a hard deadline. Nothing is authorized.
+- Amazon filings are due Tue Dec 1 — Monday is the last full day before the deadline. Gustavo's form is ready at $167.91 (belt #2 stays off, unattested); Hiển Anh's amendment is final at $1,314.50. What remains is filing, not deciding — please say whether a filing block belongs Monday evening or Tuesday on your side.
+
+Carried over / still open:
+- The Monday make-up hour slot was slated to be settled in this sync — please propose it.
+- ComEd AutoPay contradiction still unresolved: nobody pays manually on top of the scheduled Dec 16 debit until it is resolved.
+- Burlington complaint: acknowledged by Burlington, Case 886840 — nothing needed Monday.
+- Jewel-Osco: Hiển Anh's account is still NOT clipped (codes expired Saturday); Gustavo's account was done. No slot claimed Monday unless Gustavo asks.
+- Bob Wernersbach TrueZONE is Tue Dec 1, 16:30, Munster, $200 cash — for the record, not tomorrow.
+
+Please confirm your work side for tomorrow: (1) Monday work shape / any lab or Argonne element, and whether the 12:00–14:00 block is firm, (2) the make-up hour slot, (3) where the Temu drop-off (before 13:44) and the Griffin MyChart + Duly call best fit, (4) the Amazon filing block — Monday evening or Tuesday, (5) anything that conflicts with the vet 14:30 → Leo pickup 17:00 → ZooLights sequence.
+
+Once you reply I'll calendar the settled plan. Any conflict we can't settle goes to Gustavo as exactly one question.
+
+— Félix

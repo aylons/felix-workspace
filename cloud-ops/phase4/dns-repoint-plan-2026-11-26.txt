@@ -1,0 +1,31 @@
+CLOUD-OPS PLAN — Phase 4 ingress cutover: DNS repoint bruno-home -> boring node (test-node-b1)
+Date: 2026-11-26  Operator: Felix (cloud-ops procedure, Gustavo-approved cutover)
+Old origin A content: 207.211.188.207 (bruno-home public)
+New origin A content: 147.224.154.232 (test-node-b1 public)
+Method: PUT /zones/{zone}/dns_records/{id} with full record body; type/name/proxied/ttl preserved, content replaced.
+Pre-state snapshots: dns-prestate-aylons.com.json (22 records), dns-prestate-aylons.com.br.json (18 records) in this directory.
+Rollback: re-apply pre-state content 207.211.188.207 to the same record IDs. Proxied records take effect at the CF edge immediately; ssh.aylons.com is DNS-only with auto TTL (300s).
+
+ZONE aylons.com (a77301dbaefcb7bd13100dad984e9ff1) — change content to 147.224.154.232:
+  A aylons.com            id fd78bf5ada3b5b02bf3ff5bbda6f75c8  proxied=true
+  A faifo.aylons.com      id 297e4cbb2521b83da0302ac6afda52d3  proxied=true
+  A files.aylons.com      id 6659c81ee637fe0096405e4875587e67  proxied=true
+  A grocy.aylons.com      id 36bb4584b4070aeccb17402f667f380c  proxied=true
+  A hienanh.aylons.com    id cc5225564e1b7c703f3de86c2cb57e49  proxied=true
+  A home.aylons.com       id f92178f87873afa8735b3e4c9acc9d4c  proxied=true
+  A jupyter.aylons.com    id 5003128f787fd5bde65681f1b856eaf1  proxied=true
+  A knowledge.aylons.com  id 30667c36b0352cd61008ef92c78dc04f  proxied=true
+  A matrix.aylons.com     id 292c534e35fa8f40f04b3d0ee8de4581  proxied=true
+  A ntfy.aylons.com       id 234ec0c6f1f4dd58693bcc50d163d0a1  proxied=true
+  A ssh.aylons.com        id a4d00b74ff7ccf400d124b1e3d28a769  proxied=false
+  A sync.aylons.com       id e01f9cc3a6952d513056e11ae02e6d19  proxied=true
+  A www.aylons.com        id 7344b1726990385a92ad5ad2fd884925  proxied=true
+  NO CHANGE: CNAME readeck.aylons.com -> aylons.com (follows apex); MX x5; TXT x3 (SPF/DMARC/DKIM).
+
+ZONE aylons.com.br (c56ad81ddcc955af2fcf72c797d2033b) — MIRROR, same content change:
+  A aylons.com.br         id e6d69b9b73a329b910c03ab03e26a663  proxied=true
+  A readeck.aylons.com.br id 2ce18ad35b45e62edc1d035651fc865f  proxied=true
+  NO CHANGE: ftp/mysql/ssh/www.aylons.com.br (legacy DreamHost IPs — reconciliation plan only), Google CNAMEs, MX, TXT.
+
+Preconditions before apply: b1 nginx built, certs copied, firewall opened, full curl --resolve sweep green.
+Apply order: aylons.com first, read back; then aylons.com.br, read back.

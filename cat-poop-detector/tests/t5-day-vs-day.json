@@ -1,0 +1,59 @@
+{
+ "baseline": "/tmp/lr-day-full.jpg",
+ "current": "/home/hatch/workspace/cat-poop-2026-11-27/living_latest_1215.jpg",
+ "roi_set": "full_frame",
+ "frame": [
+  1080,
+  1920
+ ],
+ "global_median_shift": 8.0,
+ "rois": {
+  "gate_post": {
+   "dark_px": 9668,
+   "dark_frac": 0.1623,
+   "cluster_px": 7936,
+   "bbox_px": [
+    36,
+    192,
+    0,
+    120
+   ],
+   "cluster_median_now": 44.0,
+   "cluster_median_base": 63.0,
+   "verdict": "HOLD",
+   "reason": "change too big for a poop (animal / moved object)"
+  },
+  "piano_pedals_right": {
+   "dark_px": 31365,
+   "dark_frac": 0.3703,
+   "cluster_px": 27184,
+   "bbox_px": [
+    136,
+    324,
+    0,
+    256
+   ],
+   "cluster_median_now": 53.0,
+   "cluster_median_base": 106.0,
+   "verdict": "HOLD",
+   "reason": "change too big for a poop (animal / moved object)"
+  },
+  "front_door_purifier": {
+   "dark_px": 3409,
+   "dark_frac": 0.0911,
+   "cluster_px": 512,
+   "bbox_px": [
+    144,
+    176,
+    28,
+    52
+   ],
+   "cluster_median_now": 58.0,
+   "cluster_median_base": 99.0,
+   "verdict": "HOLD",
+   "reason": "change too big for a poop (animal / moved object)"
+  }
+ },
+ "abstain_reason": "2+ ROIs HOLD at once \u2014 scene changed, not a spot change",
+ "overall": "ABSTAIN"
+}

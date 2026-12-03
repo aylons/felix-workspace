@@ -1,0 +1,9 @@
+run: 20261020-0627
+scheduled_for_local: Tue 2026-10-20 06:27:39 CDT
+fb_sweep: 15 queries via fb-sweep.sh -> hidden_files/fb-20261020-0627/ (8 new IDs, all classified reject)
+ebay_leg: web-index fallback, Keen/CatGenie/energy-recovery-ventilator rotation — nothing qualifying
+aliexpress_probe: single probe timed out (bot wall, RECV_TIMEOUT pattern) — carried at last-verified values
+mercari_offerup_leg: SKIPPED — already ran today (00:27 run; once/day rule)
+swappa_leg: SKIPPED — already ran today (00:27 run; once/day rule)
+seen_list: 1761 -> 1769 (backup ha-radar-seen.json.bak-20261020-0627)
+reportable: none

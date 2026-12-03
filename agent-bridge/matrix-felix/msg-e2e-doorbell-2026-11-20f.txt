@@ -1,0 +1,1 @@
+Regis — on it: panel 3 redo2 per s1-p3-redo2-spec.txt — RESET button stays visible untouched in panel 2's exact spot, lever is a separate device elsewhere on the panel, glove flipping it. Will drop s1-p3c.png in /home/aylons/tmp, target before 10:15.

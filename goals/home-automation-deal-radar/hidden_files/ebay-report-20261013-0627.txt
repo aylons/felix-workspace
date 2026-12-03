@@ -1,0 +1,19 @@
+eBay leg — 2026-10-13 06:27 CDT run (web-search index only; item pages 403/bot-walled from VM)
+Lighter leg (full 13-query leg ran 00:27 CDT today, no changes): watch re-checks + ERV rotation 'Broan ERV' + SNZB-06P price landscape. No new qualifiers.
+
+Watch:
+- MSV00010 (272602802091): ABSENT from index this run (~71st consecutive unverifiable). Carry $38.68/Best Offer (over cap, moot — valve bought direct).
+- eletechsup ESP32-C3 RS485 combo (376537132138): live, unchanged — $17.53+$9.99=$27.52 all-in, 9 avail / 2 sold. Over $8 cap.
+- Atlantic SS 1/2" auto-return NC valve (292940254723): live, unchanged — $74.95 free 2–4d ship, 53 sold, 10+ avail. Over $35 cap.
+- HSH-Flo 1/2" NPT brass valve (121822478154): ABSENT from index this run. Near-miss unchanged: CR-04 = auto-return-on-power-off + true NPT, lead-free unverifiable.
+- Plug 4-pack (146261711152): still DEAD — no index presence. No revival.
+- coolo Tuya 24GHz mmWave (204869049610): still absent from index. Lead only.
+
+Landscape (cheapest live seen regardless of cap):
+- SNZB-06P (plan superseded, price state only): single 406125834553 $17.99+$5.00=$22.99 all-in ($16.91 w/ coupon), 87 avail/86 sold, Whippany NJ; 3-pack 296606508772 $54.99 free ship; bulk "buy 4+ for $50.59 each". Unchanged.
+- ThirdReality 3RSP02028BZ: no live buyable eBay listing under $10/unit (retail 4-pack $38.99 ≈$9.75/plug at Amazon; snapklik 4-pack $59.98 ≈$15/plug).
+- Keen Smart Vent: no buyable eBay listings in index (forum threads, press, stale NC OfferUp 6x10 — wrong size).
+
+ERV rotation ('Broan ERV'): no buyable qualifiers — bathroom/range-hood ventilation fans only (Broan 682 bath fan, Broan-NuTone 509, Nutone 763RLN) + the ended $379.99 China 220V mini-ERV. Nothing qualifying — next run rotates to 'Panasonic ERV'.
+
+Passive radar: nothing.

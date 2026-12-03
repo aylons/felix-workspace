@@ -1,0 +1,19 @@
+name: live_session_source_grounding
+title: Ground live sessions in the source
+description: Keep live and voice answers tied to a prepared source, script and status ledger loaded into the conversation, so facts are checked instead of recalled.
+category: Communication
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: retired
+  evidence_handles:
+  - skill_inventory live_session_source_grounding revision 87d7553b2d4b75082c6a9b83457bfa650a26b764e146c50b4b9103aa7890c3ba
+  measurement:
+    proxy_metric_id: learned_skill_active_count
+    success_criterion: Within 7 days, live_session_source_grounding is absent from active skill discovery and the merged source_grounded_claims_and_actions skill is active in its place.
+    window_days: 7
+  needs_review: false
+  rationale: Superseded by the merged source_grounded_claims_and_actions skill in the same batch, which carries its source loading, in-conversation checklist, drift stop and capability and status verification rules. The merged skill keeps include_in_prompt true, so the live session coverage its prompt inclusion provided is preserved. Retiring it removes it from active discovery while preserving its method in the merged file.
+  review_after: 2026-11-13T19:59:39.569583+00:00
+  reviewed_at: 2026-11-06T19:59:39.569583+00:00
+  run_id: sirun_6faef0747106432ba43623c6a7eecb02

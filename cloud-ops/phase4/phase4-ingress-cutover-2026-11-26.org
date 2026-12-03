@@ -1,0 +1,115 @@
+#+TITLE: Phase 4 — Ingress cutover bruno-home -> boring node (test-node-b1)
+#+DATE: 2026-11-26
+
+* Summary
+Public ingress (nginx + TLS) moved from bruno-home (207.211.188.207) to
+test-node-b1 (147.224.154.232). Cloudflare DNS repointed for 14 of 15 planned
+records; home.aylons.com was repointed and then rolled back within the window
+(see Deviations). bruno-home nginx remains running as the backend tier for
+the relay class and as home's ingress. Executed by Felix under Gustavo's
+2026-11-26 cutover approval. Plan + pre-state snapshots:
+bruno-home:/var/lib/cloud-ops/plans/phase4-* (also kept with the run artifacts).
+
+* Design — relay model
+b1 nginx terminates TLS for all names (full /etc/letsencrypt copied,
+certbot 2.9.0 installed; dry-run renewals verified for both the webroot
+(ssh.aylons.com) and nginx (ntfy.aylons.com) authenticators).
+- Wave-1 vhosts proxy to b1-local service binds.
+- Everything whose backend still lives on bruno-home is relayed to
+  bruno-home's nginx over the tailnet (https://100.78.234.86, SNI + Host
+  preserved), so bruno-home re-applies its own location logic unchanged.
+- ssh.aylons.com printer location proxies directly to the printer bridge
+  at 100.78.234.86:8632 (binds 0.0.0.0 on bruno-home; the edge proxy :8472
+  is loopback-only there, hence the nginx relay for /v1 + /v2/axi).
+- The VCN private-IP path (10.0.0.186) does not carry service traffic
+  (security list + host firewall); tailnet paths are used throughout.
+
+* Classification (name -> class -> b1 upstream)
+| name | class | b1 upstream |
+| ntfy.aylons.com | wave-1 local | 127.0.0.1:2585 |
+| grocy.aylons.com | wave-1 local | 127.0.0.1:9283 |
+| readeck.aylons.com | wave-1 local | 127.0.0.1:8000 |
+| matrix.aylons.com /_matrix/, openid userinfo | wave-1 local | 127.0.0.1:6167 |
+| matrix.aylons.com /livekit/sfu/ | wave-1 local | 127.0.0.1:7880 |
+| matrix.aylons.com /livekit/jwt/ | wave-1 local (tailnet bind kept) | 100.80.94.13:8081 |
+| home.aylons.com / | HA Pi direct | 100.90.175.98:8123 (NOT MOVED — see Deviations) |
+| home /ebay-webhook, /mpc/, /scout/ | relay | https://100.78.234.86 (bruno-home nginx) |
+| files.aylons.com (incl. /pod/ feed) | relay | https://100.78.234.86 |
+| hienanh.aylons.com (WordPress) | relay | https://100.78.234.86 |
+| jupyter.aylons.com | relay | https://100.78.234.86 |
+| knowledge.aylons.com | relay | https://100.78.234.86 |
+| sync.aylons.com | relay | https://100.78.234.86 |
+| ssh.aylons.com /v1, /v2/axi | relay | https://100.78.234.86 |
+| ssh.aylons.com /v2/printer | direct | 100.78.234.86:8632 |
+| faifo.aylons.com (:80) | relay | http://100.78.234.86 |
+| aylons.com, www.aylons.com | no vhost | default-server fallthrough (files block), identical to bruno-home |
+Not copied to b1 (bruno-home only, tailnet/internal): eufy-bridge,
+mudroom.bruno.conf, regis-site. hienanh.bio.conf was not enabled anywhere.
+
+* b1 host firewall
+Inserted before the stock REJECT in INPUT (persisted to
+/etc/iptables/rules.v4; backup rules.v4.pre-phase4): tcp 80, tcp 443,
+tcp 50100 (LiveKit RTC), udp 3478 (TURN), udp 50101:50200 (LiveKit media).
+The OCI subnet security list already allowed all of these; no OCI change.
+
+* Certificates (copied in full from bruno-home; expiry)
+files Jan 7 2027; grocy Jan 7 2027; hienanh Jan 11 2027; home Feb 20 2027;
+jupyter Jan 7 2027; knowledge Feb 23 2027; matrix Jan 29 2027;
+ntfy Jan 4 2027; readeck Feb 1 2027; ssh Dec 26 2026 (nearest);
+sync Jan 29 2027.
+Dry-run renewals on b1: ssh.aylons.com (webroot) OK; ntfy.aylons.com
+(nginx) OK — "Congratulations, all simulated renewals succeeded" for both.
+
+* Verification
+Pre-DNS curl --resolve sweep against 147.224.154.232: 21/21 responses
+identical to production baselines (including the two pre-existing quirks:
+home /scout/ 502 — scout backend :8095 is not running anywhere — and
+http://faifo 404 — faifo.html missing from the Scout web root).
+Post-DNS public sweep: all names matched baselines except home (below).
+Stop-test (bruno-home nginx stopped): wave-1 stayed up (ntfy 200, matrix
+200, livekit 200, grocy 302, readeck 303); relay class went down as
+designed (files 502, ssh 502, home 521). bruno-home nginx restarted;
+final sweep 19/19 matches baselines.
+
+* DNS changes (Cloudflare, via script token; pre-state asserted per record,
+  read back after each PUT; ttl=1/Auto and proxied flags preserved)
+aylons.com: aylons.com, faifo, files, grocy, hienanh, jupyter, knowledge,
+matrix, ntfy, sync, www (proxied) and ssh (DNS-only):
+207.211.188.207 -> 147.224.154.232.
+aylons.com.br (mirror): apex + readeck.aylons.com.br -> 147.224.154.232.
+home.aylons.com: repointed, then ROLLED BACK to 207.211.188.207 (below).
+Untouched: MX/TXT/DKIM, readeck CNAME, and the legacy DreamHost records
+ftp/mysql/ssh/www.aylons.com.br (reconciliation is a separate procedure).
+Rollback for any record: PUT the pre-state content back (snapshots in
+/var/lib/cloud-ops/plans/phase4-dns-prestate-*.json).
+
+* Deviations
+1. home.aylons.com held on bruno-home. After the repoint, HA returned
+   400 Bad Request for all Cloudflare-path requests. HA log on the Pi:
+   "Received X-Forwarded-For header from an untrusted proxy 100.80.94.13".
+   /config/configuration.yaml http.trusted_proxies lists 100.78.234.86/32
+   (bruno-home) but not b1's 100.80.94.13. An XFF header experiment on b1
+   (CF-Connecting-IP) did not fix it and was reverted. Because HA config
+   edits are Gustavo-gated, home's A record was rolled back to bruno-home
+   (verified 200/200/200 on /, /mpc/, /alexa afterwards).
+   FOLLOW-UP (needs Gustavo's OK): add "- 100.80.94.13/32" to
+   http.trusted_proxies on the HA Pi, restart HA core, then PUT
+   home.aylons.com -> 147.224.154.232 and re-verify. One-line change;
+   script phase4-dns-rollback-home.py shows the record coordinates.
+2. bruno-home's certbot.timer is still enabled: its renewals will now
+   fail validation (DNS points at b1) and a deploy hook may restart its
+   nginx. Recommend disabling certbot.timer on bruno-home during the soak
+   (not done in this run's scope).
+3. verify-boring-node.sh quirks (script bugs, not service faults): its
+   host-side SSH checks fail from bruno-home (aylons has no known_hosts
+   entry for b1's public IP); it flags matrix / (404 by design),
+   readeck 303 (its healthy login redirect) and home (400 when run from
+   bruno-home direct-to-b1, the untrusted-proxy artifact above).
+
+* Standing state after Phase 4
+- b1 is the public ingress for all names except home.aylons.com.
+- bruno-home nginx MUST stay running: it is the backend tier for the
+  relay class (files, hienanh, jupyter, knowledge, sync, ssh edge,
+  faifo, home sub-paths) and home's ingress.
+- Wave-1 services are fully independent of bruno-home.
+- Remaining migration step: shrink b1 to 1 OCPU / 4 GB (after soak).

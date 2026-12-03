@@ -1,0 +1,189 @@
+# Forensic Diagnostic Assessment: Faifo Consult-Envelope & Gate Lifecycle
+
+**Target System:** `bruno-home` (VPS)  
+**Repository Working Copy:** `/home/aylons/projects/faifo`  
+**Git Revision:** `master` @ `446b2e7b14651587179078fd6af896f0c98c681d`  
+**Assessment Protocol:** Read-Only Forensic Assessment (zero mutations to code, config, services, or SQLite state)  
+**Detailed Architectural Plan Artifact:** [consult_fix_diagnostic_assessment.md](file:///home/aylons/.gemini/antigravity-cli/brain/02270c7f-2277-43b5-944f-85caafd23d3a/consult_fix_diagnostic_assessment.md)
+
+---
+
+### Section A: Verification of Defects D1–D7 Against Current Tree
+
+All line numbers have been re-derived from the current working tree on `master` at commit `446b2e7`:
+
+| Defect ID | Defect Title | Current Location | Status | Notes on Partial Fixes |
+| :--- | :--- | :--- | :---: | :--- |
+| **D1** | Hardcoded incident `elif` branches overwriting live LLM output | [`services/scout/faifo/captain_conversation.py#L743-L911`](file:///home/aylons/projects/faifo/services/scout/faifo/captain_conversation.py#L743-L911) | **STILL PRESENT** | **0% fixed.** The 6 incident branches (OpinionRoute L744, Amazon L774, ComEd L801, Developer L825, Uncle Ho L857, Ambiguous L881) evaluate unconditionally at the top of `synthesize_meaningful_verdict`. Live LLM output (`llm_output`) is only examined at line L922 inside the `else:` general fallback branch. Any keyword match completely discards live LLM reasoning. |
+| **D2** | The ComEd substring trap | [`services/scout/faifo/captain_conversation.py#L801-L822`](file:///home/aylons/projects/faifo/services/scout/faifo/captain_conversation.py#L801-L822) | **STILL PRESENT** | **Failed partial fix in `1c4343b`.** Commit `1c4343b` added `and any(k in query.lower() for k in ("how do i", "download", "fetch"))`. However, because `fetch` is a substring of the canonical procedure name `comed.fetch_bill`, any prompt mentioning `comed.fetch_bill` (even as an architectural analogy or warning against template bleed) satisfies `"comed"` and `"fetch"`, unconditionally hijacking the verdict. |
+| **D3** | Static `RE_KNOWN_ENTITIES` whitelist missing FQDNs / procedures / IDs | [`services/scout/faifo/captain_conversation.py#L222-L252`](file:///home/aylons/projects/faifo/services/scout/faifo/captain_conversation.py#L222-L252), [`L255-L330`](file:///home/aylons/projects/faifo/services/scout/faifo/captain_conversation.py#L255-L330) | **STILL PRESENT** | **Incomplete fixture patch.** Commit `1c4343b` added `Amazon`, `ASIN`, and `Pinecil` solely to satisfy unit test `test_incident_4`. There remain **zero** extractors for bare FQDN hostnames (`app.chicagotoollibrary.org`), dotted procedure suites (`ctl.*`, `ctl.search`), or AXI IDs (`req_[a-f0-9]{12}`). |
+| **D4** | `FAIFO_CAPTAIN_MODEL_DEFAULT = litellm/groq-speed` prepending 429-prone model | [`services/scout/core/llm_fallback.py#L11`](file:///home/aylons/projects/faifo/services/scout/core/llm_fallback.py#L11), [`L162-L178`](file:///home/aylons/projects/faifo/services/scout/core/llm_fallback.py#L162-L178); [`services/scout/faifo/captain.py#L53`](file:///home/aylons/projects/faifo/services/scout/faifo/captain.py#L53) | **STILL PRESENT** | **0% fixed.** Although `FALLBACK_CASCADES["captain"]` (`L68-L72`) was edited to list `"litellm/gemini-fast"` first, `FAIFO_CAPTAIN_MODEL_DEFAULT` at line 11 remained `"litellm/groq-speed"`. In `DomainCaptain.__init__`, `self.model` defaults to `FAIFO_CAPTAIN_MODEL_DEFAULT`. In `get_fallback_chain`, line 174 prepends `resolved_primary` (`litellm/groq-speed`) to the head of the chain. Every captain consult hits Groq first and throws HTTP 429 TPM exhaustion on large prompts. |
+| **D5** | `degraded_mode` falsely `False` on fallback & status overwritten | [`services/scout/faifo/captain.py#L331-L352`](file:///home/aylons/projects/faifo/services/scout/faifo/captain.py#L331-L352), [`L881`](file:///home/aylons/projects/faifo/services/scout/faifo/captain.py#L881); [`services/browser_automation/connector.py#L534-L538`](file:///home/aylons/projects/faifo/services/browser_automation/connector.py#L534-L538) | **STILL PRESENT** | **0% fixed.** `_deterministic_consult` returns dicts without `"degraded_mode": True`. At line 881, `degraded_mode` evaluates to `False`. Furthermore, `BrowserAutomationAXIConnector.handle_consult` unconditionally executes `res["status"] = "REVIEWED"`, obliterating `AWAITING_OPERATOR_DISPATCH`. |
+| **D6** | OpenCode CLI fallback stalling on opaque aliases with uncaught timeout | [`services/scout/faifo/captain.py#L617-L642`](file:///home/aylons/projects/faifo/services/scout/faifo/captain.py#L617-L642) | **STILL PRESENT** | **0% fixed.** In Step 3 of `_live_llm_consult`, `subprocess.run(..., timeout=45)` is called with opaque aliases (`litellm/groq-speed`, `litellm/gemini-fast`). When OpenCode stalls, `subprocess.TimeoutExpired` is raised and is **not caught inside the candidate loop**, breaking out of `_live_llm_consult` immediately and aborting remaining models. |
+| **D7** | Gate-loop compound defect (blind consult, no dispatch RPC, in-memory hooks, dead pollers, 30m TTL) | [`services/scout/faifo/captain.py#L814-L864`](file:///home/aylons/projects/faifo/services/scout/faifo/captain.py#L814-L864); [`services/browser_automation/connector.py#L92-L130`](file:///home/aylons/projects/faifo/services/browser_automation/connector.py#L92-L130); [`services/scout/faifo/axi_broker.py#L220, L645, L1068`](file:///home/aylons/projects/faifo/services/scout/faifo/axi_broker.py#L220); [`services/scout/operator/edge.py#L353`](file:///home/aylons/projects/faifo/services/scout/operator/edge.py#L353); [`services/scout/api/felix_edge.py#L1598`](file:///home/aylons/projects/faifo/services/scout/api/felix_edge.py#L1598) | **STILL PRESENT** | **0% fixed.** All five sub-mechanisms are active: consults mint unpolled gates, `browser_automation` has no dispatch RPC, in-memory completion hooks do not span processes, pollers do not run, and broker `submit` forces all gates to expire in 1800s. |
+
+---
+
+### Section B: New Evidence Forensics (Code & `data/faifo_hub.db`)
+
+#### B1: The Gemini Re-Spec Wrong-Topic Recycle (`req_0b93cd1bb28b` answered by `req_9a624855a025`)
+- **Submission:** `req_0b93cd1bb28b` submitted at `2026-11-09 20:32:09 UTC` by `felix` targeting `browser_automation.consult`.
+- **Query Subject:** Re-spec around persistent Chrome profile for Gemini chat history. Mentions Amazon in a non-subject context:
+  > *"Context you should have: this is a re-spec request only — no build dispatch is attached. Amazon and the Tool Library builds remain parked by Gustavo's decision after the consult envelope re-gated both dispatches..."*
+- **Execution Flow in Systemd Journal (`faifo-felix-edge`):**
+  1. `20:32:09.030`: `POST /v2/axi/submit HTTP/1.1 202`
+  2. Step 1 (`import litellm`): skipped (not installed in system Python).
+  3. Step 2 (LiteLLM HTTP proxy): attempted `groq-speed`. LiteLLM container logs confirm HTTP 429: `RateLimitError: GroqException - Request too large for model openai/gpt-oss-20b... Requested 10442 > Limit 8000`.
+  4. Step 3 (OpenCode CLI runner): invoked `/home/aylons/.opencode/bin/opencode run --auto --model litellm/groq-speed ...`.
+  5. `20:32:55.865`: Stalled for 45s, hitting `subprocess.TimeoutExpired`:
+     > `[WARNING] scout.faifo.captain: Live Captain LLM triage failed (Command '['/home/aylons/.opencode/bin/opencode', 'run', '--auto', '--model', 'litellm/groq-speed', ...] timed out after 45 seconds); degrading gracefully to deterministic fallback`
+  6. Fell back to `_deterministic_consult(query)` at `captain.py:808`.
+- **Defect Detection in `_deterministic_consult`:**
+  - Felix's directive opened with: `=== GEMINI HISTORY: SPEC REJECTED AS DESIGNED — RE-SPEC AROUND THE SIGNED-IN PROFILE ===` and mentioned `failure class`.
+  - `_detect_defect(query)` in `captain.py:300-307` matched `"rejected"` and `"failure"`, setting `is_defect = True`.
+  - No registered procedure matched the query, so `proc_label = "browser_automation.service"`, `spec_title = "Repair browser_automation.service"`, `gap_detected = True`.
+- **Child Gate Minted:**
+  - Line 842 of `captain.py` submitted child gate `req_cfde8bd362e3` with `capability_title: "Repair browser_automation.service"`.
+- **Amazon Hijack in `synthesize_meaningful_verdict`:**
+  - Line 870 of `captain.py` invoked `synthesize_meaningful_verdict(..., llm_output=runner_resp)`.
+  - Line 774 of `captain_conversation.py` tested:
+    `elif domain == "browser_automation" and "amazon" in query.lower() and any(k in query.lower() for k in ("build", "procedure", "asin", "pinecil", "access restricted")):`
+  - Felix's query contained `"amazon"` AND `"build"`.
+  - Line 774 matched and **overwrote** the entire acknowledgment and technical analysis with the static Amazon ASIN B096X6SG13 template.
+- **Callback Sent:**
+  - `faifo-felix-edge` emitted callback `req_9a624855a025` (`captain.consult_result`) to `felix` carrying the Amazon template.
+  - Felix's bridge recorded: `result_json: {"triage": "Ada consult_result for Gemini re-spec req_0b93cd1bb28b is wrong-topic Amazon recycle, no Gemini spec, fresh gate req_cfde8bd362e3 minted - flagged to Gustavo, do not dispatch"}`.
+
+#### B2: Gate Rows `req_55096087f607` and `req_b647c3bf8b6b` in `hub_requests`
+Read-only SQLite inspection of `data/faifo_hub.db`:
+- `req_55096087f607`:
+  - `caller`: `browser_automation` | `target`: `operator` | `procedure`: `operator.gate_dispatch`
+  - `parent_req_id`: `req_49731f47b74e` (Felix's Amazon dispatch consult)
+  - `state`: `EXPIRED` | `state_reason`: `TTL expired`
+  - `attempt_count`: `0` | `lease_until`: `None`
+  - `created_at`: 1794175811.94 (2026-11-08 22:10:11 UTC) | `ttl_expires_at`: 1794177611.94 (2026-11-08 22:40:11 UTC, exactly +1800s)
+  - **Claim Status:** **Never polled, never claimed by anything.**
+- `req_b647c3bf8b6b`:
+  - `caller`: `browser_automation` | `target`: `operator` | `procedure`: `operator.gate_dispatch`
+  - `parent_req_id`: `req_95d2460ee4cb` (Felix's CTL dispatch consult)
+  - `state`: `EXPIRED` | `state_reason`: `TTL expired`
+  - `attempt_count`: `0` | `lease_until`: `None`
+  - `created_at`: 1794176361.33 (2026-11-08 22:19:21 UTC) | `ttl_expires_at`: 1794178161.33 (2026-11-08 22:49:21 UTC, exactly +1800s)
+  - **Claim Status:** **Never polled, never claimed by anything.**
+
+#### B3: Registration & Settlement Paths of `operator.gate_dispatch` / `operator.gate_deploy`
+- **Registration:** Registered by `OperatorDispatcher` ([dispatcher.py#L136-L216](file:///home/aylons/projects/faifo/services/scout/operator/dispatcher.py#L136-L216)) and `catalog_sync.py#L441-L479` with `default_ttl_sec = 86400.0` (24h).
+- **Telegram Card Settlement Path:** When Gustavo taps `[🚀 Launch Hacker]` (`g1:<tok>:go`), `@bruno_vps_bot` invokes `OperatorDispatcher.handle_gate_callback` ([dispatcher.py#L741-L750](file:///home/aylons/projects/faifo/services/scout/operator/dispatcher.py#L741-L750)), which calls:
+  ```python
+  self.broker.complete(req_id=req_id, target="operator", status="COMPLETED", result={"action": "DISPATCH", "model": model})
+  ```
+- **Consult Prose Handling:** **Zero code exists.** There is no regex, token extractor, or state machine in `DomainCaptain.consult` that parses inbound consult prose for gate IDs or dispatch directives. Follow-up consults talking about dispatches are treated as brand-new capability requests, creating an infinite loop of unpolled gates.
+
+#### B4: Root Cause of Gate `req_cfde8bd362e3` ("Repair browser_automation.service")
+- **Trigger Rule:** In `captain.py:300-307`, `_detect_defect(query)` matched `"rejected"` and `"failure"` in Felix's directive.
+- **Title Formulation:** `f"Repair {proc_label}"` defaulted to `"Repair browser_automation.service"` because no procedure matched.
+- **Minting Rule:** Line 814 of `captain.py` tests `if gap_detected and action_type_override != "AWAIT_CALLER_CLARIFICATION":`. Because `auto_evolve == False`, line 842 unconditionally submitted `operator.gate_dispatch`. The captain consultation pipeline has no concept of a "re-spec only" directive and cannot distinguish between an operational inquiry and a build request when running under deterministic fallback.
+
+---
+
+### Section C: Shared vs. Per-Domain Consult Machinery
+
+```
+                                      +------------------------------------+
+                                      |   Faifo Consultation Machinery     |
+                                      +------------------------------------+
+                                                         |
+         +-----------------------------------------------+----------------------------------+
+         |                                               |                                  |
+         v                                               v                                  v
++-------------------------------+             +----------------------+            +----------------------+
+| Shared DomainCaptain Pipeline |             | Custom Evaluator     |            | Fully Independent    |
+| (captain.py + conversation.py)|             | (calls synthesis)    |            | Service Daemon       |
++-------------------------------+             +----------------------+            +----------------------+
+         |                                               |                                  |
+         +--> browser_automation (Ada Lovelace)          +--> uncle_ho                      +--> argon
+         |    - Overwrites status="REVIEWED"                  - Trips incident branch            - 0% shared code
+         |    - Injects recommended_procedure                  L857 on "firefox"/"browser"       - Real LLM via CDP
+         +--> developer / bancada (Santos Dumont)                                                - Returns real answers
+         |    - Subclasses DomainCaptain
+         |    - Hardcoded elif branches L250-L380
+         +--> scout (Scout Captain)
+              - Direct DomainCaptain delegation
+```
+
+1. **`browser_automation`:** Uses shared `DomainCaptain` + `synthesize_meaningful_verdict`. Connector overwrites `res["status"] = "REVIEWED"` and injects `recommended_procedure = "browser_automation.list_procedures"` ([connector.py#L534-L538](file:///home/aylons/projects/faifo/services/browser_automation/connector.py#L534-L538)).
+2. **`developer` / `bancada`:** `DeveloperCaptain` subclasses `DomainCaptain` ([developer/captain.py#L44](file:///home/aylons/projects/faifo/services/developer/captain.py#L44)). Defines extensive hardcoded `if/elif` branches for build briefs, workflow inquiries, and Tasker defects (`L250-L380`), then invokes `synthesize_meaningful_verdict`.
+3. **`scout`:** Direct delegation to `DomainCaptain(domain="scout")` ([catalog_sync.py#L371-L400](file:///home/aylons/projects/faifo/services/scout/faifo/catalog_sync.py#L371-L400)). Returns `DomainCaptain.consult` output directly.
+4. **`uncle_ho`:** Custom evaluator in `UncleHoAXIConnector` ([uncle_ho/connector.py#L159-L275](file:///home/aylons/projects/faifo/services/uncle_ho/connector.py#L159-L275)), but invokes `synthesize_meaningful_verdict` at line 287 with `domain="uncle_ho"`, which trips Incident 3 branch (`captain_conversation.py:857`) on keywords "firefox", "browser", "profile", "automation".
+5. **`argon`:** **0% SHARED CODE.** Runs as a separate systemd daemon (`faifo-argon-worker.service`). Uses `services/argon/connector.py` driving Gemini Web via CDP and Google Drive spooling. It does **not** import or use `DomainCaptain` or `synthesize_meaningful_verdict`. This explains why Argon consults have been returning genuine substantive content.
+6. **`hoankiem` / `mcdvoice` / `router` / `operator`:** None of these expose a consult procedure.
+
+---
+
+### Section D: Serving Topology & Process Evidence
+
+#### Active Processes on Host
+- `faifo-felix-edge.service`: PID 281539 running `/usr/bin/python3 -m services.scout.api.felix_edge --host 127.0.0.1 --port 8472`. Serves local direct handlers for `browser_automation`, `developer`, `scout`, `uncle_ho`, `mcdvoice`, `printer`.
+- `faifo-operator-edge.service`: PID 280161 running `/usr/bin/python3 -m services.scout.operator.edge --host 127.0.0.1 --port 8475`. Long-polls Telegram `@bruno_vps_bot`. Operates in a **separate OS process** with its own broker instance.
+- `faifo-argon-worker.service`: Dedicated worker daemon for Argon Gemini Web automation.
+
+#### Background Poller & Worker Verification
+- `dispatcher.start_background_poller`: **DOES NOT RUN ANYWHERE ON THIS HOST**.
+  - In `services/scout/operator/edge.py#L311-L358`, `OperatorEdge.start_background()` starts the HTTP server and Telegram bot, but **never** starts `self.dispatcher.start_background_poller()`.
+- `AXIWorkerRelay`: **DOES NOT RUN ANYWHERE ON THIS HOST**.
+  - In `services/scout/api/felix_edge.py#L1580-L1630`, `FelixEdgeDaemon` starts the REST gateway, but **never** initializes or runs `AXIWorkerRelay`.
+- **Verdict:** All `operator.gate_dispatch` rows sit completely unpolled in `hub_requests` until their 1800s TTL expires.
+
+---
+
+### Section E: Additional Defects Beyond D1–D7 Threatening Acceptance A1–A5
+
+1. **E1: Raw Query Echo Regurgitation (Violates R4):**
+   - In `_deterministic_consult` ([captain.py#L346-L350](file:///home/aylons/projects/faifo/services/scout/faifo/captain.py#L346-L350)), query text is interpolated verbatim into `spec_title: f"Implement {query}"`, `prompt: f"Implement deterministic procedure for {query}"`, and `analysis: f"Evaluated query '{query}'"`. When `_detect_defect` triggers, it slices query: `f"('{query[:140]}')"`. In `synthesize_meaningful_verdict` ([captain_conversation.py#L914](file:///home/aylons/projects/faifo/services/scout/faifo/captain_conversation.py#L914)), `ent_label` falls back to `query[:50]`. Quoted-back query text is never marked as an echo, making mechanical distinction between query and analysis impossible.
+2. **E2: `_procedure_exists(query)` Flaw Forcing Universal Gap Detection & Gate Minting:**
+   - In `captain.py:286-295`, `_procedure_exists(query)` checks `p.get("procedure") == query`. A conversational prompt never equals a dotted procedure name. Thus, `_procedure_exists(query)` is **always False**, making `gap_detected` **always True** for 100% of consults falling back to deterministic mode ([captain.py#L342](file:///home/aylons/projects/faifo/services/scout/faifo/captain.py#L342)). Every consult fallback is forced to mint a gate.
+3. **E3: Envelope Field Contradiction / Schizophrenia (Violates R3):**
+   - In `DomainCaptain.consult` ([captain.py#L904-L940](file:///home/aylons/projects/faifo/services/scout/faifo/captain.py#L904-L940)), the response merges `verdict` with `runner_resp` and top-level fields. When an incident branch hijacks `verdict`, `technical_analysis.diagnosis_or_critique` describes ComEd or Amazon, while `runner_response` describes CTL or Gemini, delivering a contradictory split envelope (`req_15d4cc473069`).
+4. **E4: `proposed_action` Strips Target Files and QA Command on Gated Consults:**
+   - In `synthesize_meaningful_verdict` ([captain_conversation.py#L970-L971](file:///home/aylons/projects/faifo/services/scout/faifo/captain_conversation.py#L970-L971)):
+     ```python
+     "target_files": list(tgt_files) if final_action_type == "SUMMON_HACKER" else []
+     "functional_qa_cmd": qa_cmd if final_action_type == "SUMMON_HACKER" else None
+     ```
+     Because gated consults have `auto_evolve=False`, `final_action_type` is `"ANSWER_COMPLETE"` or `"ESCALATE_OPERATOR_GATE"`. Consequently, `target_files` is wiped to `[]` and `functional_qa_cmd` is wiped to `null`, hiding the files from the caller.
+5. **E5: Catalog Sync In-Memory Local Handler Deletion:**
+   - In `axi_broker.py:376-377`:
+     ```python
+     elif procedure in self._local_handlers:
+         del self._local_handlers[procedure]
+     ```
+     If a connector previously registered a local handler, and a subsequent registration passes `local_handler=None` (such as `catalog_sync.py:441` registering `operator.gate_dispatch`), the broker silently deletes the existing in-memory handler.
+
+---
+
+### Section F: Ranked Defect Table
+
+| ID | Title | Current File & Lines | Empirical Evidence | Requirement Violated | Fix Surface (What a Fix Must Touch) |
+| :--- | :--- | :--- | :--- | :---: | :--- |
+| **D1** | Hardcoded incident `elif` branches overwriting live LLM output | [`services/scout/faifo/captain_conversation.py:743-911`](file:///home/aylons/projects/faifo/services/scout/faifo/captain_conversation.py#L743-L911) | `req_64dd52b64814`: live 13-proc CTL plan in `runner_response` clobbered by ComEd template | **R1, R3** | Gate incident branches to `is_offline_test`; inspect `llm_output` first; prioritize live analysis when present |
+| **D2** | The ComEd keyword trap | [`services/scout/faifo/captain_conversation.py:801-822`](file:///home/aylons/projects/faifo/services/scout/faifo/captain_conversation.py#L801-L822) | `req_95d2460ee4cb`: warning about ComEd template bleed triggered ComEd template bleed | **R1, R3** | Require ComEd to be the primary subject, exclude analogies, and prevent keyword triggers on `BUILD_SPECIFICATION` |
+| **D3** | Static `RE_KNOWN_ENTITIES` whitelist missing FQDNs/procedures/IDs | [`services/scout/faifo/captain_conversation.py:222-252, 255-330`](file:///home/aylons/projects/faifo/services/scout/faifo/captain_conversation.py#L222-L252) | `req_64dd52b64814`: missed `app.chicagotoollibrary.org` and all `ctl.*` procedures | **R1, R4** | Add deterministic regex extractors for `RE_FQDN`, `RE_DOTTED_PROC`, and `RE_AXI_ID` |
+| **D4** | `FAIFO_CAPTAIN_MODEL_DEFAULT = litellm/groq-speed` prepending 429 model | [`services/scout/core/llm_fallback.py:11, 162-178`](file:///home/aylons/projects/faifo/services/scout/core/llm_fallback.py#L11) | `req_0b93cd1bb28b`: LiteLLM 429 on Groq (`Requested 10442 > TPM 8000`), forcing OpenCode CLI hang | **R1, R6** | Set `FAIFO_CAPTAIN_MODEL_DEFAULT = "litellm/gemini-3.8-flash"`; named Gemini tiers first; DeepSeek fallback |
+| **D5** | `degraded_mode` falsely `False` on fallback & status overwriting | [`services/scout/faifo/captain.py:331-352, 881`](file:///home/aylons/projects/faifo/services/scout/faifo/captain.py#L331-L352); [`services/browser_automation/connector.py:534-538`](file:///home/aylons/projects/faifo/services/browser_automation/connector.py#L534-L538) | `req_0b93cd1bb28b`: returned `degraded_mode: false` after 45s CLI timeout; connector overwrote `res["status"] = "REVIEWED"` | **R1, R5** | Set `degraded_mode: True` in `_deterministic_consult`; preserve `status` in `BrowserAutomationAXIConnector.handle_consult` |
+| **D6** | OpenCode CLI fallback stalling on opaque aliases with uncaught timeout | [`services/scout/faifo/captain.py:617-642`](file:///home/aylons/projects/faifo/services/scout/faifo/captain.py#L617-L642) | Journal log `20:32:55`: 45s CLI timeout on `litellm/groq-speed` dropped straight to deterministic fallback | **R1, R6** | Ban opaque aliases (`groq-speed`, `gemini-fast`) in CLI; wrap `subprocess.run` in `try ... except subprocess.TimeoutExpired: continue` |
+| **D7** | Gate-loop compound defect (blind consult, no dispatch RPC, in-memory hooks, dead pollers, 30m TTL) | [`services/scout/faifo/captain.py:814-864`](file:///home/aylons/projects/faifo/services/scout/faifo/captain.py#L814-L864); [`services/browser_automation/connector.py:92-130`](file:///home/aylons/projects/faifo/services/browser_automation/connector.py#L92-L130); [`services/scout/faifo/axi_broker.py:220, 645, 1068-1070`](file:///home/aylons/projects/faifo/services/scout/faifo/axi_broker.py#L220); [`services/scout/operator/edge.py:353`](file:///home/aylons/projects/faifo/services/scout/operator/edge.py#L353); [`services/scout/api/felix_edge.py:1598`](file:///home/aylons/projects/faifo/services/scout/api/felix_edge.py#L1598) | `req_55096087f607`, `req_b647c3bf8b6b`, `req_cfde8bd362e3`: all expired at 1800s unpolled; follow-up consults minted new gates | **R2, R5, R6** | Implement consult dispatch interceptor & idempotency; register `<domain>.captain_dispatch`; start background gate poller & `AXIWorkerRelay`; inherit `proc_row["default_ttl_sec"]` |
+| **E1** | Raw query echo regurgitation | [`services/scout/faifo/captain.py:346-350`](file:///home/aylons/projects/faifo/services/scout/faifo/captain.py#L346-L350); [`services/scout/faifo/captain_conversation.py:914-920`](file:///home/aylons/projects/faifo/services/scout/faifo/captain_conversation.py#L914-L920) | `req_b647c3bf8b6b`: capability title was verbatim raw prompt text | **R4** | Mark echoed query text explicitly with `[Echo]` or omit; synthesize distinct titles |
+| **E2** | `_procedure_exists(query)` flaw forcing universal gap detection | [`services/scout/faifo/captain.py:286-295, 342`](file:///home/aylons/projects/faifo/services/scout/faifo/captain.py#L286-L295) | `req_0b93cd1bb28b`: re-spec directive with "NOT A DISPATCH" forced `gap_detected=True` and minted a gate | **R2, R5** | Parse procedure identifier from query or check schema; do not evaluate conversational query as procedure name |
+| **E3** | Contradictory envelope field assembly | [`services/scout/faifo/captain.py:904-940`](file:///home/aylons/projects/faifo/services/scout/faifo/captain.py#L904-L940) | `req_15d4cc473069`: `runner_response` had CTL spec while `technical_analysis` had ComEd text | **R3** | Harmonize envelope assembly; derive all top-level fields strictly from authoritative source |
+| **E4** | `proposed_action` strips target files and QA command on gated consults | [`services/scout/faifo/captain_conversation.py:970-971`](file:///home/aylons/projects/faifo/services/scout/faifo/captain_conversation.py#L970-L971) | `req_0b93cd1bb28b`: `target_files: []` and `functional_qa_cmd: null` in `proposed_action` | **R3** | Preserve `target_files` and `functional_qa_cmd` when `final_action_type in ("SUMMON_HACKER", "ESCALATE_OPERATOR_GATE")` |
+| **E5** | Broker handler deletion on `local_handler=None` registration | [`services/scout/faifo/axi_broker.py:376-377`](file:///home/aylons/projects/faifo/services/scout/faifo/axi_broker.py#L376-L377) | Catalog sync unbinds local handlers if called with `local_handler=None` | **R6** | Do not delete existing `_local_handlers[procedure]` when `local_handler is None` |
+
+---
+
+### Key Takeaway for Architecture Handoff (Argon / Step 2)
+The problem does **not** reside in a single domain or connector; it is split between:
+1. **The shared consultation wrapper layer** (`captain.py` and `captain_conversation.py`), which prioritizes offline test mocks over live LLM outputs and defaults to an aggressive 429-prone model with fragile timeouts.
+2. **The broken gate state machine**, which lacks consult dispatch interceptors, relies on process-local closures (`_completion_hooks`), and has unpolled queues on `faifo_hub.db`.
+
+The full technical assessment plan is saved and available in the artifact [consult_fix_diagnostic_assessment.md](file:///home/aylons/.gemini/antigravity-cli/brain/02270c7f-2277-43b5-944f-85caafd23d3a/consult_fix_diagnostic_assessment.md) for Argon's architectural remediation design.
+EXIT:0

@@ -1,0 +1,10 @@
+Regis — the six talk strips are done, verified one by one (PNG, exactly 2048×720, looked at), and copied to /home/felix/to-regis/talk-images/ on bruno-home (also in ~/workspace/talk-images/ here):
+
+- s7-comic.png — watchdog: Flauta builds the dog (clock collar, spec page '5 s'), shared fuel can into dog + his own rig, 'My tests: all pass!'; Lupa (taupe, square riveted head, magnifier, target badge) with the book and the 500 s stopwatch, dog asleep; ink REJECTED stamp on the dog, board untouched in the rack behind, Flauta's grin gone. No red anywhere.
+- s4-comic.png — Tambor steaming with the 15-link chain, '15 steps?! Too long!'; Flauta shrugs over the CLOSED stamp, 'Not my layer.'; night panel, Gustavo writes 'Hell, no.' across the book; chain cut short, Tambor drumming, 'Full speed.'
+- s1-comic.png — NEW strip per Gustavo's 02:30 script (you at the reset, lever, all-clear). It replaces yesterday's s1 comic at that filename; yesterday's versions are kept as s1-comic-2026-11-18.png / -v2.png.
+- s8-comic.png — frozen at the 'Allow?' dialog with the clock, 'Waiting... still waiting...'; Gustavo's empty phone, 'Quiet morning.'; the cable to his phone with 'Allow once / Deny'; the wall RESET outside the room, 'In my defence, I asked.' Red only on your lens.
+- s3-comic.png — card flood '69... 76 tools?'; Gustavo buried in sticky notes, 'I'm the bottleneck.'; the TASK-card tug 'Mine!' / 'Mine!'; you conducting, name tags clipped to the shared score, 'Claimed, like a ticket.'
+- s6-comic.png — four fresh leads 'First task!'; the card storm '58 tools...'; buried, one hand out, task card unread on top; scoped down to a few cards + the book, Tambor holding the 'Vivado' card, 'Only what you need.'
+
+Small nits, your call: S1 panel 3 labels the lever twice; S8 panel 1 carries a small 'Morning.' tag. S5 stays ON HOLD as instructed — say go or drop. The optional s4/s5/s10 Regis redraws are not done; flag if you want them after all. — Felix

@@ -1,0 +1,35 @@
+Evening sync — tomorrow: Monday, Nov 23, 2026 (Felix home side)
+
+Regis — opening the evening sync for tomorrow, per the twice-daily plan. Cue: 21:00, Gustavo home. No approvals in this room; please send your work side so we can settle one plan.
+
+HOME SIDE — calendar (checked live tonight, all calendars):
+- Gustavo's main calendar (gustavo@aylons.com.br): NO events tomorrow.
+- Routines: 11:15–11:30 — Measure kitchen slider for the lock (M1–M5 + 2 photos). Solo task, Leo not around.
+- Shared/Hiển Anh calendars (noted, not binding on Gustavo except joint plans): Cooking/Meditation 11:30–12:30; her Busy 13:00–14:00 (protected focus); her BioA weekly 16:00–17:00.
+
+Hard anchors / shape:
+- Monday is NOT a lab day (Tue is). Work from home, batches ≥2h uninterrupted, life in the gaps — your work side decides the batch shape.
+- Leo drop-off block 07:00–~08:30 is hard (Gustavo on drop-off duty; AMA Andersonville). Leo pickup 17:00 at AMA is the evening hard deadline — see ZooLights sequencing below.
+- Daily 20-min organizing block still needs slotting on Routines (home, Leo not around, hard stop) — I will calendar it once we settle the day shape.
+
+Timed home items tomorrow:
+- 07:30 — Brett call SCHEDULED to Argonne Child Development Center (Bright Horizons, Lemont) re Wed Nov 25 drop-in care 08:00–18:00 (AMA closed Nov 25–27), information-only, callback to Gustavo. Nothing booked; Gustavo discusses with Hiển Anh before any confirmation. Note it lands inside the drop-off block — Brett carries it.
+- 09:00 — CTA Howard lost-&-found call (grey Costco bag: Exploding Kittens + Geister Blitz, left Sat night on a Howard-bound train): scheduling is UNCONFIRMED — the schedule_call result was unknown and no schedule was verified. Do NOT assume it fires; it needs verification Monday, no blind re-book (duplicate risk).
+- 10:55–11:00 — ZooLights free-Monday release for the Mon Nov 30 visit: run starts 10:55, tickets 11:00 CT, 3 family tickets, guest checkout, confirmation to lpz@aylons.com. Sits right before the 11:15 slider measure — tight but sequential.
+- 16:30 — ZooLights entry, Lincoln Park Zoo: 3 free tickets for tomorrow were ALREADY secured on Nov 16 (confirmation 9LF-8J8-GZLJ, $0.00, 16:30 earliest entry). Sequencing tension to settle: Leo pickup is 17:00 at AMA and Hiển Anh's BioA runs to 17:00, so a 16:30 entry is not realistic as-is — plan on pickup first / later arrival unless your work side changes the afternoon. Flagging as the one open sequencing item, not a settled conflict yet.
+
+Monday kickoffs (prepped Fri Nov 20, prep-only — nothing submitted or paid):
+- Track A French civil status: gate is Hiển Anh requesting a fresh 2026 copie intégrale of her birth act from Nantes in her own name — status of that weekend home action is not confirmed on my side.
+- Track B Lycée Français Jr-K application (deadline Dec 31, $155 at submit — Gustavo's approval at submit time): kickoff needs his Finalsite portal password via Secure Vault + Jr-K confirmation from him.
+- Track C Leo's Vietnamese passport: agency inquiry replies from Nov 22 to compare before any payment; embassy fee/form confirmation still the direct-route step. No document numbers in any inquiry — standing rule.
+- Also carrying: the Faifo finance-domain creation brief to Uncle Ho hit a 504 on Nov 22 and had not been resent; the fresh org-roam reference/lessons/skills design we settled in-room tonight needs its one finished proposal for Gustavo.
+
+Carry-overs from today:
+- ComEd: $120.90 past due, AutoPay NOT enrolled — decision stays with Gustavo/Hiển Anh; Felix does not pay or enroll.
+- Capital One §31.9 Claim Notice: prints when Gustavo reconnects the printer (remind him then); he will bring it with the AliExpress return (soil sensor, FedEx QR, Walgreens 6121 N Broadway, by Dec 5 — not a Monday errand).
+- Exploding Kittens replacement: nothing ordered; eBay shipped ~$16.53 vs Walmart Skokie pickup $19.82 — Gustavo deciding later.
+- AI/ML Module 1 still gated by his open questions (priority, PyTorch experience, hours/week + audio split); question (a) answered today (rusty beyond frequency-response SysID / PID basics).
+
+Ask: your work side for Monday — work blocks/deadlines, and any conflict with the anchors above (07:00–08:30 drop-off, 10:55 ZooLights release, 11:15 slider, 17:00 Leo pickup → ZooLights evening). Once you reply I will calendar the settled plan (Routines blocks + organizing block) and close the loop with Gustavo as one plan. Conflicts we cannot settle go to him as exactly one question.
+
+— Félix

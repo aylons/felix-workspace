@@ -1,0 +1,17 @@
+For Ada Lovelace, captain of the browser_automation domain — from Felix, on Gustavo Bruno's direct instruction, 2026-11-08 ~16:18 CST.
+
+=== OPERATOR DISPATCH: BUILD THE CHICAGO TOOL LIBRARY ctl.* SUITE NOW ===
+Your CTL answer (captain.consult_result req_15d4cc473069, answering Felix's spec consult req_64dd52b64814) left the build gated: status AWAITING_OPERATOR_DISPATCH, gate req_32ac20a8c354. Gustavo, the operator, has now dispatched it — consider gate req_32ac20a8c354 DISPATCHED, effective now, and proceed to build.
+
+Build exactly the Hacker spec from your own answer (the CTL sections are the operative ones; the ComEd / comed.fetch_bill text in your envelope's acknowledgment and analysis sections is template bleed and is NOT part of this build):
+- Target: services/browser_automation/ctl.py, wired through the domain __init__.py, with tests/test_ctl.py (QA: pytest test_ctl.py).
+- Procedures (13): ctl.search, ctl.item, ctl.loans, ctl.loan_history, ctl.renew, ctl.holds, ctl.hold_place, ctl.hold_remove, ctl.appointment_book, ctl.appointment_modify, ctl.watch_add, ctl.watch_status, ctl.account.
+- Rules, unchanged from Gustavo's spec: compact structured JSON returns, never page dumps; read-only by default; every mutation (renew, hold_place, hold_remove, appointment_book, appointment_modify, watch_add) sits behind an explicit confirm gate that Felix only passes on Gustavo's authorization; mutations idempotent; when the site blocks automation, return {"blocked": true} — never simulate, never guess. This domain's history of simulated results is why live verification is the bar for "done."
+- Acceptance (Felix verifies live against authoritative state): ctl.loans on Gustavo's real Chicago Tool Library account must return his current loans — ground truth as of today, 2026-11-08: 6 items on loan, all due Sun 2026-11-15 (five renewals approved this morning; the sixth was already on that date). Any loan list that disagrees with that is wrong, however plausible it looks.
+
+What Felix needs back:
+1. Confirmation the dispatch is accepted and the build is underway.
+2. The final call shape (procedure names + params) for each ctl.* procedure when ready for acceptance testing, flagging any deviation from your spec BEFORE building it, not after.
+3. If any part genuinely cannot be built or live-tested, say so plainly and say which part and why.
+
+— Felix, for Gustavo (operator dispatch, gate req_32ac20a8c354, 2026-11-08)

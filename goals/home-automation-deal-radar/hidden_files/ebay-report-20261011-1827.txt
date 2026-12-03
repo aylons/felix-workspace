@@ -1,0 +1,42 @@
+eBay deal-radar leg — 2026-10-11 18:27 CDT (search-index only, no item-page fetches)
+=====================================================================================
+Method: 9 browser.search queries (site:ebay.com-scoped), read-only. No eBay item-page
+probes (bot-walled/403 from this network per standing health note — item pages were not
+fetched; only search-index snapshots were used).
+
+WATCH RE-CHECKS
+---------------
+1. USS-MSV00010 (eBay item 272602802091) — 1/2" NPT auto-return NC valve
+   - No fresh index evidence this run. CARRY at last-verified $38.68 w/ Best Offer (over $35 cap).
+2. Unbranded Zigbee plug 4-pack (eBay 146261711152)
+   - RECONFIRMED dead: $54.75, OutOfStock in JSON-LD. Treat as DEAD.
+3. eletechsup ESP32-C3 combo (eBay 376537132138)
+   - RECONFIRMED: $17.53 + $9.99 SpeedPAK = $27.52 all-in (Guangzhou). Over $8 cap. No change.
+4. Atlantic Valves 1/2" SS auto-return NC (eBay 292940254723)
+   - RECONFIRMED: $74.95, free delivery, >10 available, 53 sold, Centereach NY.
+     Over $35 cap. No change.
+5. SNZB-06P (eBay 406125834553)
+   - RECONFIRMED: $17.99 + $5.00 ship = $22.99 all-in (coupon code to $16.91+$5). Over
+     $22 cap; plan superseded by Wenzhi M100 staging anyway.
+
+TARGET SWEEPS — no qualifiers
+------------------------------
+- Keen Home Smart Vent 4x10/4x12 (hard max $85): zero Keen listings; only register
+  booster fans (POWERSCALE B410 $49.99, AyA Gear $30.59) and vent covers — excluded.
+- Tuya TS0601/TS0222 0-100k lux (max $12): no Zigbee illuminance listings (LED
+  controllers, scene switches, UNI-T Bluetooth luxmeter $30.39 — Bluetooth-only excluded).
+- Zigbee DS18B20 external probe >=1m (max $10): only bare non-Zigbee probes ($2.22-$2.51).
+- Tuya TS0201 / SNZB-02D puck (target $4-7): SNZB-02DR2 $14.99+$4.99 over cap.
+- SNZB-06P / ZY-M100-S mmWave (max $22): only official-store SNZB-06P at $22.99 all-in
+  (over cap; superseded by M100 staging).
+- Power-monitoring Zigbee plugs 15A US (max $10/unit): S40 Lite Zigbee $14.99 singles
+  are on/off-only (no energy monitoring — excluded); nothing with monitoring at/below $10.
+- 1/2" NPT motorized ball valve auto-return (max $35): Atlantic Valves $74.95 only live
+  motorized match; 3-way 220VAC $31.45 (excluded); rest manual/plumbing.
+- ESP32-C3 + MAX485/SP3485 set (target $5-8): eletechsup combo $27.52 all-in; no cheaper set.
+- Zooz ZEN17 Z-Wave relay: zero ZEN17 listings in index (Ring base stations, unrelated relays).
+- Broan ERV (rotated this run): all exhaust/bath fans, no ERV/HRV units.
+
+AliExpress single probe: curl 200 shell for TS0222 candidate (item 1005008235484533),
+no price fields in HTML, no punish markers — product data still API-gated. Carry at
+last-verified values; TS0222 price + gateway/ZHA disclaimer still unverified → not reportable.

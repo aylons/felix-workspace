@@ -1,0 +1,230 @@
+START 2026-11-08 22:17:55 UTC
+### Diagnostic Assessment: Root Cause of Browser Automation AXI Consult Failures
+
+**Target System:** `bruno-home` (VPS)  
+**Investigated Incidents:**
+- `req_64dd52b64814`: Chicago Tool Library Build Request (2026-11-08 22:11:09 UTC / 16:11 CST) — returned ComEd template in ~5.5s
+- `req_b0987212158b`: Amazon Consult Resend (2026-11-08 12:54:06 UTC / 06:54 CST) — answered substantively in ~46.7s
+- `req_47fc06aa78e5`: First Amazon Consult (2026-11-08 12:40:48 UTC / 06:40 CST) — returned canned exit/strategies template
+- `req_4a5698c5d078`: Navigator Findings Consult (2026-11-05 18:49:27 UTC) — returned canned template
+
+---
+
+### A. Endpoint Process, Service, and Handler Architecture
+
+1. **Host Process and Service:**
+   - **Systemd Unit:** `faifo-felix-edge.service` (defined at [/etc/systemd/system/faifo-felix-edge.service](file:///etc/systemd/system/faifo-felix-edge.service))
+   - **Active Process:** PID 281539 running `/usr/bin/python3 -m services.scout.api.felix_edge --host 127.0.0.1 --port 8472`
+   - **Working Directory:** `/home/aylons/projects/faifo`
+   - **Git Branch / Revision:** `master` at commit `446b2e7` (merging `1c4343b` and `cc3dc34`)
+
+2. **Endpoint and Procedure Registration:**
+   - When `faifo-felix-edge` starts, [services/scout/api/felix_edge.py#L1601](file:///home/aylons/projects/faifo/services/scout/api/felix_edge.py#L1601) invokes `sync_hub_catalog(self.edge.broker)`.
+   - In [services/scout/faifo/catalog_sync.py#L64-L72](file:///home/aylons/projects/faifo/services/scout/faifo/catalog_sync.py#L64-L72):
+     ```python
+     from services.browser_automation.connector import BrowserAutomationAXIConnector
+     browser_conn = BrowserAutomationAXIConnector(broker=broker, hoankiem_store=hk_store)
+     browser_conn.register(register_local_handlers=True)
+     ```
+   - In [services/browser_automation/connector.py#L92-L110](file:///home/aylons/projects/faifo/services/browser_automation/connector.py#L92-L110):
+     - Registers endpoint `browser_automation`, display name `"Browser Automation & Stateful Web Engine"`, transport `LOCAL_DIRECT`.
+     - Registers 9 procedures, with `browser_automation.consult` mapped directly to `self.handle_consult`.
+
+3. **In-Process Request Execution:**
+   - When Felix submits an RPC via `POST http://127.0.0.1:8472/v2/axi/submit`, [services/scout/faifo/axi_broker.py#L754-L766](file:///home/aylons/projects/faifo/services/scout/faifo/axi_broker.py#L754-L766) checks `ep_status == "ONLINE"` and `execute_local == True`.
+   - It resolves the local handler in memory: `handler, is_det, is_triage = self.resolve_handler("browser_automation", "browser_automation.consult")`.
+   - The handler runs synchronously **in-process** inside `faifo-felix-edge`.
+   - [services/browser_automation/connector.py#L526-L538](file:///home/aylons/projects/faifo/services/browser_automation/connector.py#L526-L538) delegates directly to `self.captain.consult(...)`, where `self.captain` is a [`DomainCaptain`](file:///home/aylons/projects/faifo/services/scout/faifo/captain.py#L225) instance with persona `"Ada Lovelace"` and capsule directory `services/browser_automation`.
+
+---
+
+### B. Consult Request Flow and the "ComEd" Hijack
+
+The consult flow follows a 5-stage pipeline:
+
+```mermaid
+flowchart TD
+    A["Felix POST /v2/axi/submit"] --> B["FaifoAXIBroker (in-process)"]
+    B --> C["BrowserAutomationAXIConnector.handle_consult"]
+    C --> D["DomainCaptain.consult"]
+    D --> E["DomainCaptain._live_llm_consult"]
+    E -->|LiteLLM 127.0.0.1:4000| F["LLM (Gemini 3.8 Flash)"]
+    F -->|Returns 13-proc CTL spec| G["runner_resp"]
+    D -->|gap_detected=True| H["Submit operator.gate_dispatch (req_32ac20a8c354)"]
+    D --> I["synthesize_meaningful_verdict(llm_output=runner_resp)"]
+    I --> J{"Hardcoded Incident Rules"}
+    J -->|Query has 'comed' AND 'fetch'| K["OVERWRITE: ComEd canned response! (runner_resp discarded)"]
+    J -->|No hardcoded match| L["Use llm_output.analysis (else fallback)"]
+    K --> M["Return ComEd response to Felix in 5.5s"]
+```
+
+#### 1. Intent Classification:
+- Computed in [`classify_consult_intent`](file:///home/aylons/projects/faifo/services/scout/faifo/captain_conversation.py#L355-L463).
+- For the Chicago Tool Library query (`req_64dd52b64814`), `classify_consult_intent` **correctly identified** `BUILD_SPECIFICATION` because of numbered acceptance criteria `(1)` through `(6)`.
+- However, the intent classification was later **clobbered** inside `synthesize_meaningful_verdict`.
+
+#### 2. The ComEd Hijack:
+- In [services/scout/faifo/captain_conversation.py#L801-L822](file:///home/aylons/projects/faifo/services/scout/faifo/captain_conversation.py#L801-L822):
+  ```python
+  # Browser automation: ComEd bill download procedure inquiry
+  elif domain == "browser_automation" and ("comed" in query.lower() or "electricity bill" in query.lower()) and any(k in query.lower() for k in ("how do i", "download", "fetch")):
+      intent = "CAPABILITY_INQUIRY"
+      summary = (
+          f"Ada Lovelace reviewed inquiry from {caller} regarding ComEd monthly bill retrieval. "
+          f"Canonical procedural execution path identified."
+      )
+      diagnosis = (
+          "The browser_automation domain provides the canonical 'comed.fetch_bill' procedure routed over the "
+          "'us_home' Tailscale residential exit (homeassistant, 100.90.175.98). It retrieves the monthly ComEd "
+          "electricity bill behind Azure B2C login, handles driver relay verification, enforces read-only guardrails, "
+          "and archives PDF and structured telemetry to Hoàn Kiếm."
+      )
+  ```
+- **Why ComEd won:** In Felix's spec text, he wrote:
+  > *"...Faifo/AXI\*\*, the same way Felix calls `comed.fetch_bill`. Each call does the whole browser..."*
+- This single analogy contained both `"comed"` and `"fetch"`.
+- Because line 801 evaluates **before** checking whether `llm_output` succeeded or using its contents, it overrode `intent = "CAPABILITY_INQUIRY"` and substituted the ComEd summary and diagnosis.
+
+#### 3. Deterministic Template vs. LLM & `degraded_mode`:
+- In [`DomainCaptain.consult`](file:///home/aylons/projects/faifo/services/scout/faifo/captain.py#L765-L780):
+  - If offline/pytest: calls `_deterministic_consult(query)`.
+  - Otherwise: calls `_live_llm_consult(...)`. If it raises an exception, it logs a warning and falls back to `_deterministic_consult(query)`.
+- `degraded_mode` in [`DomainCaptain.consult#L880`](file:///home/aylons/projects/faifo/services/scout/faifo/captain.py#L880) is computed as:
+  ```python
+  degraded_mode = is_offline_flag or ("error" in runner_resp) or (runner_resp.get("degraded", False))
+  ```
+  `_deterministic_consult` returns `{ "gap_detected": ..., "analysis": ... }` with **no** `"error"` or `"degraded"` key. Consequently, whenever the LLM crashes or times out and falls back to `_deterministic_consult`, `degraded_mode` is erroneously returned as `False`!
+
+---
+
+### C. Comparison: Substantive Path (06:54 CST) vs. Degraded Path (16:11 CST)
+
+| Attribute | 06:54 CST / 12:54 UTC (`req_b0987212158b`) | 16:11 CST / 22:11 UTC (`req_64dd52b64814`) |
+| :--- | :--- | :--- |
+| **Request Subject** | Amazon lookup tool brief | Chicago Tool Library suite |
+| **Duration** | **46.7 seconds** (12:54:06 -> 12:54:53 UTC) | **5.5 seconds** (22:11:09 -> 22:11:14 UTC) |
+| **LLM Execution** | **FAILED / TIMED OUT (45s)** on OpenCode CLI | **SUCCEEDED** via LiteLLM HTTP Proxy |
+| **Model Called** | Stalled on `litellm/gemini-fast` inside OpenCode | Tried `groq-speed` (429), fell back to `gemini-fast` (200 OK) |
+| **Source of Analysis** | **Hardcoded test mock** in Python code | **Real LLM generation** (then discarded!) |
+| **Result Summary** | "Ada Lovelace acknowledged actionable build spec..." | "Ada Lovelace reviewed inquiry... ComEd monthly bill retrieval" |
+| **Reported Degraded Mode** | `false` (masked by defect) | `false` |
+
+#### Detailed Evidence from Logs and Databases:
+
+1. **The 06:54 CST Amazon Request (`req_b0987212158b`):**
+   - Systemd journal for `faifo-felix-edge` shows the exact failure at 12:54:53 UTC:
+     ```text
+     Nov 08 12:54:53 bruno-home python3[176119]: 2026-11-08 12:54:53,230 [WARNING] scout.faifo.captain: 
+     Live Captain LLM triage failed (Command '['/home/aylons/.opencode/bin/opencode', 'run', '--auto', 
+     '--model', 'litellm/gemini-fast', ...] timed out after 45 seconds); degrading gracefully to deterministic fallback
+     ```
+   - Because OpenCode CLI timed out after 45 seconds on `litellm/gemini-fast`, it fell back to `_deterministic_consult`.
+   - Then, inside [`synthesize_meaningful_verdict#L770-L799`](file:///home/aylons/projects/faifo/services/scout/faifo/captain_conversation.py#L770-L799), it matched:
+     ```python
+     elif domain == "browser_automation" and "amazon" in query.lower() and any(k in query.lower() for k in ("build", "procedure", "asin", "pinecil", "access restricted")):
+     ```
+   - This injected the static string authored by Gustavo in commit `1c4343b` for unit test `test_incident_4_ada_lovelace_amazon_lookup_build_brief`.
+   - **Conclusion for 06:54:** The answer was **never produced by an LLM**. It was a hardcoded mock triggered after a 45-second CLI timeout!
+
+2. **The 16:11 CST Chicago Tool Library Request (`req_64dd52b64814`):**
+   - The LiteLLM docker container logs show:
+     1. Groq (`groq-speed`) was tried first and failed with `RateLimitError 429 Too Many Requests`: `Request too large for model openai/gpt-oss-120b ... TPM Limit 8000, Requested 10355`.
+     2. `_live_llm_consult` caught the 429 as retryable and tried the next model in the cascade: `gemini-fast`.
+     3. LiteLLM routed `gemini-fast` to Google Gemini (`gemini/gemini-3.8-flash`), which returned 200 OK in ~4 seconds.
+   - The SQLite database record in `faifo_hub.db` confirms that `runner_response` in `req_64dd52b64814` contains the complete live LLM plan:
+     - `spec_title`: `"Implement Chicago Tool Library (ctl) procedures in browser_automation"`
+     - `analysis`: *"The Chicago Tool Library spec introduces a new set of deterministic, token‑minimal browser automation procedures (ctl.search, ctl.item, ctl.loans, ctl.renew, ctl.holds, ctl.hold_place, ctl.hold_remove, ctl.appointment_book, ctl.appointment_modify, ctl.watch_*, ctl.account)..."*
+     - `target_files`: `["services/browser_automation/ctl.py", "services/browser_automation/__init__.py", "services/browser_automation/tests/test_ctl.py"]`
+     - `functional_qa_cmd`: `"python3 -m pytest services/browser_automation/tests/test_ctl.py -q"`
+     - `hacker_prompt`: Detailed step-by-step implementation for all 13 functions.
+   - It even created child request `req_32ac20a8c354` (`operator.gate_dispatch`) carrying this exact plan!
+   - **Conclusion for 16:11:** The live LLM succeeded completely, but line 801 of `captain_conversation.py` discarded the LLM's work and replaced the user-facing verdict with the ComEd template.
+
+---
+
+### D. Implementation Reality of the Substantive Captain
+
+1. **Is the substantive captain actually implemented for `browser_automation`?**
+   - **YES.** The substantive architecture is fully implemented, wired, and active on this VPS.
+   - It runs inside `faifo-felix-edge` via `DomainCaptain` in [services/scout/faifo/captain.py](file:///home/aylons/projects/faifo/services/scout/faifo/captain.py).
+   - It connects to the local LiteLLM proxy at `127.0.0.1:4000`, authenticates using `/home/aylons/knowledge/litellm_opencode.key`, and correctly invokes Gemini 3.8 Flash (`gemini-fast`).
+   - The database proof is in `faifo_hub.db` (`hub_requests` table, `req_64dd52b64814` field `result_json -> runner_response`).
+
+2. **Was the "one good answer" (Amazon resend) produced by an LLM or another component?**
+   - **NO.** The Amazon response was **not** produced by an LLM, nor by Argon, nor by a Gemini web worker.
+   - It was produced by a **hardcoded mock** in [services/scout/faifo/captain_conversation.py#L770-L799](file:///home/aylons/projects/faifo/services/scout/faifo/captain_conversation.py#L770-L799).
+   - In git commit `1c4343b` (authored Sun Nov 8 12:51:30 UTC), this block was written specifically to satisfy test `test_incident_4_ada_lovelace_amazon_lookup_build_brief`:
+     ```python
+     elif domain == "browser_automation" and "amazon" in query.lower() and any(k in query.lower() for k in ("build", "procedure", "asin", "pinecil", "access restricted")):
+         intent = "BUILD_SPECIFICATION"
+         summary = (
+             f"Ada Lovelace acknowledged actionable build specification from {caller} for Amazon lookup procedure "
+             f"with structured summary output and empirical acceptance criteria (ASIN B096X6SG13)."
+         )
+         diagnosis = (
+             "Architectural assessment: Amazon blocks headless cloud automation with 'Access restricted' challenges..."
+         )
+     ```
+   - When Felix re-sent the Amazon brief at 12:54 UTC, the live LLM timed out, and this hardcoded mock caught the request and returned the mock text word-for-word.
+
+---
+
+### E. Concrete Defects Found (Ranked by Impact)
+
+#### Rank 1: Hardcoded incident `elif` branches in `synthesize_meaningful_verdict` evaluate before and overwrite `llm_output`
+- **File & Lines:** [services/scout/faifo/captain_conversation.py#L735-L845](file:///home/aylons/projects/faifo/services/scout/faifo/captain_conversation.py#L735-L845)
+- **Defect:** Five hardcoded incident branches (OpinionRoute L737, Amazon L770, ComEd L801, Developer L825, Uncle Ho L852) were created to satisfy offline pytest fixtures. Because they appear at the top of `synthesize_meaningful_verdict`, they trigger even when live production LLM output (`llm_output`) is present and substantive, wiping out the LLM's analysis and replacing it with hardcoded text.
+- **Evidence:** `req_64dd52b64814` had a valid 13-function plan in `runner_response`, but line 801 matched `"comed"` + `"fetch"` and overwrote `intent_classification`, `summary`, and `diagnosis` with ComEd text.
+
+#### Rank 2: The ComEd keyword trap in `captain_conversation.py` matches queries using ComEd as a passing analogy
+- **File & Lines:** [services/scout/faifo/captain_conversation.py#L801](file:///home/aylons/projects/faifo/services/scout/faifo/captain_conversation.py#L801)
+- **Defect:** Line 801 tests:
+  `elif domain == "browser_automation" and ("comed" in query.lower() or "electricity bill" in query.lower()) and any(k in query.lower() for k in ("how do i", "download", "fetch")):`
+  If the query mentions `comed.fetch_bill` anywhere (even once in a 1,000-word prompt as an analogy for RPC calling conventions), it unconditionally claims the inquiry is about ComEd bill retrieval.
+
+#### Rank 3: Static `RE_KNOWN_ENTITIES` whitelist causes entity extraction failure on new domains
+- **File & Lines:** [services/scout/faifo/captain_conversation.py#L222-L245](file:///home/aylons/projects/faifo/services/scout/faifo/captain_conversation.py#L222-L245)
+- **Defect:** `extract_grounded_entities` only extracts entities that appear in a hardcoded list (`"Amazon"`, `"ASIN"`, `"Pinecil"`, `"ComEd"`, etc.). It has no heuristics for general organizations, URLs, or procedure suites.
+- **Evidence:** For `req_64dd52b64814`, `referenced_entities` was extracted as `['ComEd', 'Ada Lovelace', 'Felix']`, completely missing "Chicago Tool Library", `app.chicagotoollibrary.org`, and `ctl`.
+
+#### Rank 4: `FAIFO_CAPTAIN_MODEL_DEFAULT = "litellm/groq-speed"` overrides `FALLBACK_CASCADES["captain"]` ordering
+- **File & Lines:** [services/scout/core/llm_fallback.py#L11](file:///home/aylons/projects/faifo/services/scout/core/llm_fallback.py#L11) and [services/scout/core/llm_fallback.py#L162-L175](file:///home/aylons/projects/faifo/services/scout/core/llm_fallback.py#L162-L175)
+- **Defect:** While commit `1c4343b` adjusted `FALLBACK_CASCADES["captain"]` to list `litellm/gemini-fast` first, line 11 defines `FAIFO_CAPTAIN_MODEL_DEFAULT = "litellm/groq-speed"`. In `get_fallback_chain`, the default model is prepended to the chain. Thus, `groq-speed` is always attempted first.
+- **Evidence:** LiteLLM logs show Groq failing with 429 on large prompts (`10355 tokens > 8000 TPM limit`).
+
+#### Rank 5: `degraded_mode` is falsely reported as `False` on deterministic fallback
+- **File & Lines:** [services/scout/faifo/captain.py#L880](file:///home/aylons/projects/faifo/services/scout/faifo/captain.py#L880)
+- **Defect:** When `_live_llm_consult` fails or times out, `_deterministic_consult` returns a dict without `"error": True` or `"degraded": True`. Line 880 computes `degraded_mode = is_offline_flag or ("error" in runner_resp) or (runner_resp.get("degraded", False))`, which resolves to `False`. This masks LLM outages from caller agents.
+
+#### Rank 6: OpenCode CLI fallback stalls on alias models (`gemini-fast`)
+- **File & Lines:** [services/scout/faifo/captain.py#L627-L645](file:///home/aylons/projects/faifo/services/scout/faifo/captain.py#L627-L645)
+- **Defect:** In step 3 of `_live_llm_consult`, the code invokes `/home/aylons/.opencode/bin/opencode run --auto --model litellm/gemini-fast`. As verified by Felix and confirmed in the journal logs at 12:54:53 UTC, `gemini-fast` stalls inside OpenCode, hitting the 45s subprocess timeout every time.
+
+---
+
+### F. Scope of a Fix (Options Only — No Changes Made)
+
+A complete architectural fix would touch three files and one service restart:
+
+1. **[services/scout/faifo/captain_conversation.py](file:///home/aylons/projects/faifo/services/scout/faifo/captain_conversation.py):**
+   - **Gating Hardcoded Incident Handlers:** Ensure that the hardcoded `if/elif` branches for OpinionRoute, Amazon, ComEd, Developer, and Uncle Ho run **only** when `llm_output is None` (or when explicitly running under `PYTEST_CURRENT_TEST` / `FAIFO_OFFLINE_MODE=1`).
+   - **Respecting Live LLM Output:** When `llm_output` is present and valid:
+     - Set `diagnosis = llm_output["analysis"]`.
+     - Set `summary` to reflect `llm_output.get("spec_title")` or a grounded summary of the caller's query (rather than generic boilerplate).
+     - Adopt `target_files = llm_output.get("target_files")` and `functional_qa_cmd = llm_output.get("functional_qa_cmd")`.
+   - **Refining Intent & ComEd Detection:**
+     - Preserve the `intent` computed by `classify_consult_intent` (or derived from `llm_output`) rather than overwriting it in pattern-match blocks.
+     - Eliminate the loose substring check for ComEd; require that ComEd is the primary subject of the prompt rather than a passing reference.
+   - **Entity Extraction:** Add extraction rules for URLs and domain-prefixed procedure names (`([a-z_]+)\.([a-z_]+)`), so custom domains like `ctl.*` and `app.chicagotoollibrary.org` are recognized as grounded entities.
+
+2. **[services/scout/faifo/captain.py](file:///home/aylons/projects/faifo/services/scout/faifo/captain.py):**
+   - **Accurate `degraded_mode` Propagation:** Ensure `_deterministic_consult` returns `"degraded": True`, so that whenever the LLM pipeline fails, callers receive `degraded_mode: true`.
+   - **Fast-fail on OpenCode CLI Stalls:** If OpenCode CLI is called as a fallback, ensure it does not use model aliases known to hang (`gemini-fast`), or bypass OpenCode in favor of direct LiteLLM HTTP retries.
+
+3. **[services/scout/core/llm_fallback.py](file:///home/aylons/projects/faifo/services/scout/core/llm_fallback.py):**
+   - Set `FAIFO_CAPTAIN_MODEL_DEFAULT = "litellm/gemini-fast"` (or `"litellm/gemini-3.8-flash"`) so that large captain prompts do not default to Groq and trigger 429 TPM exhaustion.
+
+4. **Service Restart:**
+   - Restart `faifo-felix-edge.service` (`systemctl restart faifo-felix-edge.service`) to load the updated modules into the in-process handler.
+AGY_FLASH_EXIT=0
+END 2026-11-08 22:27:01 UTC

@@ -1,0 +1,1 @@
+{"allowed_extensions":["muse-from-meta@firefox-port.invalid"],"description":"Muse from Meta native messaging host (Firefox registration template)","name":"com.meta.muse.endo","path":"REPLACE_WITH_PATH_TO_METAS_NATIVE_HOST_BINARY","type":"stdio"}

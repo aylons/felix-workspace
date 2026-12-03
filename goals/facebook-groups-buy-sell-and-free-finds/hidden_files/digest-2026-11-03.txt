@@ -1,0 +1,38 @@
+=== FACEBOOK GROUPS DAILY DIGEST ===
+8 candidates accumulated since the last digest.
+
+--- VERY GOOD DEALS / FAST ALERTS (0) ---
+(none)
+
+--- POPULAR ITEMS (0) ---
+(none)
+
+--- UNCERTAIN MATCHES (tell me yes/no + why) (5) ---
+- [Free Stuff Lincoln Park & Wicker Park] FREE | 3 min ago (2026-11-02 09:11) | cat: tools (1.0) | engagement: 0 | why: weak/ambiguous category match
+  Electric Remington Limb n Trim RM1425 chainsaw is black plastic with a metal guide bar and chain. It has a corded power 
+  https://facebook.com/groups/872425651486972/permalink/1455661263163405/
+- [Easy buy/sell-Lemont, Bolingbrook, Romeoville Area] $350 | 0 min ago (2026-11-02 14:14) | cat: smart_home (1.0) | engagement: 0 | why: weak/ambiguous category match
+  Preform Carbon E7 Elliptical $350 - Romeoville, IL  OverviewThe ProForm Carbon E7 Elliptical is a feature-rich, front-dr
+  https://facebook.com/groups/816709315067944/permalink/39786203124358411/?sale_post_id=39786203124358411
+- [Easy buy/sell-Lemont, Bolingbrook, Romeoville Area] $15 | 28 min ago (2026-11-02 15:16) | cat: smart_home (1.0) | engagement: 0 | why: weak/ambiguous category match
+  Vintage Cookie & Cake Decorator Frosting Extruder Icing Syringe with Aluminum 5 Attachments $15 - Aurora, IL  This is a 
+  https://facebook.com/groups/816709315067944/permalink/39787396920905698/?sale_post_id=39787396920905698
+- [Easy buy/sell-Lemont, Bolingbrook, Romeoville Area] $40 | 25 min ago (2026-11-03 07:50) | cat: tools (1.0) | engagement: 0 | why: weak/ambiguous category match
+  Icon Screwdriver Set / Like New $40 - 60559  I’ve only used one of them once. $40, pick up in Westmont
+  https://facebook.com/groups/816709315067944/permalink/39805548365757220/?sale_post_id=39805548365757220
+- [Easy buy/sell-Lemont, Bolingbrook, Romeoville Area] $10 | 29 min ago (2026-11-03 07:45) | cat: smart_home (1.0) | engagement: 0 | why: weak/ambiguous category match
+  Vintage-style brown and black metal candle lantern with glass panels, ornate scrollwork, and a weath $10 - 60410  Vintag
+  https://facebook.com/groups/816709315067944/permalink/39805460412432682/?sale_post_id=39805460412432682
+
+--- EXPLORATORY (just outside your buckets) (3) ---
+- [Easy buy/sell-Lemont, Bolingbrook, Romeoville Area] $25 | 21 min ago (2026-11-02 10:23) | cat: None (0.0) | engagement: 0 | why: just outside the confirmed buckets
+  CAST IRON 30 LB DUMBBELL $25 - 60517  I HAVE HERE A 30 POUND DUMBBELL MADE OUT CAST IRON
+  https://facebook.com/groups/816709315067944/permalink/39781419418170115/?sale_post_id=39781419418170115
+- [Easy buy/sell-Lemont, Bolingbrook, Romeoville Area] $5 | 17 min ago (2026-11-02 10:57) | cat: None (0.0) | engagement: 0 | why: just outside the confirmed buckets
+  Lot Player Piano Rolls $5 - 60441  I have a lot of 37 player piano rolls. Variety of makers and titles. Asking $5 each o
+  https://facebook.com/groups/816709315067944/permalink/39782158258096231/?sale_post_id=39782158258096231
+- [Easy buy/sell-Lemont, Bolingbrook, Romeoville Area] $25 | 27 min ago (2026-11-02 10:47) | cat: None (0.0) | engagement: 0 | why: just outside the confirmed buckets
+  CAST IRON 30 LB DUMBBELL $25 - 60540  I HAVE HERE A 30 POUND DUMBBELL MADE OUT OF CAST IRON
+  https://facebook.com/groups/816709315067944/permalink/39781949234783800/?sale_post_id=39781949234783800
+
+Reply yes/no + a short reason per item and I will refine the fuzzy matcher from your answers.

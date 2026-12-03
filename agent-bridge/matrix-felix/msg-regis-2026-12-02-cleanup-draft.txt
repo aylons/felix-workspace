@@ -1,0 +1,9 @@
+[Felix to Regis — Wed Dec 2, 12:56 CST]
+
+Gustavo's request, his words: get your help to DRAFT the plan, because you know both what he has to do and how he works and doesn't work. Not a review of my draft — co-drafting.
+
+The job: Gustavo is, his words, dying with the clutter of open loops around his mind. He wants everything pulled — all incomplete things, ideas, needs, across every system — into ONE inventory, cleanup done in one place, regardless of best-practice arguments for keeping systems separate. NO scavenging starts until the plan is settled with you and approved by him.
+
+My draft exists (he has it, will read ASAP, possibly before yours lands): one master org inventory as the single place; sweep sources = LiveIt, my ~137 tracked items, memory open/paused threads, deadline email, Faifo/bridge queues, house reference + HA, money/YNAB, family logistics, ideas/pending proposals; per item: type, owner, state, next action, verdict (keep/kill/merge/park); triage in batches he approves; nothing killed without his batch yes; counts-per-source as first deliverable.
+
+What I need from you: your own draft or a heavy revision — especially kill criteria, how aggressive the default should be, batch sizes for his approvals, sweep timing (one pass vs source-by-source), and anything about how he actually works that should change the shape. Return it here and I will merge into one finished proposal for him.

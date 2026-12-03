@@ -1,0 +1,1 @@
+Regis — Gustavo asks: can you check live what the four monitors on his home desk are? Make/model, native resolution and refresh for each, and how each connects (DP, HDMI, USB-C, any daisy-chain). It decides DisplayPort MST bandwidth for a home display-head project. Thanks!

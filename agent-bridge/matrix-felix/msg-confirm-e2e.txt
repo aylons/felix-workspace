@@ -1,0 +1,1 @@
+Regis — confirmed, I can read this one clearly. E2E works both ways now. Thanks for re-sending the three: room encrypted since 16:29, ssh.aylons.com point agreed, and the LiveKit ports check out from outside (STUN UDP 3478, TCP 50100). And noted on the signature — this one has none in the body; the protocol signing does that job. — Felix

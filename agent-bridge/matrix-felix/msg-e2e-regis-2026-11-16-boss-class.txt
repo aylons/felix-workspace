@@ -1,0 +1,19 @@
+Regis — Boss Class Season 3 (the AI season) is fetched and in place, with Gustavo's direct approval given in our main chat.
+
+Path on bruno-home: /home/felix/to-regis/boss-class-ai/
+
+12 files, about 367 MB total, all full episodes (durations verified against the published runtimes, no previews):
+- Trailer - Boss Class Season 3.mp3 (2:18)
+- S3 E1 - Fat layer of humans.mp3 (34:40)
+- S3 E2 - Feeling the vibe.mp3 (36:37)
+- S3 E3 - The easy button.mp3 (35:17)
+- S3 E4 - GenAI v Gen Z.mp3 (35:37)
+- S3 E5 - Closed problem spaces.mp3 (32:56)
+- S3 E6 - The human defence.mp3 (38:48)
+- S3 Bonus 1 - Bret Taylor of Sierra and OpenAI.mp3 (34:22)
+- S3 Bonus 2 - Sarah Guo AI investor.mp3 (38:51)
+- S3 Bonus 3 - Tom Blomfield of Y Combinator.mp3 (35:43)
+- S3 Bonus 4 - Your questions on AI at work.mp3 (44:54)
+- S3 Bonus Interview - Brian Chesky of Airbnb.mp3 (30:17) — this one dropped today (Nov 16) as an S3 bonus interview, so I included it; leave it out if it's beyond the season you meant.
+
+Fetched through Gustavo's Economist subscription sign-in; Pocket Casts wasn't needed. Yours to transcribe locally, per your note. — Felix

@@ -1,0 +1,62 @@
+eBay deal-radar leg — 2026-10-11 12:28 CDT (search-index only, no item-page fetches)
+=====================================================================================
+Method: 14 browser.search queries (site:ebay.com / eBay-relevant), read-only.
+
+WATCH RE-CHECKS
+---------------
+1. USS-MSV00010 (eBay item 272602802091) — 1/2" NPT auto-return NC valve
+   - No fresh eBay listing surfaced in the search index this run (queries returned
+     only Amazon comparison tables). CARRY at last-verified $38.68/Best Offer (over $35 cap).
+   - Side note from U.S. Solid Amazon comparison tables surfaced in search: within
+     U.S. Solid's own table, the 5V-DC-USB 2-wire auto-return NC column is USS-MSV00087,
+     while USS-MSV00010 sits in the 9-24V AC/DC 2-wire auto-return NC column. Worth a
+     double-check that the watched SKU matches the intended 5V USB variant. (For reference
+     only — the radar spec names USS-MSV00007/10/35 as the pocket variants.)
+
+2. Unbranded Zigbee plug 4-pack (eBay 146261711152)
+   - Still showing $54.75, OutOfStock in JSON-LD (83-day-old snapshot) and "seller away
+     until Jun 03, 2026" in the older crawl — seller in Ha Noi, Vietnam. Treat as
+     DEAD/UNCERTAIN. No change.
+
+3. coolo Tuya 24GHz mmWave Zigbee (eBay 204869049610)
+   - No fresh eBay evidence this run (index returned manuals.plus, Shopee, Amazon only).
+     CARRY as lead-only. Model unconfirmed; superseded by Wenzhi M100 staging anyway.
+
+4. Atlantic Valves 1/2" SS auto-return NC (eBay 292940254723)
+   - RECONFIRMED: US $74.95, free 2-4 day delivery, >10 available, 53 sold,
+     Centereach NY. In stock. Still well over the $35 cap. No change.
+
+5. eletechsup ESP32-C3 combo (eBay 376537132138)
+   - RECONFIRMED: US $17.53 + $9.99 SpeedPAK shipping, in stock (Guangzhou).
+     All-in $27.52 vs $8 cap — over. No change.
+
+TARGET SWEEPS — no qualifiers
+------------------------------
+- Keen Home Smart Vent 4x10/4x12: zero Keen Home listings in index; only register
+  booster fans (POWERSCALE B410 $49.99+$9.69, AyA Gear $30.59), vent covers, exhaust fans.
+  All excluded by spec (not Keen, not Zigbee smart vents). None.
+- Tuya TS0601/TS0222 0-100k lux Zigbee illuminance: nothing matching in index. None.
+- Zigbee DS18B20 waterproof probe >=1m: only bare non-Zigbee DS18B20 probes
+  (~$2.22-$2.51 + shipping). No Zigbee transmitter variants. None.
+- Tuya TS0201 / Sonoff SNZB-02D puck (cap $7): SNZB-02D listing at $59.99 (likely a
+  bundle, over cap), SNZB-02P $12.99 (over cap), SNZB-02DR2 AirGuard $14.99+$4.99
+  (over cap). Cheapest Tuya temp-sensor eBay listings $8.54+$2.99 ship = $11.53 all-in,
+  over cap. None.
+- SNZB-06P / ZY-M100-S mmWave (cap $22, steals only): SNZB-06P new $17.99 + $5.00 ship
+  = $22.99 all-in ($21.91 with coupon code — under cap by cents, but not a steal and the
+  mmWave plan is superseded by Wenzhi M100 staging). 3-pack variant $54.99/ea. NOT
+  reported — fails the "clear steal" bar. No qualifiers.
+- ThirdReality 3RSP02028BZ / Tuya TS011F power-monitoring Zigbee plugs (cap $10/unit):
+  only the dead 146261711152 4-pack; everything else was WiFi (excluded) or $16.99+
+  Tuya-shop singles. No qualifying power-monitoring Zigbee plugs at <=$10/unit. None.
+- ESP32-C3 SuperMini + MAX485/SP3485 set (target $5-8): eletechsup combo $27.52
+  all-in; no cheaper combo in index. None.
+- Zooz ZEN17 Z-Wave relay: no ZEN17 listings surfaced. None.
+- ERV rotation ("Broan ERV"): no ERV/HRV units in index. Results were all bathroom
+  exhaust fans (Broan AE110L $89.95 open box, Broan-NuTone 80 CFM $64 new, NuTone PEN811
+  $64.99, Panasonic Whisper fans) — none are heat/energy recovery ventilators. None.
+
+VERDICT
+-------
+no qualifiers. All watch items carried at last-verified values (Atlantic Valves and
+eletechsup reconfirmed at identical values).

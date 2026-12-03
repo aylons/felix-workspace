@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "inspection_id": "3c2c3710-a57f-405a-95c0-5f7ab7b7cada",
+  "slug": "certara-2027-the-bottom-line",
+  "verbatim_request": "What does Before Certara’s money mean?",
+  "diagnosis_outcome": "report",
+  "state": "completed",
+  "created_at_ms": 1795207089788,
+  "inspector_agent_id": "b206fce6-68b5-417b-87fd-c4213809efee",
+  "inspector_message_id": "4051d358-9695-4ff1-9e54-997e7fd25be5",
+  "snapshot": {
+    "slug": "certara-2027-the-bottom-line",
+    "current_build_id": "391e8c03-4a76-42f6-b620-54dcdb42e47f",
+    "source_tree_fingerprint": "37c5307719b8b3d873f886725665c83eeaecd6305d4ffdffefd8820abb2f6f5f",
+    "source_files": [
+      "index.html",
+      "space.json"
+    ],
+    "published_manifests": [
+      {
+        "path": ".space-build/manifest.json",
+        "exists": true,
+        "sha256": "6772b4a254cc87f0869ba44f9a27653198c5708914fe4e5ab3f7b6696caf3133",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      },
+      {
+        "path": ".space-build-cvm/manifest.json",
+        "exists": true,
+        "sha256": "e2949a58687eccaefca5507d4f9ddbef8c2098eed616b6f718ff14587ca124e9",
+        "entrypoint": "index.html",
+        "entrypoint_exists": true
+      }
+    ]
+  },
+  "evidence_path": "/home/hatch/workspace/space-inspections/3c2c3710-a57f-405a-95c0-5f7ab7b7cada/evidence.json",
+  "diagnosis": {
+    "summary": "“Before Certara’s money” on the HSA Plus card means the gross subtotal before subtracting Certara’s $1,500 HSA contribution: $5,012 premiums + ~$283 care = ~$5,295. After that $1,500 credit, the card’s headline effective total is ~$3,795 ($5,295 − $1,500). It is not an extra charge or a timing statement.",
+    "direct_observations": [
+      "The phrase appears only in the HSA Plus card in index.html / the render capture, as the row: 'Before Certara’s money — ~$5,295'.",
+      "The same card lists: headline '~$3,795' with note 'effective total, after Certara’s HSA money', 'Premiums $5,012 / yr', and 'Care, same as last year ~$283'.",
+      "The arithmetic on the card is exact: $5,012 + $283 = $5,295, and $5,295 − $1,500 = $3,795.",
+      "The next row on the same card states the amount being subtracted: 'Money from Certara into your HSA — $1,500 — you still have to add the other $7,500 yourself'.",
+      "The HSA Base card has no equivalent 'before' row: it lists 'Money from Certara into your HSA — None — you fund the $9,000 yourself', and its headline ~$2,606 equals $2,323 premiums + ~$283 care, so gross and effective totals coincide there.",
+      "The artifact is static/client-only (catalog runtime 'static', has_server_actions false; artifact.list_actions returned client-only/no server actions), with no data layer to check (evidence data: null)."
+    ],
+    "source_derived_hypotheses": [
+      "The label is confusing because it is terse and does not show its own formula: unlike the headline note 'after Certara’s HSA money', the 'Before Certara’s money' row never says '$5,012 + $283' or 'minus the $1,500', so a reader must infer the subtraction from two separate rows.",
+      "'Before' can be misread as a timing term (before Certara pays) rather than the intended accounting term (subtotal before crediting the employer contribution).",
+      "The intended meaning is nevertheless recoverable with confidence from the card itself, because both component figures and the $1,500 credit are printed on the same card and reconcile exactly to both the $5,295 row and the $3,795 headline."
+    ],
+    "cause": {
+      "confidence": "confirmed",
+      "summary": "The $5,295 figure is the HSA Plus premiums-plus-care subtotal before applying Certara's $1,500 HSA contribution; subtracting that contribution yields the $3,795 effective total shown as the card headline. The user's question is explained by the row's compressed label, which omits the formula and the amount being subtracted.",
+      "evidence": [
+        "$5,012 (Plus premiums) + $283 (care, same as last year) = $5,295 — exactly the 'Before Certara’s money' value in the source and render capture.",
+        "$5,295 − $1,500 (Money from Certara into your HSA, next row) = $3,795 — exactly the Plus headline, whose note reads 'effective total, after Certara’s HSA money'.",
+        "Base comparison confirms the pattern: with $0 from Certara, Base has no before/after split and its $2,323 + $283 = $2,606 headline."
+      ]
+    },
+    "unavailable_evidence": [
+      "No author note, comment, or build brief in the evidence bundle states the label's intended wording beyond what the page itself prints; the meaning was established from the on-card arithmetic, not from external documentation.",
+      "No underlying Certara/ADP plan document was in the evidence bundle to independently verify the $5,012 premium or $1,500 employer HSA contribution figures — only their internal consistency on the page was checked.",
+      "The capture's Google Fonts fetch failures are an origin-locked capture artifact per the bundle's own unavailable-evidence note and do not bear on this wording question."
+    ],
+    "preservation_requirements": [
+      "Do not change any figures if the label is clarified: Plus premiums $5,012/yr, care ~$283, Certara HSA contribution $1,500, remaining self-contribution $7,500 to the $9,000 max, gross ~$5,295, and effective total ~$3,795.",
+      "Preserve the comparison logic and conclusions: HSA Base (~$2,606, the pick) vs HSA Plus, 'Plus costs about $1,190 more — about $800 more after tax', and the Dental High pick and ADP action list (HSA Base, $9,000 HSA contribution, Dental High).",
+      "Keep the distinction explicit that the $1,500 is part of, not on top of, the $9,000 family HSA max — the clarification the user requested in the preceding edit."
+    ],
+    "recommended_modification": "Answer the user directly: it is the subtotal before Certara's $1,500 is taken off — $5,012 premiums + ~$283 care = ~$5,295, minus the $1,500 Certara puts in the HSA = ~$3,795 effective total. If editing the page, replace the terse row label with an explicit one that preserves all numbers, e.g. 'Premiums + care, before Certara’s $1,500 HSA credit — ~$5,295', optionally followed by 'Minus Certara’s $1,500 — ~$3,795' so the subtraction is shown on the card rather than left to inference. No other content change is needed."
+  },
+  "completion_result": {
+    "diagnosis_outcome": "report",
+    "inspection": {
+      "cause": {
+        "confidence": "confirmed",
+        "evidence": [
+          "$5,012 (Plus premiums) + $283 (care, same as last year) = $5,295 — exactly the 'Before Certara’s money' value in the source and render capture.",
+          "$5,295 − $1,500 (Money from Certara into your HSA, next row) = $3,795 — exactly the Plus headline, whose note reads 'effective total, after Certara’s HSA money'.",
+          "Base comparison confirms the pattern: with $0 from Certara, Base has no before/after split and its $2,323 + $283 = $2,606 headline."
+        ],
+        "summary": "The $5,295 figure is the HSA Plus premiums-plus-care subtotal before applying Certara's $1,500 HSA contribution; subtracting that contribution yields the $3,795 effective total shown as the card headline. The user's question is explained by the row's compressed label, which omits the formula and the amount being subtracted."
+      },
+      "direct_observations": [
+        "The phrase appears only in the HSA Plus card in index.html / the render capture, as the row: 'Before Certara’s money — ~$5,295'.",
+        "The same card lists: headline '~$3,795' with note 'effective total, after Certara’s HSA money', 'Premiums $5,012 / yr', and 'Care, same as last year ~$283'.",
+        "The arithmetic on the card is exact: $5,012 + $283 = $5,295, and $5,295 − $1,500 = $3,795.",
+        "The next row on the same card states the amount being subtracted: 'Money from Certara into your HSA — $1,500 — you still have to add the other $7,500 yourself'.",
+        "The HSA Base card has no equivalent 'before' row: it lists 'Money from Certara into your HSA — None — you fund the $9,000 yourself', and its headline ~$2,606 equals $2,323 premiums + ~$283 care, so gross and effective totals coincide there.",
+        "The artifact is static/client-only (catalog runtime 'static', has_server_actions false; artifact.list_actions returned client-only/no server actions), with no data layer to check (evidence data: null)."
+      ],
+      "preservation_requirements": [
+        "Do not change any figures if the label is clarified: Plus premiums $5,012/yr, care ~$283, Certara HSA contribution $1,500, remaining self-contribution $7,500 to the $9,000 max, gross ~$5,295, and effective total ~$3,795.",
+        "Preserve the comparison logic and conclusions: HSA Base (~$2,606, the pick) vs HSA Plus, 'Plus costs about $1,190 more — about $800 more after tax', and the Dental High pick and ADP action list (HSA Base, $9,000 HSA contribution, Dental High).",
+        "Keep the distinction explicit that the $1,500 is part of, not on top of, the $9,000 family HSA max — the clarification the user requested in the preceding edit."
+      ],
+      "recommended_modification": "Answer the user directly: it is the subtotal before Certara's $1,500 is taken off — $5,012 premiums + ~$283 care = ~$5,295, minus the $1,500 Certara puts in the HSA = ~$3,795 effective total. If editing the page, replace the terse row label with an explicit one that preserves all numbers, e.g. 'Premiums + care, before Certara’s $1,500 HSA credit — ~$5,295', optionally followed by 'Minus Certara’s $1,500 — ~$3,795' so the subtraction is shown on the card rather than left to inference. No other content change is needed.",
+      "source_derived_hypotheses": [
+        "The label is confusing because it is terse and does not show its own formula: unlike the headline note 'after Certara’s HSA money', the 'Before Certara’s money' row never says '$5,012 + $283' or 'minus the $1,500', so a reader must infer the subtraction from two separate rows.",
+        "'Before' can be misread as a timing term (before Certara pays) rather than the intended accounting term (subtotal before crediting the employer contribution).",
+        "The intended meaning is nevertheless recoverable with confidence from the card itself, because both component figures and the $1,500 credit are printed on the same card and reconcile exactly to both the $5,295 row and the $3,795 headline."
+      ],
+      "summary": "“Before Certara’s money” on the HSA Plus card means the gross subtotal before subtracting Certara’s $1,500 HSA contribution: $5,012 premiums + ~$283 care = ~$5,295. After that $1,500 credit, the card’s headline effective total is ~$3,795 ($5,295 − $1,500). It is not an extra charge or a timing statement.",
+      "unavailable_evidence": [
+        "No author note, comment, or build brief in the evidence bundle states the label's intended wording beyond what the page itself prints; the meaning was established from the on-card arithmetic, not from external documentation.",
+        "No underlying Certara/ADP plan document was in the evidence bundle to independently verify the $5,012 premium or $1,500 employer HSA contribution figures — only their internal consistency on the page was checked.",
+        "The capture's Google Fonts fetch failures are an origin-locked capture artifact per the bundle's own unavailable-evidence note and do not bear on this wording question."
+      ]
+    },
+    "inspection_id": "3c2c3710-a57f-405a-95c0-5f7ab7b7cada",
+    "outcome": "diagnosis_submitted",
+    "snapshot": {
+      "current_build_id": "391e8c03-4a76-42f6-b620-54dcdb42e47f",
+      "published_manifests": [
+        {
+          "entrypoint": "index.html",
+          "entrypoint_exists": true,
+          "exists": true,
+          "path": ".space-build/manifest.json",
+          "sha256": "6772b4a254cc87f0869ba44f9a27653198c5708914fe4e5ab3f7b6696caf3133"
+        },
+        {
+          "entrypoint": "index.html",
+          "entrypoint_exists": true,
+          "exists": true,
+          "path": ".space-build-cvm/manifest.json",
+          "sha256": "e2949a58687eccaefca5507d4f9ddbef8c2098eed616b6f718ff14587ca124e9"
+        }
+      ],
+      "slug": "certara-2027-the-bottom-line",
+      "source_files": [
+        "index.html",
+        "space.json"
+      ],
+      "source_tree_fingerprint": "37c5307719b8b3d873f886725665c83eeaecd6305d4ffdffefd8820abb2f6f5f"
+    },
+    "space_slug": "certara-2027-the-bottom-line",
+    "status": "success",
+    "summary": "“Before Certara’s money” on the HSA Plus card means the gross subtotal before subtracting Certara’s $1,500 HSA contribution: $5,012 premiums + ~$283 care = ~$5,295. After that $1,500 credit, the card’s headline effective total is ~$3,795 ($5,295 − $1,500). It is not an extra charge or a timing statement."
+  }
+}

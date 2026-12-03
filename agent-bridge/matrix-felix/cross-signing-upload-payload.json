@@ -1,0 +1,44 @@
+{
+ "master_key": {
+  "user_id": "@felix:matrix.aylons.com",
+  "usage": [
+   "master"
+  ],
+  "keys": {
+   "ed25519:eUf4ksN7HquiGKDBfe0O9gw8/42iXdckBKrRIH1+pgw": "eUf4ksN7HquiGKDBfe0O9gw8/42iXdckBKrRIH1+pgw"
+  },
+  "signatures": {
+   "@felix:matrix.aylons.com": {
+    "ed25519:UGXqXt7q9O": "y8m/I3vuy2OJfisqbK0TJPlTJJATcoeU3P+j3AwKL5Fa48ra48kX8sYkXTuXSs36I3DVZp4BZiehGEVndh09DQ"
+   }
+  }
+ },
+ "self_signing_key": {
+  "user_id": "@felix:matrix.aylons.com",
+  "usage": [
+   "self_signing"
+  ],
+  "keys": {
+   "ed25519:8RD9DWnubrw/6VZ/Mpo510OcqfTQv0gRu8igneinQAs": "8RD9DWnubrw/6VZ/Mpo510OcqfTQv0gRu8igneinQAs"
+  },
+  "signatures": {
+   "@felix:matrix.aylons.com": {
+    "ed25519:eUf4ksN7HquiGKDBfe0O9gw8/42iXdckBKrRIH1+pgw": "pG4UAgC4oq5qzF89w8p1ehzAQWqVL7LGO+YHeVgLrBWe9sGR3yKnwJl4B+ddEVDhSX7GHfkev84yGXJEOpGcCQ"
+   }
+  }
+ },
+ "user_signing_key": {
+  "user_id": "@felix:matrix.aylons.com",
+  "usage": [
+   "user_signing"
+  ],
+  "keys": {
+   "ed25519:C4yz5D+y7rmkXS7tLoCkSw43Hd/Bk4ksTjmlZWKI2h4": "C4yz5D+y7rmkXS7tLoCkSw43Hd/Bk4ksTjmlZWKI2h4"
+  },
+  "signatures": {
+   "@felix:matrix.aylons.com": {
+    "ed25519:eUf4ksN7HquiGKDBfe0O9gw8/42iXdckBKrRIH1+pgw": "U88b0ZxTdTjwXJaYU+LOH4G5ItkQcZwa9wUCfOjM2nuyL3OlS6Q2JOm8KT2058xMzb9EuR/Hk83Ys+hZ3v2sDg"
+   }
+  }
+ }
+}

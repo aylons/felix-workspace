@@ -1,0 +1,23 @@
+eBay leg — 2026-10-13 00:27 CDT run (web-search index only; item pages 403/bot-walled from VM)
+13 queries: 6 watch re-checks + 6 target sweeps + ERV rotation 'Fantech ERV'. No new qualifiers.
+
+Watch:
+- MSV00010 (272602802091): ABSENT from index this run (carried ~69th run). Carry $38.68/Best Offer (over cap, moot — valve bought direct).
+- eletechsup ESP32-C3 RS485 combo (376537132138): live, unchanged — $17.53+$9.99=$27.52 all-in, 9 avail / 2 sold. Over $8 cap.
+- Atlantic SS 1/2" auto-return NC valve (292940254723): live, unchanged — $74.95 free 2–4d ship, 53 sold, 10+ avail. Over $35 cap.
+- Plug 4-pack (146261711152): still DEAD — JSON-LD OutOfStock at $54.75. No revival.
+- coolo Tuya 24GHz mmWave (204869049610): still absent from index; only Amazon/WiFi models surfaced. Lead only.
+- HSH-Flo 1/2" NPT brass valve (121822478154): live, unchanged — $23.99 free SpeedPAK, "Last one", 182 sold, seller control-valve top-rated ~3,533. Near-miss UNCHANGED: picclick mirror confirms CR-04 = auto-return-on-power-off + true NPT, but lead-free status unverifiable (brass body likely contains lead). Near-miss, scout verification job pending.
+
+Sweeps:
+- Keen vents: no buyable eBay listings (only SmartThings forum threads, consumerreports CES2015 article, a stale OfferUp NC listing for 6x10 — wrong size anyway).
+- TS0601/TS0222 0-100k lux: no buyable eBay listings in index (only Z2M device docs; accio.com B2B MOQ pages).
+- Zigbee DS18B20 probes: raw 1-Wire probes only, non-Zigbee — no qualifiers.
+- ThirdReality 3RSP02028BZ: no buyable eBay qualifiers (snapklik 4-pack $59.98 ~$15/plug, over cap).
+- SNZB-06P (plan superseded): price state logged — 406125834553 $17.99+$5.00=~$22.99 delivered (~$16.91 w/ coupon), 87 avail/86 sold, Whippany NJ; 3-pack 296606508772 $54.99 free ship; bulk tier "buy 4+ for $50.59 each" on the 1/3-pack listing.
+- ESP32-C3 + RS485 set ≤$8: no buyable qualifiers; only eletechsup watch item at $27.52.
+
+ERV rotation ('Fantech ERV'): no buyable qualifiers — one ended single-room wall unit $379.99+$189.99 ship (ended Sep 18, over reference anyway); retail VER100 discontinued (Apr 2 2026), HERO/FIT residential units far over reference.
+Passive radar: nothing.
+
+LANDSCAPE (cheapest live seen regardless of cap): SNZB-06P single $17.99+$5 / 3-pack $54.99 free ship — cheapest presence on eBay index. Raw DS18B20 1m waterproof probes ~$2.22 free postage — non-Zigbee, never counts.

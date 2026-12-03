@@ -1,0 +1,6 @@
+# Sensitive-set boundary (Gustavo's decision, 2026-12-03):
+# git-crypt is NOT used in this repository. The sensitive document sets
+# enumerated in agent-bridge/sync-workspace-git.sh (SENSITIVE_PATHS) are
+# ordinary tracked paths here and in the bruno-home repos — plaintext on
+# Gustavo's own hardware only — and are EXCLUDED from the GitHub mirror.
+# Credential files are never tracked anywhere (see .gitignore).

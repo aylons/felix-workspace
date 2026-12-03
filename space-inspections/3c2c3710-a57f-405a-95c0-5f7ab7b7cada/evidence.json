@@ -1,0 +1,417 @@
+{
+  "artifact_files": [
+    {
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/.harness/icon_pool_selection.json",
+      "size_bytes": 292
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/.harness/last_audit.json",
+      "size_bytes": 168
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/.harness/last_build.json",
+      "size_bytes": 49
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/.harness/probe-ui/session.json",
+      "size_bytes": 375
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/.harness/probe-ui/summary.json",
+      "size_bytes": 280
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/.space-build-cvm/index.html",
+      "size_bytes": 69614
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/.space-build-cvm/manifest.json",
+      "size_bytes": 289
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/.space-build/index.html",
+      "size_bytes": 18147
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/.space-build/manifest.json",
+      "size_bytes": 223
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/audits/2026-11-19T16-28-56Z-797721237/document-text.txt",
+      "size_bytes": 2452
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/audits/2026-11-19T16-28-56Z-797721237/probe-network.json",
+      "size_bytes": 278
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/audits/2026-11-19T16-28-56Z-797721237/report.json",
+      "size_bytes": 7957
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/audits/2026-11-19T16-28-56Z-797721237/screenshot-full.png",
+      "size_bytes": 331465
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/audits/2026-11-19T16-28-56Z-797721237/screenshot-mobile.png",
+      "size_bytes": 245669
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/audits/2026-11-19T16-28-56Z-797721237/screenshot.png",
+      "size_bytes": 89458
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/audits/2026-11-19T16-48-04Z-333970798/document-text.txt",
+      "size_bytes": 2596
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/audits/2026-11-19T16-48-04Z-333970798/probe-network.json",
+      "size_bytes": 278
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/audits/2026-11-19T16-48-04Z-333970798/report.json",
+      "size_bytes": 8168
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/audits/2026-11-19T16-48-04Z-333970798/screenshot-full.png",
+      "size_bytes": 349806
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/audits/2026-11-19T16-48-04Z-333970798/screenshot-mobile.png",
+      "size_bytes": 234411
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/audits/2026-11-19T16-48-04Z-333970798/screenshot.png",
+      "size_bytes": 94009
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/audits/2026-11-19T16-48-04Z-333970798/space-preview-card-og_1200x630.jpg",
+      "size_bytes": 72320
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/audits/2026-11-20T20-35-52Z-507519223/document-text.txt",
+      "size_bytes": 2648
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/audits/2026-11-20T20-35-52Z-507519223/probe-network.json",
+      "size_bytes": 278
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/audits/2026-11-20T20-35-52Z-507519223/report.json",
+      "size_bytes": 8208
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/audits/2026-11-20T20-35-52Z-507519223/screenshot-full.png",
+      "size_bytes": 356461
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/audits/2026-11-20T20-35-52Z-507519223/screenshot-mobile.png",
+      "size_bytes": 234411
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/audits/2026-11-20T20-35-52Z-507519223/screenshot.png",
+      "size_bytes": 94009
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/audits/2026-11-20T20-35-52Z-507519223/space-preview-card-og_1200x630.jpg",
+      "size_bytes": 72320
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/index.html",
+      "size_bytes": 18147
+    },
+    {
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/space.json",
+      "size_bytes": 189
+    }
+  ],
+  "artifact_paths": [
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/space.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/index.html"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/client/src"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/server/src"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/migrations"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/drizzle"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/assets"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/package.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/bun.lock"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/bunfig.toml"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/tsconfig.base.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/client/index.html"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/client/build.mjs"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/client/tsconfig.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/server/tsconfig.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/.space-build/manifest.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/.space-build-cvm/manifest.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/.harness/plan.json"
+    },
+    {
+      "exists": false,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/DATA-PLAN.md"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/.harness/last_build.json"
+    },
+    {
+      "exists": true,
+      "kind": "file",
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/.harness/last_audit.json"
+    },
+    {
+      "exists": true,
+      "kind": "directory",
+      "path": "/home/hatch/workspace/ts-spaces/certara-2027-the-bottom-line/audits"
+    }
+  ],
+  "catalog": {
+    "archived": false,
+    "archived_at": null,
+    "construction_status": "succeeded",
+    "current_build_id": "391e8c03-4a76-42f6-b620-54dcdb42e47f",
+    "has_server_actions": false,
+    "runtime": "static",
+    "shared_publicly": true
+  },
+  "data": null,
+  "inspection_id": "3c2c3710-a57f-405a-95c0-5f7ab7b7cada",
+  "render_capture": {
+    "aria_snapshot": "- banner:\n  - paragraph: Certara · Open enrollment 2027\n  - heading \"Certara 2027 — the bottom line\" [level=1]\n  - paragraph:\n    - text: Only\n    - strong: two choices\n    - text: \"to make: your health plan and your dental. Everything below asks one simple question —\"\n    - strong: if next year costs what last year cost, what would you pay?\n- region \"Last year (2026)\":\n  - heading \"Last year (2026)\" [level=2]\n  - paragraph: You + Leo, on Cigna — what it actually cost.\n  - text: Premiums for the year $4,246 Care paid out of pocket $283 Your own care $127 Leo’s speech therapy $0 One hospital visit for Leo $156 Total for the year $4,529\n  - paragraph:\n    - text: The therapy shows as\n    - strong: $1,010 in the insurance report\n    - text: \", but you never actually paid it — it only went toward a deductible on paper.\"\n  - paragraph:\n    - text: On top of that, Certara put\n    - strong: $2,000 into your HSA\n    - text: .\n- region \"Health 2027\":\n  - heading \"Health 2027\" [level=2]\n  - paragraph: Two HSA plans — staying on an HSA is already decided. Same care, about $283, under either plan. Leo has no therapy next year, so nothing big is expected. Only the price differs.\n  - article:\n    - text: ✓ The pick\n    - heading \"HSA Base\" [level=3]\n    - paragraph: ~$2,606\n    - paragraph: total for the year, same care as last year\n    - list:\n      - listitem: Premiums $2,323 / yr\n      - listitem: Care, same as last year ~$283\n      - listitem: Money from Certara into your HSA None — you fund the $9,000 yourself\n  - article:\n    - heading \"HSA Plus\" [level=3]\n    - paragraph: ~$3,795\n    - paragraph: effective total, after Certara’s HSA money\n    - list:\n      - listitem: Premiums $5,012 / yr\n      - listitem: Care, same as last year ~$283\n      - listitem: Before Certara’s money ~$5,295\n      - listitem: Money from Certara into your HSA $1,500 — you still have to add the other $7,500 yourself\n  - paragraph: Bottom line\n  - paragraph:\n    - strong: Plus costs about $1,190 more\n    - text: — about $800 more after tax — for the exact same year of care.\n  - paragraph: \"All it buys is a lower deductible: $2,000 instead of $3,000. Last year’s spending never came close to either one.\"\n- region \"Dental 2027\":\n  - heading \"Dental 2027\" [level=2]\n  - paragraph: For you + Leo — on top of Gustavo’s Argonne dental, which continues either way.\n  - paragraph: Last year your side cost $0, and the family paid just $98 out of pocket all year on that one plan. That single coverage was the gap — and periodontal work is expected in 2027.\n  - article:\n    - text: ✓ The pick\n    - heading \"Dental High\" [level=3]\n    - paragraph: $569\n    - paragraph: per year\n    - list:\n      - listitem: Periodontics paid at 60%\n      - listitem: Coverage per person $1,500 / yr\n      - listitem: Leo’s orthodontics, later Covered — 50%, up to $2,000\n  - article:\n    - heading \"Dental Low\" [level=3]\n    - paragraph: $367\n    - paragraph: per year\n    - list:\n      - listitem: Periodontics paid at 50%\n      - listitem: Coverage per person $1,000 / yr\n      - listitem: Leo’s orthodontics, later Not covered\n  - paragraph: Bottom line\n  - paragraph:\n    - strong: High costs $202 more\n    - text: for the year — and the first periodontal treatment pays that back.\n- region \"The one action\":\n  - heading \"The one action\" [level=2]\n  - text: Before Friday, Nov 20\n  - paragraph:\n    - text: Everything rolls over on its own —\n    - strong: except the HSA money\n    - text: . If you do nothing, your 2027 HSA contribution is\n    - strong: $0\n    - text: \". In ADP, elect these three:\"\n  - list:\n    - listitem: HSA Base\n    - listitem: $9,000 HSA contribution\n    - listitem: Dental High\n  - paragraph:\n    - strong: \"One small thing:\"\n    - text: while you’re on the ADP screen, glance at the UNUM supplemental LTD price — it’s the only figure not in this summary.\n- contentinfo:\n  - paragraph: Figures are last year’s actual costs, used to compare the 2027 options on equal footing.",
+    "audit_path": "shared-concurrent",
+    "audit_session_id": "6d3aa7b7-6f57-44af-be02-57cfbef1cd4e",
+    "blocked_affordances": [],
+    "blocked_requests": [],
+    "broken_assets": [],
+    "browser_launches": 1,
+    "clipped": {
+      "desktop": [],
+      "mobile": []
+    },
+    "cold_launch_ms": 369.261243,
+    "color_scheme": {
+      "dark_frame": false,
+      "declared": "light dark",
+      "media_dependent": null
+    },
+    "console_errors": [],
+    "console_warnings": [],
+    "desktop_ms": 1991.859184,
+    "diagnostics": {
+      "audit_path": "shared-concurrent",
+      "concurrent_desktop_retry": false,
+      "concurrent_mobile_retry": false,
+      "concurrent_ran": true,
+      "nav_retries": 0,
+      "settle_retries": 0,
+      "shared_launch_failed": false
+    },
+    "document_text": {
+      "chars": 2593,
+      "path": "/home/hatch/workspace/space-inspections/3c2c3710-a57f-405a-95c0-5f7ab7b7cada/captures/render/document-text.txt",
+      "truncated": false
+    },
+    "duration_ms": 3279.395847,
+    "egress_lockdown": true,
+    "external_fetch_failure_samples": [
+      "console.error: Failed to load resource: net::ERR_SOCKS_CONNECTION_FAILED (https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Public+Sans:wght@400;500;600;700&display=swap)",
+      "console.error: Failed to load resource: net::ERR_SOCKS_CONNECTION_FAILED (https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Public+Sans:wght@400;500;600;700&display=swap)"
+    ],
+    "external_fetch_failures": 2,
+    "external_requests": [
+      {
+        "method": "GET",
+        "resource_type": "stylesheet",
+        "url": "https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Public+Sans:wght@400;500;600;700&display=swap"
+      }
+    ],
+    "external_requests_dropped": 0,
+    "external_requests_dropped_data_bearing": 0,
+    "horizontal_scrollers": [],
+    "images": {
+      "broken": [],
+      "duplicate": [],
+      "external_blocked": {
+        "count": 0,
+        "sample": []
+      },
+      "failed_requests": [],
+      "sample_urls": [],
+      "total": 0,
+      "unstable": [],
+      "verdict": "pass"
+    },
+    "interactive_nodes": 0,
+    "mobile_layout": {
+      "overflow_px": 0,
+      "scroll_width": 390,
+      "verdict": "pass",
+      "viewport_width": 390,
+      "widest_selector": null
+    },
+    "mobile_ms": 1749.235507,
+    "nav_status": 200,
+    "notary_mint_ms": 0,
+    "ok": true,
+    "output_dir": "/home/hatch/workspace/space-inspections/3c2c3710-a57f-405a-95c0-5f7ab7b7cada/captures/render",
+    "readiness": {
+      "desktop": {
+        "in_flight": null,
+        "network_idle": true,
+        "retried": false,
+        "settle_ms": 586,
+        "settled": true
+      },
+      "mobile": {
+        "in_flight": null,
+        "network_idle": true,
+        "retried": false,
+        "settle_ms": 532,
+        "settled": true
+      }
+    },
+    "targets": null,
+    "text_issues": [],
+    "transport_connections": [
+      {
+        "bytes_down": 2481,
+        "bytes_up": 3932,
+        "connects": 2,
+        "host": "artifact-capture.invalid",
+        "port": 443
+      },
+      {
+        "bytes_down": 0,
+        "bytes_up": 0,
+        "connects": 2,
+        "host": "fonts.googleapis.com",
+        "policy_denied": true,
+        "port": 443
+      }
+    ],
+    "transport_ledger_active": true,
+    "transport_overflow": 0,
+    "transport_udp_attempts": 0,
+    "unexplained_transport_hosts": [],
+    "unreachable_controls": {
+      "desktop": [],
+      "mobile": []
+    },
+    "url": "https://artifact-capture.invalid/spaces/v2/hatch-audit-0edf02ad-3b6a-4d71-882a-7c9bf1584e3d/",
+    "viewports": {
+      "desktop": {
+        "fullpage_screenshot_path": "/home/hatch/workspace/space-inspections/3c2c3710-a57f-405a-95c0-5f7ab7b7cada/captures/render/screenshot-full.png",
+        "height": 900,
+        "screenshot_path": "/home/hatch/workspace/space-inspections/3c2c3710-a57f-405a-95c0-5f7ab7b7cada/captures/render/screenshot.png",
+        "width": 1440
+      },
+      "mobile": {
+        "height": 844,
+        "screenshot_path": "/home/hatch/workspace/space-inspections/3c2c3710-a57f-405a-95c0-5f7ab7b7cada/captures/render/screenshot-mobile.png",
+        "width": 390
+      }
+    }
+  },
+  "slug": "certara-2027-the-bottom-line",
+  "snapshot": {
+    "current_build_id": "391e8c03-4a76-42f6-b620-54dcdb42e47f",
+    "published_manifests": [
+      {
+        "entrypoint": "index.html",
+        "entrypoint_exists": true,
+        "exists": true,
+        "path": ".space-build/manifest.json",
+        "sha256": "6772b4a254cc87f0869ba44f9a27653198c5708914fe4e5ab3f7b6696caf3133"
+      },
+      {
+        "entrypoint": "index.html",
+        "entrypoint_exists": true,
+        "exists": true,
+        "path": ".space-build-cvm/manifest.json",
+        "sha256": "e2949a58687eccaefca5507d4f9ddbef8c2098eed616b6f718ff14587ca124e9"
+      }
+    ],
+    "slug": "certara-2027-the-bottom-line",
+    "source_files": [
+      "index.html",
+      "space.json"
+    ],
+    "source_tree_fingerprint": "37c5307719b8b3d873f886725665c83eeaecd6305d4ffdffefd8820abb2f6f5f"
+  },
+  "unavailable_evidence": [
+    "This origin-locked inspection capture refused off-origin resources by design. Missing images or fonts in screenshots and external fetch failures do not establish a published-page defect; the resources' published availability was not tested. Capture diagnostics: render_capture.images.external_blocked and render_capture.external_fetch_failure_samples."
+  ],
+  "version": 1
+}

@@ -1,0 +1,175 @@
+{
+ "baseline": "/home/hatch/workspace/cat-poop-2026-11-28/snaps/1795902725.140798-1jaogs.jpg",
+ "current": "/home/hatch/workspace/cat-poop-2026-11-28/snaps/1795902784.937863-jjyutw.jpg",
+ "roi_set": "full_frame",
+ "frame": [
+  1080,
+  1920
+ ],
+ "global_median_shift": 2.0,
+ "rois": {
+  "gate_post": {
+   "verdict": "HOLD",
+   "reason": "recent Frigate event overlaps ROI",
+   "events": [
+    {
+     "label": "person",
+     "sub_label": "Gustavo",
+     "start": 1795902725.140798,
+     "age_min": 1.9
+    },
+    {
+     "label": "person",
+     "sub_label": null,
+     "start": 1795902296.9305,
+     "age_min": 9.1
+    },
+    {
+     "label": "dog",
+     "sub_label": "Ada",
+     "start": 1795901967.323888,
+     "age_min": 14.5
+    },
+    {
+     "label": "dog",
+     "sub_label": "Symba",
+     "start": 1795901883.531876,
+     "age_min": 15.9
+    }
+   ]
+  },
+  "piano_pedals_right": {
+   "verdict": "HOLD",
+   "reason": "recent Frigate event overlaps ROI",
+   "events": [
+    {
+     "label": "person",
+     "sub_label": null,
+     "start": 1795902754.737137,
+     "age_min": 1.4
+    },
+    {
+     "label": "person",
+     "sub_label": "Gustavo",
+     "start": 1795902725.140798,
+     "age_min": 1.9
+    },
+    {
+     "label": "person",
+     "sub_label": null,
+     "start": 1795902296.9305,
+     "age_min": 9.1
+    },
+    {
+     "label": "dog",
+     "sub_label": "Ada",
+     "start": 1795902032.73062,
+     "age_min": 13.5
+    },
+    {
+     "label": "dog",
+     "sub_label": "Ada",
+     "start": 1795901967.323888,
+     "age_min": 14.5
+    },
+    {
+     "label": "dog",
+     "sub_label": null,
+     "start": 1795901960.608464,
+     "age_min": 14.7
+    },
+    {
+     "label": "dog",
+     "sub_label": "Ada",
+     "start": 1795901940.396161,
+     "age_min": 15.0
+    },
+    {
+     "label": "dog",
+     "sub_label": null,
+     "start": 1795901922.35713,
+     "age_min": 15.3
+    },
+    {
+     "label": "cat",
+     "sub_label": "Symba",
+     "start": 1795901919.724621,
+     "age_min": 15.3
+    },
+    {
+     "label": "cat",
+     "sub_label": "Symba",
+     "start": 1795901899.322973,
+     "age_min": 15.7
+    },
+    {
+     "label": "dog",
+     "sub_label": "Symba",
+     "start": 1795901897.123519,
+     "age_min": 15.7
+    },
+    {
+     "label": "cat",
+     "sub_label": "Symba",
+     "start": 1795901893.923882,
+     "age_min": 15.8
+    },
+    {
+     "label": "dog",
+     "sub_label": "Symba",
+     "start": 1795901883.531876,
+     "age_min": 15.9
+    }
+   ]
+  },
+  "front_door_purifier": {
+   "verdict": "HOLD",
+   "reason": "recent Frigate event overlaps ROI",
+   "events": [
+    {
+     "label": "person",
+     "sub_label": null,
+     "start": 1795902800.739044,
+     "age_min": 0.7
+    },
+    {
+     "label": "person",
+     "sub_label": "Ada",
+     "start": 1795902790.35721,
+     "age_min": 0.8
+    },
+    {
+     "label": "dog",
+     "sub_label": "Ada",
+     "start": 1795902784.937863,
+     "age_min": 0.9
+    },
+    {
+     "label": "person",
+     "sub_label": null,
+     "start": 1795902346.532611,
+     "age_min": 8.2
+    },
+    {
+     "label": "cat",
+     "sub_label": "Symba",
+     "start": 1795902116.92853,
+     "age_min": 12.1
+    },
+    {
+     "label": "cat",
+     "sub_label": "Symba",
+     "start": 1795902084.340113,
+     "age_min": 12.6
+    },
+    {
+     "label": "cat",
+     "sub_label": "Symba",
+     "start": 1795902044.925472,
+     "age_min": 13.3
+    }
+   ]
+  }
+ },
+ "overall": "CLEAN"
+}

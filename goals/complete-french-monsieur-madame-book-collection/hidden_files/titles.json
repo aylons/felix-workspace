@@ -1,0 +1,1050 @@
+{
+  "series": "Monsieur Madame (French, Hachette Jeunesse)",
+  "source": "https://fr.wikipedia.org/wiki/Liste_des_personnages_des_Monsieur_Madame (2026-10-18)",
+  "scope_note": "Numbered character series only. Excludes the 'Paillettes' specials (Monsieur/Madame Noël, Anniversaire, fairy-tale crossovers) and the adult parody line.",
+  "universe": [
+    {
+      "id": "M01",
+      "group": "Monsieur",
+      "num": 1,
+      "title": "Monsieur Chatouille",
+      "norm": "monsieur chatouille",
+      "status": "in_print"
+    },
+    {
+      "id": "M02",
+      "group": "Monsieur",
+      "num": 2,
+      "title": "Monsieur Rapide",
+      "norm": "monsieur rapide",
+      "status": "in_print"
+    },
+    {
+      "id": "M03",
+      "group": "Monsieur",
+      "num": 3,
+      "title": "Monsieur Farceur",
+      "norm": "monsieur farceur",
+      "status": "in_print"
+    },
+    {
+      "id": "M04",
+      "group": "Monsieur",
+      "num": 4,
+      "title": "Monsieur Glouton",
+      "norm": "monsieur glouton",
+      "status": "in_print"
+    },
+    {
+      "id": "M05",
+      "group": "Monsieur",
+      "num": 5,
+      "title": "Monsieur Rigolo",
+      "norm": "monsieur rigolo",
+      "status": "in_print"
+    },
+    {
+      "id": "M06",
+      "group": "Monsieur",
+      "num": 6,
+      "title": "Monsieur Costaud",
+      "norm": "monsieur costaud",
+      "status": "in_print"
+    },
+    {
+      "id": "M07",
+      "group": "Monsieur",
+      "num": 7,
+      "title": "Monsieur Grognon",
+      "norm": "monsieur grognon",
+      "status": "in_print"
+    },
+    {
+      "id": "M08",
+      "group": "Monsieur",
+      "num": 8,
+      "title": "Monsieur Curieux",
+      "norm": "monsieur curieux",
+      "status": "in_print"
+    },
+    {
+      "id": "M09",
+      "group": "Monsieur",
+      "num": 9,
+      "title": "Monsieur Nigaud",
+      "norm": "monsieur nigaud",
+      "status": "in_print"
+    },
+    {
+      "id": "M10",
+      "group": "Monsieur",
+      "num": 10,
+      "title": "Monsieur Rêve",
+      "norm": "monsieur reve",
+      "status": "in_print"
+    },
+    {
+      "id": "M11",
+      "group": "Monsieur",
+      "num": 11,
+      "title": "Monsieur Bagarreur",
+      "norm": "monsieur bagarreur",
+      "status": "in_print"
+    },
+    {
+      "id": "M12",
+      "group": "Monsieur",
+      "num": 12,
+      "title": "Monsieur Inquiet",
+      "norm": "monsieur inquiet",
+      "status": "in_print"
+    },
+    {
+      "id": "M13",
+      "group": "Monsieur",
+      "num": 13,
+      "title": "Monsieur Non",
+      "norm": "monsieur non",
+      "status": "in_print"
+    },
+    {
+      "id": "M14",
+      "group": "Monsieur",
+      "num": 14,
+      "title": "Monsieur Heureux",
+      "norm": "monsieur heureux",
+      "status": "in_print"
+    },
+    {
+      "id": "M15",
+      "group": "Monsieur",
+      "num": 15,
+      "title": "Monsieur Incroyable",
+      "norm": "monsieur incroyable",
+      "status": "in_print"
+    },
+    {
+      "id": "M16",
+      "group": "Monsieur",
+      "num": 16,
+      "title": "Monsieur À l'Envers",
+      "norm": "monsieur a l envers",
+      "status": "in_print"
+    },
+    {
+      "id": "M17",
+      "group": "Monsieur",
+      "num": 17,
+      "title": "Monsieur Parfait",
+      "norm": "monsieur parfait",
+      "status": "in_print"
+    },
+    {
+      "id": "M18",
+      "group": "Monsieur",
+      "num": 18,
+      "title": "Monsieur Méli-Mélo",
+      "norm": "monsieur meli melo",
+      "status": "in_print"
+    },
+    {
+      "id": "M19",
+      "group": "Monsieur",
+      "num": 19,
+      "title": "Monsieur Bruit",
+      "norm": "monsieur bruit",
+      "status": "in_print"
+    },
+    {
+      "id": "M20",
+      "group": "Monsieur",
+      "num": 20,
+      "title": "Monsieur Silence",
+      "norm": "monsieur silence",
+      "status": "in_print"
+    },
+    {
+      "id": "M21",
+      "group": "Monsieur",
+      "num": 21,
+      "title": "Monsieur Avare",
+      "norm": "monsieur avare",
+      "status": "in_print"
+    },
+    {
+      "id": "M22",
+      "group": "Monsieur",
+      "num": 22,
+      "title": "Monsieur Sale",
+      "norm": "monsieur sale",
+      "status": "in_print"
+    },
+    {
+      "id": "M23",
+      "group": "Monsieur",
+      "num": 23,
+      "title": "Monsieur Pressé",
+      "norm": "monsieur presse",
+      "status": "in_print"
+    },
+    {
+      "id": "M24",
+      "group": "Monsieur",
+      "num": 24,
+      "title": "Monsieur Tatillon",
+      "norm": "monsieur tatillon",
+      "status": "in_print"
+    },
+    {
+      "id": "M25",
+      "group": "Monsieur",
+      "num": 25,
+      "title": "Monsieur Maigre",
+      "norm": "monsieur maigre",
+      "status": "in_print"
+    },
+    {
+      "id": "M26",
+      "group": "Monsieur",
+      "num": 26,
+      "title": "Monsieur Malin",
+      "norm": "monsieur malin",
+      "status": "in_print"
+    },
+    {
+      "id": "M27",
+      "group": "Monsieur",
+      "num": 27,
+      "title": "Monsieur Malpoli",
+      "norm": "monsieur malpoli",
+      "status": "in_print"
+    },
+    {
+      "id": "M28",
+      "group": "Monsieur",
+      "num": 28,
+      "title": "Monsieur Endormi",
+      "norm": "monsieur endormi",
+      "status": "in_print"
+    },
+    {
+      "id": "M29",
+      "group": "Monsieur",
+      "num": 29,
+      "title": "Monsieur Grincheux",
+      "norm": "monsieur grincheux",
+      "status": "in_print"
+    },
+    {
+      "id": "M30",
+      "group": "Monsieur",
+      "num": 30,
+      "title": "Monsieur Peureux",
+      "norm": "monsieur peureux",
+      "status": "in_print"
+    },
+    {
+      "id": "M31",
+      "group": "Monsieur",
+      "num": 31,
+      "title": "Monsieur Étonnant",
+      "norm": "monsieur etonnant",
+      "status": "in_print"
+    },
+    {
+      "id": "M32",
+      "group": "Monsieur",
+      "num": 32,
+      "title": "Monsieur Farfelu",
+      "norm": "monsieur farfelu",
+      "status": "in_print"
+    },
+    {
+      "id": "M33",
+      "group": "Monsieur",
+      "num": 33,
+      "title": "Monsieur Malchance",
+      "norm": "monsieur malchance",
+      "status": "in_print"
+    },
+    {
+      "id": "M34",
+      "group": "Monsieur",
+      "num": 34,
+      "title": "Monsieur Lent",
+      "norm": "monsieur lent",
+      "status": "in_print"
+    },
+    {
+      "id": "M35",
+      "group": "Monsieur",
+      "num": 35,
+      "title": "Monsieur Neige",
+      "norm": "monsieur neige",
+      "status": "in_print"
+    },
+    {
+      "id": "M36",
+      "group": "Monsieur",
+      "num": 36,
+      "title": "Monsieur Bizarre",
+      "norm": "monsieur bizarre",
+      "status": "in_print"
+    },
+    {
+      "id": "M37",
+      "group": "Monsieur",
+      "num": 37,
+      "title": "Monsieur Maladroit",
+      "norm": "monsieur maladroit",
+      "status": "in_print"
+    },
+    {
+      "id": "M38",
+      "group": "Monsieur",
+      "num": 38,
+      "title": "Monsieur Joyeux",
+      "norm": "monsieur joyeux",
+      "status": "in_print"
+    },
+    {
+      "id": "M39",
+      "group": "Monsieur",
+      "num": 39,
+      "title": "Monsieur Étourdi",
+      "norm": "monsieur etourdi",
+      "status": "in_print"
+    },
+    {
+      "id": "M40",
+      "group": "Monsieur",
+      "num": 40,
+      "title": "Monsieur Petit",
+      "norm": "monsieur petit",
+      "status": "in_print"
+    },
+    {
+      "id": "M41",
+      "group": "Monsieur",
+      "num": 41,
+      "title": "Monsieur Bing",
+      "norm": "monsieur bing",
+      "status": "in_print"
+    },
+    {
+      "id": "M42",
+      "group": "Monsieur",
+      "num": 42,
+      "title": "Monsieur Bavard",
+      "norm": "monsieur bavard",
+      "status": "in_print"
+    },
+    {
+      "id": "M43",
+      "group": "Monsieur",
+      "num": 43,
+      "title": "Monsieur Grand",
+      "norm": "monsieur grand",
+      "status": "in_print"
+    },
+    {
+      "id": "M44",
+      "group": "Monsieur",
+      "num": 44,
+      "title": "Monsieur Courageux",
+      "norm": "monsieur courageux",
+      "status": "in_print"
+    },
+    {
+      "id": "M45",
+      "group": "Monsieur",
+      "num": 45,
+      "title": "Monsieur Atchoum",
+      "norm": "monsieur atchoum",
+      "status": "in_print"
+    },
+    {
+      "id": "M46",
+      "group": "Monsieur",
+      "num": 46,
+      "title": "Monsieur Gentil",
+      "norm": "monsieur gentil",
+      "status": "in_print"
+    },
+    {
+      "id": "M47",
+      "group": "Monsieur",
+      "num": 47,
+      "title": "Monsieur Mal Élevé",
+      "norm": "monsieur mal eleve",
+      "status": "in_print"
+    },
+    {
+      "id": "M48",
+      "group": "Monsieur",
+      "num": 48,
+      "title": "Monsieur Génial",
+      "norm": "monsieur genial",
+      "status": "in_print"
+    },
+    {
+      "id": "M49",
+      "group": "Monsieur",
+      "num": 49,
+      "title": "Monsieur Personne",
+      "norm": "monsieur personne",
+      "status": "in_print"
+    },
+    {
+      "id": "M50",
+      "group": "Monsieur",
+      "num": 50,
+      "title": "Monsieur Formidable",
+      "norm": "monsieur formidable",
+      "status": "in_print"
+    },
+    {
+      "id": "M51",
+      "group": "Monsieur",
+      "num": 51,
+      "title": "Monsieur Aventure",
+      "norm": "monsieur aventure",
+      "status": "in_print"
+    },
+    {
+      "id": "M52",
+      "group": "Monsieur",
+      "num": 52,
+      "title": "Monsieur Tranquille",
+      "norm": "monsieur tranquille",
+      "status": "in_print"
+    },
+    {
+      "id": "M53",
+      "group": "Monsieur",
+      "num": 53,
+      "title": "Monsieur Mensonge",
+      "norm": "monsieur mensonge",
+      "status": "in_print"
+    },
+    {
+      "id": "M54",
+      "group": "Monsieur",
+      "num": 54,
+      "title": "Monsieur Poirot",
+      "norm": "monsieur poirot",
+      "status": "unpublished_fr"
+    },
+    {
+      "id": "F01",
+      "group": "Madame",
+      "num": 1,
+      "title": "Madame Autoritaire",
+      "norm": "madame autoritaire",
+      "status": "in_print"
+    },
+    {
+      "id": "F02",
+      "group": "Madame",
+      "num": 2,
+      "title": "Madame Tête-En-L'Air",
+      "norm": "madame tete en l air",
+      "status": "in_print"
+    },
+    {
+      "id": "F03",
+      "group": "Madame",
+      "num": 3,
+      "title": "Madame Range-Tout",
+      "norm": "madame range tout",
+      "status": "in_print"
+    },
+    {
+      "id": "F04",
+      "group": "Madame",
+      "num": 4,
+      "title": "Madame Catastrophe",
+      "norm": "madame catastrophe",
+      "status": "in_print"
+    },
+    {
+      "id": "F05",
+      "group": "Madame",
+      "num": 5,
+      "title": "Madame Acrobate",
+      "norm": "madame acrobate",
+      "status": "in_print"
+    },
+    {
+      "id": "F06",
+      "group": "Madame",
+      "num": 6,
+      "title": "Madame Magie",
+      "norm": "madame magie",
+      "status": "in_print"
+    },
+    {
+      "id": "F07",
+      "group": "Madame",
+      "num": 7,
+      "title": "Madame Proprette",
+      "norm": "madame proprette",
+      "status": "in_print"
+    },
+    {
+      "id": "F08",
+      "group": "Madame",
+      "num": 8,
+      "title": "Madame Indécise",
+      "norm": "madame indecise",
+      "status": "in_print"
+    },
+    {
+      "id": "F09",
+      "group": "Madame",
+      "num": 9,
+      "title": "Madame Petite",
+      "norm": "madame petite",
+      "status": "in_print"
+    },
+    {
+      "id": "F10",
+      "group": "Madame",
+      "num": 10,
+      "title": "Madame Tout-Va-Bien",
+      "norm": "madame tout va bien",
+      "status": "in_print"
+    },
+    {
+      "id": "F11",
+      "group": "Madame",
+      "num": 11,
+      "title": "Madame Tintamarre",
+      "norm": "madame tintamarre",
+      "status": "in_print"
+    },
+    {
+      "id": "F12",
+      "group": "Madame",
+      "num": 12,
+      "title": "Madame Timide",
+      "norm": "madame timide",
+      "status": "in_print"
+    },
+    {
+      "id": "F13",
+      "group": "Madame",
+      "num": 13,
+      "title": "Madame Boute-En-Train",
+      "norm": "madame boute en train",
+      "status": "in_print"
+    },
+    {
+      "id": "F14",
+      "group": "Madame",
+      "num": 14,
+      "title": "Madame Canaille",
+      "norm": "madame canaille",
+      "status": "in_print"
+    },
+    {
+      "id": "F15",
+      "group": "Madame",
+      "num": 15,
+      "title": "Madame Beauté",
+      "norm": "madame beaute",
+      "status": "in_print"
+    },
+    {
+      "id": "F16",
+      "group": "Madame",
+      "num": 16,
+      "title": "Madame Sage",
+      "norm": "madame sage",
+      "status": "in_print"
+    },
+    {
+      "id": "F17",
+      "group": "Madame",
+      "num": 17,
+      "title": "Madame Double",
+      "norm": "madame double",
+      "status": "in_print"
+    },
+    {
+      "id": "F18",
+      "group": "Madame",
+      "num": 18,
+      "title": "Madame Je-Sais-Tout",
+      "norm": "madame je sais tout",
+      "status": "in_print"
+    },
+    {
+      "id": "F19",
+      "group": "Madame",
+      "num": 19,
+      "title": "Madame Chance",
+      "norm": "madame chance",
+      "status": "in_print"
+    },
+    {
+      "id": "F20",
+      "group": "Madame",
+      "num": 20,
+      "title": "Madame Prudente",
+      "norm": "madame prudente",
+      "status": "in_print"
+    },
+    {
+      "id": "F21",
+      "group": "Madame",
+      "num": 21,
+      "title": "Madame Boulot",
+      "norm": "madame boulot",
+      "status": "in_print"
+    },
+    {
+      "id": "F22",
+      "group": "Madame",
+      "num": 22,
+      "title": "Madame Géniale",
+      "norm": "madame geniale",
+      "status": "in_print"
+    },
+    {
+      "id": "F23",
+      "group": "Madame",
+      "num": 23,
+      "title": "Madame Oui",
+      "norm": "madame oui",
+      "status": "in_print"
+    },
+    {
+      "id": "F24",
+      "group": "Madame",
+      "num": 24,
+      "title": "Madame Pourquoi",
+      "norm": "madame pourquoi",
+      "status": "in_print"
+    },
+    {
+      "id": "F25",
+      "group": "Madame",
+      "num": 25,
+      "title": "Madame Coquette",
+      "norm": "madame coquette",
+      "status": "in_print"
+    },
+    {
+      "id": "F26",
+      "group": "Madame",
+      "num": 26,
+      "title": "Madame Contraire",
+      "norm": "madame contraire",
+      "status": "in_print"
+    },
+    {
+      "id": "F27",
+      "group": "Madame",
+      "num": 27,
+      "title": "Madame Têtue",
+      "norm": "madame tetue",
+      "status": "in_print"
+    },
+    {
+      "id": "F28",
+      "group": "Madame",
+      "num": 28,
+      "title": "Madame En Retard",
+      "norm": "madame en retard",
+      "status": "in_print"
+    },
+    {
+      "id": "F29",
+      "group": "Madame",
+      "num": 29,
+      "title": "Madame Bavarde",
+      "norm": "madame bavarde",
+      "status": "in_print"
+    },
+    {
+      "id": "F30",
+      "group": "Madame",
+      "num": 30,
+      "title": "Madame Follette",
+      "norm": "madame follette",
+      "status": "in_print"
+    },
+    {
+      "id": "F31",
+      "group": "Madame",
+      "num": 31,
+      "title": "Madame Bonheur",
+      "norm": "madame bonheur",
+      "status": "in_print"
+    },
+    {
+      "id": "F32",
+      "group": "Madame",
+      "num": 32,
+      "title": "Madame Vedette",
+      "norm": "madame vedette",
+      "status": "in_print"
+    },
+    {
+      "id": "F33",
+      "group": "Madame",
+      "num": 33,
+      "title": "Madame Vite-Fait",
+      "norm": "madame vite fait",
+      "status": "in_print"
+    },
+    {
+      "id": "F34",
+      "group": "Madame",
+      "num": 34,
+      "title": "Madame Casse-Pieds",
+      "norm": "madame casse pieds",
+      "status": "in_print"
+    },
+    {
+      "id": "F35",
+      "group": "Madame",
+      "num": 35,
+      "title": "Madame Dodue",
+      "norm": "madame dodue",
+      "status": "in_print"
+    },
+    {
+      "id": "F36",
+      "group": "Madame",
+      "num": 36,
+      "title": "Madame Risette",
+      "norm": "madame risette",
+      "status": "in_print"
+    },
+    {
+      "id": "F37",
+      "group": "Madame",
+      "num": 37,
+      "title": "Madame Chipie",
+      "norm": "madame chipie",
+      "status": "in_print"
+    },
+    {
+      "id": "F38",
+      "group": "Madame",
+      "num": 38,
+      "title": "Madame Farceuse",
+      "norm": "madame farceuse",
+      "status": "in_print"
+    },
+    {
+      "id": "F39",
+      "group": "Madame",
+      "num": 39,
+      "title": "Madame Malchance",
+      "norm": "madame malchance",
+      "status": "in_print"
+    },
+    {
+      "id": "F40",
+      "group": "Madame",
+      "num": 40,
+      "title": "Madame Terreur",
+      "norm": "madame terreur",
+      "status": "in_print"
+    },
+    {
+      "id": "F41",
+      "group": "Madame",
+      "num": 41,
+      "title": "Madame Princesse",
+      "norm": "madame princesse",
+      "status": "in_print"
+    },
+    {
+      "id": "F42",
+      "group": "Madame",
+      "num": 42,
+      "title": "Madame Câlin",
+      "norm": "madame calin",
+      "status": "in_print"
+    },
+    {
+      "id": "F43",
+      "group": "Madame",
+      "num": 43,
+      "title": "Madame Fabuleuse",
+      "norm": "madame fabuleuse",
+      "status": "in_print"
+    },
+    {
+      "id": "F44",
+      "group": "Madame",
+      "num": 44,
+      "title": "Madame Lumineuse",
+      "norm": "madame lumineuse",
+      "status": "in_print"
+    },
+    {
+      "id": "F45",
+      "group": "Madame",
+      "num": 45,
+      "title": "Madame Invention",
+      "norm": "madame invention",
+      "status": "in_print"
+    },
+    {
+      "id": "F46",
+      "group": "Madame",
+      "num": 46,
+      "title": "Madame Courage",
+      "norm": "madame courage",
+      "status": "in_print"
+    },
+    {
+      "id": "F47",
+      "group": "Madame",
+      "num": 47,
+      "title": "Madame Surprise",
+      "norm": "madame surprise",
+      "status": "in_print"
+    },
+    {
+      "id": "F48",
+      "group": "Madame",
+      "num": 48,
+      "title": "Madame Moi-je",
+      "norm": "madame moi je",
+      "status": "oop"
+    },
+    {
+      "id": "F49",
+      "group": "Madame",
+      "num": 49,
+      "title": "Madame Collet-monté",
+      "norm": "madame collet monte",
+      "status": "oop"
+    },
+    {
+      "id": "F50",
+      "group": "Madame",
+      "num": 50,
+      "title": "Madame Marple",
+      "norm": "madame marple",
+      "status": "unpublished_fr"
+    }
+  ],
+  "owned": [
+    "madame autoritaire",
+    "madame canaille",
+    "madame chipie",
+    "madame dodue",
+    "madame lumineuse",
+    "madame magie",
+    "madame moi je",
+    "madame princesse",
+    "madame tout va bien",
+    "monsieur chatouille",
+    "monsieur curieux",
+    "monsieur formidable",
+    "monsieur gentil",
+    "monsieur glouton",
+    "monsieur grand",
+    "monsieur grincheux",
+    "monsieur heureux",
+    "monsieur joyeux",
+    "monsieur maigre",
+    "monsieur non",
+    "monsieur personne",
+    "monsieur peureux",
+    "monsieur rigolo",
+    "monsieur sale"
+  ],
+  "owned_lots": [
+    {
+      "name": "41-book eBay lot (jouetretro80, item 227567468946)",
+      "price_cad": 161.88,
+      "price_usd_est": 115.0,
+      "count": 41,
+      "note": "Bought 2026-10-18 by wife via Capital One Shopping (~14.5% eBay cashback). 24 unique numbered titles + 15 themed books (incl. 2 Paillettes specials); 2 in-lot duplicates feed the resale pile.",
+      "titles": []
+    }
+  ],
+  "candidates": [
+    {
+      "name": "52-lot choubiddou FR (item 178541414722)",
+      "price_usd": 146.1,
+      "fees": "FR: + unknown import fees",
+      "titles": [
+        "monsieur farceur",
+        "monsieur costaud",
+        "monsieur nigaud",
+        "monsieur parfait",
+        "monsieur silence",
+        "monsieur sale",
+        "monsieur tatillon",
+        "monsieur grincheux",
+        "monsieur neige",
+        "monsieur petit",
+        "monsieur bing",
+        "monsieur courageux",
+        "monsieur atchoum",
+        "monsieur genial",
+        "madame autoritaire",
+        "madame boulot",
+        "madame geniale",
+        "madame pourquoi",
+        "madame en retard",
+        "madame malchance"
+      ]
+    },
+    {
+      "name": "13-lot Krissy US (item 366741456328)",
+      "price_usd": 80.13,
+      "fees": "US: no import fees",
+      "titles": [
+        "monsieur grand",
+        "monsieur bizarre",
+        "monsieur formidable",
+        "monsieur grincheux",
+        "monsieur bavard",
+        "monsieur bavard",
+        "monsieur bagarreur",
+        "monsieur malpoli",
+        "monsieur presse",
+        "monsieur chatouille",
+        "monsieur rigolo",
+        "monsieur non",
+        "monsieur grognon"
+      ]
+    },
+    {
+      "name": "10-Madame Krissy US (item 366741460737)",
+      "price_usd": 64.39,
+      "fees": "US: no import fees",
+      "titles": [
+        "madame terreur",
+        "madame oui",
+        "madame calin",
+        "madame je sais tout",
+        "madame tout va bien",
+        "madame malchance",
+        "madame tetue",
+        "madame vite fait",
+        "madame contraire",
+        "madame princesse"
+      ]
+    },
+    {
+      "name": "14-lot FLC FR (item 406366904682)",
+      "price_usd": 86.42,
+      "fees": "FR: + unknown import fees",
+      "titles": [
+        "monsieur peureux",
+        "monsieur rigolo",
+        "monsieur grincheux",
+        "monsieur incroyable",
+        "madame follette",
+        "monsieur malpoli",
+        "madame acrobate",
+        "madame moi je",
+        "madame range tout",
+        "madame coquette",
+        "madame tete en l air",
+        "madame dodue",
+        "monsieur farceur",
+        "madame chipie"
+      ]
+    },
+    {
+      "name": "17-lot choubiddou FR old ed (item 178145006625)",
+      "price_usd": 106.77,
+      "fees": "FR: + unknown import fees",
+      "titles": [
+        "madame petite",
+        "monsieur grand",
+        "monsieur rapide",
+        "monsieur rapide",
+        "monsieur a l envers",
+        "madame magie",
+        "monsieur parfait",
+        "madame tete en l air",
+        "madame coquette",
+        "madame beaute",
+        "monsieur rigolo",
+        "madame bonheur",
+        "monsieur curieux",
+        "monsieur inquiet",
+        "monsieur incroyable",
+        "monsieur farfelu"
+      ]
+    },
+    {
+      "name": "11-lot frenchbooks4alls CA (item 820038339523)",
+      "price_usd": 46.88,
+      "fees": "CA: import incl.",
+      "titles": [
+        "madame calin",
+        "madame pourquoi",
+        "madame oui",
+        "monsieur chatouille",
+        "monsieur rigolo",
+        "monsieur parfait"
+      ]
+    },
+    {
+      "name": "8-lot Toulouse FR (item 326828694771)",
+      "price_usd": 44.96,
+      "fees": "FR: + unknown import fees",
+      "titles": [
+        "monsieur avare",
+        "monsieur rapide",
+        "monsieur parfait",
+        "monsieur rigolo",
+        "madame canaille",
+        "monsieur peureux",
+        "monsieur presse",
+        "monsieur bizarre"
+      ]
+    },
+    {
+      "name": "3-lot seko57i FR (item 275868070931)",
+      "price_usd": 32.37,
+      "fees": "FR: + unknown import fees",
+      "titles": [
+        "madame beaute",
+        "madame magie",
+        "madame en retard"
+      ]
+    }
+  ],
+  "extras": [
+    "Les Monsieur Madame aiment être gentils",
+    "Les Monsieur Madame s'invitent au stade",
+    "Les Monsieur Madame vont camper",
+    "La caserne de pompiers des Monsieur Madame",
+    "Les Monsieur Madame vont à la piscine",
+    "Une journée sous la pluie avec les Monsieur Madame",
+    "Les Monsieur Madame prennent l’avion",
+    "Les Monsieur Madame – Tu vas y arriver",
+    "Les Monsieur Madame et les monstres",
+    "Les Monsieur Madame et le spectacle de Noël",
+    "Les Monsieur Madame et les robots",
+    "Les Monsieur Madame font des crêpes",
+    "Le grand voyage de Noël des Monsieur Madame",
+    "Monsieur Noël (Paillettes)",
+    "Madame Bonheur et la sorcière (Paillettes)"
+  ],
+  "resale_pile": [
+    {
+      "title": "Madame Dodue",
+      "note": "2 copies in lot (standard + 'la plus belle pour aller danser' dance edition); keep one, resell one"
+    },
+    {
+      "title": "Monsieur Chatouille",
+      "note": "2 copies in lot (standard + vintage 'Histoire magique' edition); keep one, resell one"
+    }
+  ]
+}

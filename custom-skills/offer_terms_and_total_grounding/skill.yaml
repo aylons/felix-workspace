@@ -1,0 +1,19 @@
+name: offer_terms_and_total_grounding
+title: Offer Terms and Total Grounding
+description: Read the live offer terms and recompute the delivered total from checkout line items before quoting any cashback rate, coupon value, or deal total.
+category: Shopping
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: retired
+  evidence_handles:
+  - skill_inventory offer_terms_and_total_grounding revision d131d17d8d96b24ff258d56879e2e0d6bf6e7077569a5da61b3db57bc067db9a
+  measurement:
+    proxy_metric_id: learned_skill_active_count
+    success_criterion: Within 7 days, offer_terms_and_total_grounding is absent from active skill discovery and the merged source_grounded_claims_and_actions skill is active in its place.
+    window_days: 7
+  needs_review: false
+  rationale: Superseded by the merged source_grounded_claims_and_actions skill in the same batch, which carries its live terms reading, line item total recomputation and sourced figure presentation rules. Retiring it removes it from active discovery while preserving its method in the merged file.
+  review_after: 2026-11-13T19:59:39.569583+00:00
+  reviewed_at: 2026-11-06T19:59:39.569583+00:00
+  run_id: sirun_6faef0747106432ba43623c6a7eecb02

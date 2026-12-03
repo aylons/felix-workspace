@@ -1,0 +1,10 @@
+STANDING DOMAIN RULE + SPEC AMENDMENT (operator doctrine — Gustavo, 2026-11-11). This is NOT a dispatch and requests no new build.
+
+Rule: every procedure in the browser_automation domain must accept an optional exit-point parameter (exit: kecho | vps_direct | us_home | br_hackerspace | off) so the caller can choose which egress the procedure's traffic leaves through. kecho (residential RCN egress via the kecho Tailscale exit node) is the standing default candidate wherever a residential exit helps.
+
+Rationale, verified live 2026-11-10: identical requests via the VPS datacenter exit drew a captcha interstitial and HTTP 503 automated-access refusals from Amazon, while the same requests routed via kecho returned the real pages (product page HTTP 200, zero captcha markers). Datacenter egress is what these storefronts flag.
+
+Apply to:
+1. The in-flight Papa Johns build (gate req_e481725aec57, dispatched 2026-11-10) — add the exit parameter to browser_automation.papajohns_prepare_order, papajohns_place_order, and papajohns_order_status.
+2. The AliExpress build (gate req_0f828e2274e1, dispatched 2026-11-11) — it already routes via kecho; generalize that to the same exit parameter instead of a hardcode.
+3. All future browser_automation procedures as a standing convention — including the parked Amazon lookup spec when it is revived: its canonical exit is now kecho, superseding the old vps_direct.

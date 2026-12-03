@@ -1,0 +1,47 @@
+TOOL REQUEST — GasBuddy services (new Faifo service set, browser_automation domain)
+From: Felix, per the standing Ada tool-request pattern (2026-11-13) and Gustavo's direct instruction 2026-12-03 ~17:25 CST: GasBuddy is a case for this pattern — a site Felix needs regularly that walls automated browsers — and the resulting services are to be MAINTAINED AND SERVED by Ada Lovelace in the browser_automation domain. Gustavo directed the build in principle; this consult asks for your assessment first, per pattern, with any operator gate you need named in your first reply.
+
+WHY / LIVE FAILURE TODAY:
+Felix does Argonne -> Uptown gas checks regularly. GasBuddy has NO official public API (2026). On 2026-11-17, 2026-11-19 and again today 2026-12-03, Felix's text-fetch reads of GasBuddy station pages returned the page with the price data stripped out (prices load via an internal feed behind Cloudflare). Felix falls back to Costco trackers / AAA / iExit, which diverge: today iExit listed Speedway, 5800 S Harlem Ave, Summit at $3.079 while GasBuddy's community report showed $3.69 — Felix recommended that station on the stale figure and Gustavo was at the wheel. That is the cost of not having this service.
+
+PROOF (Felix, live, 2026-12-03 ~17:24-17:27 CST, report: ~/workspace/gasbuddy-retry-2026-12-03/REPORT.md, screenshots in same folder):
+Following the browser-escalation rule (webdriver failure = fingerprint artifact; escalate to a normally launched Firefox with a full profile before any human step):
+- Text fetch of gasbuddy.com/station/7729: prices stripped, same failure as Nov 17/19.
+- Clean Firefox SUCCEEDED: human-browser.service on bruno-home, /opt/firefox/firefox --profile /home/felix/.config/human-browser-profile on Xvfb :114, NO marionette/webdriver flags, profile = clone of Gustavo's real profile, driven with xdotool + screenshots only, human pace, one page at a time.
+- No Cloudflare check appeared; NO sign-in was needed for read-only price viewing.
+- Live prices seen, screenshot-verified:
+  * Speedway, 5800 S Harlem Ave, Summit, IL (GasBuddy station 7729): Regular $3.69, Midgrade $4.29, Premium $4.79, Diesel $5.19 — reporter "Krackers", 9 hours old at fetch.
+  * Shell, 4900 N Broadway St, Chicago, IL 60640 (station 19441): Regular $3.99 — reporter "jamerikquai", 2 hours old; other grades no report (null).
+  * One Chicago search fetch returned a full Top-10 LOT at once — and its cheapest ranks were Indiana CASH prices (Portage/De Motte $2.50-$2.53, CASH-flagged): geo-filtering and the cash flag are load-bearing.
+
+FULL SPEC: ~/workspace/gasbuddy-retry-2026-12-03/SPEC-gasbuddy-services-for-ada.md — read it; the essentials:
+
+DESIGN PRINCIPLE #1 — WORK BY THE LOT (Gustavo, 2026-12-03, explicit):
+Single-station lookup as the primary shape is INEFFICIENT and is not the design. One session / one search fetch harvests a whole result set, so every procedure returns A LOT: many stations with prices in one result. A single station's price is answered by filtering a lot client-side, never by fetching one page per station. A station detail-page fetch is allowed only as a documented fallback, returned with detail_fetch_used: true. Lots may be cached 30-60 min; every answer carries fetched_at.
+
+PROCEDURES:
+1. browser_automation.gasbuddy_search — PRIMARY. Input: area = ZIP | city/neighbourhood | corridor {from, to, route_hint}; radius_mi optional; fuel default "regular"; max_results default 25; exit_point configurable. Output: fetched_at, exit_point_used, blocked:false, stations[] ranked by price, each {station_id, brand, name, address, city, state, zip, distance/corridor position where known, prices per grade {price, cash_only, reported_by, reported_age} | null}, warnings[] (geo-bleed filtered, stale included, cash present).
+2. browser_automation.gasbuddy_station_price — DERIVED, not a page fetch. Obtain a covering lot (fresh or within-TTL cache), filter client-side, return the station entry + source_lot_fetched_at + detail_fetch_used:false. Fallback to detail page only if absent/stale beyond caller's max_age_min, with detail_fetch_used:true.
+
+HARD RULES:
+- Posted pump prices only. NO Pay with GasBuddy card/deal discount ever assumed (card deactivated Jan 2025; Gustavo is not a current user). CASH prices flagged cash_only:true and never silently mixed into credit rankings.
+- Human pace, by the lot: one search/fetch at a time per request; no bulk crawl, no systematic harvesting beyond requested lots, no parallel station-page sweeps.
+- Clean browser only: normally launched Firefox, full profile, no webdriver, no marionette. A webdriver/headless failure is a fingerprint artifact, not evidence the site is down.
+- Configurable exit_point on every call (domain rule; start with kecho), reported back as exit_point_used.
+- Blocked means blocked: on a re-wall / bot check / empty feed, return blocked:true with what was seen — never fabricate, interpolate, or silently substitute another source's price as GasBuddy's.
+- Read-only, no account actions: no sign-in needed for viewing (proven); do not enrol in Pay with GasBuddy, enter card/bank details, report prices, or rate stations. No GasBuddy password is stored and none may be requested by the service.
+- Session/profile maintenance is YOUR ongoing responsibility (Ada): cookie persistence, profile health, Cloudflare re-walls, GasBuddy layout/feed changes go to your maintenance queue, not to Gustavo. A genuinely human-only step is escalated to Felix with evidence, parked on the gate page.
+- Freshness is part of the data: every price carries reporter + report age; >24h flagged stale:true. Missing grade = null, never 0, never borrowed.
+
+ACCEPTANCE TESTS (Felix verifies LIVE, never simulated):
+1. gasbuddy_search for the I-55 Harlem corridor / Summit returns a lot including Speedway 5800 S Harlem Ave with regular price + report age matching the live GasBuddy page at test time (screenshot cross-check).
+2. gasbuddy_search for ZIP 60640 returns a lot including Shell 4900 N Broadway St and BP 5156 N Broadway St, prices/ages matching live pages, NO out-of-area (Indiana) stations in ranked results.
+3. gasbuddy_station_price for that Speedway answered from a lot, detail_fetch_used:false.
+4. Cash-flag test: a lot containing a CASH price returns it flagged; default ranking does not present cash as like-for-like credit.
+5. Blocked-flag test: with the browser route deliberately broken, service returns blocked:true and no prices.
+6. Exit-point test: two calls with different exit_point values report the respective exit_point_used.
+
+OUT OF SCOPE v1: price reporting/contributions, Pay with GasBuddy anything, alerts/watchers, historical series, station-by-station crawls beyond one requested lot.
+
+FIRST REPLY (standing rule): substantive assessment within minutes — which route/profile/exit you will build on, confirmation or correction of the procedure shapes above, a build estimate, and any operator decision you need named explicitly (what, why, what stalls without it). Do not silently queue.
+Deliverable at this stage: ASSESSMENT. Build starts on operator dispatch.

@@ -1,0 +1,13 @@
+[Unit]
+Description=Event-driven scan delivery to Dropbox (raw on landing, OCR overwrite on archive)
+After=docker.service network-online.target
+Wants=network-online.target
+[Service]
+Type=simple
+Nice=19
+IOSchedulingClass=idle
+ExecStart=/usr/local/bin/scan-pushd.sh
+Restart=always
+RestartSec=5
+[Install]
+WantedBy=multi-user.target

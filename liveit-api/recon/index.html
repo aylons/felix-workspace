@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+  -->
+  <base href="/">
+
+  <meta charset="UTF-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="LiveIt: time blocking, bullet journal, planner, your all-in-one life organizer.">
+  <meta name="theme-color" content="#F8F8F8">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="LiveIt">
+
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png?v=3"/>
+
+  <title>LiveIt</title>
+  <link rel="manifest" href="manifest.json">
+  <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDbZu0u5k7HNeOOEKpe7P4aZ32WNOBzOiY" async defer></script>
+
+</head>
+<body>
+  <!-- Splash screen - automatically removed by Flutter when rendering starts -->
+  <style>
+    #loading {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: #F8F8F8;
+      z-index: 9999;
+    }
+    #loading img {
+      width: 96px;
+      height: 96px;
+      margin-bottom: 24px;
+      border-radius: 22%;
+    }
+    .spinner {
+      width: 32px;
+      height: 32px;
+      border: 3px solid #e0e0e0;
+      border-top-color: #666;
+      border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+    }
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+    @media (prefers-color-scheme: dark) {
+      #loading { background: #000; }
+      .spinner { border-color: #333; border-top-color: #999; }
+    }
+  </style>
+  <div id="loading">
+    <img src="icons/Icon-192.png" alt="LiveIt" />
+    <div class="spinner"></div>
+  </div>
+  <!-- This script installs service_worker.js to provide PWA functionality to
+       application. For more information, see:
+       https://developers.google.com/web/fundamentals/primers/service-workers -->
+  <script>
+    const serviceWorkerVersion = "3394476794" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */;
+    var scriptLoaded = false;
+    function loadMainDartJs() {
+      if (scriptLoaded) {
+        return;
+      }
+      scriptLoaded = true;
+      var scriptTag = document.createElement('script');
+      scriptTag.src = 'main.dart.js';
+      scriptTag.type = 'application/javascript';
+      document.body.append(scriptTag);
+    }
+
+    if ('serviceWorker' in navigator) {
+      // Service workers are supported. Use them.
+      window.addEventListener('load', function () {
+        // Wait for registration to finish before dropping the <script> tag.
+        // Otherwise, the browser will load the script multiple times,
+        // potentially different versions.
+        var serviceWorkerUrl = 'flutter_service_worker.js?v=' + serviceWorkerVersion;
+        navigator.serviceWorker.register(serviceWorkerUrl)
+          .then((reg) => {
+            function waitForActivation(serviceWorker) {
+              serviceWorker.addEventListener('statechange', () => {
+                if (serviceWorker.state == 'activated') {
+                  console.log('Installed new service worker.');
+                  loadMainDartJs();
+                }
+              });
+            }
+            if (!reg.active && (reg.installing || reg.waiting)) {
+              // No active web worker and we have installed or are installing
+              // one for the first time. Simply wait for it to activate.
+              waitForActivation(reg.installing ?? reg.waiting);
+            } else if (!reg.active.scriptURL.endsWith(serviceWorkerVersion)) {
+              // When the app updates the serviceWorkerVersion changes, so we
+              // need to ask the service worker to update.
+              console.log('New service worker available.');
+              reg.update();
+              waitForActivation(reg.installing);
+            } else {
+              // Existing service worker is still good.
+              console.log('Loading app from service worker.');
+              loadMainDartJs();
+            }
+          });
+
+        // If service worker doesn't succeed in a reasonable amount of time,
+        // fallback to plaint <script> tag.
+        setTimeout(() => {
+          if (!scriptLoaded) {
+            console.warn(
+              'Failed to load app from service worker. Falling back to plain <script> tag.',
+            );
+            loadMainDartJs();
+          }
+        }, 4000);
+      });
+    } else {
+      // Service workers not supported. Just drop the <script> tag.
+      loadMainDartJs();
+    }
+  </script>
+  <script>
+  function getMessage() {
+      return "Message from js";
+  }
+  </script>
+  <script src="assets/js/sql-wasm.wasm" type="application/wasm"></script>
+  <script src="assets/js/TestJS.js" type="application/javascript"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.4.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.4.1/firebase-analytics.js"></script>
+
+  <script>
+  var firebaseConfig = {
+    apiKey: "AIzaSyDG5FwhHwK3WGu39QN1oLrXzHBWdUqQ6Zs",
+    authDomain: "myawesomediary-f0ee7.firebaseapp.com",
+    databaseURL: "https://myawesomediary-f0ee7.firebaseio.com",
+    projectId: "myawesomediary-f0ee7",
+    storageBucket: "myawesomediary-f0ee7.appspot.com",
+    messagingSenderId: "1083862894771",
+    appId: "1:1083862894771:web:5225d05beb3d9e377cc8c6"
+  };
+  firebase.initializeApp(firebaseConfig);
+  firebase.analytics();
+  console.log("firebase initializeApp ok");
+  function logAnalyticsEvent(event) {
+      firebase.analytics().logEvent(event);
+      console.log("logAnalyticsEvent ok: " + event);
+  }
+</script>
+  <!--  <script src="assets/js/require.js" type="application/javascript"></script>-->
+</body>
+</html>

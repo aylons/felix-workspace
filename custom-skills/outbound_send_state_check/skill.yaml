@@ -1,0 +1,19 @@
+name: outbound_send_state_check
+title: Verify outbound send state
+description: Confirm the channel, the final text and the landed state of a message or email before reporting it as sent, drafted or unsent.
+category: Communication
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: retired
+  evidence_handles:
+  - skill_inventory outbound_send_state_check revision f0cfbcaeb40e246198a63f415e607f63358456b75683d4631c24da6919a906e2
+  measurement:
+    proxy_metric_id: learned_skill_active_count
+    success_criterion: Within 7 days, outbound_send_state_check is absent from active skill discovery and the merged source_grounded_claims_and_actions skill is active in its place.
+    window_days: 7
+  needs_review: false
+  rationale: Superseded by the merged source_grounded_claims_and_actions skill in the same batch, which carries its channel confirmation, final text reread and landed state verification rules, and extends them to action completion and payment rail claims from the Nov 6 evidence. Retiring it removes it from active discovery while preserving its method in the merged file.
+  review_after: 2026-11-13T19:59:39.569583+00:00
+  reviewed_at: 2026-11-06T19:59:39.569583+00:00
+  run_id: sirun_6faef0747106432ba43623c6a7eecb02

@@ -1,0 +1,151 @@
+#+TITLE: Fresh org-roam reference system — proposal for Gustavo
+#+DATE: 2026-11-24
+#+AUTHOR: Félix (drafted for Regis review first, per handler protocol)
+#+STATUS: DRAFT — with Regis for review; not yet Gustavo-approved
+#+OPTIONS: toc:2 num:nil
+
+* Decision this implements
+Gustavo, 2026-11-22: build a NEW org-mode + org-roam system FRESH from
+scratch. Explicitly NOT an expansion or migration of the existing toam
+reference tree (=/home/aylons/projects/toam/reference/=). Notes are carried
+over by hand only when cited in a new node.
+
+Two jobs, one graph:
+1. Félix's structured memory/reference. Félix is primary writer; Gustavo
+   reads, corrects, steers.
+2. Shared ground truth for dispatched agents (fleet captains, VPS coding
+   agents, subagents), so a dispatch points at nodes instead of
+   re-explaining briefs from scratch.
+
+Scope addition, Gustavo 2026-11-22 (evening): the graph must ALSO carry
+Félix's lessons and skills (AGENTS.md operating lessons, custom
+skills/playbooks) in agent-usable form — retrievable, linkable, per-task —
+not as a human-only archive.
+
+* Non-goals (v1)
+- No migration/bulk import from toam, MEMORY.md, or AGENTS.md.
+- No whole-graph access for dispatched agents.
+- No agent writes to the graph. Dispatched agents are read-only.
+- No hosting build-out in this proposal beyond skeleton + conventions;
+  canonical-host choice is a separate decision (see §Hosting).
+
+* Node types — few, closed set
+Only five types. Adding a type needs Gustavo's approval.
+
+| Type       | Holds                                              | Mutability        |
+|------------+----------------------------------------------------+-------------------|
+| =fact=     | A verified household/system/person fact            | Correct in place, git keeps history |
+| =lesson=   | Rule + Why + How (see below)                       | Candidate → adopted lifecycle |
+| =skill=    | Trigger + steps + verification for a procedure     | Candidate → adopted lifecycle |
+| =decision= | A decision, its date, who made it, what it supersedes | Append-only    |
+| =incident= | What happened, evidence, root cause if known       | Append-only       |
+
+Node = one org file, one top-level ID. No multi-topic files.
+
+* Node anatomy
+Every node carries a property drawer:
+
+#+begin_example
+:PROPERTIES:
+:ID:       <uuid>
+:TYPE:     fact | lesson | skill | decision | incident
+:SOURCE:   <where this came from: conversation / live check / document, with date>
+:VERIFIED: <date + how, or "unverified">
+:STATUS:   candidate | adopted | superseded | retired
+:END:
+#+end_example
+
+- Links are =id:= links ONLY. No file links, no fuzzy headline links —
+  renames and moves must never break the graph.
+- A =lesson= node body is exactly: *Rule* (one sentence, imperative),
+  *Why* (the incident/evidence that earned it), *How* (how to apply it,
+  incl. the discriminator/check), *Doesn't apply when*.
+- A =skill= node body is exactly: *Trigger*, *Steps*, *Verification*
+  (how the agent proves it worked), *Failure modes*.
+- Superseded nodes are never deleted and never edited back to life:
+  status flips to =superseded=, a new node links to it. That is the
+  "rebuild from the latest agreement, superseded = dead" rule, in data.
+
+* Lifecycle — lessons and skills
+- New lessons/skills enter as =candidate=.
+- Gustavo correction in any channel ⇒ =adopted= at once (his correction
+  is the adoption event; no extra ceremony).
+- Félix-proposed lessons from an incident ⇒ =candidate= until Gustavo or
+  a live acceptance test adopts them.
+- Seeding is ONE curated pass over AGENTS.md + custom skills, by hand:
+  each rule traced to its source incident or dropped if untraceable.
+  No bulk copy. Estimated seed: 20–35 nodes, not hundreds.
+- Worked example, seeded as the first lesson node: mcdvoice, 2026-11-22 —
+  a 34 s synchronous procedure succeeded server-side, the caller got a
+  proxy 504, result recovered only from the hub DB. Lesson: long-running
+  procedures must be async (ack + req_id <10 s), pollable, and idempotent
+  (duplicate submit returns the original result, never re-runs).
+
+* How dispatched agents use it — context packs
+- Agents never browse the graph. Félix builds a *per-task context pack*:
+  the task brief + links/inlined text of the relevant nodes.
+- Pack caps: ~5 lesson nodes max, facts as needed. Each lesson is inlined
+  as Rule + id (so the agent can cite it), Why/How available via the
+  read-only lookup below.
+- Read-only agent interface (v1: simple, no write path at all):
+  - =get <id>= — one node, full text
+  - =backlinks <id>= — what points at it (decisions/incidents/lessons)
+  - =match <task tags>= — candidate nodes for a pack, Félix curates
+  Delivered as an MCP-style tool or a bridge procedure — implementation
+  choice is the builder's, interface is fixed by this proposal.
+- Agent reports close with two lines: *lessons applied* (ids) /
+  *lessons that didn't fit* (ids + one-line why). That feedback is how
+  bad lessons get retired and good ones get their How sharpened.
+
+* Writing discipline — how an agent-authored graph stays clean
+- Validated writing only: a write script/template checks ID present,
+  type in the closed set, provenance properties filled, links resolve —
+  a node that fails validation is not committed.
+- Nightly lint: broken id-links, orphan nodes, =candidate= nodes older
+  than 14 days (surface to Gustavo in the debrief, adopt or drop),
+  =unverified= facts older than 30 days, duplicate-title check.
+  Lint report goes to Félix, not Gustavo, unless something needs his call.
+- One writer at a time: Félix is the writer of record. Gustavo edits
+  freely (he outranks the linter); nobody else writes.
+
+* Canonical copy, sync, survival
+- Git is canonical. History = the audit trail (who/when/why per change).
+- Two remotes, in different failure domains (e.g. one on Gustavo's side
+  at home — kecho — one on the boring node / VPS side), so neither a
+  bruno-home failure nor a boring-node failure orphans the only copy —
+  the exact failure in the 2026-11-22 postmortem, where coordination
+  lived inside the failure it was coordinating about.
+- Working copies are disposable checkouts. Losing any single box loses
+  at most unpushed commits; push-on-commit is the default.
+- *Open decision for Gustavo (only one in this proposal):* which two
+  hosts are the remotes, and where the primary checkout lives. Skeleton
+  + conventions do not depend on the answer, so it does not block §Next.
+
+* Relationship to existing stores (no silent duplication)
+- =MEMORY.md= stays the evergreen, always-in-context layer; the graph is
+  the deep, on-demand layer it points into. A fact lives in one place;
+  MEMORY.md may carry a one-line pointer, not a copy.
+- toam reference tree: unchanged, still canonical for what it already
+  holds, until/unless Gustavo separately decides otherwise. The fresh
+  graph does not compete with it on day one; hand-carried citations only.
+- AGENTS.md lessons: after the curated seed pass, the graph is where new
+  lessons are born; AGENTS.md keeps a pointer summary, updated in batch.
+
+* Next steps, in order
+1. Regis reviews this draft; Félix reconciles his comments.
+2. Gustavo approves the finished proposal (one decision + the hosting
+   question above).
+3. Skeleton day: repo, templates for the 5 types, write-validator,
+   lint script, first 3 nodes by hand (the mcdvoice lesson + 2 facts)
+   to prove the shape end-to-end.
+4. Curated seed pass (lessons/skills), ~5 nodes/day, each traceable.
+5. Context-pack tool (get/backlinks/match) + first real dispatch using
+   a pack (candidate: an Ada tool request — the pattern that most often
+   re-derives lessons today), with the applied/didn't-fit close-out.
+
+* What success looks like in 30 days
+- A dispatch that would previously have re-explained a lesson instead
+  cites its node id, and the close-out shows it applied.
+- Zero broken links on nightly lint; zero bulk-imported nodes.
+- Gustavo corrects the graph in place at least once and the correction
+  propagates to the next pack without Félix re-briefing it.

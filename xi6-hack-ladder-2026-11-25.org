@@ -1,0 +1,218 @@
+#+TITLE: Xi6-T Hack Ladder — Bench Plan
+#+DATE: 2026-11-25
+#+AUTHOR: Félix for Gustavo
+#+FILE: Companion to xi6-t-return-log-2026-11-25.org (provenance/paper trail)
+#+STATUS: PARKED 2026-11-25 — Gustavo: not now, not the next few weeks.
+  A "nice project to have" on the shelf. Do not nag about it; the box
+  stays unpowered (which also keeps its virgin firmware safe).
+
+* The specimen
+- Xfinity Xi6-T, Model TX061AEI (Pegatron-built Technicolor variant),
+  SN TM10251X2704, Device MAC F8:3B:1D:2D:A5:9F, FCC ID VUITX061AEI.
+- Input 5 V / 3 A over USB-C. Housing 130 x 130 x 23 mm.
+- Internals (from the FCC filing for this exact model): Broadcom
+  BCM7268 SoC (4K HEVC/H.264 decode to 2160p60, ~14,000 DMIPS),
+  Qualcomm QCA6174A Wi-Fi (2x2, 2.4 + 5 GHz), GreenPeak GP502
+  RF4CE/Zigbee chip (voice-remote radio), Ethernet, HDMI 2.0 out.
+- Software: Comcast RDK firmware (the X1/Flex platform is RDK-based).
+  RDK source is public; the on-box boot chain is signed and locked.
+  No public root, jailbreak, or custom firmware for the Xi6 exists
+  as of 2026-11-25. Plan assumes that stays true — see "Wins".
+- WHY THIS ONE IS SPECIAL: never activated, never updated, box first
+  opened 2026-11-25. It still carries its factory (~2022) firmware.
+  That virgin image is the specimen's scientific value. Most of this
+  plan exists to avoid destroying it by accident.
+
+* Ground rules (read before touching it)
+1. NEVER first-boot it on a network with open internet. If it checks
+   in and pulls current firmware, the virgin factory image is gone
+   forever and cannot be recovered. First boots happen on the
+   captured, dead-ended lab network in Rung 0, full stop.
+2. Listen before you transmit — on the network (capture first, NAT
+   later) and later on UART (RX only until the boot behaviour is
+   understood).
+3. Every rung produces a file: a pcap, a log, a photo set, a notes
+   page. A rung with no artifact did not happen.
+4. Stop conditions, any rung: heat/smell, a firmware update actually
+   starting to apply (pull power BEFORE it writes, never during a
+   write already in progress — if a write is visibly underway, let
+   it finish and log the loss), or anything asking for account
+   credentials. This box never gets signed into anything.
+5. It stays Comcast property on paper. This is bench research on a
+   device in Gustavo's possession with a documented, years-long
+   return-refusal trail (see the companion log). No service use,
+   no resale, no activation attempts.
+
+* What counts as a win (agreed in advance, so the silicon can't gaslight us)
+- Rung 0 win: a complete map of a cold, never-activated RDK box
+  phoning home — DHCP fingerprint, DNS query set, endpoint list,
+  boot timeline, open-port inventory. Achievable with certainty.
+- Rung 1 win: a full board photo set + chip inventory of the
+  TX061AEI variant, matched against the FCC internal photos.
+- Rung 2 win: a captured boot log (BOLT + kernel + RDK build
+  fingerprint), correlatable against the public RDK source.
+  A shell would be a miracle, not a goal.
+- Rung 3 win: any readable partition/manifest/cert set from an
+  offline eMMC read. Signed/encrypted rootfs is the expected result.
+- Fallback win (cannot fail): the Theseus rehost — a Pi-class board
+  in this shell, on its USB-C power, through its HDMI cutout.
+
+* Kit (all already in the house or in the basement pile)
+- [ ] Laptop with Wireshark + tcpdump + dnsmasq (capture rig, below)
+- [ ] USB-Ethernet adapter (Xi6 wired run) — wired beats Wi-Fi:
+      capture is total and there is no association ambiguity
+- [ ] The Xi6's own USB-C PSU + HDMI cable (from its box)
+      NOTE 2026-11-25: the PSU (EPS-10, ADP-15JW BA, 5.0 V / 3.0 A,
+      UL-listed, Delta-made) is on loan to the Home Assistant Pi 4 —
+      Gustavo spotted it's a genuinely good 5 V/3 A brick. It stays
+      tagged as the Xi6's; Rung 0 needs it back on the bench.
+- [ ] A TV/monitor, plus a phone or capture card to film the screen
+- [ ] R6400 (stock for now, FreshTomato later) — optional in Rung 0,
+      becomes the permanent lab home after the Tomato flash
+- [ ] Later rungs: spudgers/pry picks, Torx/Phillips set, 3.3 V USB-TTL
+      adapter (CP2102/FTDI class), multimeter, jumper wires/pogo pins,
+      ESD mat, camera for board macros
+
+* RUNG 0 — Network autopsy (THE rung; ~1 evening, zero disassembly)
+** Phase 0.1 — Pre-flight (15 min)
+- [ ] Photograph the full box contents laid out (box, unit, PSU,
+      HDMI, remote if present, paperwork/manifest). Note whether
+      the XR-series voice remote is in the kit — it matters later
+      (IR/RF experiments) and Flex kits normally include one.
+- [ ] Record the label data in this file's header (done, above).
+- [ ] Decide the capture folder NOW and use it all evening:
+      ~/xi6-rung0/ with subfolders pcap/, dns/, screen/, notes/.
+** Phase 0.2 — Build the dead-end capture rig (30 min)
+Topology for the first boots — the laptop IS the network:
+
+    Xi6 --Ethernet--> USB-Eth adapter -- laptop
+    laptop: dnsmasq (DHCP + DNS, query logging ON), tcpdump/Wireshark
+    laptop upstream (Wi-Fi): forwarding OFF for Phases 0.3-0.4
+
+- [ ] Static IP on the wired adapter, e.g. 10.66.0.1/24 — a range
+      that collides with nothing: not kecho's LAN, not the Deco
+      range, not 192.168.1.x bench, not the tailnet. (10.66.0.0/24
+      proposed; confirm against the lab-subnet open decision in the
+      FreshTomato plan before this becomes permanent.)
+- [ ] dnsmasq serving DHCP on that interface ONLY, DNS logging on
+      (log-queries), upstream resolver deliberately absent/broken —
+      queries get logged, then fail. That failure behaviour is data.
+- [ ] tcpdump capturing the whole wired interface to file from
+      BEFORE the Xi6 is powered: one pcap per boot, named by phase.
+- [ ] Sanity-test the rig with a known device (laptop/phone on the
+      same cable): DHCP lease + logged DNS queries prove the rig
+      before the specimen ever touches it.
+** Phase 0.3 — Cold boot #1, no upstream (30-45 min)
+- [ ] Capture running. HDMI connected, screen recording.
+- [ ] Power the Xi6 from ITS OWN PSU. Start a stopwatch.
+- [ ] Log the boot timeline: first HDMI signal, first logo, time to
+      activation/welcome screen, every error code verbatim.
+- [ ] Let it sit a full 20 min — retry loops and backoff timers are
+      part of the fingerprint. Do not "help" it.
+- [ ] From the laptop, while it sits: DHCP transcript (requested
+      options, vendor class identifier — RDK boxes self-describe),
+      full DNS query list in order, destination IPs, NTP attempts,
+      TLS ClientHello SNI names (visible even with no upstream:
+      the box will try; the SYN/DNS failures are the record).
+- [ ] Power down cleanly. Close and hash the pcap (SHA256 in notes).
+** Phase 0.4 — Port & presence inventory (30 min)
+- [ ] Boot #2, same dead-end net. Once it has a lease:
+      nmap -sV -p- against its IP; also UDP top ports.
+      Specifically note anything resembling RDK fleet services
+      (WebPA/TR-069 class endpoints, SSH, HTTP/S admin) — expect
+      closed/filtered; the negative result is the finding.
+- [ ] Discovery sweep: SSDP/UPnP, mDNS/Bonjour, WS-Discovery —
+      does an unactivated box announce anything at all?
+- [ ] Try the obvious local web surfaces (http/https on its IP,
+      common ports) and record responses/screenshots, even 404s.
+- [ ] If the voice remote is present: does the box enter remote
+      pairing mode unactivated? Log what RF/BLE activity a phone
+      scanner sees (nRF Connect or similar). Do NOT pair the remote
+      to anything else yet.
+** Phase 0.5 — Controlled internet (DECISION GATE, 30 min)
+    Default answer is NO for the first session. Only with Gustavo
+    explicitly present and choosing it:
+- [ ] Enable NAT/forwarding on the laptop, capture still running,
+      firewall logging every new destination.
+- [ ] Watch specifically for the firmware/XConf check. The goal is
+      to CAPTURE THE OFFER — update server, manifest URL pattern,
+      offered version vs. the box's apparent build — then cut the
+      upstream BEFORE any download/apply begins.
+- [ ] If a download starts despite that: pull the Ethernet, not the
+      power. If a write is somehow already in progress: hands off,
+      let it finish, log the specimen change honestly.
+- [ ] Activation screens that demand an account: photograph, stop.
+      Nothing gets entered. (Rule 4.)
+** Phase 0.6 — Write-up (30 min, same evening or it evaporates)
+- [ ] Endpoint table: every DNS name / IP, in boot order, with a
+      best-guess role (time, config, firmware, telemetry, activation)
+      and a confidence mark. Unknowns stay unknown.
+- [ ] Boot timeline + activation error codes, verbatim.
+- [ ] Firmware/build fingerprint: anything the UI, DHCP, DNS or TLS
+      revealed about the factory image version. This is the number
+      Rung 2's boot log will be checked against.
+- [ ] One paragraph: what surprised us. (There is always something.)
+- [ ] Append the summary + artifact paths to this file, and a
+      one-line pointer in xi6-t-return-log-2026-11-25.org.
+Rung 0 deliverable: ~/xi6-rung0/ + the 0.6 write-up. That folder IS
+the hack, even if no later rung ever happens.
+
+* RUNG 1 — Teardown (outline; detail it after Rung 0)
+- Map first: FCC internal photos for VUITX061AEI (Pegatron) — board
+  layout, shield cans, antenna placement — before prying anything.
+  Arris Xi6 (ACQ-XI6) photos are a DIFFERENT board; do not confuse.
+- Expect clips, not screws, and a glued/ clipped heatsink over the
+  BCM7268. Photograph every step; macro the chip markings (SoC rev,
+  eMMC part number + size, RAM parts) — those part numbers decide
+  what Rungs 2-3 are even possible.
+- Hunt list on the board: UART pad group (3-4 pads near the SoC or
+  board edge), JTAG (expect fused off), eMMC test points, the GP502
+  and QCA6174A modules, any unpopulated headers.
+- Reassemble and re-run the Rung 0 boot: the specimen must still
+  work after its portrait session.
+
+* RUNG 2 — UART, listen-only (outline)
+- Identify ground by continuity, find the pad that toggles at boot
+  (TX) with the multimeter/logic probe. Voltage check BEFORE the
+  adapter: expect 3.3 V logic; if it reads 1.8 V, level-shift.
+- RX-only wiring first (box TX -> adapter RX, GND). Baud sweep:
+  115200 first (Broadcom BOLT's usual), then 1500000 / 57600.
+- Capture the full cold-boot log to file. Expected content: BOLT
+  banner, secure-boot verification lines, memory training, kernel
+  version, RDK init. Expected behaviour: console input ignored or
+  locked once the signed kernel loads — log it, don't fight it.
+- Only after a full passive log exists: ONE session may try a
+  bootloader interrupt keystroke at the documented BOLT prompt
+  window. Result either way goes in the file; then TX is retired
+  again unless it produced a real prompt.
+
+* RUNG 3 — eMMC read (outline; highest effort, lowest odds)
+- Only with Rung 1's exact eMMC part number in hand: choose ISP
+  (in-system, 1-bit, slow but non-destructive) vs. chip-off (last
+  resort; the specimen may not survive it — Gustavo's explicit
+  call, in the room, not in advance).
+- Image twice, hash both, work only on copies. binwalk/7z survey:
+  boot, kernel, rootfs, and the interesting small partitions —
+  update manifests, device certs, config/NVRAM equivalents.
+- Correlate versions against the public RDK source (rdkcentral)
+  and the Rung 0/2 fingerprints. Readable small partitions with a
+  signed rootfs still counts as the Rung 3 win.
+
+* FALLBACK — The Theseus rehost (whenever Gustavo calls it)
+- Shell 130 x 130 x 23 mm, USB-C 5 V/3 A input, HDMI cutout present.
+- Candidate boards: Pi 4/5 (tight on height with cooling — measure
+  against Rung 1's interior photos) or a Pi Zero 2 W class board
+  (easy fit, honest little media/status box).
+- Reuse: the shell, the PSU, the HDMI cable. Keep the original
+  board intact and bagged — the rehost is reversible; the specimen
+  survives its own hack.
+
+* Time / risk summary
+- Rung 0: one evening, ~2-2.5 h including write-up. Risk: ~zero
+  (the only real risk is skipping the dead-end rule and losing the
+  virgin firmware to an auto-update — hence Rule 1).
+- Rung 1: ~1 h. Risk: case clips / cosmetic.
+- Rung 2: ~1 evening. Risk: low if voltage is checked and RX-first.
+- Rung 3: a weekend, honestly. Risk: the specimen. Gate it.
+- Spend: $0 for Rung 0-2 with gear on hand; eMMC reader gear for
+  Rung 3 is a separate, deliberate purchase decision.

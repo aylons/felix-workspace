@@ -1,0 +1,4359 @@
+{
+ "entries": [
+  {
+   "action": "watch_price_drop",
+   "id": "1067118556127329",
+   "note": "i5-8500, 8GB DDR4, 500GB SSD. Compatible but $30 over the $70 deal cutoff; lacks 16GB to justify >$90.",
+   "price": "$100",
+   "source": "facebook",
+   "title": "HP EliteDesk 800 G4 SFF"
+  },
+  {
+   "action": "rejected",
+   "id": "1983336405956225",
+   "reason": "$290 far over $110 ceiling",
+   "source": "facebook",
+   "title": "Dell OptiPlex 7070 SFF i7-9700 16GB"
+  },
+  {
+   "action": "rejected",
+   "id": "1639349744534785",
+   "reason": "$290 far over $110 ceiling",
+   "source": "facebook",
+   "title": "Dell OptiPlex 7070 SFF i7-9700 16GB"
+  },
+  {
+   "action": "rejected",
+   "id": "950383817590189",
+   "reason": "Tiny form factor rejected; $275 over ceiling",
+   "source": "facebook",
+   "title": "Dell Optiplex 5060 tiny 16GB"
+  },
+  {
+   "action": "rejected",
+   "id": "1065906336352199",
+   "reason": "5050 = 6th/7th gen, rejected by spec despite $60 price",
+   "source": "facebook",
+   "title": "Dell OptiPlex 5050 SFF $60"
+  },
+  {
+   "action": "rejected",
+   "id": "2196202087878525",
+   "reason": "$125 over $110 hard ceiling",
+   "source": "facebook",
+   "title": "ThinkCentre M920s i5-8500 8GB"
+  },
+  {
+   "action": "rejected",
+   "id": "1090791100136758",
+   "reason": "4th gen i5-4570",
+   "source": "facebook",
+   "title": "HP EliteDesk 800 G1 SFF $35"
+  },
+  {
+   "action": "rejected",
+   "id": "2081639929379400",
+   "reason": "4th gen i5-4670",
+   "source": "facebook",
+   "title": "HP EliteDesk 800 G1 $80"
+  },
+  {
+   "id": "4857961221097553",
+   "source": "facebook",
+   "title": "Intel X520-DA2 Dual Port 10GbE SFP+ Network Adapter",
+   "price": "$25",
+   "action": "rejected",
+   "reason": "10GbE SFP+ server card; not i350/i225/i226 silicon, no RJ45/LP bracket fit — disqualified by spec"
+  },
+  {
+   "id": "2281061859324072",
+   "source": "facebook",
+   "title": "2-in-1 Toddler Elephant Basketball Hoop & Soccer Goal Activity Center",
+   "price": "$5",
+   "action": "rejected",
+   "reason": "search noise, non-computing item"
+  },
+  {
+   "id": "256027955740",
+   "source": "ebay",
+   "title": "fenvi Dual Port RJ45 LAN NIC Intel I226 PCI-E x1 (eBay search snapshot)",
+   "price": "$39.49",
+   "action": "rejected",
+   "reason": "over $28 hard cutoff; also third-party 'for Intel' style card"
+  },
+  {
+   "id": "132132490799",
+   "source": "ebay",
+   "title": "INTEL I350-T2 Dual Port Gigabit PCI-E (eBay search snapshot)",
+   "price": "$37.79",
+   "action": "rejected",
+   "reason": "listing ended (seller error); over $28 hard cap; ships from Guangdong CN (counterfeit risk)"
+  },
+  {
+   "id": "358454465096",
+   "source": "ebay",
+   "title": "Intel OEM Dual Port 10GB RJ45 NIC (X540-T2) (eBay search snapshot)",
+   "price": "$30.00",
+   "action": "rejected",
+   "reason": "out of stock; X540-T2 10GbE server card, not i350/i225/i226 silicon — disqualified by spec"
+  },
+  {
+   "id": "266523710900",
+   "source": "ebay",
+   "title": "Intel PRO/1000 MT Dual Port Gigabit PCI-X (eBay search snapshot)",
+   "price": "$10.00",
+   "action": "rejected",
+   "reason": "legacy PCI-X, not i350 silicon; no low-profile fit — disqualified by spec"
+  },
+  {
+   "id": "407179015559",
+   "source": "ebay",
+   "title": "Dell OptiPlex 7060 SFF i5-8500 8GB 256GB SSD Win11 (eBay search snapshot)",
+   "price": "$92.50",
+   "action": "rejected",
+   "reason": "$92.50 with only 8GB fails the >$90-requires-16GB rule; zero-feedback seller; local pickup only, far from Chicago area"
+  },
+  {
+   "id": "327355148460",
+   "source": "ebay",
+   "title": "Dell OptiPlex 7060 Micro i5-8500T 8GB 500GB SSD (eBay search snapshot)",
+   "price": "$70.00",
+   "action": "rejected",
+   "reason": "sold Sep 12; Micro form factor — no PCIe slot, disqualified by spec"
+  },
+  {
+   "id": "237066580190",
+   "source": "ebay",
+   "title": "Dell OptiPlex 7060 Micro i5-8500T 8GB (eBay search snapshot)",
+   "price": "$100.00",
+   "action": "rejected",
+   "reason": "sold Sep 13; Micro form factor, no adapter — disqualified by spec"
+  },
+  {
+   "id": "327359539038",
+   "source": "ebay",
+   "title": "Dell OptiPlex 7060 Micro i5-8500T 8GB no power (eBay search snapshot)",
+   "price": "$75.00",
+   "action": "rejected",
+   "reason": "sold Sep 15; Micro form factor — disqualified by spec"
+  },
+  {
+   "id": "327215035219",
+   "source": "ebay",
+   "title": "Dell OptiPlex 7060 Micro i5-8500T 8GB Win11 Pro (eBay search snapshot)",
+   "price": "$109.00",
+   "action": "rejected",
+   "reason": "out of stock; Micro form factor — disqualified by spec"
+  },
+  {
+   "id": "327359528350",
+   "source": "ebay",
+   "title": "Dell OptiPlex 7060 Micro i5-8500T 8GB no power (eBay search snapshot)",
+   "price": "$70.00",
+   "action": "rejected",
+   "reason": "sold Sep 15; Micro form factor — disqualified by spec"
+  },
+  {
+   "id": "237049546001",
+   "source": "ebay",
+   "title": "Dell OptiPlex 7060 Micro i5-8500T no RAM/HD (eBay search snapshot)",
+   "price": "$79.99",
+   "action": "rejected",
+   "reason": "Micro form factor, no RAM — disqualified by spec"
+  },
+  {
+   "id": "1711415293265138",
+   "source": "facebook",
+   "title": "Old PC Parts /OBO",
+   "price": "$90",
+   "action": "rejected",
+   "reason": "parts-grade lot (chipped motherboard, last tested ~a year ago), not a working SFF unit — disqualified by spec"
+  },
+  {
+   "id": "287199174481",
+   "source": "ebay",
+   "title": "Dell OptiPlex 7060 SFF i5-8500 8GB 256GB Win11 Refurbished (eBay search snapshot)",
+   "price": "$249.00",
+   "action": "rejected",
+   "reason": "far over $110 ceiling"
+  },
+  {
+   "id": "388340205035",
+   "source": "ebay",
+   "title": "DELL OPTIPLEX 7060 CORE i5 8500 8GB 256GB SSD SFF (eBay Australia search snapshot)",
+   "price": "AU$299.00",
+   "action": "rejected",
+   "reason": "far over $110 ceiling; Australia, no US shipping"
+  },
+  {
+   "id": "137569504068",
+   "source": "ebay",
+   "title": "HP INTEL I350-T2 Dual Port Gigabit PCI-E (eBay search snapshot)",
+   "price": "EUR 24.14",
+   "action": "rejected",
+   "reason": "ships from Guangdong CN (counterfeit risk per spec); ~$28 at/over hard cap before US shipping"
+  },
+  {
+   "id": "etb-i350-t2-refurb",
+   "source": "ebay",
+   "title": "Dell Intel i350-T2 1Gbps RJ45 NIC refurbished w/ LP bracket, ETB (web-index snapshot)",
+   "price": "$39.74",
+   "action": "rejected",
+   "reason": "over $28 hard cap"
+  },
+  {
+   "id": "324503554533",
+   "source": "ebay",
+   "title": "INTEL I350T4 1GbE Quad Port Server Adapter 74-10521-01 (eBay)",
+   "price": "unknown",
+   "action": "rejected",
+   "reason": "out of stock (verified 2026-10-02); buyer feedback confirmed genuine Intel chip/Cisco OEM board, but LP bracket status unconfirmed"
+  },
+  {
+   "id": "116344897273",
+   "source": "ebay",
+   "title": "Dell OptiPlex 7060 SFF i5-8500 8GB 1TB SSD Excellent-Refurbished (Regadget)",
+   "price": "unverifiable (183d stale snapshot)",
+   "action": "rejected",
+   "reason": "comparable eBay refurbished 7060 SFF units $250-299; cannot plausibly land under $110 ceiling"
+  },
+  {
+   "id": "820083642436",
+   "source": "ebay",
+   "title": "Intel X710-T4 Quad Port 10Gb RJ45 NIC (eBay)",
+   "price": "unknown",
+   "action": "rejected",
+   "reason": "10G silicon not in allowed i350/i225/i226 list — disqualified by spec"
+  },
+  {
+   "id": "198615593308",
+   "source": "ebay",
+   "title": "Dell OptiPlex 7060 i5-8500T 8GB Micro (Didion) $119.99",
+   "price": "$119.99",
+   "action": "rejected",
+   "reason": "Micro form factor — no PCIe slot; over $110 ceiling"
+  },
+  {
+   "id": "1429873215780717",
+   "source": "facebook",
+   "title": "Dell 5050 SFF i5 7th gen 8GB 256GB NVMe $75 OBO (Romeoville, IL)",
+   "price": "$65",
+   "action": "rejected",
+   "reason": "7th gen CPU — poor idle efficiency, disqualified by spec (listed 2026-10-02)",
+   "note": "Price drifted $75->$65 (2026-10-12 06:52 run); still 7th-gen reject."
+  },
+  {
+   "id": "187760001723",
+   "source": "ebay",
+   "title": "Dell OptiPlex 7060 i5-8500 8GB 256GB SSD WIN 11 Pro Micro Mini (eBay search snapshot)",
+   "price": "unknown",
+   "action": "rejected",
+   "reason": "Micro form factor — no PCIe slot, disqualified by spec (316d stale snapshot)"
+  },
+  {
+   "id": "357487732197",
+   "source": "ebay",
+   "title": "Supermicro AOC-STG-I4T 10GB RJ45 Quad Port PCIe x8 Server NIC (eBay search snapshot)",
+   "price": "unknown",
+   "action": "rejected",
+   "reason": "10G silicon not in allowed i350/i225/i226 list — disqualified by spec"
+  },
+  {
+   "id": "1635385631464186",
+   "source": "facebook",
+   "title": "Dell OptiPlex 3090 SFF",
+   "price": "$495",
+   "action": "rejected",
+   "reason": "$540 far over $110 ceiling (price drifted $540->$495 on 2026-10-04; still far over ceiling)"
+  },
+  {
+   "id": "972452462536750",
+   "source": "facebook",
+   "title": "Complete Dell Optiplex 3050 SFF w/ monitor",
+   "price": "$125",
+   "action": "rejected",
+   "reason": "7th gen + over $110 ceiling"
+  },
+  {
+   "id": "1122845890427662",
+   "source": "facebook",
+   "title": "Upgraded Dell Optiplex 3050 SFF",
+   "price": "$139",
+   "action": "rejected",
+   "reason": "over $110 ceiling",
+   "note": " $139->$135 (2026-10-13); still over $110 ceiling"
+  },
+  {
+   "id": "4763791247178124",
+   "source": "facebook",
+   "title": "Dell Optiplex 3080/3090 SFF w/ 4K monitor",
+   "price": "$325",
+   "action": "rejected",
+   "reason": "far over $110 ceiling"
+  },
+  {
+   "id": "929648606881714",
+   "source": "facebook",
+   "title": "DELL OPTIPLEX 7070 PC i7-9700 16GB",
+   "price": "$290",
+   "action": "rejected",
+   "reason": "far over $110 ceiling"
+  },
+  {
+   "id": "1082970241284050",
+   "source": "facebook",
+   "title": "DELL OPTIPLEX 7070 PC i7-9700 16GB",
+   "price": "$290",
+   "action": "rejected",
+   "reason": "far over $110 ceiling"
+  },
+  {
+   "id": "2685251778558033",
+   "source": "facebook",
+   "title": "Hex core HP ProDesk 400 G5 SFF",
+   "price": "$165",
+   "action": "rejected",
+   "reason": "over $110 ceiling",
+   "note": " $165->$159 (2026-10-13); still over $110 ceiling"
+  },
+  {
+   "id": "1400485922053736",
+   "source": "facebook",
+   "title": "HP ProDesk 600 G6 Mini PC i5-10500T",
+   "price": "$299",
+   "action": "rejected",
+   "reason": "Mini form factor, no PCIe slot"
+  },
+  {
+   "id": "2324000255080913",
+   "source": "facebook",
+   "title": "Reconditioned HP ProDesk 600 G4 SFF i7",
+   "price": "$200",
+   "action": "rejected",
+   "reason": "over $110 ceiling"
+  },
+  {
+   "id": "1133835152498654",
+   "source": "facebook",
+   "title": "Hex core HP ProDesk 600 G4 SFF 16GB",
+   "price": "$175",
+   "action": "rejected",
+   "reason": "over $110 ceiling",
+   "note": " $175->$159 (2026-10-13); still over $110 ceiling"
+  },
+  {
+   "id": "1665465681871826",
+   "source": "facebook",
+   "title": "i7 hex core HP ProDesk 600 G4 SFF w/ 4K monitor",
+   "price": "$295",
+   "action": "rejected",
+   "reason": "far over $110 ceiling"
+  },
+  {
+   "id": "1451317003776488",
+   "source": "facebook",
+   "title": "Complete HP ProDesk 600 G3 SFF 7th gen",
+   "price": "$149",
+   "action": "rejected",
+   "reason": "7th gen + over $110 ceiling; price drifted $155->$149 (2026-10-05 21:51 run), still rejected",
+   "seen": "2026-10-05T21:51 run"
+  },
+  {
+   "id": "1624367389394285",
+   "source": "facebook",
+   "title": "Intel X550 10Gb RJ45 PCIe NIC",
+   "price": "$100",
+   "action": "rejected",
+   "reason": "10G silicon not in allowed list"
+  },
+  {
+   "id": "1335057862039741",
+   "source": "facebook",
+   "title": "Dell Optiplex 3010 SFF (Chicago)",
+   "price": "$60",
+   "action": "rejected",
+   "reason": "3rd gen i5-3470, poor idle efficiency"
+  },
+  {
+   "id": "27628181340189446",
+   "source": "facebook",
+   "title": "Dell Optiplex Desktop PC XP-era untested",
+   "price": "$20",
+   "action": "rejected",
+   "reason": "XP-era unit, 512MB RAM, untested, no power cable"
+  },
+  {
+   "id": "1121129130363513",
+   "source": "facebook",
+   "title": "Dell Optiplex 5050 SFF (Chicago)",
+   "price": "$120",
+   "action": "rejected",
+   "reason": "6th/7th gen + over $110 ceiling"
+  },
+  {
+   "id": "1602010348235053",
+   "source": "facebook",
+   "title": "Dell OptiPlex 3050 i5-7500 8GB",
+   "price": "$120",
+   "action": "rejected",
+   "reason": "7th gen + over $110 ceiling"
+  },
+  {
+   "id": "1586229913294558",
+   "source": "facebook",
+   "title": "Dell OptiPlex 3060 i5 8GB 256GB",
+   "price": "$120",
+   "action": "rejected",
+   "reason": "8th-gen SFF but $120 over $110 hard ceiling"
+  },
+  {
+   "id": "1100146739332147",
+   "source": "facebook",
+   "title": "Optiplex 5050 (Plainfield)",
+   "price": "$90",
+   "action": "rejected",
+   "reason": "6th/7th gen CPU"
+  },
+  {
+   "id": "1847120246643081",
+   "source": "facebook",
+   "title": "Dell Optiplex 755",
+   "price": "$20",
+   "action": "rejected",
+   "reason": "2007-era platform"
+  },
+  {
+   "id": "1099389289119429",
+   "source": "facebook",
+   "title": "Dell optiplex 7040",
+   "price": "$25",
+   "action": "rejected",
+   "reason": "6th gen CPU"
+  },
+  {
+   "id": "4429365913996972",
+   "source": "facebook",
+   "title": "Dell Optiplex 990 homelab",
+   "price": "$40",
+   "action": "rejected",
+   "reason": "2nd gen CPU"
+  },
+  {
+   "id": "1798048144960665",
+   "source": "facebook",
+   "title": "Dell Optiplex 3010 i5-3470",
+   "price": "$70",
+   "action": "rejected",
+   "reason": "3rd gen CPU"
+  },
+  {
+   "id": "1665953628579162",
+   "source": "facebook",
+   "title": "Dell Optiplex 780 Core 2 Duo",
+   "price": "$50",
+   "action": "rejected",
+   "reason": "Core 2 Duo platform"
+  },
+  {
+   "id": "1091625587184454",
+   "source": "facebook",
+   "title": "Dell Optiplex FX160 thin client",
+   "price": "$15",
+   "action": "rejected",
+   "reason": "thin client, no PCIe slot"
+  },
+  {
+   "id": "1608775644224815",
+   "source": "facebook",
+   "title": "DELL optiplex 3050",
+   "price": "$219",
+   "action": "rejected",
+   "reason": "far over $110 ceiling"
+  },
+  {
+   "id": "168705981648",
+   "source": "ebay",
+   "title": "Dell OptiPlex 7060 Micro i5-8500T 16GB",
+   "price": "unknown",
+   "action": "rejected",
+   "reason": "Micro form factor, no PCIe slot"
+  },
+  {
+   "id": "198411794109",
+   "source": "ebay",
+   "title": "DELL OPTIPLEX 7060 i5 8500T 4GB Micro",
+   "price": "unknown",
+   "action": "rejected",
+   "reason": "Micro form factor, no PCIe slot"
+  },
+  {
+   "id": "357948634253",
+   "source": "ebay",
+   "title": "Supermicro 10GbE XL710-T4 quad NIC",
+   "price": "unknown",
+   "action": "rejected",
+   "reason": "10G silicon, not in allowed list"
+  },
+  {
+   "id": "358827492773",
+   "source": "ebay",
+   "title": "Broadcom BCM57454 Quad 25GbE OCP3.0",
+   "price": "unknown",
+   "action": "rejected",
+   "reason": "Broadcom OCP, not i350/i225/i226"
+  },
+  {
+   "id": "285637819122",
+   "source": "ebay",
+   "title": "Dell OptiPlex 5060 SFF i5-8500 8GB 256GB SSD Win10 refurb (eBay snapshot)",
+   "price": "unknown",
+   "action": "rejected",
+   "reason": "refurb 8GB model; price unverifiable from snapshot, comps $139+; over $70 deal cutoff, cannot land under $110 ceiling plausibly"
+  },
+  {
+   "id": "361331875865",
+   "source": "ebay",
+   "title": "Dell 5060 PC i5 16GB 500GB SSD Win11 refurb (eBay snapshot)",
+   "price": "$265.00",
+   "action": "rejected",
+   "reason": "over $110 hard ceiling (16GB does not justify >$90 ceiling itself; $265 far over)"
+  },
+  {
+   "id": "355984969621",
+   "source": "ebay",
+   "title": "Dell OptiPlex 5060 SFF i5 8th Gen 16GB 512GB SSD refurb (eBay snapshot)",
+   "price": "unknown",
+   "action": "rejected",
+   "reason": "refurb channel, price not in snapshot; comps $139-265, cannot land under $110 ceiling"
+  },
+  {
+   "id": "285163384561",
+   "source": "ebay",
+   "title": "Dell OptiPlex 5060 SFF i5 8th Gen 16GB 256GB SSD refurb (eBay snapshot)",
+   "price": "unknown",
+   "action": "rejected",
+   "reason": "refurb channel; comps $139-265, cannot land under $110 ceiling"
+  },
+  {
+   "id": "195794661656",
+   "source": "ebay",
+   "title": "2500Mbps Dual RJ45 LAN Ethernet Card Intel I226 (ovlink, eBay snapshot)",
+   "price": "$59.79",
+   "action": "rejected",
+   "reason": "over $28 hard cap; ships from Shenzhen CN (counterfeit risk), unbranded 'for Intel' style"
+  },
+  {
+   "id": "2196202087778525",
+   "source": "facebook",
+   "title": "Lenovo ThinkCentre M920s i5-8500 8GB 256GB SSD",
+   "price": "$135",
+   "action": "rejected",
+   "reason": "$135 over $110 hard ceiling (New Berlin, WI, 74 mi); price drifted up from $125 (2026-10-03)"
+  },
+  {
+   "id": "1040499959011699",
+   "source": "facebook",
+   "title": "Ryzen 7 5800x, 32gb Ram, Motherboard",
+   "price": "$500",
+   "action": "rejected",
+   "reason": "AMD platform motherboard bundle, not SFF unit; far over $110 ceiling"
+  },
+  {
+   "id": "187855291106",
+   "source": "ebay",
+   "title": "Dell OptiPlex 7060 SFF i5-8500 8GB No HDD (eBay search snapshot)",
+   "price": "unknown (163d stale snapshot)",
+   "action": "rejected",
+   "reason": "$97.41 eBay International Shipping alone exceeds price ceiling; stale 163d snapshot"
+  },
+  {
+   "id": "1096477472877335",
+   "source": "facebook",
+   "title": "HP Prodesk 600 G3 7th gen i3 various specs ($40, Antioch IL, 42 mi)",
+   "price": "$40",
+   "action": "rejected",
+   "reason": "7th gen i3 CPU - disqualified by spec (2026-10-03)"
+  },
+  {
+   "id": "1565287561565519",
+   "source": "facebook",
+   "title": "HP ProDesk 400 g4 sff i7-7700 8GB 128GB SSD ($100, Evanston IL, 5 mi)",
+   "price": "$100",
+   "action": "rejected",
+   "reason": "7th gen i7-7700 + over $110 ceiling (2026-10-03)"
+  },
+  {
+   "id": "1070671668902326",
+   "source": "facebook",
+   "title": "Hp pro desk i5-6500 16GB 256GB SSD ($400, Bensenville IL, 15 mi)",
+   "price": "$400",
+   "action": "rejected",
+   "reason": "6th gen i5-6500 + far over $110 ceiling (2026-10-03)"
+  },
+  {
+   "id": "855396217599616",
+   "source": "facebook",
+   "title": "HP elite mini pro 600 ($200, South Bend IN, 76 mi)",
+   "price": "$200",
+   "action": "rejected",
+   "reason": "Mini form factor, no PCIe slot + over $110 ceiling (2026-10-03)"
+  },
+  {
+   "id": "1406153684941580",
+   "source": "facebook",
+   "title": "HP PRODESK 600 G6 Desktop MINI PC i5-10500T 16GB 256GB ($299, Elmhurst IL, 16 mi)",
+   "price": "$299",
+   "action": "rejected",
+   "reason": "Mini form factor, no PCIe slot + far over $110 ceiling (2026-10-03)"
+  },
+  {
+   "id": "1830229008340661",
+   "source": "facebook",
+   "title": "i3 HP ProBook 600 G1 desktop bundle ($75, Elgin IL, 33 mi)",
+   "price": "$75",
+   "action": "rejected",
+   "reason": "ancient G1/Haswell-era platform - disqualified by spec (2026-10-03)"
+  },
+  {
+   "id": "1835223764300312",
+   "source": "facebook",
+   "title": "Custom HP 6000 Compaq SFF Core 2-era q9505 ($60, Milwaukee WI, 80 mi)",
+   "price": "$60",
+   "action": "rejected",
+   "reason": "Core 2-era platform - disqualified by spec (2026-10-03)"
+  },
+  {
+   "id": "1857505161955114",
+   "source": "facebook",
+   "title": "Computer w/ 2 monitors ($125, Milwaukee WI, 75 mi)",
+   "price": "$125",
+   "action": "rejected",
+   "reason": "vague listing + over $110 ceiling (2026-10-03)"
+  },
+  {
+   "id": "1043788168709878",
+   "source": "facebook",
+   "title": "HP EliteOne 800 G5 All-in-One ($150, Chesterton IN, 41 mi)",
+   "price": "$150",
+   "action": "rejected",
+   "reason": "AIO, no PCIe slot + over $110 ceiling (2026-10-03)"
+  },
+  {
+   "id": "256108968908",
+   "source": "ebay",
+   "title": "Dell OptiPlex 7060 SFF i5-8500 16GB 256GB NVMe refurb (eBay search snapshot)",
+   "price": "$290.07",
+   "action": "rejected",
+   "reason": "eBay Refurbished $290.07, far over $110 ceiling (2026-10-03)"
+  },
+  {
+   "id": "932343952930402",
+   "source": "facebook",
+   "title": "Dell Optiplex 7010 SFF Intel i5/8/128 ($70, Chicago IL)",
+   "price": "$70",
+   "action": "rejected",
+   "reason": "3rd-gen platform (OptiPlex 7010) — disqualified by spec (2026-10-03)"
+  },
+  {
+   "id": "1065020742992394",
+   "source": "facebook",
+   "title": "Dell OptiPlex 5070 Micro Computer with All Peripherals ($100, La Porte IN)",
+   "price": "$100",
+   "action": "rejected",
+   "reason": "Micro form factor — no PCIe slot; 8GB model (2026-10-03)"
+  },
+  {
+   "id": "177703095898",
+   "source": "ebay",
+   "title": "Dell optiplex 5080 desktop i5-10500 3.1ghz 16gb ram 256gb ssd (eBay search snapshot)",
+   "price": "$164.02",
+   "action": "rejected",
+   "reason": "over $110 hard ceiling (2026-10-03)"
+  },
+  {
+   "id": "336474235953",
+   "source": "ebay",
+   "title": "Dell Optiplex 5080 SFF i5-10500 16GB DDR4 NO DRIVe NO OS (eBay search snapshot)",
+   "price": "unknown",
+   "action": "rejected",
+   "reason": "175d stale snapshot, price not verifiable; same-channel 16GB 5080 SFF units $219.99–$240 cannot land under $110 ceiling (2026-10-03)"
+  },
+  {
+   "id": "167949850835",
+   "source": "ebay",
+   "title": "Dell OptiPlex 5080 SFF i5-10500 16GB 256GB SSD Win11Pro (eBay search snapshot)",
+   "price": "$240.00",
+   "action": "rejected",
+   "reason": "over $110 hard ceiling (2026-10-03)"
+  },
+  {
+   "id": "167921091868",
+   "source": "ebay",
+   "title": "DELL OPTIPLEX 5080 SFF i5-10500 16GB RAM, NO HDD/OS (eBay search snapshot)",
+   "price": "$219.99",
+   "action": "rejected",
+   "reason": "over $110 hard ceiling (2026-10-03)"
+  },
+  {
+   "id": "257437498043",
+   "source": "ebay",
+   "title": "Dell OptiPlex 5080 Micro i5-10500T 8GB 256GB SSD (eBay search snapshot)",
+   "price": "$212.79",
+   "action": "rejected",
+   "reason": "Micro form factor — no PCIe slot; over $110 ceiling (2026-10-03)"
+  },
+  {
+   "id": "358011074606",
+   "source": "ebay",
+   "title": "Dell OptiPlex 5080 SFF i7 10th Gen 16GB 256GB NVMe eBay Refurbished (eBay search snapshot)",
+   "price": "unknown",
+   "action": "rejected",
+   "reason": "refurb channel; price not in snapshot, 5080 refurb comps $240+; cannot land under $110 ceiling (2026-10-03)"
+  },
+  {
+   "id": "267406213321",
+   "source": "ebay",
+   "title": "6xI226-V 2.5G gateway firewall router appliance (eBay search snapshot)",
+   "price": "$310.25",
+   "action": "rejected",
+   "reason": "appliance, not a standalone PCIe NIC; far over $28 cap (2026-10-03)"
+  },
+  {
+   "id": "286840707019",
+   "source": "ebay",
+   "title": "DELL OPTIPLEX 5080 SFF Intel Core i7 10700 16GB 256GB NVMe Win11 (refurb)",
+   "price": "unknown",
+   "action": "rejected",
+   "reason": "refurb channel, price not in 1d-old snapshot; refurb 5080 comps 40+, cannot land under 10 ceiling (2026-10-03)"
+  },
+  {
+   "id": "147263662978",
+   "source": "ebay",
+   "title": "Dell OptiPlex 7080 SFF i5-10500 16GB 512GB SSD Win11",
+   "price": "$235",
+   "action": "rejected",
+   "reason": "listing ended by seller May 3 (error); $235 far over $110 ceiling (2026-10-03)"
+  },
+  {
+   "id": "1411136317880691",
+   "source": "facebook",
+   "title": "Dell OptiPlex 3020 SFF i3-4130 8GB 120G SSD ($119, Schererville IN)",
+   "price": "$119",
+   "action": "rejected",
+   "reason": "4th-gen i3 + over $110 ceiling (2026-10-03)"
+  },
+  {
+   "id": "2175690376637725",
+   "source": "facebook",
+   "title": "Dell OptiPlex 3020 SFF i3-4130 ($119, Schererville IN)",
+   "price": "$119",
+   "action": "rejected",
+   "reason": "4th-gen i3 + over $110 ceiling; duplicate-style relist of same spec (2026-10-03)"
+  },
+  {
+   "id": "2478730039287245",
+   "source": "facebook",
+   "title": "HP ELITEONE 800 G4 23.8in Touch AIO i7-8700 ($249, Lombard IL)",
+   "price": "$249",
+   "action": "rejected",
+   "reason": "AIO, no PCIe slot + over $110 ceiling (2026-10-03)"
+  },
+  {
+   "id": "2231782984060943",
+   "source": "facebook",
+   "title": "HP ELITEONE 800 G4 23.8in Touchscreen AIO i7-8700 16GB ($349, Elmhurst IL)",
+   "price": "$349",
+   "action": "rejected",
+   "reason": "AIO, no PCIe slot + far over $110 ceiling (2026-10-03)"
+  },
+  {
+   "id": "971749785422462",
+   "source": "facebook",
+   "title": "HP ELITEONE 800 G4 23.8in Touchscreen AIO i7-8700 16GB ($349, Lombard IL)",
+   "price": "$349",
+   "action": "rejected",
+   "reason": "AIO, no PCIe slot + far over $110 ceiling (2026-10-03)"
+  },
+  {
+   "id": "1076451948759263",
+   "source": "facebook",
+   "title": "Apple iMac 24in M4 10-core 16GB 512GB ($1,000, Roselle IL)",
+   "price": "$1,000",
+   "action": "rejected",
+   "reason": "Apple all-in-one, not a target SFF unit; far over $110 ceiling (2026-10-03)"
+  },
+  {
+   "id": "1772487857357463",
+   "source": "facebook",
+   "title": "Dell Optiplex 3020 SFF i3-4130 $119 (Schererville IN)",
+   "price": "$119",
+   "action": "rejected",
+   "reason": "4th-gen i3 + over $110 ceiling (2026-10-04)"
+  },
+  {
+   "id": "1634009941730574",
+   "source": "facebook",
+   "title": "2003 BAJA 342 PERFORMANCE WITH HO'S ($39,999, Lake in the Hills IL)",
+   "price": "$39,999",
+   "action": "rejected",
+   "reason": "search noise, non-computing item (2026-10-04)"
+  },
+  {
+   "id": "168034210853",
+   "source": "ebay",
+   "title": "Dell OptiPlex 7070 SFF i5-8600 16GB 256GB W11 Pro R5 430 (eBay search snapshot)",
+   "price": "unknown",
+   "action": "rejected",
+   "reason": "price not in snapshot; 9th-gen 16GB + discrete GPU channel comps far over $110 ceiling; cannot pass full evaluation (2026-10-04)"
+  },
+  {
+   "id": "168087686852",
+   "source": "ebay",
+   "title": "Dell OptiPlex 7070 SFF i5-8600 16GB 256GB W11 Pro R5 430 (eBay search snapshot, relist)",
+   "price": "unknown",
+   "action": "rejected",
+   "reason": "duplicate relist of 168034210853; price unverifiable (2026-10-04)"
+  },
+  {
+   "id": "116055831940",
+   "source": "ebay",
+   "title": "Dell OptiPlex 7060 SFF i7-8700 configurable up to 64GB/2x2TB SSD (eBay search snapshot)",
+   "price": "unknown",
+   "action": "rejected",
+   "reason": "no base price in snapshot; refurb-channel configurable units comps over $110 ceiling (2026-10-04)"
+  },
+  {
+   "id": "236590240153",
+   "source": "ebay",
+   "title": "HP Intel I225-T1 Single-Port 2.5GbE Ethernet PCIe Adapter (eBay search snapshot)",
+   "price": "$29.99",
+   "action": "rejected",
+   "reason": "single-port (not dual), listing ended Apr 10, $29.99 over $28 cap (2026-10-04)"
+  },
+  {
+   "id": "2147110302882954",
+   "source": "facebook",
+   "title": "2019 International MV607 26' Box Truck (UT18232, $1, Racine WI)",
+   "price": "$1",
+   "action": "rejected",
+   "reason": "search noise, non-computing item (2026-10-04)"
+  },
+  {
+   "id": "4450936888491541",
+   "source": "facebook",
+   "title": "Dell OptiPlex 3020 SFF Desktop PC — No SSD/Storage — AS IS ($60, Chicago IL, 6 mi)",
+   "price": "$60",
+   "action": "rejected",
+   "reason": "4th-gen Haswell platform (3020) — disqualified by spec; AS IS no-storage unit (2026-10-04)"
+  },
+  {
+   "id": "168753625201",
+   "source": "ebay",
+   "title": "Dell OptiPlex 7070 SFF i5-8600 8GB 256GB SSD W11 Pro (eBay snapshot)",
+   "price": "$130.00",
+   "action": "rejected",
+   "reason": "$130 BIN + free ship, over $110 hard ceiling (8GB does not justify >$90); listed in last 3 days, Kearny NJ (2026-10-04)"
+  },
+  {
+   "id": "1735513864223845",
+   "source": "facebook",
+   "title": "EVGA GTX 970 4GB GPU As-Is/Untested",
+   "price": "$30",
+   "action": "rejected",
+   "reason": "search noise, non-target component (McHenry IL) (2026-10-04)"
+  },
+  {
+   "id": "2097758347521106",
+   "source": "facebook",
+   "title": "Dell (vague, no model)",
+   "price": "$20",
+   "action": "rejected",
+   "reason": "vague listing, no model/specs to evaluate (Chicago) (2026-10-04)"
+  },
+  {
+   "id": "225108952667",
+   "source": "ebay",
+   "title": "HP EliteDesk 800 G5 i5-9500 16GB 1TB SSD Win10 (eBay search snapshot)",
+   "price": "$409.00",
+   "action": "rejected",
+   "reason": "far over $110 ceiling; Chicago IL local, free UPS ship (2026-10-04)"
+  },
+  {
+   "id": "186793848850",
+   "source": "ebay",
+   "title": "HP EliteDesk 800 G5 DM i5-9600 8GB No HDD (eBay search snapshot)",
+   "price": "unknown",
+   "action": "rejected",
+   "reason": "Mini Desktop (DM) form factor, no PCIe slot; no OS/HDD/adapter, heavy wear (2026-10-04)"
+  },
+  {
+   "id": "971637525285084",
+   "source": "facebook",
+   "title": "Alienware 32 4K QD-OLED 240hz",
+   "price": "$550",
+   "action": "rejected",
+   "reason": "search noise (monitor), not SFF/NIC",
+   "seen": "2026-10-04T09:51 run"
+  },
+  {
+   "id": "955035343611108",
+   "source": "facebook",
+   "title": "Seagate BarraCuda 2TB HDD",
+   "price": "$85",
+   "action": "rejected",
+   "reason": "search noise (HDD), not SFF/NIC",
+   "seen": "2026-10-04T09:51 run"
+  },
+  {
+   "id": "1150140830801696",
+   "source": "facebook",
+   "title": "Low profile TV console/credenza",
+   "price": "$1",
+   "action": "rejected",
+   "reason": "search noise, not NIC",
+   "seen": "2026-10-04T09:51 run"
+  },
+  {
+   "id": "1322652786475540",
+   "source": "facebook",
+   "title": "Black Low-Profile Platform Bed Frame",
+   "price": "$200",
+   "action": "rejected",
+   "reason": "search noise, not NIC",
+   "seen": "2026-10-04T09:51 run"
+  },
+  {
+   "id": "1464980882125331",
+   "source": "facebook",
+   "title": "Nuphy Air75 v2 low-profile keyboard",
+   "price": "$90",
+   "action": "rejected",
+   "reason": "search noise, not NIC",
+   "seen": "2026-10-04T09:51 run"
+  },
+  {
+   "id": "38970993515880409",
+   "source": "facebook",
+   "title": "Nectar Low profile box spring",
+   "price": "$20",
+   "action": "rejected",
+   "reason": "search noise, not NIC",
+   "seen": "2026-10-04T09:51 run"
+  },
+  {
+   "id": "29262100806708933",
+   "source": "facebook",
+   "title": "Low profile folding beach chairs",
+   "price": "$65",
+   "action": "rejected",
+   "reason": "search noise, not NIC",
+   "seen": "2026-10-04T09:51 run"
+  },
+  {
+   "id": "1436077415053828",
+   "source": "facebook",
+   "title": "Low profile Sterns and Foster box spring",
+   "price": "$50",
+   "action": "rejected",
+   "reason": "search noise, not NIC",
+   "seen": "2026-10-04T09:51 run"
+  },
+  {
+   "id": "1050659814514859",
+   "source": "facebook",
+   "title": "RCI low profile bed rack",
+   "price": "$160",
+   "action": "rejected",
+   "reason": "search noise, not NIC",
+   "seen": "2026-10-04T09:51 run"
+  },
+  {
+   "id": "2246566452580913",
+   "source": "facebook",
+   "title": "Proven Ground Low Profile Tri-Fold Tonneau",
+   "price": "$225",
+   "action": "rejected",
+   "reason": "search noise, not NIC",
+   "seen": "2026-10-04T09:51 run"
+  },
+  {
+   "id": "1611401837058648",
+   "source": "facebook",
+   "title": "Lower profile yoga block",
+   "price": "$5",
+   "action": "rejected",
+   "reason": "search noise, not NIC",
+   "seen": "2026-10-04T09:51 run"
+  },
+  {
+   "id": "1108190231861919",
+   "source": "facebook",
+   "title": "Treadmill - Low Profile",
+   "price": "$100",
+   "action": "rejected",
+   "reason": "search noise, not NIC",
+   "seen": "2026-10-04T09:51 run"
+  },
+  {
+   "id": "1990343765014345",
+   "source": "facebook",
+   "title": "Quik-Latch Hood Pin Kit Low-Profile",
+   "price": "$200",
+   "action": "rejected",
+   "reason": "search noise, not NIC",
+   "seen": "2026-10-04T09:51 run"
+  },
+  {
+   "id": "1869877187342520",
+   "source": "facebook",
+   "title": "Masterforce 3in low profile vise",
+   "price": "$35",
+   "action": "rejected",
+   "reason": "search noise, not NIC",
+   "seen": "2026-10-04T09:51 run"
+  },
+  {
+   "id": "3108209876040982",
+   "source": "facebook",
+   "title": "Low profile trifold tonneau cover",
+   "price": "$250",
+   "action": "rejected",
+   "reason": "search noise, not NIC",
+   "seen": "2026-10-04T09:51 run"
+  },
+  {
+   "id": "1642963967455762",
+   "source": "facebook",
+   "title": "42\" Low Profile Hunter Fan",
+   "price": "$50",
+   "action": "rejected",
+   "reason": "search noise, not NIC",
+   "seen": "2026-10-04T09:51 run"
+  },
+  {
+   "id": "188336645504",
+   "source": "ebay",
+   "title": "Dell OptiPlex 7070 SFF i5-8500 8GB No HDD",
+   "price": "$94.99",
+   "action": "rejected",
+   "reason": "out of stock (12 sold); $94.99/8GB fails >$90-needs-16GB rule",
+   "seen": "2026-10-04T09:51 run"
+  },
+  {
+   "id": "306801249354",
+   "source": "ebay",
+   "title": "Dell Optiplex 7070 Ultra i5-8365U barebones",
+   "price": "$49.45 OBO",
+   "action": "rejected",
+   "reason": "Ultra form factor mobile-CPU modular unit, not standard SFF; barebones",
+   "seen": "2026-10-04T09:51 run"
+  },
+  {
+   "id": "406879540600",
+   "source": "ebay",
+   "title": "HP ProDesk 600 G5 SFF i5-9500 16GB 256GB",
+   "price": "price unknown",
+   "action": "unverifiable",
+   "reason": "surfaced only via buyer feedback snippet; re-check next sweep",
+   "seen": "2026-10-04T09:51 run"
+  },
+  {
+   "id": "257303040781",
+   "source": "ebay",
+   "title": "Dell OptiPlex 5070 SFF i5-9500 16GB 512GB",
+   "price": "$179 OBO + ~$221 ship",
+   "action": "rejected",
+   "reason": "way over $110 hard ceiling",
+   "seen": "2026-10-04T09:51 run"
+  },
+  {
+   "id": "116952975525",
+   "source": "ebay",
+   "title": "Dell OptiPlex 5070 SFF i5-9500 16GB 256GB",
+   "price": "$175 OBO + ~$219 ship",
+   "action": "rejected",
+   "reason": "over hard ceiling",
+   "seen": "2026-10-04T09:51 run"
+  },
+  {
+   "id": "168259776269",
+   "source": "ebay",
+   "title": "Dell OptiPlex 7070 SFF i5-8600 16GB 256GB",
+   "price": "unknown",
+   "action": "watch-carried",
+   "reason": "indexed, price/availability unknown",
+   "seen": "2026-10-04T09:51 run"
+  },
+  {
+   "id": "1599659351564637",
+   "source": "facebook",
+   "title": "27” LG 1440P 240Hz OLED Gaming Monitor",
+   "price": "$350",
+   "action": "rejected",
+   "reason": "search noise / spec fail (2026-10-04 12:51 run)",
+   "seen": "2026-10-04T12:51 run"
+  },
+  {
+   "id": "1414250294945438",
+   "source": "facebook",
+   "title": "Pair of Dell Computer Monitors",
+   "price": "$100",
+   "action": "rejected",
+   "reason": "search noise / spec fail (2026-10-04 12:51 run)",
+   "seen": "2026-10-04T12:51 run"
+  },
+  {
+   "id": "1129489232760070",
+   "source": "facebook",
+   "title": "LG monitor ￼",
+   "price": "$250",
+   "action": "rejected",
+   "reason": "search noise / spec fail (2026-10-04 12:51 run)",
+   "seen": "2026-10-04T12:51 run"
+  },
+  {
+   "id": "2318516785567498",
+   "source": "facebook",
+   "title": "ONN monitor NO CORD",
+   "price": "$30",
+   "action": "rejected",
+   "reason": "search noise / spec fail (2026-10-04 12:51 run)",
+   "seen": "2026-10-04T12:51 run"
+  },
+  {
+   "id": "2285642155608332",
+   "source": "facebook",
+   "title": "HP Elite computer  monitor NO POWER \nCORD",
+   "price": "$40",
+   "action": "rejected",
+   "reason": "search noise / spec fail (2026-10-04 12:51 run)",
+   "seen": "2026-10-04T12:51 run"
+  },
+  {
+   "id": "2590423968100294",
+   "source": "facebook",
+   "title": "LG 27 Inch QHD 1440P IPS HDR10 Monitor with AMD FreeSync™",
+   "price": "$100",
+   "action": "rejected",
+   "reason": "search noise / spec fail (2026-10-04 12:51 run)",
+   "seen": "2026-10-04T12:51 run"
+  },
+  {
+   "id": "1474276477940636",
+   "source": "facebook",
+   "title": "Samsung Odyssey G8 32\" 6K Gaming Monitor - G80HS - Mint / Complete in Box",
+   "price": "$1,100",
+   "action": "rejected",
+   "reason": "search noise / spec fail (2026-10-04 12:51 run)",
+   "seen": "2026-10-04T12:51 run"
+  },
+  {
+   "id": "1811198073352106",
+   "source": "facebook",
+   "title": "LG 27\" Full HD IPS Dual HDMI LED Monitor",
+   "price": "$60",
+   "action": "rejected",
+   "reason": "search noise / spec fail (2026-10-04 12:51 run)",
+   "seen": "2026-10-04T12:51 run"
+  },
+  {
+   "id": "1680020153639511",
+   "source": "facebook",
+   "title": "HyperX OLED Gaming Monitor 1440p 240hz 27inch",
+   "price": "$250",
+   "action": "rejected",
+   "reason": "search noise / spec fail (2026-10-04 12:51 run)",
+   "seen": "2026-10-04T12:51 run"
+  },
+  {
+   "id": "2012052059511720",
+   "source": "facebook",
+   "title": "Samsung 27” FHD IPS Monitor",
+   "price": "$60",
+   "action": "rejected",
+   "reason": "search noise / spec fail (2026-10-04 12:51 run)",
+   "seen": "2026-10-04T12:51 run"
+  },
+  {
+   "id": "1609945683919166",
+   "source": "facebook",
+   "title": "LG 27” Full HD IPS Monitor",
+   "price": "$60",
+   "action": "rejected",
+   "reason": "search noise / spec fail (2026-10-04 12:51 run)",
+   "seen": "2026-10-04T12:51 run"
+  },
+  {
+   "id": "965134646643065",
+   "source": "facebook",
+   "title": "AOC (MINI LED/4k) and LG(LCD/1440P) Computer Monitors w/ Mount & Cords",
+   "price": "$350",
+   "action": "rejected",
+   "reason": "search noise / spec fail (2026-10-04 12:51 run)",
+   "seen": "2026-10-04T12:51 run"
+  },
+  {
+   "id": "931740376323004",
+   "source": "facebook",
+   "title": "Computer Monitor. DELL  actual screen size is 19\" wide and 12\"high.  Diagonal is about 22\"",
+   "price": "$12",
+   "action": "rejected",
+   "reason": "search noise / spec fail (2026-10-04 12:51 run)",
+   "seen": "2026-10-04T12:51 run"
+  },
+  {
+   "id": "1814400482818501",
+   "source": "facebook",
+   "title": "Dell E2210H 22-Inch LCD Monitor",
+   "price": "$30",
+   "action": "rejected",
+   "reason": "search noise / spec fail (2026-10-04 12:51 run)",
+   "seen": "2026-10-04T12:51 run"
+  },
+  {
+   "id": "28376207285407585",
+   "source": "facebook",
+   "title": "Samsung Odyssey OLED G9 (G95SD) – 49\" Curved Gaming Monitor – 240Hz",
+   "price": "$899",
+   "action": "rejected",
+   "reason": "search noise / spec fail (2026-10-04 12:51 run)",
+   "seen": "2026-10-04T12:51 run"
+  },
+  {
+   "id": "1727689761622926",
+   "source": "facebook",
+   "title": "24” Acer Monitor",
+   "price": "$50",
+   "action": "rejected",
+   "reason": "search noise / spec fail (2026-10-04 12:51 run)",
+   "seen": "2026-10-04T12:51 run"
+  },
+  {
+   "id": "1037679409322616",
+   "source": "facebook",
+   "title": "Acer monitor series kbc",
+   "price": "$100",
+   "action": "rejected",
+   "reason": "search noise / spec fail (2026-10-04 12:51 run)",
+   "seen": "2026-10-04T12:51 run"
+  },
+  {
+   "id": "1162843566428402",
+   "source": "facebook",
+   "title": "Alienware 34” Curved Ultrawide Monitor – AW3418DW",
+   "price": "$300",
+   "action": "rejected",
+   "reason": "search noise / spec fail (2026-10-04 12:51 run)",
+   "seen": "2026-10-04T12:51 run"
+  },
+  {
+   "id": "1706828974779165",
+   "source": "facebook",
+   "title": "Dell 27 Monitor SE2726H⁠, new.",
+   "price": "$100",
+   "action": "rejected",
+   "reason": "search noise / spec fail (2026-10-04 12:51 run)",
+   "seen": "2026-10-04T12:51 run"
+  },
+  {
+   "id": "2301687327233368",
+   "source": "facebook",
+   "title": "CyberPowerPC Gaming Desktop - AMD Ryzen 5 5500, NVIDIA GeForce RTX 4060",
+   "price": "$800",
+   "action": "rejected",
+   "reason": "search noise / spec fail (2026-10-04 12:51 run)",
+   "seen": "2026-10-04T12:51 run"
+  },
+  {
+   "id": "1112543628000760",
+   "source": "facebook",
+   "title": "Custom RTX 5070ti Gaming PC",
+   "price": "$2,800",
+   "action": "rejected",
+   "reason": "search noise / spec fail (2026-10-04 12:51 run)",
+   "seen": "2026-10-04T12:51 run"
+  },
+  {
+   "id": "1821221572659162",
+   "source": "facebook",
+   "title": "2017 Apple iMac 21.5\" Computer Intel i5-7360 8GB 256G SSD Sequoia - $299 (Schererville)",
+   "price": "$299",
+   "action": "rejected",
+   "reason": "search noise / spec fail (2026-10-04 12:51 run)",
+   "seen": "2026-10-04T12:51 run"
+  },
+  {
+   "id": "1500849865423134",
+   "source": "facebook",
+   "title": "2017 Apple iMac 21.5\" Computer Intel i5-7360 8GB 256G SSD Sequoia - $299 (Schererville)",
+   "price": "$299",
+   "action": "rejected",
+   "reason": "search noise / spec fail (2026-10-04 12:51 run)",
+   "seen": "2026-10-04T12:51 run"
+  },
+  {
+   "id": "1430159532634225",
+   "source": "facebook",
+   "title": "Monitor, Keyboard, and Mouse",
+   "price": "$50",
+   "action": "rejected",
+   "reason": "search noise / spec fail (2026-10-04 12:51 run)",
+   "seen": "2026-10-04T12:51 run"
+  },
+  {
+   "id": "2163166087923557",
+   "source": "facebook",
+   "title": "Linux Mint desktop",
+   "price": "$30",
+   "action": "rejected",
+   "reason": "search noise / spec fail (2026-10-04 12:51 run)",
+   "seen": "2026-10-04T12:51 run"
+  },
+  {
+   "id": "1099972236328868",
+   "source": "facebook",
+   "title": "2020 Apple iMac 27” Retina 5K • Core i7 • Keyboard & Mouse Included",
+   "price": "$600",
+   "action": "rejected",
+   "reason": "search noise / spec fail (2026-10-04 12:51 run)",
+   "seen": "2026-10-04T12:51 run"
+  },
+  {
+   "id": "1143943087990109",
+   "source": "facebook",
+   "title": "AM5 RTX 5060 Gaming PC",
+   "price": "$880",
+   "action": "rejected",
+   "reason": "search noise / spec fail (2026-10-04 12:51 run)",
+   "seen": "2026-10-04T12:51 run"
+  },
+  {
+   "id": "1098785532531356",
+   "source": "facebook",
+   "title": "Gaming Pc",
+   "price": "$1,800",
+   "action": "rejected",
+   "reason": "search noise / spec fail (2026-10-04 12:51 run)",
+   "seen": "2026-10-04T12:51 run"
+  },
+  {
+   "id": "1068860445908766",
+   "source": "facebook",
+   "title": "NZXT Gaming PC – RTX 3050 | i5-11400F | 16GB RAM | 500GB SSD",
+   "price": "$600",
+   "action": "rejected",
+   "reason": "search noise / spec fail (2026-10-04 12:51 run)",
+   "seen": "2026-10-04T12:51 run"
+  },
+  {
+   "id": "1465827662196942",
+   "source": "facebook",
+   "title": "Dell Desktop I7 processor 1 Terabyte storage",
+   "price": "$180",
+   "action": "rejected",
+   "reason": "search noise / spec fail (2026-10-04 12:51 run)",
+   "seen": "2026-10-04T12:51 run"
+  },
+  {
+   "id": "3361086724048046",
+   "source": "facebook",
+   "title": "iMac 20” Mid 2009",
+   "price": "$140",
+   "action": "rejected",
+   "reason": "search noise / spec fail (2026-10-04 12:51 run)",
+   "seen": "2026-10-04T12:51 run"
+  },
+  {
+   "id": "1150999927259999",
+   "source": "facebook",
+   "title": "Gaming PCs",
+   "price": "$120",
+   "action": "rejected",
+   "reason": "search noise / spec fail (2026-10-04 12:51 run)",
+   "seen": "2026-10-04T12:51 run"
+  },
+  {
+   "id": "1110874458024117",
+   "source": "facebook",
+   "title": "High-End AI Workstation - NVIDIA RTX PRO 6000 Blackwell 96GB & AMD Ryzen 9 9950X",
+   "price": "$19,500",
+   "action": "rejected",
+   "reason": "search noise / spec fail (2026-10-04 12:51 run)",
+   "seen": "2026-10-04T12:51 run"
+  },
+  {
+   "id": "1583655217108188",
+   "source": "facebook",
+   "title": "Monitor and keyboard",
+   "price": "$60",
+   "action": "rejected",
+   "reason": "search noise / spec fail (2026-10-04 12:51 run)",
+   "seen": "2026-10-04T12:51 run"
+  },
+  {
+   "id": "1079686145074312",
+   "source": "facebook",
+   "title": "Old HP PC",
+   "price": "$30",
+   "action": "rejected",
+   "reason": "search noise / spec fail (2026-10-04 12:51 run)",
+   "seen": "2026-10-04T12:51 run"
+  },
+  {
+   "id": "1055664044185670",
+   "source": "facebook",
+   "title": "Apple Late 2012 iMac 21.5 in, Intel i5, 8GB RAM, 1TB HDD, 512Mb Video ",
+   "price": "$70",
+   "action": "rejected",
+   "reason": "search noise / spec fail (2026-10-04 12:51 run)",
+   "seen": "2026-10-04T12:51 run"
+  },
+  {
+   "id": "3963249703818122",
+   "source": "facebook",
+   "title": "Dell Optiplex 9020",
+   "price": "$70",
+   "action": "rejected",
+   "reason": "search noise / spec fail (2026-10-04 12:51 run)",
+   "seen": "2026-10-04T12:51 run"
+  },
+  {
+   "id": "4588446214772518",
+   "source": "facebook",
+   "title": "Gaming pc All Brand New except Gpu",
+   "price": "$850",
+   "action": "rejected",
+   "reason": "search noise / spec fail (2026-10-04 12:51 run)",
+   "seen": "2026-10-04T12:51 run"
+  },
+  {
+   "id": "2115227992467289",
+   "source": "facebook",
+   "title": "Lenovo Legion Gaming Desktop PC",
+   "price": "$750",
+   "action": "rejected",
+   "reason": "search noise / spec fail (2026-10-04 12:51 run)",
+   "seen": "2026-10-04T12:51 run"
+  },
+  {
+   "id": "1436874658295426",
+   "source": "facebook",
+   "title": "HP ThinClient T610 AMD T56N ($150, Elmhurst IL, 16 mi)",
+   "price": "$150",
+   "action": "rejected",
+   "reason": "thin client, no PCIe slot (2026-10-04 15:51 run)"
+  },
+  {
+   "id": "2368926827252968",
+   "source": "facebook",
+   "title": "HP ZBOOK G8 14in laptop ($349, Lombard IL)",
+   "price": "$349",
+   "action": "rejected",
+   "reason": "search noise (laptop), not SFF/NIC (2026-10-04 15:51 run)"
+  },
+  {
+   "id": "1744904053397970",
+   "source": "facebook",
+   "title": "HP EliteBook x360 830 G6 laptop ($240, Northbrook IL)",
+   "price": "$240",
+   "action": "rejected",
+   "reason": "search noise (laptop), not SFF/NIC (2026-10-04 15:51 run)"
+  },
+  {
+   "id": "1732581387855383",
+   "source": "facebook",
+   "title": "Dell Vostro 3681 SFF quad core 16GB ($169, Milwaukee WI, 75 mi)",
+   "price": "$169",
+   "action": "rejected",
+   "reason": "over $110 ceiling; Vostro not in approved model list, CPU unspecified (2026-10-04 15:51 run)"
+  },
+  {
+   "id": "2450384952036822",
+   "source": "facebook",
+   "title": "2025 Lexus RX 350 ($44,900, Riverside IL)",
+   "price": "$44,900",
+   "action": "rejected",
+   "reason": "search noise, non-computing item (2026-10-04 15:51 run)"
+  },
+  {
+   "id": "227322466187",
+   "source": "ebay",
+   "title": "Dell OptiPlex 7080 SFF i5-10500 8GB 128GB Linux",
+   "price": "$327.09 delivered",
+   "action": "rejected",
+   "reason": "$160+$167.09 ship, far over $110 ceiling; 153d stale snapshot (2026-10-04 15:51 run)",
+   "seen": "2026-10-04T15:51 run"
+  },
+  {
+   "id": "297792857277",
+   "source": "ebay",
+   "title": "Dell OptiPlex 7080 SFF i5-10500 16GB 256GB NVMe Win11 Pro",
+   "price": "$225",
+   "action": "rejected",
+   "reason": "over $110 hard ceiling (2026-10-04 15:51 run)",
+   "seen": "2026-10-04T15:51 run"
+  },
+  {
+   "id": "318178563274",
+   "source": "ebay",
+   "title": "Dell OptiPlex 5080 SFF i7-10700 16GB 256GB",
+   "price": "~$429 delivered",
+   "action": "rejected",
+   "reason": "$276+$153.14 ship, far over ceiling (2026-10-04 15:51 run)",
+   "seen": "2026-10-04T15:51 run"
+  },
+  {
+   "id": "267396455275",
+   "source": "ebay",
+   "title": "HP ProDesk 600 G6(?) SFF i5-9500 8GB 240GB SSD Win11 Pro",
+   "price": "$199",
+   "action": "rejected",
+   "reason": "over $110 hard ceiling (2026-10-04 15:51 run)",
+   "seen": "2026-10-04T15:51 run"
+  },
+  {
+   "id": "197885251672",
+   "source": "ebay",
+   "title": "Dell OptiPlex 7070 SFF i5-9500T 16GB 512GB",
+   "price": "~$365 delivered",
+   "action": "rejected",
+   "reason": "$155+$209.85 intl ship, far over ceiling (2026-10-04 15:51 run)",
+   "seen": "2026-10-04T15:51 run"
+  },
+  {
+   "id": "236625630690",
+   "source": "ebay",
+   "title": "Lenovo ThinkCentre M920s SFF i7-9700 8GB 256GB (AU refurb)",
+   "price": "unknown",
+   "action": "rejected",
+   "reason": "non-US seller, no sub-$110 US delivered price (2026-10-04 15:51 run)",
+   "seen": "2026-10-04T15:51 run"
+  },
+  {
+   "id": "203655720124",
+   "source": "ebay",
+   "title": "Dell OptiPlex 7070 Micro i5-9500T (Australia)",
+   "price": "unknown",
+   "action": "rejected",
+   "reason": "Micro form factor + no US shipping (2026-10-04 15:51 run)",
+   "seen": "2026-10-04T15:51 run"
+  },
+  {
+   "id": "266860570429",
+   "source": "ebay",
+   "title": "HP ProDesk 600 G5 SFF i5-9500 16GB (discountcomputerdepot refurb)",
+   "price": "unknown",
+   "action": "rejected",
+   "reason": "stale crawl, no evidence of sub-$110 delivered price (2026-10-04 15:51 run)",
+   "seen": "2026-10-04T15:51 run"
+  },
+  {
+   "id": "1122151023834781",
+   "source": "facebook",
+   "title": "Low profile air conditioner",
+   "price": "$115",
+   "action": "rejected",
+   "reason": "search noise, not NIC",
+   "seen": "2026-10-04T18:51 run"
+  },
+  {
+   "id": "4451201408474632",
+   "source": "facebook",
+   "title": "52\" low profile ceiling fan",
+   "price": "$50",
+   "action": "rejected",
+   "reason": "search noise, not NIC",
+   "seen": "2026-10-04T18:51 run"
+  },
+  {
+   "id": "336717840438",
+   "source": "ebay",
+   "title": "Dell OptiPlex 7070 SFF i7-9700 (multi-variant, eBay search snapshot)",
+   "price": "$149.88 + $20 ship",
+   "action": "rejected",
+   "reason": "out of stock (all variants); $149.88 over $110 hard ceiling (2026-10-04 18:51 run)",
+   "seen": "2026-10-04T18:51 run"
+  },
+  {
+   "id": "168681971877",
+   "source": "ebay",
+   "title": "Dell Latitude 7390 laptop (eBay feedback page, search snapshot)",
+   "price": "unknown",
+   "action": "rejected",
+   "reason": "search noise (laptop), not SFF/NIC (2026-10-04 18:51 run)",
+   "seen": "2026-10-04T18:51 run"
+  },
+  {
+   "id": "358011053812",
+   "source": "ebay",
+   "title": "Dell OptiPlex 7080 SFF i5-10500 16GB 256GB eBay Refurbished (eBay search snapshot)",
+   "price": "unknown",
+   "action": "rejected",
+   "reason": "refurb channel; 7080 refurb comps $240+, cannot land under $110 ceiling (2026-10-04 18:51 run)",
+   "seen": "2026-10-04T18:51 run"
+  },
+  {
+   "id": "157620443963",
+   "source": "ebay",
+   "title": "Dell OptiPlex 7080 SFF i5-10500 16GB 256GB NVMe Win11 (eBay feedback snippet)",
+   "price": "unknown",
+   "action": "unverifiable",
+   "reason": "surfaced only via buyer feedback snippet; price unknown; re-check next sweep (2026-10-04 18:51 run)",
+   "seen": "2026-10-04T18:51 run"
+  },
+  {
+   "id": "168227817676",
+   "source": "ebay",
+   "title": "Dell OptiPlex 7090 SFF i5-10505 16GB 256GB NVMe Win11 (eBay feedback snippet)",
+   "price": "unknown",
+   "action": "unverifiable",
+   "reason": "surfaced only via buyer feedback snippet; price unknown; re-check next sweep (2026-10-04 18:51 run)",
+   "seen": "2026-10-04T18:51 run"
+  },
+  {
+   "id": "286603675484",
+   "source": "ebay",
+   "title": "HP EliteDesk 800 G5 SFF i7-9700 32GB 512GB No OS refurb (eBay search snapshot)",
+   "price": "unknown",
+   "action": "rejected",
+   "reason": "refurb channel; comps far over $110 ceiling (2026-10-04 18:51 run)",
+   "seen": "2026-10-04T18:51 run"
+  },
+  {
+   "id": "188430866217",
+   "source": "ebay",
+   "title": "HP EliteDesk 800 G5 SFF i5-9500 16GB 256GB Win11 Pro (eBay feedback snippet)",
+   "price": "unknown",
+   "action": "unverifiable",
+   "reason": "surfaced only via buyer feedback snippet; price unknown; re-check next sweep (2026-10-04 18:51 run)",
+   "seen": "2026-10-04T18:51 run"
+  },
+  {
+   "id": "187577114680",
+   "source": "ebay",
+   "title": "Lenovo ThinkCentre M920s i5-6500 8GB (eBay search snapshot)",
+   "price": "unknown",
+   "action": "rejected",
+   "reason": "6th-gen i5-6500 + Tower form factor (2026-10-04 18:51 run)",
+   "seen": "2026-10-04T18:51 run"
+  },
+  {
+   "id": "187343604404",
+   "source": "ebay",
+   "title": "Lenovo ThinkCentre M920s i5-6500 16GB (eBay search snapshot)",
+   "price": "unknown",
+   "action": "rejected",
+   "reason": "6th-gen i5-6500 + Tower form factor (2026-10-04 18:51 run)",
+   "seen": "2026-10-04T18:51 run"
+  },
+  {
+   "id": "327362540638",
+   "source": "ebay",
+   "title": "Lenovo ThinkCentre M920Q Micro (eBay search snapshot)",
+   "price": "unknown",
+   "action": "rejected",
+   "reason": "Micro form factor, no PCIe slot (2026-10-04 18:51 run)",
+   "seen": "2026-10-04T18:51 run"
+  },
+  {
+   "id": "327079630138",
+   "source": "ebay",
+   "title": "Lenovo ThinkCentre M920S SFF i5-8600 8GB 256GB W11P (eBay feedback snippet)",
+   "price": "unknown",
+   "action": "unverifiable",
+   "reason": "surfaced only via buyer feedback snippet; price unknown; re-check next sweep (2026-10-04 18:51 run)",
+   "seen": "2026-10-04T18:51 run"
+  },
+  {
+   "id": "406865640914",
+   "source": "ebay",
+   "title": "IBM Intel I350-T4 Full Height 4-port NIC 00AG522 (eBay search snapshot)",
+   "price": "$29.99 + $20.79 ship",
+   "action": "rejected",
+   "reason": "sold Apr 29; full-height only (no LP bracket); $50.78 delivered over $38 hard cap (2026-10-04 18:51 run)",
+   "seen": "2026-10-04T18:51 run"
+  },
+  {
+   "id": "1099137769535439",
+   "source": "facebook",
+   "title": "Low Profile Monitor Mount ($35, Chicago, 7 mi)",
+   "price": "$35",
+   "action": "rejected",
+   "reason": "search noise (monitor mount), not a NIC (2026-10-04 21:51 run)",
+   "seen": "2026-10-04T21:51 run"
+  },
+  {
+   "id": "389135711576",
+   "source": "ebay",
+   "title": "HP EliteDesk 800 G5 SFF i5-9500T 16GB 256GB (Newegg)",
+   "price": "$212.99 + $131.38 ship",
+   "action": "rejected",
+   "reason": "far over $110 ceiling (2026-10-04 21:51 run)",
+   "seen": "2026-10-04T21:51 run"
+  },
+  {
+   "id": "306900488044",
+   "source": "ebay",
+   "title": "HP ProDesk 600 G5 SFF i5-9500 8GB no HDD/SSD",
+   "price": "unknown",
+   "action": "unverifiable",
+   "reason": "price not in snapshot; spec-conformant on hardware — re-check next run if price visible (2026-10-04 21:51 run)",
+   "seen": "2026-10-04T21:51 run"
+  },
+  {
+   "id": "255097297165",
+   "source": "ebay",
+   "title": "Dell OptiPlex 7080 SFF i5-10500 16GB 256GB Win11 (eBay Refurbished snapshot)",
+   "price": "unknown",
+   "action": "rejected",
+   "reason": "eBay Refurbished channel, price not in 5d-old snapshot; refurb 7080 comps $225+; cannot land under $110 ceiling (2026-10-05 00:51 run)",
+   "seen": "2026-10-05T00:51 run"
+  },
+  {
+   "id": "266501782841",
+   "source": "ebay",
+   "title": "HP EliteDesk 800 G5 SFF i5-9500 16GB 256GB Win11 (eBay snapshot)",
+   "price": "$343.79",
+   "action": "rejected",
+   "reason": "far over $110 ceiling; ships worldwide from Hallam VIC AU (2026-10-05 00:51 run)",
+   "seen": "2026-10-05T00:51 run"
+  },
+  {
+   "id": "235251448324",
+   "source": "ebay",
+   "title": "HP EliteDesk 800 G5 SFF i5 9th Gen 16GB 256GB (eBay Australia snapshot)",
+   "price": "US$269.99 + $147.53 ship",
+   "action": "rejected",
+   "reason": "far over $110 ceiling delivered (2026-10-05 00:51 run)",
+   "seen": "2026-10-05T00:51 run"
+  },
+  {
+   "id": "406197298812",
+   "source": "ebay",
+   "title": "Dell Intel i350-T4 T34F4 Quad Port 1GbE (eBay UK snapshot)",
+   "price": "GBP 60 + GBP 45 ship",
+   "action": "rejected",
+   "reason": "LP bracket present but ~$140+ delivered from UK, far over $38 hard cap (2026-10-05 00:51 run)",
+   "seen": "2026-10-05T00:51 run"
+  },
+  {
+   "id": "254273140614",
+   "source": "ebay",
+   "title": "LP bracket only for i350-T4/i340-T4 (eBay UK snapshot)",
+   "price": "GBP 5.46",
+   "action": "rejected",
+   "reason": "bracket-only listing, not a NIC; UK postage (2026-10-05 00:51 run)",
+   "seen": "2026-10-05T00:51 run"
+  },
+  {
+   "id": "266389526386",
+   "source": "ebay",
+   "title": "LP bracket only for i350-T4/i340-T4 (eBay SG/CA snapshot)",
+   "price": "GBP 4.14",
+   "action": "rejected",
+   "reason": "bracket-only listing, not a NIC; ships from China (2026-10-05 00:51 run)",
+   "seen": "2026-10-05T00:51 run"
+  },
+  {
+   "id": "picclick-g5sff-149",
+   "source": "ebay",
+   "title": "HP EliteDesk 800 G5 SFF Core i5 9500 16GB 256GB Win11Pro (picclick eBay aggregate)",
+   "price": "$149.00",
+   "action": "rejected",
+   "reason": "over $110 hard ceiling; no eBay item ID verifiable from aggregate (2026-10-05 00:51 run)",
+   "seen": "2026-10-05T00:51 run"
+  },
+  {
+   "id": "127502982440",
+   "source": "ebay",
+   "title": "Dell OptiPlex 7060 SFF i7-8700 16GB 256GB M.2 Win 11 Pro (eBay search snapshot)",
+   "price": "unknown",
+   "action": "unverifiable",
+   "reason": "price not in snapshot; 8th-gen 16GB SFF otherwise spec-compatible — re-check next sweep",
+   "seen": "2026-10-05T03:51 run"
+  },
+  {
+   "id": "137771440592",
+   "source": "ebay",
+   "title": "Lenovo ThinkCentre M920q Tiny i5-8500T 8GB (eBay search snapshot)",
+   "price": "unknown",
+   "action": "rejected",
+   "reason": "Tiny form factor, no PCIe slot (2026-10-05 03:51 run)",
+   "seen": "2026-10-05T03:51 run"
+  },
+  {
+   "id": "236558008249",
+   "source": "ebay",
+   "title": "Lenovo ThinkCentre M920 SFF i5-8500T refurb (eBay search snapshot)",
+   "price": "unknown",
+   "action": "unverifiable",
+   "reason": "price not in snapshot; refurb-channel M920 SFF units comps $240+; re-check next sweep",
+   "seen": "2026-10-05T03:51 run"
+  },
+  {
+   "id": "1561565405203590",
+   "source": "facebook",
+   "title": "Office Furniture 5 Black Low Profile Chairs",
+   "price": "$150",
+   "action": "rejected",
+   "reason": "search noise, not NIC",
+   "seen": "2026-10-05T03:51 run"
+  },
+  {
+   "id": "1067458516116255",
+   "source": "facebook",
+   "title": "Whirlpool Low profile Microwave",
+   "price": "$350",
+   "action": "rejected",
+   "reason": "search noise, not NIC",
+   "seen": "2026-10-05T03:51 run"
+  },
+  {
+   "id": "1588510216059277",
+   "source": "facebook",
+   "title": "Low profile Platform Bed",
+   "price": "$250",
+   "action": "rejected",
+   "reason": "search noise, not NIC",
+   "seen": "2026-10-05T03:51 run"
+  },
+  {
+   "id": "4408811272767588",
+   "source": "facebook",
+   "title": "2027 Chevrolet Corvette Stingray 3LT Convertible",
+   "price": "$93,402",
+   "action": "rejected",
+   "reason": "search noise, non-computing item",
+   "seen": "2026-10-05T03:51 run"
+  },
+  {
+   "id": "2329810024441910",
+   "source": "facebook",
+   "title": "Low Profile Bedframe - Full ($100, Chicago IL)",
+   "price": "$100",
+   "action": "rejected",
+   "reason": "search noise (bedframe), not NIC",
+   "seen": "2026-10-05T06:51 run"
+  },
+  {
+   "id": "285612952364",
+   "source": "ebay",
+   "title": "Dell OptiPlex 5070 SFF i5-9500 8GB 256GB Win11 Pro",
+   "price": "unknown",
+   "action": "watch-carried",
+   "reason": "price not in snapshot; re-check next sweep (2026-10-05)",
+   "seen": "2026-10-05T07:00 run"
+  },
+  {
+   "id": "236658907885",
+   "source": "ebay",
+   "title": "Dell OptiPlex 5070 SFF i5-9500 8GB 128GB SSD Linux",
+   "price": "unknown",
+   "action": "watch-carried",
+   "reason": "price not in snapshot, 110d-old update; re-check next sweep (2026-10-05)",
+   "seen": "2026-10-05T07:00 run"
+  },
+  {
+   "id": "147132461299",
+   "source": "ebay",
+   "title": "Dell OptiPlex 5070 SFF i5-9500 8GB 500GB HDD Grade B",
+   "price": "unknown",
+   "action": "watch-carried",
+   "reason": "price not in snapshot, 126d-old crawl; re-check next sweep (2026-10-05)",
+   "seen": "2026-10-05T07:00 run"
+  },
+  {
+   "id": "235935004399",
+   "source": "ebay",
+   "title": "Dell OptiPlex 5070 SFF i5-9500 16GB 256GB NVMe Win11 Pro",
+   "price": "unknown",
+   "action": "watch-carried",
+   "reason": "surfaced via feedback snippet only; re-check next sweep (2026-10-05)",
+   "seen": "2026-10-05T07:00 run"
+  },
+  {
+   "id": "277714732423",
+   "source": "ebay",
+   "title": "HP EliteDesk 800 G6 SFF i5-10500 16GB 256GB Win11 Pro (eBay Refurbished)",
+   "price": "$250.00",
+   "action": "rejected",
+   "reason": "far over $110 hard ceiling; Houston TX (2026-10-05)",
+   "seen": "2026-10-05T07:00 run"
+  },
+  {
+   "id": "298182876695",
+   "source": "ebay",
+   "title": "HP 800 G6 SFF Gaming PC i5-10th 16GB 512GB+GTX bundle (SJ Computers)",
+   "price": "unknown",
+   "action": "rejected",
+   "reason": "gaming bundle w/ dedicated GPU, price not in snapshot; over ceiling (2026-10-05)",
+   "seen": "2026-10-05T07:00 run"
+  },
+  {
+   "id": "235945171063",
+   "source": "ebay",
+   "title": "HP EliteDesk 800 G6 SFF i5-10th 16GB 256GB Win11 Pro",
+   "price": "unknown",
+   "action": "watch-carried",
+   "reason": "surfaced via buyer feedback snippet only; re-check next sweep (2026-10-05)",
+   "seen": "2026-10-05T07:00 run"
+  },
+  {
+   "id": "336006913294",
+   "source": "ebay",
+   "title": "Lenovo ThinkCentre M80s SFF i7-10th 16GB Win11 Pro",
+   "price": "unknown",
+   "action": "watch-carried",
+   "reason": "price not in snapshot; re-check next sweep (2026-10-05)",
+   "seen": "2026-10-05T07:00 run"
+  },
+  {
+   "id": "277640008610",
+   "source": "ebay",
+   "title": "HP Prodesk 600 G4 SFF i5-8500 32GB 256GB Win11 Pro",
+   "price": "unknown",
+   "action": "watch-carried",
+   "reason": "surfaced via buyer feedback snippet only; re-check next sweep (2026-10-05)",
+   "seen": "2026-10-05T07:00 run"
+  },
+  {
+   "id": "376872512510",
+   "source": "ebay",
+   "title": "HP ProDesk 600 G4 SFF i5 8th Gen No HDD unit",
+   "price": "unknown",
+   "action": "watch-carried",
+   "reason": "surfaced via buyer feedback snippet only; re-check next sweep (2026-10-05)",
+   "seen": "2026-10-05T07:00 run"
+  },
+  {
+   "id": "366333216581",
+   "source": "ebay",
+   "title": "HP ProDesk 600 G4 SFF i5-8500 32GB No HDD/OS/Adapter",
+   "price": "unknown",
+   "action": "watch-carried",
+   "reason": "surfaced via buyer feedback snippet only; re-check next sweep (2026-10-05)",
+   "seen": "2026-10-05T07:00 run"
+  },
+  {
+   "id": "365837039149",
+   "source": "ebay",
+   "title": "HP ProDesk 600 G4 SFF i5-8500 8GB 512GB Win10P (Ingram Micro Refurbished)",
+   "price": "$68.00",
+   "action": "unverifiable",
+   "reason": "$68 hits 8th-gen deal cutoff BUT price from 359d-stale store crawl; item-page fetch failed (upstream 500, 2026-10-05); treat as unverified, re-check next sweep",
+   "seen": "2026-10-05T07:00 run"
+  },
+  {
+   "id": "danas-prodesk-600g4-84.99",
+   "source": "ebay",
+   "title": "HP ProDesk 600 G4 SFF i5-8500 8GB No SSD Win COA (DANA-S/kompasscellular store)",
+   "price": "$84.99",
+   "action": "watch_price_drop",
+   "reason": "no item ID (store page, 169d-old crawl); over $70 deal cutoff, within $110 ceiling; watch for price drop (2026-10-05)",
+   "seen": "2026-10-05T07:00 run"
+  },
+  {
+   "id": "198439889408",
+   "source": "ebay",
+   "title": "DELL INTEL I350-T2 Dual Port 1GbE 8WWC9 Low Profile",
+   "price": "unknown",
+   "action": "watch-carried",
+   "reason": "surfaced via buyer feedback snippet only; re-check next sweep (2026-10-05)",
+   "seen": "2026-10-05T07:00 run"
+  },
+  {
+   "id": "405742287564",
+   "source": "ebay",
+   "title": "Dell Intel i350-T4 High Profile",
+   "price": "unknown",
+   "action": "rejected",
+   "reason": "full-height only, no LP bracket — disqualified by spec (2026-10-05)",
+   "seen": "2026-10-05T07:00 run"
+  },
+  {
+   "id": "166429970184",
+   "source": "ebay",
+   "title": "Dell Mezzanine Module 1GbE I350-T4 RJ-45 Quad Port",
+   "price": "unknown",
+   "action": "rejected",
+   "reason": "mezzanine module, not a PCIe card — disqualified by spec (2026-10-05)",
+   "seen": "2026-10-05T07:00 run"
+  },
+  {
+   "id": "196269872787",
+   "source": "ebay",
+   "title": "ovolink Intel I226 PCIe single-port 2.5G adapter",
+   "price": "$27.53",
+   "action": "rejected",
+   "reason": "single-port (spec needs dual-port i226-V); ships Shenzhen CN, no-name 'for Intel' style — disqualified (2026-10-05)",
+   "seen": "2026-10-05T07:00 run"
+  },
+  {
+   "id": "166292495854",
+   "source": "ebay",
+   "title": "N5105 4x Intel i226-V 2.5G NAS Motherboard Mini-ITX",
+   "price": "$189.99",
+   "action": "rejected",
+   "reason": "motherboard, not a standalone PCIe NIC; over $28 cap (2026-10-05)",
+   "seen": "2026-10-05T07:00 run"
+  },
+  {
+   "id": "1700935334789071",
+   "source": "facebook",
+   "title": "Dell QLogic 10/25Gb Dual Port SFP28 NIC $50",
+   "action": "rejected",
+   "reason": "QLogic 10G/25G SFP28, not i350/i225/i226 silicon — disqualified (2026-10-05 09:51 run)"
+  },
+  {
+   "id": "29126458466938089",
+   "source": "facebook",
+   "title": "Fieldpiece dual port manometer $225",
+   "action": "rejected",
+   "reason": "search noise, not NIC (2026-10-05 09:51 run)"
+  },
+  {
+   "id": "1789563708727719",
+   "source": "facebook",
+   "title": "USB-C Multiport Adapter $25",
+   "action": "rejected",
+   "reason": "search noise, not PCIe NIC (2026-10-05 09:51 run)"
+  },
+  {
+   "id": "1746336490004293",
+   "source": "facebook",
+   "title": "Vintage air-cooled cylinder heads $80",
+   "action": "rejected",
+   "reason": "search noise, not NIC (2026-10-05 09:51 run)"
+  },
+  {
+   "id": "1139347458418021",
+   "source": "facebook",
+   "title": "Cisco RV082 V03 8-port router $30",
+   "action": "rejected",
+   "reason": "not a PCIe NIC (2026-10-05 09:51 run)"
+  },
+  {
+   "id": "1399991511796005",
+   "source": "facebook",
+   "title": "TESmart 2-port KVM switch $270",
+   "action": "rejected",
+   "reason": "search noise, not NIC (2026-10-05 09:51 run)"
+  },
+  {
+   "id": "1639994784388787",
+   "source": "facebook",
+   "title": "Dell PowerConnect 2324 switch $40",
+   "action": "rejected",
+   "reason": "search noise, not NIC (2026-10-05 09:51 run)"
+  },
+  {
+   "id": "867843279628805",
+   "source": "facebook",
+   "title": "BAUER 20V dual-port charger $25",
+   "action": "rejected",
+   "reason": "search noise, not NIC (2026-10-05 09:51 run)"
+  },
+  {
+   "id": "2216942479162640",
+   "source": "facebook",
+   "title": "SMC EZ Switch 1016DT $20",
+   "action": "rejected",
+   "reason": "search noise, not NIC (2026-10-05 09:51 run)"
+  },
+  {
+   "id": "2678887952509377",
+   "source": "facebook",
+   "title": "Dual USB car charger $4",
+   "action": "rejected",
+   "reason": "search noise, not NIC (2026-10-05 09:51 run)"
+  },
+  {
+   "id": "1644193490624358",
+   "source": "facebook",
+   "title": "Makita 18V dual port charger $90",
+   "action": "rejected",
+   "reason": "search noise, not NIC (2026-10-05 09:51 run)"
+  },
+  {
+   "id": "1103926548659901",
+   "source": "facebook",
+   "title": "RIDGID dual port battery charger $40",
+   "action": "rejected",
+   "reason": "search noise, not NIC (2026-10-05 09:51 run)"
+  },
+  {
+   "id": "862262600307511",
+   "source": "facebook",
+   "title": "Marantz PMD-300CP cassette player $150",
+   "action": "rejected",
+   "reason": "search noise, not NIC (2026-10-05 09:51 run)"
+  },
+  {
+   "id": "1658257929216287",
+   "source": "facebook",
+   "title": "DEWALT DCB102 dual port charger $65",
+   "action": "rejected",
+   "reason": "search noise, not NIC (2026-10-05 09:51 run)"
+  },
+  {
+   "id": "163534858712",
+   "source": "ebay",
+   "title": "Low Profile Half Height PCI ventilated bracket for LSI SAS controller (eBay search snapshot)",
+   "price": "$2.00",
+   "action": "rejected",
+   "reason": "search noise, bracket only, not a NIC (2026-10-05 12:51 run)",
+   "seen": "2026-10-05T12:51 run"
+  },
+  {
+   "id": "2447859352289836",
+   "source": "facebook",
+   "title": "DELL OPTIPLEX 7060 Core i7-8700T 2.40Ghz 8GB 256GB SSD Windows 11 Pro",
+   "price": "$249",
+   "action": "rejected",
+   "reason": "$249 far over $110 hard ceiling (Elmhurst IL, 16 mi)",
+   "seen": "2026-10-05T15:51 run"
+  },
+  {
+   "id": "1410039243946795",
+   "source": "facebook",
+   "title": "HP EliteDesk 800 G5 Mini PC i5 9th-gen 8GB 256GB ($140, Orland Park IL)",
+   "price": "$140",
+   "action": "rejected",
+   "reason": "Mini form factor, no PCIe slot + over $110 ceiling (2026-10-05 18:51 run)",
+   "seen": "2026-10-05T18:51 run"
+  },
+  {
+   "id": "1403499718412883",
+   "source": "facebook",
+   "title": "9 Watt Low Profile Light Fixture $4 (Bartlett IL)",
+   "price": "$4",
+   "action": "rejected",
+   "reason": "search noise, not NIC",
+   "seen": "2026-10-06T00:51 run"
+  },
+  {
+   "id": "1759732668573299",
+   "source": "facebook",
+   "title": "Mount-it Low Profile Tilting TV Wall Mount Bracket $30 (Aurora IL)",
+   "price": "$30",
+   "action": "rejected",
+   "reason": "search noise, not NIC",
+   "seen": "2026-10-06T00:51 run"
+  },
+  {
+   "id": "2469725723518501",
+   "source": "facebook",
+   "title": "Reln vortex 6x6 low profile drainage catch basin grate $15 (Crestwood IL)",
+   "price": "$15",
+   "action": "rejected",
+   "reason": "search noise, not NIC",
+   "seen": "2026-10-06T00:51 run"
+  },
+  {
+   "id": "2571720476650914",
+   "source": "facebook",
+   "title": "Low Profile Folding Beach Chair $10 (Wheaton IL)",
+   "price": "$10",
+   "action": "rejected",
+   "reason": "search noise, not NIC",
+   "seen": "2026-10-06T00:51 run"
+  },
+  {
+   "id": "1574680387462544",
+   "source": "facebook",
+   "title": "Cascade Mountain Tech Low Profile Camping Chair $33 (Lindenhurst IL)",
+   "price": "$33",
+   "action": "rejected",
+   "reason": "search noise, not NIC",
+   "seen": "2026-10-06T00:51 run"
+  },
+  {
+   "id": "949208504902590",
+   "source": "facebook",
+   "title": "Kwikset Low Profile Iron Deadbolt $25 (Highland Park IL)",
+   "price": "$25",
+   "action": "rejected",
+   "reason": "search noise, not NIC",
+   "seen": "2026-10-06T00:51 run"
+  },
+  {
+   "id": "2639381239829139",
+   "source": "facebook",
+   "title": "Milwaukee Packout Inserts Low Profile Small Parts Organizer $10 (Oak Creek WI)",
+   "price": "$10",
+   "action": "rejected",
+   "reason": "search noise, not NIC",
+   "seen": "2026-10-06T00:51 run"
+  },
+  {
+   "id": "1097833902895263",
+   "source": "facebook",
+   "title": "BLACK+DECKER Low Profile 3-Tier Drying Rack $10 (Algonquin IL)",
+   "price": "$10",
+   "action": "rejected",
+   "reason": "search noise, not NIC",
+   "seen": "2026-10-06T00:51 run"
+  },
+  {
+   "id": "1412083900343976",
+   "source": "facebook",
+   "title": "Queen bed Box spring Low Profile $10 (Brookfield WI)",
+   "price": "$10",
+   "action": "rejected",
+   "reason": "search noise, not NIC",
+   "seen": "2026-10-06T00:51 run"
+  },
+  {
+   "id": "1395881555454834",
+   "source": "facebook",
+   "title": "Hunter Low Profile IV Ceiling Fan $25 (Cary IL)",
+   "price": "$25",
+   "action": "rejected",
+   "reason": "search noise, not NIC",
+   "seen": "2026-10-06T00:51 run"
+  },
+  {
+   "id": "1896857164628558",
+   "source": "facebook",
+   "title": "Ultimounts Low Profile Tilt/Flush TV Wall Mount $25 (Aurora IL)",
+   "price": "$25",
+   "action": "rejected",
+   "reason": "search noise, not NIC",
+   "seen": "2026-10-06T00:51 run"
+  },
+  {
+   "id": "1090256236840166",
+   "source": "facebook",
+   "title": "FREE- Bed frame custom made low profile (Chicago)",
+   "price": "FREE",
+   "action": "rejected",
+   "reason": "search noise, not NIC",
+   "seen": "2026-10-06T03:51 run"
+  },
+  {
+   "id": "1616267316892807",
+   "source": "facebook",
+   "title": "Twin bed(or King) boxsprings-low profile ($40, Plainfield IL)",
+   "price": "$40",
+   "action": "rejected",
+   "reason": "search noise, not NIC",
+   "seen": "2026-10-06T03:51 run"
+  },
+  {
+   "id": "1113199124507436",
+   "source": "facebook",
+   "title": "Optiplex 3040 i5-6500 16GB 500GB SSD ($150, Lemont IL, 28 mi)",
+   "price": "$150",
+   "action": "rejected",
+   "reason": "6th-gen i5-6500 + over $110 ceiling (2026-10-06 06:51 run)",
+   "seen": "2026-10-06T06:51 run"
+  },
+  {
+   "id": "1120748993640811",
+   "source": "facebook",
+   "title": "Jordan 1 Low Dark Gray sneakers $40 (Chicago)",
+   "price": "$40",
+   "action": "rejected",
+   "reason": "search noise, not NIC",
+   "seen": "2026-10-06T09:51 run"
+  },
+  {
+   "id": "1624711396046892",
+   "source": "facebook",
+   "title": "CDGA ESPN 1000 Imperial low profile hat $10 (Geneva IL)",
+   "price": "$10",
+   "action": "rejected",
+   "reason": "search noise, not NIC",
+   "seen": "2026-10-06T09:51 run"
+  },
+  {
+   "id": "1615773600045987",
+   "source": "facebook",
+   "title": "Milwaukee PACKOUT Low-Profile Organizer ($40, Vernon Hills IL)",
+   "action": "rejected",
+   "reason": "search noise, not NIC",
+   "seen": "2026-10-06T12:51 run"
+  },
+  {
+   "id": "1170799445463037",
+   "source": "facebook",
+   "title": "Low Profile Mechanics Creeper ($35, Franklin Park IL)",
+   "action": "rejected",
+   "reason": "search noise, not NIC",
+   "seen": "2026-10-06T12:51 run"
+  },
+  {
+   "id": "2258201011627189",
+   "source": "facebook",
+   "title": "Low profile queen box spring ($35, Woodstock IL)",
+   "action": "rejected",
+   "reason": "search noise, not NIC",
+   "seen": "2026-10-06T12:51 run"
+  },
+  {
+   "id": "878536531891252",
+   "source": "facebook",
+   "title": "ARTCISE Low Profile Tripod Ball Head ($40, Elk Grove Village IL)",
+   "action": "rejected",
+   "reason": "search noise, not NIC",
+   "seen": "2026-10-06T12:51 run"
+  },
+  {
+   "id": "1381780630363532",
+   "source": "facebook",
+   "title": "2-Aloha 1-Position Low-Profile Folding Beach Chairs ($20, Darien IL)",
+   "action": "rejected",
+   "reason": "search noise, not NIC",
+   "seen": "2026-10-06T12:51 run"
+  },
+  {
+   "id": "2282360622616080",
+   "source": "facebook",
+   "title": "32GB Crucial DDR3-1333 ECC Memory 8x4GB ($45, Wheeling IL)",
+   "price": "$45",
+   "action": "rejected",
+   "reason": "search noise (RAM), not SFF/NIC",
+   "seen": "2026-10-06T15:51 run"
+  },
+  {
+   "id": "1888921015413655",
+   "source": "facebook",
+   "title": "Pc ($50, West Chicago IL)",
+   "price": "$50",
+   "action": "rejected",
+   "reason": "detail-verified: HP ProDesk 600 G1 TWR, i3-4160 4th-gen Haswell, tower (MT), no HDD/OS — disqualified by spec",
+   "seen": "2026-10-06T15:51 run"
+  },
+  {
+   "id": "3860357094102050",
+   "source": "facebook",
+   "title": "HP DeskPro 600 G3 w/ Samsung 24in monitor ($100, Carol Stream IL)",
+   "price": "$100",
+   "action": "rejected",
+   "reason": "600 G3 = 6th/7th gen CPU + over $70 deal cutoff, disqualified by spec",
+   "seen": "2026-10-06T15:51 run"
+  },
+  {
+   "id": "1088535783921469",
+   "action": "reject",
+   "note": "Acer 24in HD Monitor $50 Des Plaines — search noise, not SFF/NIC.",
+   "price": "$50",
+   "source": "fb-marketplace",
+   "ts": "2026-10-06T18:51"
+  },
+  {
+   "id": "1391719376442660",
+   "action": "reject",
+   "note": "HP ProDesk + Acer monitor bundle, i5-8500 8GB $100 Des Plaines — 8th-gen compatible but $100 with only 8GB RAM fails price gate (>$90 requires 16GB); $30 over $70 deal cutoff. Not reported.",
+   "price": "$100",
+   "source": "fb-marketplace",
+   "ts": "2026-10-06T18:51"
+  },
+  {
+   "id": "1456695789724797",
+   "action": "reject",
+   "note": "HP ProBook 4530s laptop for parts $30 Chicago — laptop, parts unit. Noise.",
+   "price": "$30",
+   "source": "fb-marketplace",
+   "ts": "2026-10-06T18:51"
+  },
+  {
+   "id": "1068807282410813",
+   "action": "reject",
+   "note": "Lot of 2 HP/Dell Chromebooks untested as-is $40 Brookfield WI — not SFF/NIC. Noise.",
+   "price": "$40",
+   "source": "fb-marketplace",
+   "ts": "2026-10-06T18:51"
+  },
+  {
+   "id": "1677164523972072",
+   "action": "reject",
+   "note": "HP 14in G6 touchscreen laptop $100 Aurora — laptop. Noise.",
+   "price": "$100",
+   "source": "fb-marketplace",
+   "ts": "2026-10-06T18:51"
+  },
+  {
+   "id": "1102809935761389",
+   "action": "reject",
+   "note": "MacBook Pro Retina 13in Early 2015 $80 Chicago — laptop. Noise.",
+   "price": "$80",
+   "source": "fb-marketplace",
+   "ts": "2026-10-06T18:51"
+  },
+  {
+   "id": "1450350996953043",
+   "action": "reject",
+   "note": "i5 Lenovo ThinkPad T450 laptop $100 Glendale Heights — laptop. Noise.",
+   "price": "$100",
+   "source": "fb-marketplace",
+   "ts": "2026-10-06T18:51"
+  },
+  {
+   "id": "1151985737508003",
+   "action": "reject",
+   "note": "Dell OptiPlex 990 i5-2400 16GB $50 Millbrook IL — 2nd-gen CPU, instant reject.",
+   "price": "$50",
+   "source": "fb-marketplace",
+   "ts": "2026-10-06T18:51"
+  },
+  {
+   "id": "1419243863723583",
+   "action": "reject",
+   "note": "PNY GT 1030 2GB SFF graphics card $75 McHenry — GPU, not NIC. Noise.",
+   "price": "$75",
+   "source": "fb-marketplace",
+   "ts": "2026-10-06T18:51"
+  },
+  {
+   "id": "1741074456964371",
+   "source": "facebook",
+   "title": "Hex core HP EliteOne G6 24\" all in one: 512 GB NVME, Win 11 Pro",
+   "price": "$200",
+   "action": "rejected",
+   "reason": "AIO, no PCIe slot + over $110 ceiling (Milwaukee WI, 75 mi) (2026-10-07 00:51 run)",
+   "seen": "2026-10-07T00:51 run"
+  },
+  {
+   "id": "1071692135612686",
+   "source": "facebook",
+   "title": "HP ProDesk 400 G3 Desktop PC i5/8GB/256GB ($100, Downers Grove IL)",
+   "price": "$100",
+   "action": "reject",
+   "reason": "G3 = 6th/7th gen platform - disqualified (2026-10-07 03:51 run)",
+   "seen": "2026-10-07T03:51 run"
+  },
+  {
+   "id": "1709671566808006",
+   "source": "facebook",
+   "title": "HP Pro 400 G9 i3 12th Gen 16GB + Lenovo Monitor ($300, Gary IN)",
+   "price": "$300",
+   "action": "reject",
+   "reason": "i3 CPU (not i5/i7 8th-10th) + over $110 ceiling (2026-10-07 03:51 run)",
+   "seen": "2026-10-07T03:51 run"
+  },
+  {
+   "id": "4214230795377326",
+   "source": "facebook",
+   "title": "Startech I350-GE-4T-X4 10GbE Network Card ($120, Racine WI)",
+   "price": "$120",
+   "action": "reject",
+   "reason": "over $28 hard cap; mislabeled i350/10GbE card (2026-10-07 03:51 run)",
+   "seen": "2026-10-07T03:51 run"
+  },
+  {
+   "id": "2647583072342619",
+   "source": "facebook",
+   "title": "Intel i5-11400F + ASRock B560-C combo ($185, Romeoville IL)",
+   "price": "$185",
+   "action": "reject",
+   "reason": "search noise (CPU/mobo combo), F CPU (2026-10-07 03:51 run)",
+   "seen": "2026-10-07T03:51 run"
+  },
+  {
+   "id": "1359400642614172",
+   "source": "facebook",
+   "title": "Intel Core i5-9600KF CPU ($150, Chicago IL)",
+   "price": "$150",
+   "action": "reject",
+   "reason": "search noise (CPU part); F CPU disqualified (2026-10-07 03:51 run)",
+   "seen": "2026-10-07T03:51 run"
+  },
+  {
+   "id": "38519028241073866",
+   "source": "facebook",
+   "title": "DELL PowerEdge T40 Xeon 16GB ($170, Elmhurst IL)",
+   "price": "$170",
+   "action": "reject",
+   "reason": "Xeon server tower + over $110 ceiling (2026-10-07 03:51 run)",
+   "seen": "2026-10-07T03:51 run"
+  },
+  {
+   "id": "29450297674558498",
+   "source": "facebook",
+   "title": "ASUS ROG Strix Z690-E + i7-13700K combo ($550, Merrillville IN)",
+   "price": "$550",
+   "action": "reject",
+   "reason": "search noise (mobo/CPU combo) (2026-10-07 03:51 run)",
+   "seen": "2026-10-07T03:51 run"
+  },
+  {
+   "id": "2539997126438590",
+   "source": "facebook",
+   "title": "Intel core i7 processor ($99, Streamwood IL)",
+   "price": "$99",
+   "action": "reject",
+   "reason": "search noise (CPU part) (2026-10-07 03:51 run)",
+   "seen": "2026-10-07T03:51 run"
+  },
+  {
+   "id": "1650016716511254",
+   "source": "facebook",
+   "title": "Intel i5-10400F + cooler ($115, Carol Stream IL)",
+   "price": "$115",
+   "action": "reject",
+   "reason": "search noise (CPU part); F CPU disqualified (2026-10-07 03:51 run)",
+   "seen": "2026-10-07T03:51 run"
+  },
+  {
+   "id": "1839925073845641",
+   "source": "facebook",
+   "title": "NEW i9-14900K factory-sealed ($379, Grayslake IL)",
+   "price": "$379",
+   "action": "reject",
+   "reason": "search noise (CPU part) (2026-10-07 03:51 run)",
+   "seen": "2026-10-07T03:51 run"
+  },
+  {
+   "id": "1621994296265622",
+   "source": "facebook",
+   "title": "DELL PowerEdge T40 Xeon 16GB ($170, Lombard IL)",
+   "price": "$170",
+   "action": "reject",
+   "reason": "Xeon server tower + over $110 ceiling (2026-10-07 03:51 run)",
+   "seen": "2026-10-07T03:51 run"
+  },
+  {
+   "id": "779176695290893",
+   "source": "facebook",
+   "title": "Intel i9-10900K processor ($220, Carpentersville IL)",
+   "price": "$220",
+   "action": "reject",
+   "reason": "search noise (CPU part) (2026-10-07 03:51 run)",
+   "seen": "2026-10-07T03:51 run"
+  },
+  {
+   "id": "2071350230412233",
+   "source": "facebook",
+   "title": "Intel i3-8100 pulled CPU ($20, Muskego WI)",
+   "price": "$20",
+   "action": "reject",
+   "reason": "search noise (CPU part); i3 disqualified (2026-10-07 03:51 run)",
+   "seen": "2026-10-07T03:51 run"
+  },
+  {
+   "id": "1143816788212802",
+   "source": "facebook",
+   "title": "Intel Core i7-9700K processor ($80, Palatine IL)",
+   "price": "$80",
+   "action": "reject",
+   "reason": "search noise (CPU part) (2026-10-07 03:51 run)",
+   "seen": "2026-10-07T03:51 run"
+  },
+  {
+   "id": "1747604516294601",
+   "source": "facebook",
+   "title": "Intel i7-8700 CPU ($65, Kentland IN)",
+   "price": "$65",
+   "action": "reject",
+   "reason": "search noise (CPU part) (2026-10-07 03:51 run)",
+   "seen": "2026-10-07T03:51 run"
+  },
+  {
+   "id": "1110323085080882",
+   "source": "facebook",
+   "title": "6th Gen Intel i5-6500 CPU ($50, St Joseph MI)",
+   "price": "$50",
+   "action": "reject",
+   "reason": "search noise (CPU part); 6th gen disqualified (2026-10-07 03:51 run)",
+   "seen": "2026-10-07T03:51 run"
+  },
+  {
+   "id": "1075166701794691",
+   "source": "facebook",
+   "title": "Intel i5-9600KF processor ($65, Milwaukee WI)",
+   "price": "$65",
+   "action": "reject",
+   "reason": "search noise (CPU part); F CPU disqualified (2026-10-07 03:51 run)",
+   "seen": "2026-10-07T03:51 run"
+  },
+  {
+   "id": "1144353061495812",
+   "source": "facebook",
+   "title": "Bridgestone Blizzak DM-V2 tires ($300, Des Plaines IL)",
+   "price": "$300",
+   "action": "reject",
+   "reason": "search noise (tires) (2026-10-07 03:51 run)",
+   "seen": "2026-10-07T03:51 run"
+  },
+  {
+   "id": "1555533542505101",
+   "source": "facebook",
+   "title": "Miller Thunderbolt 225V Arc Welder ($99, Franklin WI)",
+   "price": "$99",
+   "action": "reject",
+   "reason": "search noise (welder) (2026-10-07 03:51 run)",
+   "seen": "2026-10-07T03:51 run"
+  },
+  {
+   "id": "1389190043344026",
+   "source": "facebook",
+   "title": "Miller Thunderbolt 225V Welder ($160, Milwaukee WI)",
+   "price": "$160",
+   "action": "reject",
+   "reason": "search noise (welder) (2026-10-07 03:51 run)",
+   "seen": "2026-10-07T03:51 run"
+  },
+  {
+   "id": "929695969886275",
+   "source": "facebook",
+   "title": "ROADFAR 225AMP Alternator ($95, Cicero IL)",
+   "price": "$95",
+   "action": "reject",
+   "reason": "search noise (auto part) (2026-10-07 03:51 run)",
+   "seen": "2026-10-07T03:51 run"
+  },
+  {
+   "id": "28918812461084186",
+   "source": "facebook",
+   "title": "2014 Honda CR-V EX-L ($9,176, Crestwood IL)",
+   "price": "$9,176",
+   "action": "reject",
+   "reason": "search noise (car) (2026-10-07 03:51 run)",
+   "seen": "2026-10-07T03:51 run"
+  },
+  {
+   "id": "2577149699397224",
+   "source": "facebook",
+   "title": "Bridgestone WeatherPeak tires ($200, Schaumburg IL)",
+   "price": "$200",
+   "action": "reject",
+   "reason": "search noise (tires) (2026-10-07 03:51 run)",
+   "seen": "2026-10-07T03:51 run"
+  },
+  {
+   "id": "940978065224042",
+   "source": "facebook",
+   "title": "1988 Invader Marine v186 boat ($2,500, Frankfort IL)",
+   "price": "$2,500",
+   "action": "reject",
+   "reason": "search noise (boat) (2026-10-07 03:51 run)",
+   "seen": "2026-10-07T03:51 run"
+  },
+  {
+   "id": "4384189431832717",
+   "source": "facebook",
+   "title": "Women's NIC+ZOE sweater ($15, Chicago IL)",
+   "price": "$15",
+   "action": "reject",
+   "reason": "search noise (clothing) (2026-10-07 03:51 run)",
+   "seen": "2026-10-07T03:51 run"
+  },
+  {
+   "id": "1401169301585197",
+   "source": "facebook",
+   "title": "Goodyear Eagle tires ($400, Elgin IL)",
+   "price": "$400",
+   "action": "reject",
+   "reason": "search noise (tires) (2026-10-07 03:51 run)",
+   "seen": "2026-10-07T03:51 run"
+  },
+  {
+   "id": "1018630264543174",
+   "source": "facebook",
+   "title": "Enkei TS-V wheels ($1,000, Shorewood IL)",
+   "price": "$1,000",
+   "action": "reject",
+   "reason": "search noise (wheels) (2026-10-07 03:51 run)",
+   "seen": "2026-10-07T03:51 run"
+  },
+  {
+   "id": "1077218504923010",
+   "source": "facebook",
+   "title": "40V cordless snow blower ($225, Elmhurst IL)",
+   "price": "$225",
+   "action": "reject",
+   "reason": "search noise (snow blower) (2026-10-07 03:51 run)",
+   "seen": "2026-10-07T03:51 run"
+  },
+  {
+   "id": "1573806114520986",
+   "source": "facebook",
+   "title": "Carolina Panthers rookie card lot ($40, St Charles IL)",
+   "price": "$40",
+   "action": "reject",
+   "reason": "search noise (trading cards) (2026-10-07 03:51 run)",
+   "seen": "2026-10-07T03:51 run"
+  },
+  {
+   "id": "1388624396136767",
+   "source": "facebook",
+   "title": "Square D panelboard 225A ($799, Montgomery IL)",
+   "price": "$799",
+   "action": "reject",
+   "reason": "search noise (electrical gear) (2026-10-07 03:51 run)",
+   "seen": "2026-10-07T03:51 run"
+  },
+  {
+   "id": "1643198367265180",
+   "source": "facebook",
+   "title": "24in chrome wheels + tires ($2,750, Elgin IL)",
+   "price": "$2,750",
+   "action": "reject",
+   "reason": "search noise (wheels) (2026-10-07 03:51 run)",
+   "seen": "2026-10-07T03:51 run"
+  },
+  {
+   "id": "1117735134116734",
+   "source": "facebook",
+   "title": "Alliance Tenna Rotor V-225 ($30, New Berlin WI)",
+   "price": "$30",
+   "action": "reject",
+   "reason": "search noise (antenna rotor) (2026-10-07 03:51 run)",
+   "seen": "2026-10-07T03:51 run"
+  },
+  {
+   "id": "1100228389058648",
+   "source": "facebook",
+   "title": "Reln vortex drainage catch basin grate ($10, Alsip IL)",
+   "price": "$10",
+   "action": "reject",
+   "reason": "search noise (drainage hardware) (2026-10-07 03:51 run)",
+   "seen": "2026-10-07T03:51 run"
+  },
+  {
+   "id": "1639861857770294",
+   "source": "facebook",
+   "title": "King low-profile split foundations ($30, Palatine IL)",
+   "price": "$30",
+   "action": "reject",
+   "reason": "search noise (bed foundations) (2026-10-07 03:51 run)",
+   "seen": "2026-10-07T03:51 run"
+  },
+  {
+   "id": "1071729118913241",
+   "source": "facebook",
+   "title": "Low-profile platform bed + slats ($150, Chicago IL)",
+   "price": "$150",
+   "action": "reject",
+   "reason": "search noise (bed frame) (2026-10-07 03:51 run)",
+   "seen": "2026-10-07T03:51 run"
+  },
+  {
+   "id": "1113483964433162",
+   "source": "facebook",
+   "title": "Corsair Vengeance LPX 16GB (2x8GB) DDR4 ($55, Palatine IL)",
+   "price": "$55",
+   "action": "rejected",
+   "reason": "RAM kit only, not SFF unit or NIC - search noise (2026-10-07 06:51 run)",
+   "seen": "2026-10-07T06:51 run"
+  },
+  {
+   "id": "1968386377183276",
+   "source": "facebook",
+   "title": "Better Built Low Profile Tool box 69\"",
+   "price": "$150",
+   "action": "rejected",
+   "reason": "search noise, not NIC",
+   "seen": "2026-10-07T09:51 run"
+  },
+  {
+   "id": "1658575762636836",
+   "source": "facebook",
+   "title": "Optiplex 7090 i7-10700 16GB 500GB SSD Win11 ($380, Lemont IL)",
+   "price": "$380",
+   "action": "rejected",
+   "reason": "far over $110 ceiling; refurb-flow-tech seller link (2026-10-07 12:51 run)",
+   "seen": "2026-10-07T12:51 run"
+  },
+  {
+   "id": "1813008956691679",
+   "source": "facebook",
+   "title": "Merrell Black Low Profile Vented Hiking Walking Shoes Mens Size 8",
+   "price": "$10",
+   "action": "rejected",
+   "reason": "search noise, not NIC",
+   "seen": "2026-10-07T18:51 run"
+  },
+  {
+   "id": "1111868134894010",
+   "source": "facebook",
+   "price": "$50",
+   "title": "HP Compaq Elite 8300 SFF i5-3470 8GB No HDD",
+   "action": "rejected",
+   "reason": "3rd-gen CPU - disqualified by spec (2026-10-08)"
+  },
+  {
+   "id": "1416525146657766",
+   "source": "facebook",
+   "price": "$80",
+   "title": "HP 400 G3 mini WIN 11 (Bristol WI)",
+   "action": "rejected",
+   "reason": "Mini form factor, no PCIe slot - disqualified by spec (2026-10-08)"
+  },
+  {
+   "id": "1673566790798502",
+   "source": "facebook",
+   "price": "$50",
+   "title": "HP Compaq 6200 SFF w/ upgrades (Naperville)",
+   "action": "rejected",
+   "reason": "Core 2-era platform - disqualified by spec (2026-10-08)"
+  },
+  {
+   "id": "2270132253557304",
+   "source": "facebook",
+   "price": "$100",
+   "title": "HP All-in-One PC (Woodstock)",
+   "action": "rejected",
+   "reason": "AIO, no PCIe slot - disqualified by spec (2026-10-08)"
+  },
+  {
+   "id": "1090885447140598",
+   "source": "facebook",
+   "price": "$110",
+   "title": "HP laptop 15-bs-033cl i3-7100U 4GB (Glenview)",
+   "action": "rejected",
+   "reason": "laptop + 7th-gen CPU - disqualified by spec (2026-10-08)"
+  },
+  {
+   "id": "2264248057686226",
+   "source": "facebook",
+   "title": "Siemens Sentron 225 amp 600v",
+   "price": "$1,000",
+   "action": "rejected",
+   "reason": "search noise (electrical breaker), not SFF/NIC",
+   "seen": "2026-10-08T03:51 run"
+  },
+  {
+   "id": "997065516113271",
+   "source": "facebook",
+   "title": "72v Emoto",
+   "price": "$1,600",
+   "action": "rejected",
+   "reason": "search noise (e-bike), not SFF/NIC",
+   "seen": "2026-10-08T03:51 run"
+  },
+  {
+   "id": "1029390206744478",
+   "source": "facebook",
+   "title": "225/50R17 car tires all season",
+   "price": "$120",
+   "action": "rejected",
+   "reason": "search noise (tires), not SFF/NIC",
+   "seen": "2026-10-08T03:51 run"
+  },
+  {
+   "id": "1713692806381941",
+   "source": "facebook",
+   "title": "Dell OptiPlex 3060 Desktop - i5, 8GB RAM, 256GB M.2 SSD, Win11 Pro (Downers Grove IL)",
+   "price": "$120",
+   "action": "rejected",
+   "reason": "8th-gen but $120 over $110 hard ceiling; 8GB does not justify >$90",
+   "seen": "2026-10-08T03:51 run"
+  },
+  {
+   "id": "1067539996058061",
+   "source": "facebook",
+   "title": "Optiplex 3060 I5-8500 8GB 1TB SSD Windows 11 (Lemont IL)",
+   "price": "$135",
+   "action": "rejected",
+   "reason": "$135 over $110 hard ceiling",
+   "seen": "2026-10-08T03:51 run"
+  },
+  {
+   "id": "1384910073750501",
+   "source": "facebook",
+   "title": "Optiplex 3060 I5-8500 16GB 256SSD Windows 11 (Lemont IL)",
+   "price": "$150",
+   "action": "rejected",
+   "reason": "$150 over $110 hard ceiling",
+   "seen": "2026-10-08T03:51 run"
+  },
+  {
+   "id": "2122988184991128",
+   "source": "facebook",
+   "title": "DELL OPTIPLEX 3060 i5-8500 8GB 128GB SSD Win11 Pro (Lombard IL)",
+   "price": "$180",
+   "action": "rejected",
+   "reason": "$180 far over $110 hard ceiling",
+   "seen": "2026-10-08T03:51 run"
+  },
+  {
+   "id": "943903235007757",
+   "source": "facebook",
+   "title": "DELL OPTIPLEX 3060 i5-8500 8GB 128GB SSD Win11 Pro (Elmhurst IL)",
+   "price": "$180",
+   "action": "rejected",
+   "reason": "$180 far over $110 hard ceiling",
+   "seen": "2026-10-08T03:51 run"
+  },
+  {
+   "id": "1584580222607174",
+   "source": "facebook",
+   "title": "22\" V REPS 6x5.5 wheels + tires",
+   "price": "$2,899",
+   "action": "rejected",
+   "reason": "search noise (wheels), not SFF/NIC",
+   "seen": "2026-10-08T03:51 run"
+  },
+  {
+   "id": "2448132259045709",
+   "source": "facebook",
+   "title": "Dell Optiplex 3060 Micro, i3-8100T, 16GB DDR4, 256GB NVMe (Chicago IL)",
+   "price": "$200",
+   "action": "rejected",
+   "reason": "Micro form factor (no PCIe slot) + i3 CPU + over ceiling",
+   "seen": "2026-10-08T03:51 run"
+  },
+  {
+   "id": "1041381188923709",
+   "source": "facebook",
+   "title": "TOOLBOX SLIM LOW PROFILE",
+   "price": "$250",
+   "action": "rejected",
+   "reason": "search noise (toolbox), not SFF/NIC",
+   "seen": "2026-10-08T03:51 run"
+  },
+  {
+   "id": "1101955655708850",
+   "source": "facebook",
+   "title": "Set of 4 Firestone 225/55R17 all-season tires",
+   "price": "$300",
+   "action": "rejected",
+   "reason": "search noise (tires), not SFF/NIC",
+   "seen": "2026-10-08T03:51 run"
+  },
+  {
+   "id": "1089472297022052",
+   "source": "facebook",
+   "title": "1 set 4 NEOTOUR NEOTERRA tires",
+   "price": "$360",
+   "action": "rejected",
+   "reason": "search noise (tires), not SFF/NIC",
+   "seen": "2026-10-08T03:51 run"
+  },
+  {
+   "id": "4356428684595265",
+   "source": "facebook",
+   "title": "Lincoln Electric 225 Amp Arc/Stick Welder AC225S",
+   "price": "$420",
+   "action": "rejected",
+   "reason": "search noise (welder), not SFF/NIC",
+   "seen": "2026-10-08T03:51 run"
+  },
+  {
+   "id": "1455064409771092",
+   "source": "facebook",
+   "title": "Michelin CrossClimate2 - set of 4 tires",
+   "price": "$600",
+   "action": "rejected",
+   "reason": "search noise (tires), not SFF/NIC",
+   "seen": "2026-10-08T03:51 run"
+  },
+  {
+   "id": "1614356190395088",
+   "source": "facebook",
+   "title": "Milwaukee PACKOUT Low-Profile Organizer (Model #48-22-8431)",
+   "price": "$35",
+   "action": "rejected",
+   "reason": "search noise (tool organizer), not NIC (2026-10-08 06:51 run)",
+   "seen": "2026-10-08T06:51 run"
+  },
+  {
+   "id": "28854484637500994",
+   "source": "facebook",
+   "title": "Amistad V 19x8.5 wheels (St Charles IL)",
+   "price": "$1,300",
+   "action": "rejected",
+   "reason": "search noise (car wheels), not SFF/NIC (2026-10-08 06:51 run)",
+   "seen": "2026-10-08T06:51 run"
+  },
+  {
+   "id": "945592104614230",
+   "source": "facebook",
+   "title": "Custom PC build - intel i5 2400k 3.3ghz, Sapphire Radeon ($150, Genoa IL, 55 mi)",
+   "price": "$150",
+   "action": "rejected",
+   "reason": "2nd-gen Sandy Bridge i5-2400K custom tower; no approved SFF model, not 8th-10th gen, over $110 ceiling (2026-10-08 09:51 run)"
+  },
+  {
+   "id": "1678759884288209",
+   "source": "facebook",
+   "title": "1977-1979 Lincoln Continental Mark V OEM Front Grille w/ Emblem ($225, Chicago IL)",
+   "price": "$225",
+   "action": "rejected",
+   "reason": "search noise, car part not NIC/SFF (2026-10-08 09:51 run)"
+  },
+  {
+   "id": "2345518452887881",
+   "source": "facebook",
+   "title": "Used low profile tires 295/70/R22.5",
+   "price": "$100",
+   "action": "rejected",
+   "reason": "search noise, not NIC",
+   "seen": "2026-10-08T12:51 run"
+  },
+  {
+   "id": "2180271082557753",
+   "source": "facebook",
+   "title": "Dell Optiplex 3040 i5-6500 8GB 240G SSD ($199, Schererville IN)",
+   "price": "$199",
+   "action": "rejected",
+   "reason": "6th-gen i5-6500 + over $110 ceiling (title says $149, feed price $199)",
+   "seen": "2026-10-08T12:51 run"
+  },
+  {
+   "id": "28595904426718716",
+   "source": "facebook",
+   "title": "HP E24 G4 24” Full HD Eye Ease Computer Monitor",
+   "price": "$60",
+   "action": "rejected",
+   "reason": "search noise (monitor), not SFF (2026-10-08 15:51 run)",
+   "seen": "2026-10-08T15:51 run"
+  },
+  {
+   "id": "4655128651480386",
+   "source": "facebook",
+   "title": "Lenovo Yoga 9 2-in-1 Aura Edition - Intel Core Ultra 7 258V, 32GB RAM, 1TB SSD",
+   "price": "$1,100",
+   "action": "rejected",
+   "reason": "search noise (laptop), not SFF/NIC (2026-10-08 15:51 run)",
+   "seen": "2026-10-08T15:51 run"
+  },
+  {
+   "id": "1667778441588889",
+   "source": "facebook",
+   "title": "Brand New Dell Pro 14 Plus PB14250 - Intel Core Ultra 5 vPro, 256GB SSD, Windows 11 Pro Co",
+   "price": "$1,300",
+   "action": "rejected",
+   "reason": "search noise (laptop), not SFF/NIC (2026-10-08 15:51 run)",
+   "seen": "2026-10-08T15:51 run"
+  },
+  {
+   "id": "2330190267731424",
+   "source": "facebook",
+   "title": "10th Gen i5 HP ProBook 440 G7 Laptop (8GB/256GB)",
+   "price": "$225",
+   "action": "rejected",
+   "reason": "search noise (laptop), not SFF/NIC (2026-10-08 15:51 run)",
+   "seen": "2026-10-08T15:51 run"
+  },
+  {
+   "id": "28705060909113945",
+   "source": "facebook",
+   "title": "Lenovo ThinkPad X13 Yoga Gen 2 13.3\" Touchscreen 2 in 1 Notebook, Intel Core vPro i7, 8GB ",
+   "price": "$500",
+   "action": "rejected",
+   "reason": "search noise (laptop), not SFF/NIC (2026-10-08 15:51 run)",
+   "seen": "2026-10-08T15:51 run"
+  },
+  {
+   "id": "1394806646196471",
+   "source": "facebook",
+   "title": "72v Razor Sx500",
+   "price": "$1,700",
+   "action": "rejected",
+   "reason": "search noise (e-bike), not SFF/NIC (2026-10-08 15:51 run)",
+   "seen": "2026-10-08T15:51 run"
+  },
+  {
+   "id": "2267224270737792",
+   "source": "facebook",
+   "title": "FusionDock Max 1 with DisplayLink Adapter, Dual Thunderbolt 4 Chips, Quad 6K@60Hz",
+   "price": "$250",
+   "action": "rejected",
+   "reason": "search noise (dock), not NIC (2026-10-08 15:51 run)",
+   "seen": "2026-10-08T15:51 run"
+  },
+  {
+   "id": "1553247826120164",
+   "source": "facebook",
+   "title": "Apple IMAC 21” 2013 i5 8GB 1TB -Crack Glass Fully Functional",
+   "price": "$49",
+   "action": "rejected",
+   "reason": "search noise (iMac AIO), not SFF (2026-10-08 15:51 run)",
+   "seen": "2026-10-08T15:51 run"
+  },
+  {
+   "id": "3258302564364947",
+   "source": "facebook",
+   "title": "Apple 27” 2017 5K iMac 3.4ghz Quad Core i5 24GB RAM 1TB 4gb Radeon Pro macOS Ventura",
+   "price": "$300",
+   "action": "rejected",
+   "reason": "search noise (iMac AIO), not SFF (2026-10-08 15:51 run)",
+   "seen": "2026-10-08T15:51 run"
+  },
+  {
+   "id": "2536259393453085",
+   "source": "facebook",
+   "title": "2011 Chevrolet Silverado 1500 Crew Cab · Z71 LT Pickup 4D 5 3/4 ft",
+   "price": "$17,900",
+   "action": "rejected",
+   "reason": "search noise (truck), not SFF/NIC (2026-10-08 15:51 run)",
+   "seen": "2026-10-08T15:51 run"
+  },
+  {
+   "id": "1739984880591198",
+   "source": "facebook",
+   "title": "Wow HP ZBook Firefly 14 G8 - Full HD - Intel Core i5-1135G7 Quad-core 2.40GHz 16GB RAM-512",
+   "price": "$399",
+   "action": "rejected",
+   "reason": "search noise (laptop), not SFF/NIC (2026-10-08 15:51 run)",
+   "seen": "2026-10-08T15:51 run"
+  },
+  {
+   "id": "1620801706120855",
+   "source": "facebook",
+   "title": "Broadcom 1P 50Gb/s QSFP28 PCIe Gen3x8 Network Interface Card BCM957414A4140C",
+   "price": "$80",
+   "action": "rejected",
+   "reason": "Broadcom 50G QSFP28 server NIC — disqualified by spec (2026-10-08 15:51 run)",
+   "seen": "2026-10-08T15:51 run"
+  },
+  {
+   "id": "2252193705347482",
+   "source": "facebook",
+   "title": "PC Parts & Networking – Noctua NH-D15, Corsair H150i 360mm, 10Gb NICs, WiFi 6E, NVMe",
+   "price": "$440",
+   "action": "rejected",
+   "reason": "search noise (PC parts lot), no qualifying NIC (2026-10-08 15:51 run)",
+   "seen": "2026-10-08T15:51 run"
+  },
+  {
+   "id": "1572043114249532",
+   "source": "facebook",
+   "title": "Cisco Catalyst 5509 Modular Network Switch - Tested Working",
+   "price": "$400",
+   "action": "rejected",
+   "reason": "search noise (network switch), not PCIe NIC (2026-10-08 15:51 run)",
+   "seen": "2026-10-08T15:51 run"
+  },
+  {
+   "id": "1454187826591576",
+   "source": "facebook",
+   "title": "Dell PowerEdge T440 Tower Server",
+   "price": "$800",
+   "action": "rejected",
+   "reason": "search noise (tower server), not SFF/NIC (2026-10-08 15:51 run)",
+   "seen": "2026-10-08T15:51 run"
+  },
+  {
+   "id": "1592697939000557",
+   "source": "facebook",
+   "title": "Jerry Tom And Jerry Hotbox Rookie Card Gem Mint 10 Graded By BDG Cartoon Network",
+   "price": "$20",
+   "action": "rejected",
+   "reason": "search noise (trading card), not NIC (2026-10-08 15:51 run)",
+   "seen": "2026-10-08T15:51 run"
+  },
+  {
+   "id": "2935855056759051",
+   "source": "facebook",
+   "title": "MUCAR Automotive OBD2 Scanner Auto OBD Code Reader Engine Fault Diagnostic Tool",
+   "price": "$40",
+   "action": "rejected",
+   "reason": "search noise (OBD scanner), not NIC (2026-10-08 15:51 run)",
+   "seen": "2026-10-08T15:51 run"
+  },
+  {
+   "id": "3223520334511642",
+   "source": "facebook",
+   "title": "2026 Lexus NX 350 Base - 10930 Miles PA17153",
+   "price": "$46,445",
+   "action": "rejected",
+   "reason": "search noise (car), not SFF/NIC (2026-10-08 15:51 run)",
+   "seen": "2026-10-08T15:51 run"
+  },
+  {
+   "id": "1604823997855433",
+   "source": "facebook",
+   "title": "Gigabyte Radeon HD 7970 GHz Edition 3GB WindForce GPU – $40 OBO / Trade",
+   "price": "$40",
+   "action": "rejected",
+   "reason": "search noise (GPU), not SFF/NIC (2026-10-08 15:51 run)",
+   "seen": "2026-10-08T15:51 run"
+  },
+  {
+   "id": "1450650353973604",
+   "source": "facebook",
+   "title": "4X4GB VENGEANCE RAM DDR4 3000MHz",
+   "price": "$70",
+   "action": "rejected",
+   "reason": "search noise (RAM), not SFF/NIC (2026-10-08 15:51 run)",
+   "seen": "2026-10-08T15:51 run"
+  },
+  {
+   "id": "28139373575684375",
+   "source": "facebook",
+   "title": "64GB (2x32gb) DDR5 DESKTOP RAM KIT UDIMM 5600",
+   "price": "$800",
+   "action": "rejected",
+   "reason": "search noise (RAM kit), not SFF/NIC (2026-10-08 15:51 run)",
+   "seen": "2026-10-08T15:51 run"
+  },
+  {
+   "id": "1361622819294707",
+   "source": "facebook",
+   "title": "ADATA XPG 8GB DDR4 2400MHz RAM (AX4U240038G16-BWZ)",
+   "price": "$20",
+   "action": "rejected",
+   "reason": "search noise (RAM), not SFF/NIC (2026-10-08 15:51 run)",
+   "seen": "2026-10-08T15:51 run"
+  },
+  {
+   "id": "1107578308326365",
+   "source": "facebook",
+   "title": "Crucial P3 Plus 2TB SSD ($250, Portage IN)",
+   "price": "$250",
+   "action": "rejected",
+   "reason": "search noise (SSD), not SFF/NIC (2026-10-08 18:51 run)",
+   "seen": "2026-10-08T18:51 run"
+  },
+  {
+   "id": "1786661345996819",
+   "source": "facebook",
+   "title": "GIGABYTE RTX 5070 Ti SFF 16G GPU ($950, Milwaukee WI)",
+   "price": "$950",
+   "action": "rejected",
+   "reason": "search noise (GPU, 'SFF' = small-form GPU), not SFF desktop/NIC (2026-10-08 18:51 run)",
+   "seen": "2026-10-08T18:51 run"
+  },
+  {
+   "id": "28505856802419515",
+   "source": "facebook",
+   "title": "Jon-Don Low Profile Airmover LPA-1000 ($130, Crystal Lake IL)",
+   "price": "$130",
+   "action": "rejected",
+   "reason": "search noise (equipment), not NIC (2026-10-08 18:51 run)",
+   "seen": "2026-10-08T18:51 run"
+  },
+  {
+   "id": "1609615080987383",
+   "source": "facebook",
+   "title": "PITTSBURGH 300 lb. Capacity Low-Profile Creeper ($20, Lake Villa IL)",
+   "price": "$20",
+   "action": "rejected",
+   "reason": "search noise (mechanic's creeper), not NIC (2026-10-09 00:51 run)",
+   "seen": "2026-10-09T00:51 run"
+  },
+  {
+   "id": "1022395077484301",
+   "source": "facebook",
+   "title": "ZMISHIBO 19.7in Low Profile Ceiling Fan w/ Lights ($35, Lansing IL)",
+   "price": "$35",
+   "action": "rejected",
+   "reason": "search noise (ceiling fan), not NIC (2026-10-09 00:51 run)",
+   "seen": "2026-10-09T00:51 run"
+  },
+  {
+   "id": "ou-2e8d8686-5c40-3c54-86f9-6fe7c18bde82",
+   "source": "offerup",
+   "title": "HP EliteDesk 800 SFF *SSD+HDD* ($120, Glenview IL) — near-miss",
+   "price": "$120",
+   "action": "watch",
+   "reason": "~9% over $110 hard ceiling; listing states NO CPU or RAM specs — unverifiable as 8th-10th gen i5/i7 8GB+ DDR4. Watch only (2026-10-09 00:52 run)",
+   "seen": "2026-10-09T00:52 run",
+   "url": "https://offerup.com/item/detail/2e8d8686-5c40-3c54-86f9-6fe7c18bde82"
+  },
+  {
+   "id": "ou-74de887b-3837-31f5-827e-5be000d4abb7",
+   "source": "offerup",
+   "title": "Dell 7060 computer ($130, marked down from $150, Aurora IL) — near-miss",
+   "price": "$130",
+   "action": "watch",
+   "reason": "8th-gen i5 OptiPlex 7060 SFF, 8GB/256GB, Win11 Pro + 19in monitor; $130 = 18% over $110 hard ceiling — fails strict gate (2026-10-09 00:52 run)",
+   "seen": "2026-10-09T00:52 run",
+   "url": "https://offerup.com/item/detail/74de887b-3837-31f5-827e-5be000d4abb7"
+  },
+  {
+   "id": "1763797014932364",
+   "source": "facebook",
+   "title": "Dell optiplex 7010 CPU ($100, Lindenhurst IL)",
+   "price": "$100",
+   "action": "rejected",
+   "reason": "i5-3470 3rd-gen platform - disqualified by spec (2026-10-09 03:51 run)",
+   "seen": "2026-10-09T03:51 run"
+  },
+  {
+   "id": "1427720422064351",
+   "source": "facebook",
+   "title": "Dell OptiPlex 3080 SFF i5-10505 8GB 256GB ($100, Plainfield IL, 38 mi)",
+   "price": "$100",
+   "action": "closed",
+   "note": "10th-gen i5-10505 SFF, 8GB DDR4, listed today. $22 over $78 deal cutoff; 8GB lacks 16GB to justify >$90. Listed today (2026-10-09); seller has 23 units, bulk negotiable.",
+   "reason": "SOLD (verified 2026-10-12 via listing details; status=Sold). Was $100 Plainfield IL (25-unit bulk lot, i5-10505/8GB/256GB). Never dropped to <=$78 10th-gen deal cutoff."
+  },
+  {
+   "id": "2325036561647297",
+   "source": "facebook",
+   "title": "Dell Optiplex 7040 Desktop Computer ($100, McHenry IL)",
+   "price": "$100",
+   "action": "rejected",
+   "reason": "7040 = 6th-gen Skylake, disqualified by spec (2026-10-09)"
+  },
+  {
+   "id": "1763941238160786",
+   "source": "facebook",
+   "title": "Dell Optiplex 3010 desktop quad core i5 ($39, Milwaukee WI)",
+   "price": "$39",
+   "action": "rejected",
+   "reason": "3010 = 3rd-gen Ivy Bridge, disqualified by spec (2026-10-09)"
+  },
+  {
+   "id": "1800365971105540",
+   "source": "facebook",
+   "title": "DELL OPTIPLEX 980 ($59, Chicago IL)",
+   "price": "$59",
+   "action": "rejected",
+   "reason": "980 = 1st-gen Clarkdale, disqualified by spec (2026-10-09)"
+  },
+  {
+   "id": "1098502422673701",
+   "source": "facebook",
+   "title": "GAMING PC SETUP – RTX 5060 + i5-14400F – COMPLETE SETUP",
+   "price": "$999",
+   "action": "rejected",
+   "reason": "i5-14400F (F CPU disqualified) + far over $110 ceiling (Menomonee Falls WI)",
+   "seen": "2026-10-09T09:51 run"
+  },
+  {
+   "id": "1438698434850957",
+   "source": "facebook",
+   "title": "Dell Optiplex 5070 HEX-Core",
+   "price": "$160",
+   "action": "rejected",
+   "reason": "$160 over $110 hard ceiling despite 9th-gen SFF form (Bristol WI)",
+   "seen": "2026-10-09T09:51 run"
+  },
+  {
+   "id": "1932143088195387",
+   "source": "facebook",
+   "title": "INTEL HP SSDSA2BW160G3H 160GB SATA SSD",
+   "price": "$20",
+   "action": "rejected",
+   "reason": "search noise (SSD), not NIC (Oak Forest IL)",
+   "seen": "2026-10-09T09:51 run"
+  },
+  {
+   "id": "2014520309258467",
+   "source": "facebook",
+   "title": "Cisco UCS C220 M3 Server",
+   "price": "$350",
+   "action": "rejected",
+   "reason": "search noise (rack server), not SFF/NIC; far over ceiling (Chicago)",
+   "seen": "2026-10-09T09:51 run"
+  },
+  {
+   "id": "4444999792435121",
+   "source": "facebook",
+   "title": "Dell Latitude 5420",
+   "price": "$200",
+   "action": "rejected",
+   "reason": "search noise (laptop), not SFF/NIC (Chicago)",
+   "seen": "2026-10-09T09:51 run"
+  },
+  {
+   "id": "930813123122235",
+   "source": "facebook",
+   "title": "Steam Machine | Dell Optiplex 5060 (MT) i5-8500 16GB ($200, Orland Park IL, 26 mi)",
+   "price": "$200",
+   "action": "rejected",
+   "reason": "Mini-Tower chassis, not SFF — disqualified by spec; $200 over $110 ceiling (2026-10-09 12:51 run)"
+  },
+  {
+   "id": "2027230074664344",
+   "source": "facebook",
+   "title": "Blackmagic Design DeckLink Mini Monitor 4K PCIe Card ($95, Milwaukee WI)",
+   "price": "$95",
+   "action": "rejected",
+   "reason": "search noise (video capture card), not NIC (2026-10-09 12:51 run)"
+  },
+  {
+   "id": "3290682571104407",
+   "source": "facebook",
+   "title": "Nike SB Vertebrae skate shoes",
+   "price": "$30",
+   "action": "rejected",
+   "reason": "search noise (shoes), not SFF/NIC",
+   "seen": "2026-10-09T15:51 run"
+  },
+  {
+   "id": "1422501662611796",
+   "source": "facebook",
+   "title": "Dell Broadcom BCM5719 4-Port Gigabit PCIe NIC – YGCV4 – Low Profile",
+   "price": "$15",
+   "action": "rejected",
+   "reason": "Broadcom silicon — instant disqualifier by spec (Hanover Park, IL) (2026-10-09 18:51 run)",
+   "seen": "2026-10-09T18:51 run"
+  },
+  {
+   "id": "1782101006164002",
+   "source": "facebook",
+   "title": "2x M.2 NVMe to PCIe x4 Adapter Cards (Low/Full Profile)",
+   "price": "$10",
+   "action": "rejected",
+   "reason": "NVMe adapters, not NIC (2026-10-09 18:51 run)",
+   "seen": "2026-10-09T18:51 run"
+  },
+  {
+   "id": "1105617638550663",
+   "source": "facebook",
+   "title": "Moving boxes $1 Villa Park IL",
+   "action": "rejected",
+   "reason": "search noise, non-computing item",
+   "seen": "2026-10-09T21:51 run"
+  },
+  {
+   "id": "1447427977274151",
+   "source": "facebook",
+   "title": "La Rosa motorcycle seat $30 Bloomingdale IL",
+   "action": "rejected",
+   "reason": "search noise, non-computing item",
+   "seen": "2026-10-09T21:51 run"
+  },
+  {
+   "id": "1637200751399391",
+   "source": "facebook",
+   "title": "Pink low-profile folding beach chair $15 Caledonia WI",
+   "action": "rejected",
+   "reason": "search noise, not NIC",
+   "seen": "2026-10-09T21:51 run"
+  },
+  {
+   "id": "1674782257691199",
+   "source": "facebook",
+   "title": "Abu Garcia low-profile baitcast reel $40 Wheaton IL",
+   "action": "rejected",
+   "reason": "search noise, not NIC",
+   "seen": "2026-10-09T21:51 run"
+  },
+  {
+   "id": "2379492926122904",
+   "source": "facebook",
+   "title": "Mitsubishi Diamana golf shaft low launch profile $30 Wauconda IL",
+   "action": "rejected",
+   "reason": "search noise, not NIC",
+   "seen": "2026-10-09T21:51 run"
+  },
+  {
+   "id": "982113091581759",
+   "source": "facebook",
+   "title": "Mitsubishi Diamana golf shaft low launch profile $30 Wauconda IL",
+   "action": "rejected",
+   "reason": "search noise, not NIC",
+   "seen": "2026-10-09T21:51 run"
+  },
+  {
+   "id": "28763276736643411",
+   "source": "facebook",
+   "title": "NuPhy Kick75 Low Profile Keycaps ($20, Chicago IL, 9 mi)",
+   "price": "$20",
+   "action": "rejected",
+   "reason": "search noise, not NIC (2026-10-10 03:51 run)",
+   "seen": "2026-10-10T03:51 run"
+  },
+  {
+   "id": "4057162087773443",
+   "source": "facebook",
+   "title": "LG 27” UltraGear Monitor. Broken - Parts and Repair only ($25, Plainfield IL)",
+   "price": "$25",
+   "action": "rejected",
+   "reason": "search noise (broken monitor), not SFF/NIC (2026-10-10 09:51 run)"
+  },
+  {
+   "id": "2148094449391741",
+   "source": "facebook",
+   "title": "Contemporary Bed Set - Low-Profile Base & Mattress ($20, Valparaiso IN, 47 mi)",
+   "price": "$20",
+   "action": "rejected",
+   "reason": "search noise, not NIC (low profile NIC query)",
+   "seen": "2026-10-10T12:51 run"
+  },
+  {
+   "id": "941766955233931",
+   "source": "facebook",
+   "title": "Logitech MX Keyboard S ($25, Chicago IL)",
+   "price": "$25",
+   "action": "rejected",
+   "reason": "search noise (keyboard), not SFF/NIC",
+   "seen": "2026-10-10T18:51 run"
+  },
+  {
+   "id": "2034715327229651",
+   "source": "facebook",
+   "title": "HP Chromebook ($60, Merrillville IN)",
+   "price": "$60",
+   "action": "rejected",
+   "reason": "search noise (Chromebook), not SFF/NIC",
+   "seen": "2026-10-10T18:51 run"
+  },
+  {
+   "id": "2056861764960682",
+   "source": "facebook",
+   "title": "Logitech Keyboard iPad 10th Gen ($110, Elgin IL)",
+   "price": "$110",
+   "action": "rejected",
+   "reason": "search noise (keyboard), not SFF/NIC",
+   "seen": "2026-10-10T18:51 run"
+  },
+  {
+   "id": "1054845764247444",
+   "source": "facebook",
+   "title": "Dell Optiplex 3060 SFF Pc w/Power Cable",
+   "price": "$100",
+   "action": "rejected",
+   "reason": "OptiPlex 3060 outside target model list (5060/5070/5080/7060/7070/7080); $30 over $70 deal cutoff; 8GB doesn't justify >$90 (Mundelein IL, 28 mi; listed 2026-10-10)",
+   "seen": "2026-10-11"
+  },
+  {
+   "id": "2252087985648247",
+   "source": "facebook",
+   "title": "Samsung C27F591FD 27in Curved Monitor",
+   "price": "$80",
+   "action": "rejected",
+   "reason": "search noise (monitor), not SFF/NIC (Franklin WI) (2026-10-11)"
+  },
+  {
+   "id": "74de887b-3837-31f5-827e-5be000d4abb7",
+   "source": "offerup",
+   "title": "Dell 7060 computer",
+   "price": "$130 (was $150)",
+   "action": "rejected",
+   "reason": "8th-gen i5/8GB spec-OK but $130 over $110 hard ceiling (Aurora IL) (2026-10-11)"
+  },
+  {
+   "id": "9a650376-0633-3be0-9fc2-5da17714dede",
+   "source": "offerup",
+   "title": "Dell Optiplex 3060 SFF Pc w/Power Cable",
+   "price": "$100",
+   "action": "rejected",
+   "reason": "OptiPlex 3060 outside target model list (5060/5070/5080/7060/7070/7080); also $30 over $70 deal cutoff, 8GB doesn't justify >$90 (Mundelein IL) (2026-10-11)"
+  },
+  {
+   "id": "ae0f03ca-7e62-3fd5-9a1b-010503252e28",
+   "source": "offerup",
+   "title": "Dell OptiPlex 7070 SFF i7-9700 16GB 1TB NVMe",
+   "price": "$295",
+   "action": "rejected",
+   "reason": "over $110 hard ceiling (Addison IL) (2026-10-11)"
+  },
+  {
+   "id": "91a16a35-aa07-3903-88b5-dc803b68b33c",
+   "source": "offerup",
+   "title": "Dell OptiPlex 7070 SFF i7 9700 16GB 512GB",
+   "price": "$320",
+   "action": "rejected",
+   "reason": "over $110 hard ceiling (Cicero IL) (2026-10-11)"
+  },
+  {
+   "id": "574c5b8c-7d91-38d9-9335-22cd8f23244a",
+   "source": "offerup",
+   "title": "Dell OptiPlex 7070 SFF i7 9700 16GB 1TB NVMe",
+   "price": "$349",
+   "action": "rejected",
+   "reason": "over $110 hard ceiling (Chicago IL) (2026-10-11)"
+  },
+  {
+   "id": "cce5fc8a-56c3-36c4-b7f1-277be06c24c9",
+   "source": "offerup",
+   "title": "Dell OptiPlex 7070 SFF i7-9700 16GB 512GB",
+   "price": "$330",
+   "action": "rejected",
+   "reason": "over $110 hard ceiling (Chicago IL) (2026-10-11)"
+  },
+  {
+   "id": "554dab12-45ef-394f-b130-311dd5f24318",
+   "source": "offerup",
+   "title": "Dell OptiPlex 7070 SFF i7 9700 16GB 512GB",
+   "price": "$290",
+   "action": "rejected",
+   "reason": "over $110 hard ceiling (Chicago IL) (2026-10-11)"
+  },
+  {
+   "id": "99ee6c75-b0bd-30aa-a3ef-a5db235025cb",
+   "source": "offerup",
+   "title": "Dell OptiPlex 7080 SFF i7-10700 16GB 512GB",
+   "price": "$300",
+   "action": "rejected",
+   "reason": "10th-gen i7/16GB spec-OK but far over $110 ceiling (Alsip IL) (2026-10-11)"
+  },
+  {
+   "id": "1fbb4627-6038-3e12-be94-39e9ffcf7d63",
+   "source": "offerup",
+   "title": "HP EliteDesk 800 G4 SFF i5-8500 16GB 128GB",
+   "price": "$175",
+   "action": "rejected",
+   "reason": "target model/8th-gen i5/16GB spec-OK but $175 over $110 ceiling (Lombard IL) (2026-10-11)"
+  },
+  {
+   "id": "84e7b280-57c9-3ff5-a0f3-0ebfe9da996c",
+   "source": "offerup",
+   "title": "HP EliteDesk 800 G4 SFF i5-8500 32GB 256GB",
+   "price": "$475",
+   "action": "rejected",
+   "reason": "far over $110 ceiling (Lombard IL) (2026-10-11)"
+  },
+  {
+   "id": "ecb73425-cbba-3924-9f8e-14b03221eac6",
+   "source": "offerup",
+   "title": "HP EliteDesk 800 G4 SFF i5-8500 32GB 256GB",
+   "price": "$530",
+   "action": "rejected",
+   "reason": "far over $110 ceiling (2026-10-11)"
+  },
+  {
+   "id": "4a330eb4-c95d-3c3a-8b9e-44f531ef41ce",
+   "source": "offerup",
+   "title": "Small & Fast HP computer unit 16GB RAM SSD WiFi",
+   "price": "$170",
+   "action": "rejected",
+   "reason": "over $110 ceiling; model/CPU unverified (Glenview IL) (2026-10-11)"
+  },
+  {
+   "id": "f6053092-46f5-3473-a979-287fc07b0e41",
+   "source": "offerup",
+   "title": "Dell Optiplex 7050 SFF i5 16GB 512GB NVMe",
+   "price": "$360",
+   "action": "rejected",
+   "reason": "i5-7500 = 7th gen instant reject + far over ceiling (Evanston IL) (2026-10-11)"
+  },
+  {
+   "id": "4050165a-6945-3309-acfb-bd860bef03c0",
+   "source": "offerup",
+   "title": "Lenovo Desktop Computer (ThinkCentre M720s)",
+   "price": "$75",
+   "action": "rejected",
+   "reason": "target model + price OK, but Pentium Gold CPU (not i5/i7) - disqualified (Glendale Heights IL) (2026-10-11)"
+  },
+  {
+   "id": "fb8d6c21-0ca5-3acb-a999-a57f120f3bcc",
+   "source": "offerup",
+   "title": "Desktop PC HP Prodesk 400",
+   "price": "$150",
+   "action": "rejected",
+   "reason": "i5-4570 4th gen + DDR3 - disqualified; over ceiling (Antioch IL) (2026-10-11)"
+  },
+  {
+   "id": "offerup-prodesk600g4-sff-lombard-225",
+   "source": "offerup",
+   "title": "HP ProDesk 600 G4 SFF i7 8700 8GB 256GB",
+   "price": "$225",
+   "action": "rejected",
+   "reason": "target model/8th-gen i7 spec-OK but $225 over $110 ceiling (Lombard IL; URL not captured, search card only) (2026-10-11)"
+  },
+  {
+   "id": "6ba30f8f-38ca-3a10-bc68-c747b37b94d8",
+   "source": "offerup",
+   "title": "TP-Link 2.5 Gigabit network adapter",
+   "price": "$10",
+   "action": "rejected",
+   "reason": "Realtek-based = instant disqualifier (Wheaton IL) (2026-10-11)"
+  },
+  {
+   "id": "c8fcc9dd-3c1f-3425-89d5-8839ff4f9a61",
+   "source": "offerup",
+   "title": "TP-LINK TX201 PCI EXPRESS ADAPTER",
+   "price": "$25",
+   "action": "rejected",
+   "reason": "Realtek RTL8126 = instant disqualifier (Huntley IL) (2026-10-11)"
+  },
+  {
+   "id": "2143503919857071",
+   "source": "facebook",
+   "title": "16 GB RAM 2666V ($80, Algonquin IL)",
+   "price": "$80",
+   "action": "rejected",
+   "reason": "search noise (RAM sticks, not a PC) (2026-10-11 03:51 run)",
+   "seen": "2026-10-11T03:51 run"
+  },
+  {
+   "id": "2194903787734782",
+   "source": "facebook",
+   "title": "Computer Graphic Processors ($15, Grayslake IL)",
+   "price": "$15",
+   "action": "rejected",
+   "reason": "search noise, not SFF/NIC (2026-10-11 03:51 run)",
+   "seen": "2026-10-11T03:51 run"
+  },
+  {
+   "id": "1345731737469554",
+   "source": "facebook",
+   "title": "Computer Boards ($25, Grayslake IL)",
+   "price": "$25",
+   "action": "rejected",
+   "reason": "search noise, not SFF/NIC (2026-10-11 03:51 run)",
+   "seen": "2026-10-11T03:51 run"
+  },
+  {
+   "id": "1312281880909990",
+   "source": "facebook",
+   "title": "AMD FX 8320 CPU AM3+ 8 core ($15, Elk Grove Village IL)",
+   "price": "$15",
+   "action": "rejected",
+   "reason": "search noise (AMD CPU) (2026-10-11 03:51 run)",
+   "seen": "2026-10-11T03:51 run"
+  },
+  {
+   "id": "1164815989327903",
+   "source": "facebook",
+   "title": "Zotac GTX 1070 Ti 8GB ($100, Skokie IL)",
+   "price": "$100",
+   "action": "rejected",
+   "reason": "search noise (GPU), not SFF/NIC (2026-10-11 03:51 run)",
+   "seen": "2026-10-11T03:51 run"
+  },
+  {
+   "id": "2486243555205834",
+   "source": "facebook",
+   "title": "IBUYPOWER Gaming pc trade for a car (FREE, Skokie IL)",
+   "price": "FREE",
+   "action": "rejected",
+   "reason": "search noise, not SFF/NIC (2026-10-11 03:51 run)",
+   "seen": "2026-10-11T03:51 run"
+  },
+  {
+   "id": "1667416284987080",
+   "source": "facebook",
+   "title": "Apple Magic Wireless Keyboard ($40, Elm Grove WI)",
+   "price": "$40",
+   "action": "rejected",
+   "reason": "search noise (keyboard), not SFF/NIC (2026-10-11 03:51 run)",
+   "seen": "2026-10-11T03:51 run"
+  },
+  {
+   "id": "3147013352305937",
+   "source": "facebook",
+   "title": "Blue Sleeer Style ATX PC Case ($10, Cary IL)",
+   "price": "$10",
+   "action": "rejected",
+   "reason": "search noise (bare case, rejected by spec) (2026-10-11 03:51 run)",
+   "seen": "2026-10-11T03:51 run"
+  },
+  {
+   "id": "1767188381231487",
+   "source": "facebook",
+   "title": "Western Digital 20GB IDE 3.5in Hard Drive ($25, Aurora IL)",
+   "price": "$25",
+   "action": "rejected",
+   "reason": "search noise (HDD), not SFF/NIC (2026-10-11 03:51 run)",
+   "seen": "2026-10-11T03:51 run"
+  },
+  {
+   "id": "1095531209999703",
+   "source": "facebook",
+   "title": "2Tb Seagate External Hard Drive ($85, Milwaukee WI)",
+   "price": "$85",
+   "action": "rejected",
+   "reason": "search noise (HDD), not SFF/NIC (2026-10-11 03:51 run)",
+   "seen": "2026-10-11T03:51 run"
+  },
+  {
+   "id": "1964840131147886",
+   "source": "facebook",
+   "title": "Raidmax Cobra Power 700W PSU ($40, Burlington WI)",
+   "price": "$40",
+   "action": "rejected",
+   "reason": "search noise (PSU), not SFF/NIC (2026-10-11 03:51 run)",
+   "seen": "2026-10-11T03:51 run"
+  },
+  {
+   "id": "1786993549186215",
+   "source": "facebook",
+   "title": "Ibuypower tower (no driver) ($50, St Charles IL)",
+   "price": "$50",
+   "action": "rejected",
+   "reason": "vague tower, no model/specs to evaluate (2026-10-11 03:51 run)",
+   "seen": "2026-10-11T03:51 run"
+  },
+  {
+   "id": "992974823830965",
+   "source": "facebook",
+   "title": "Raspberry pi 4 model B ($80, DeKalb IL)",
+   "price": "$80",
+   "action": "rejected",
+   "reason": "search noise (SBC, not SFF PC) (2026-10-11 03:51 run)",
+   "seen": "2026-10-11T03:51 run"
+  },
+  {
+   "id": "1604521797742966",
+   "source": "facebook",
+   "title": "Samsung tablet case ($5, Wood Dale IL)",
+   "price": "$5",
+   "action": "rejected",
+   "reason": "search noise, not SFF/NIC (2026-10-11 03:51 run)",
+   "seen": "2026-10-11T03:51 run"
+  },
+  {
+   "id": "1806092497245448",
+   "source": "facebook",
+   "title": "GAMING PC CASES HOT SALE ($20, Hoffman Estates IL)",
+   "price": "$20",
+   "action": "rejected",
+   "reason": "search noise (bare cases, rejected by spec) (2026-10-11 03:51 run)",
+   "seen": "2026-10-11T03:51 run"
+  },
+  {
+   "id": "1779510943373199",
+   "source": "facebook",
+   "title": "Edison 3 D C misunderstanding p blu ray ($25, Elgin IL)",
+   "price": "$25",
+   "action": "rejected",
+   "reason": "search noise, not SFF/NIC (2026-10-11 03:51 run)",
+   "seen": "2026-10-11T03:51 run"
+  },
+  {
+   "id": "1385755600388788",
+   "source": "facebook",
+   "title": "2x 2.5in IDE Hard Drives 80GB ($35, Aurora IL)",
+   "price": "$35",
+   "action": "rejected",
+   "reason": "search noise (HDD), not SFF/NIC (2026-10-11 03:51 run)",
+   "seen": "2026-10-11T03:51 run"
+  },
+  {
+   "id": "2884329248591270",
+   "source": "facebook",
+   "title": "Adjustable Monitor stand ($30, Bartlett IL)",
+   "price": "$30",
+   "action": "rejected",
+   "reason": "search noise, not SFF/NIC (2026-10-11 03:51 run)",
+   "seen": "2026-10-11T03:51 run"
+  },
+  {
+   "id": "2333726610790480",
+   "source": "facebook",
+   "title": "Samsung SSD ($30, Yorkville IL)",
+   "price": "$30",
+   "action": "rejected",
+   "reason": "search noise (SSD), not SFF/NIC (2026-10-11 03:51 run)",
+   "seen": "2026-10-11T03:51 run"
+  },
+  {
+   "id": "1349572687053980",
+   "source": "facebook",
+   "title": "Z87 mpower msi motherboard ($50, Hampshire IL)",
+   "price": "$50",
+   "action": "rejected",
+   "reason": "motherboard without chassis - rejected by spec (2026-10-11 03:51 run)",
+   "seen": "2026-10-11T03:51 run"
+  },
+  {
+   "id": "1597609202408400",
+   "source": "facebook",
+   "title": "Old HP Elite 8300 SFF: i5 quad core, Windows 11 Pro ($35, Milwaukee WI)",
+   "price": "$35",
+   "action": "rejected",
+   "reason": "3rd-gen Ivy Bridge platform (Elite 8300) - disqualified by spec (2026-10-11 06:51 run)",
+   "seen": "2026-10-11T06:51 run"
+  },
+  {
+   "id": "1978109166478227",
+   "source": "facebook",
+   "title": "HP Chromebook 11 G6 EE Laptop 4GB RAM 16GB 11.6in ($55, Chicago IL, 13 mi)",
+   "price": "$55",
+   "action": "rejected",
+   "reason": "search noise (Chromebook laptop), not SFF/NIC",
+   "seen": "2026-10-11T09:51 run"
+  },
+  {
+   "id": "1098539236105675",
+   "source": "facebook",
+   "title": "Thermaltake TR100 SFF Chassis ($80, Wheeling IL, 17 mi)",
+   "price": "$80",
+   "action": "rejected",
+   "reason": "bare mITX chassis (no board/CPU/RAM) - bare cases rejected by spec (2026-10-11 12:51 run)",
+   "seen": "2026-10-11T12:51 run"
+  },
+  {
+   "id": "987550334389925",
+   "action": "rejected",
+   "price": "$40",
+   "note": "Low profile LED warning light (Beach Park, IL, 32mi) - keyword noise from 'low profile NIC' query, not a NIC.",
+   "source": "facebook marketplace",
+   "seen": "2026-10-11T15:52 run"
+  },
+  {
+   "id": "28524464267246755",
+   "source": "facebook",
+   "title": "HP ProDesk 600 G4 SFF - Intel Core i5 8th Gen ($90, Elk Grove Village IL, 18 mi)",
+   "price": "$90",
+   "action": "watch_price_drop",
+   "reason": "$90 is $20 over the $70 deal cutoff (8th/9th gen); no CPU model/RAM/lock status in description, cannot fully verify. Listed 2026-10-11 18:06 CDT; revisit if price drops <= $70 (2026-10-11 18:51 run)",
+   "seen": "2026-10-11T18:51 run"
+  },
+  {
+   "id": "1745146363380376",
+   "source": "facebook",
+   "title": "Lenovo ThinkCentre M920s Small Form Factor Desktop ($150, Milwaukee WI, 73 mi)",
+   "price": "$150",
+   "action": "rejected",
+   "reason": "$150 over $110 hard ceiling (2026-10-12 00:51 run)",
+   "seen": "2026-10-12T00:51 run"
+  },
+  {
+   "id": "1488137986488915",
+   "source": "facebook",
+   "title": "HP Desktop + Dell 27in QHD USB-C Monitor - Complete Workstation ($375, Evanston IL, 7 mi)",
+   "price": "$375",
+   "action": "rejected",
+   "reason": "far over $110 ceiling; workstation bundle, not target SFF unit (2026-10-12 00:51 run)",
+   "seen": "2026-10-12T00:51 run"
+  },
+  {
+   "id": "1472723484692773",
+   "source": "facebook",
+   "title": "BUNDLE DEAL - 75in LG 4K SMART TV + DELL OPTIPLEX DESKTOP PC ($850, Chicago IL, 4 mi)",
+   "price": "$850",
+   "action": "rejected",
+   "reason": "TV bundle + far over $110 hard ceiling (2026-10-12 03:51 run)",
+   "seen": "2026-10-12T03:51 run"
+  },
+  {
+   "id": "1124092316720467",
+   "source": "facebook",
+   "title": "HP EliteDesk 800 G3 Mini i5-7500T 8GB 256GB ($150, Milwaukee WI, 76 mi)",
+   "price": "$150",
+   "action": "rejected",
+   "reason": "7th-gen i5-7500T + Mini form factor (no PCIe slot) + over $110 ceiling (2026-10-12 03:51 run)",
+   "seen": "2026-10-12T03:51 run"
+  },
+  {
+   "id": "1123964540585813",
+   "source": "facebook",
+   "title": "(5) HP Hex-Core mini 600 G4 Computers ($350, Bristol WI, 46 mi)",
+   "price": "$350",
+   "action": "rejected",
+   "reason": "Mini form factor (no PCIe slot) + far over $110 ceiling; bulk lot (2026-10-12 03:51 run)",
+   "seen": "2026-10-12T03:51 run"
+  },
+  {
+   "id": "2149559419105072",
+   "source": "facebook",
+   "title": "Apple iMac 24in A1225 Core 2 Duo ($320, Chicago IL, 6 mi)",
+   "price": "$320",
+   "action": "rejected",
+   "reason": "search noise (not a NIC); Core 2 Duo iMac, far over $28 NIC cap (2026-10-12 03:51 run)",
+   "seen": "2026-10-12T03:51 run"
+  },
+  {
+   "id": "943150895086068",
+   "source": "facebook",
+   "title": "unrecorded",
+   "action": "seen",
+   "reason": "bare ID logged by a prior run (title/description unrecorded); structured entry created during 2026-10-12 JSON repair",
+   "seen": "2026-10-12T03:51 run"
+  },
+  {
+   "id": "2206991666835520",
+   "source": "facebook",
+   "title": "unrecorded",
+   "action": "seen",
+   "reason": "bare ID logged by a prior run (title/description unrecorded); structured entry created during 2026-10-12 JSON repair",
+   "seen": "2026-10-12T03:51 run"
+  },
+  {
+   "id": "1460542132802991",
+   "source": "facebook",
+   "title": "unrecorded",
+   "action": "seen",
+   "reason": "bare ID logged by a prior run (title/description unrecorded); structured entry created during 2026-10-12 JSON repair",
+   "seen": "2026-10-12T03:51 run"
+  },
+  {
+   "id": "3633776803453995",
+   "source": "facebook",
+   "title": "Hp computer ($50, Harvey IL, 26 mi)",
+   "price": "$50",
+   "action": "rejected",
+   "reason": "vague title, empty description — no model/CPU/specs to evaluate (listing details fetched 2026-10-12 06:52 run); rejected per vague-listing precedent"
+  },
+  {
+   "id": "mercari-m92547805903",
+   "source": "mercari",
+   "title": "Fujitsu D3035-A11 Dual-Port PCIe x4 GbE 'intel i350 Low Profil'",
+   "price": "$24.85 delivered ($23.99 + free ship + $0.86 fee)",
+   "action": "watch_price_drop",
+   "reason": "2026-10-12 browser sweep: genuine Fujitsu OEM on Intel i350 silicon, photo-confirmed LP half-height bracket; $24.85 under $28 hard cap but over $22 deal gate. Open question: does Fujitsu OEM satisfy 'genuine Intel' (precedent: HP NC365T OEM pulls viable). Watch for drop to ≤$22.",
+   "url": "https://www.mercari.com/us/item/m92547805903/"
+  },
+  {
+   "id": "mercari-optiplex7060-11642",
+   "source": "mercari",
+   "title": "OptiPlex 7060 SFF i5-8500 8GB 256GB NVMe Win11Pro WiFi",
+   "price": "$116.42+fees",
+   "action": "rejected",
+   "reason": "2026-10-12 browser sweep: correct model/CPU/RAM/FF but delivered over $110 hard ceiling"
+  },
+  {
+   "id": "mercari-m720sff-135",
+   "source": "mercari",
+   "title": "M720 SFF Desktop PC i5-8400/256GB NVMe/16GB",
+   "price": "$135",
+   "action": "rejected",
+   "reason": "2026-10-12 browser sweep: correct SFF/CPU/16GB but $135 over $110 ceiling"
+  },
+  {
+   "id": "offerup-74de887b",
+   "source": "offerup",
+   "title": "Dell 7060 computer i5 8th-gen 8GB 256GB SSD +19in monitor (Aurora IL)",
+   "price": "$130 local",
+   "action": "rejected",
+   "reason": "2026-10-12 browser sweep: over $110 ceiling, form factor unspecified; monitor bundle irrelevant"
+  },
+  {
+   "id": "mercari-m70365782408",
+   "source": "mercari",
+   "title": "Intel I350-T4 G15234-350 Quad Port 1Gb PCIe (genuine Intel)",
+   "price": "$14.49 delivered",
+   "action": "rejected",
+   "reason": "2026-10-12 browser sweep: genuine Intel at great price BUT full-height bracket only in photos, no LP bracket — instant-reject per LP-bracket rule",
+   "url": "https://www.mercari.com/us/item/m70365782408/"
+  },
+  {
+   "action": "rejected",
+   "id": "4789865827912038",
+   "title": "Modern Enclosed Ceiling Fan with LED Light Ring & Remote",
+   "price": "$25",
+   "reason": "search noise (low profile ceiling fan)",
+   "source": "facebook"
+  },
+  {
+   "action": "rejected",
+   "id": "2160758084502450",
+   "title": "Flat Panel Light 2x4 (Patriot brand)",
+   "price": "$37",
+   "reason": "search noise (flat panel light)",
+   "source": "facebook"
+  },
+  {
+   "action": "rejected",
+   "id": "1614545580114961",
+   "title": "Mid-century modern low profile end table nightstand",
+   "price": "$20",
+   "reason": "search noise (furniture)",
+   "source": "facebook"
+  },
+  {
+   "action": "rejected",
+   "id": "1023913097368110",
+   "title": "Schwalbe Nobby Nic Addix tire 27.5 x 2.4",
+   "price": "$30",
+   "reason": "search noise (bicycle tire, \"Nic\")",
+   "source": "facebook"
+  },
+  {
+   "action": "rejected",
+   "id": "1636750521276638",
+   "title": "Dell OptiPlex 3020 Desktop PC",
+   "price": "$100",
+   "reason": "4th gen (Haswell) — instant reject; $100 over all gates",
+   "source": "facebook"
+  },
+  {
+   "action": "rejected",
+   "id": "1118996663830398",
+   "title": "Dell OptiPlex 7050 micro",
+   "price": "$90",
+   "reason": "7th gen + Micro/Tiny form factor — double instant reject; $90 over gates",
+   "source": "facebook"
+  },
+  {
+   "id": "1463546015681257",
+   "source": "facebook",
+   "title": "HP ProDesk 600 G4 Small PC - 2 Available (Rolling Meadows IL, 21 mi)",
+   "price": "$85",
+   "action": "watch_price_drop",
+   "note": "$85 unit: i7-8700 (8th gen, iGPU ok), 8GB DDR4, 240GB SSD, Win11 clean install, professionally refurbished; $15 over $70 deal cutoff; chassis SFF vs Mini unverified (title says 'Small PC'). Reportable if price drops <=$70 with SFF confirmed. Sibling $135/750GB unit rejected (over $110 ceiling). Listed 2026-10-12 10:52 CDT; details verified 2026-10-12 15:53 run.",
+   "seen": "2026-10-12T15:53 run"
+  },
+  {
+   "id": "1782665635970843",
+   "source": "facebook",
+   "title": "Samsung 8GB DDR4 SDRAM (laptop SO-DIMM)",
+   "price": "$20",
+   "action": "rejected",
+   "reason": "search noise (RAM), not SFF/NIC (2026-10-12 18:51 run)"
+  },
+  {
+   "id": "1557786362701944",
+   "source": "facebook",
+   "title": "UNLOCKED Motorola Razr+ 2024 Flip 5G (Northbrook)",
+   "price": "$270",
+   "action": "rejected",
+   "reason": "search noise (phone), not SFF/NIC (2026-10-12 18:51 run)"
+  },
+  {
+   "id": "1131540519380540",
+   "source": "facebook",
+   "title": "UNLOCKED APPLE iPhone 13 Mini 128GB (Park Ridge)",
+   "price": "$250",
+   "action": "rejected",
+   "reason": "search noise (phone), not SFF/NIC (2026-10-12 18:51 run)"
+  },
+  {
+   "id": "1625233706056590",
+   "source": "facebook",
+   "title": "Motorola Razr+ 2024 Flip 5G 256GB UNL (Northbrook)",
+   "price": "$270",
+   "action": "rejected",
+   "reason": "search noise (phone), not SFF/NIC (2026-10-12 18:51 run)"
+  },
+  {
+   "id": "1080234144841264",
+   "source": "facebook",
+   "title": "Dell Optiplex XE3 SFF PC - i5 16GB 1.25TB SSD (Evanston)",
+   "price": "$490",
+   "action": "rejected",
+   "reason": "far over $110 ceiling regardless of CPU gen (2026-10-12 18:51 run)"
+  },
+  {
+   "id": "1741451073755309",
+   "source": "facebook",
+   "title": "Dell OptiPlex 3070 Micro i7-9700T 8GB (Wood Dale)",
+   "price": "$140",
+   "action": "rejected",
+   "reason": "Micro form factor (no PCIe slot) + over $110 ceiling (2026-10-12 18:51 run)"
+  },
+  {
+   "id": "1076899148474173",
+   "source": "facebook",
+   "title": "Toner td510 with fifine low profile arm stand ($60, Riverwoods IL, 18 mi)",
+   "price": "$60",
+   "action": "rejected",
+   "reason": "search noise, not SFF/NIC (2026-10-12 21:51 run)"
+  },
+  {
+   "id": "1430041005776640",
+   "source": "facebook",
+   "title": "Really nice Honeywell low profile heater new inbox ($25, Crystal Lake IL, 39 mi)",
+   "price": "$25",
+   "action": "rejected",
+   "reason": "search noise, not SFF/NIC (2026-10-12 21:51 run)"
+  },
+  {
+   "id": "29632126749723487",
+   "source": "facebook",
+   "title": "Low Profile Window Fan AC ($75, Worth IL, 22 mi)",
+   "price": "$75",
+   "action": "rejected",
+   "reason": "search noise, not SFF/NIC (2026-10-12 21:51 run)"
+  },
+  {
+   "id": "m83768618243",
+   "source": "mercari",
+   "title": "ipolex 1.25G Gigabit Ethernet Converged Network Adapter (NIC) w/Intel I350AM2 Controllr",
+   "price": "$15.03 + $5.66-6.41 ship (~$20.69-21.44 delivered, Alabama)",
+   "action": "rejected",
+   "reason": "near-qualifier but third-party ipolex board (genuine Intel I350AM2 chip, non-Intel board); no LP bracket mentioned/shown — fails genuine-Intel + LP-bracket rule (2026-10-13 mercari sweep)",
+   "seen": "2026-10-13 run"
+  },
+  {
+   "id": "mercari-g5-800-55.10-sold",
+   "source": "mercari",
+   "title": "HP EliteDesk 800 G5 SFF",
+   "price": "$55.10 (sale, SOLD)",
+   "action": "rejected",
+   "reason": "deal-level price but sold — gone, not actionable (2026-10-13 mercari sweep)",
+   "seen": "2026-10-13 run"
+  },
+  {
+   "id": "1061678773330283",
+   "source": "facebook",
+   "title": "2025 TREK DUAL SPORT 3 Gen 5 ($875, Westmont IL)",
+   "price": "$875",
+   "action": "rejected",
+   "reason": "search noise (bicycle) (2026-10-13)"
+  },
+  {
+   "id": "1074465298525319",
+   "source": "facebook",
+   "title": "Desktop Stationery Value Pack 2.5 ($3, Bolingbrook IL)",
+   "price": "$3",
+   "action": "rejected",
+   "reason": "search noise (stationery) (2026-10-13)"
+  },
+  {
+   "id": "1084282077648285",
+   "source": "facebook",
+   "title": "Pure juicer all stainless steel ($2,000, Elmhurst IL)",
+   "price": "$2,000",
+   "action": "rejected",
+   "reason": "search noise (2026-10-13)"
+  },
+  {
+   "id": "1094413910002032",
+   "source": "facebook",
+   "title": "Dell Latitude 3420 Laptop i5-1135G7 ($300, Round Lake Beach IL)",
+   "price": "$300",
+   "action": "rejected",
+   "reason": "laptop, not SFF unit (2026-10-13)"
+  },
+  {
+   "id": "1109258311683022",
+   "source": "facebook",
+   "title": "RIDGID 18V Dual Port Charger ($55, Algonquin IL)",
+   "price": "$55",
+   "action": "rejected",
+   "reason": "search noise (tool charger) (2026-10-13)"
+  },
+  {
+   "id": "1116254184210180",
+   "source": "facebook",
+   "title": "VW dual port air cooled heads ($25, Milwaukee WI)",
+   "price": "$25",
+   "action": "rejected",
+   "reason": "search noise (auto parts) (2026-10-13)"
+  },
+  {
+   "id": "1336396171714653",
+   "source": "facebook",
+   "title": "Shaquille O'Neal Rookie Card 1992-93 ($89, Brookfield WI)",
+   "price": "$89",
+   "action": "rejected",
+   "reason": "search noise (sports card) (2026-10-13)"
+  },
+  {
+   "id": "1407598521549885",
+   "source": "facebook",
+   "title": "ChargePoint CT4000 Dual Port EV Charging Station ($850, Crown Point IN)",
+   "price": "$850",
+   "action": "rejected",
+   "reason": "search noise (2026-10-13)"
+  },
+  {
+   "id": "1422627163155510",
+   "source": "facebook",
+   "title": "Empi VW Dual port intake manifolds ($75, Rensselaer IN)",
+   "price": "$75",
+   "action": "rejected",
+   "reason": "search noise (auto parts) (2026-10-13)"
+  },
+  {
+   "id": "1433312018761133",
+   "source": "facebook",
+   "title": "ASUS TUF RTX 4070 Ti Gaming PC ($1,399, Chicago IL)",
+   "price": "$1,399",
+   "action": "rejected",
+   "reason": "gaming tower, far over ceiling (2026-10-13)"
+  },
+  {
+   "id": "1590544602298745",
+   "source": "facebook",
+   "title": "Pisfau 150W Car Power Inverter ($15, Batavia IL)",
+   "price": "$15",
+   "action": "rejected",
+   "reason": "search noise (2026-10-13)"
+  },
+  {
+   "id": "1749518736347540",
+   "source": "facebook",
+   "title": "ASUS prime 9070XT 16GB Graphics Card ($975, St Charles IL)",
+   "price": "$975",
+   "action": "rejected",
+   "reason": "search noise (GPU) (2026-10-13)"
+  },
+  {
+   "id": "1769345120839021",
+   "source": "facebook",
+   "title": "Intel Gigabit Workstation Network Card ($10, Hampshire IL, 40 mi)",
+   "price": "$10",
+   "action": "rejected",
+   "reason": "generic no-name card, no chipset/model identified; genuineness unverifiable - fails spec gate (2026-10-13)"
+  },
+  {
+   "id": "1781667409699423",
+   "source": "facebook",
+   "title": "Kevin Durant Autographed Panini Mosaic Scripts Prizm ($743, Brookfield WI)",
+   "price": "$743",
+   "action": "rejected",
+   "reason": "search noise (sports card) (2026-10-13)"
+  },
+  {
+   "id": "1790811108620417",
+   "source": "facebook",
+   "title": "2017 DRZ Suzuki 400 Dual Sport ($5,500, Valparaiso IN)",
+   "price": "$5,500",
+   "action": "rejected",
+   "reason": "search noise (motorcycle) (2026-10-13)"
+  },
+  {
+   "id": "1920317952707317",
+   "source": "facebook",
+   "title": "1991 Donruss Baseball Factory Sealed Set ($23, Brookfield WI)",
+   "price": "$23",
+   "action": "rejected",
+   "reason": "search noise (sports card) (2026-10-13)"
+  },
+  {
+   "id": "2109535693031543",
+   "source": "facebook",
+   "title": "USB Dual Port Plugs ($5, Cary IL)",
+   "price": "$5",
+   "action": "rejected",
+   "reason": "search noise (2026-10-13)"
+  },
+  {
+   "id": "2175079583360509",
+   "source": "facebook",
+   "title": "EGO POWER+ 56V 280W Dual Port Charger ($150, Mundelein IL)",
+   "price": "$150",
+   "action": "rejected",
+   "reason": "search noise (tool charger) (2026-10-13)"
+  },
+  {
+   "id": "2776590366069719",
+   "source": "facebook",
+   "title": "Trenton Simpson Leaf Exotic 1/1 Rookie Card ($30, Brookfield WI)",
+   "price": "$30",
+   "action": "rejected",
+   "reason": "search noise (sports card) (2026-10-13)"
+  },
+  {
+   "id": "28029108920121590",
+   "source": "facebook",
+   "title": "APPLE MACBOOK PRO 15in 2015 ($275, Elmhurst IL)",
+   "price": "$275",
+   "action": "rejected",
+   "reason": "laptop, not SFF unit (2026-10-13)"
+  },
+  {
+   "id": "28187222094293492",
+   "source": "facebook",
+   "title": "Elly De La Cruz 2024 Bowman Paper Prospects ($89, Brookfield WI)",
+   "price": "$89",
+   "action": "rejected",
+   "reason": "search noise (sports card) (2026-10-13)"
+  },
+  {
+   "id": "4444371215777752",
+   "source": "facebook",
+   "title": "NETGEAR Nighthawk AC1900 Wi-Fi Cable Modem Router Combo ($40, Plainfield IL)",
+   "price": "$40",
+   "action": "rejected",
+   "reason": "cable modem combo, not a PCIe NIC (2026-10-13)"
+  },
+  {
+   "id": "986064737853811",
+   "source": "facebook",
+   "title": "NETGEAR ProSAFE GS748TP 48-Port Gigabit Managed PoE Switch ($80, Plainfield IL)",
+   "price": "$80",
+   "action": "rejected",
+   "reason": "switch, not a PCIe NIC (2026-10-13)"
+  },
+  {
+   "id": "1095314539711966",
+   "source": "facebook",
+   "title": "HP Elite Slice Mini PC + Audio Module - Unused/Open Box- Intel i5",
+   "price": "$150",
+   "action": "rejected",
+   "reason": "Mini PC form factor, no PCIe slot + over $110 ceiling (Riverside IL, 13 mi); seen 2026-10-13 09:51 run"
+  },
+  {
+   "id": "1381680986967498",
+   "source": "facebook",
+   "title": "HP DeskTop Ryzen 3 5300G 8GB 256GB Windows 11",
+   "price": "$180",
+   "action": "rejected",
+   "reason": "AMD platform (Ryzen 3 5300G) - disqualified by spec + over $110 ceiling (Lombard IL, 21 mi); seen 2026-10-13 09:51 run"
+  },
+  {
+   "id": "1138271015432430",
+   "source": "facebook",
+   "title": "T-Mobile 5G gateway home internet device Arcadyan KVD21 ($40, Wheaton IL)",
+   "price": "$40",
+   "action": "rejected",
+   "reason": "search noise (2.5G NIC query), cellular gateway not NIC/SFF (2026-10-13 12:51 run)"
+  }
+ ],
+ "last_run": "2026-10-13T09:51:26-05:00"
+}

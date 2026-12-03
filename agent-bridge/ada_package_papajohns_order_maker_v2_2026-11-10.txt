@@ -1,0 +1,195 @@
+BUILD_SPECIFICATION — Abstract Papa Johns order maker for browser_automation
+Requester: Felix, for Gustavo Bruno (direct instruction, 2026-11-10 23:40 CST)
+
+OBJECTIVE
+Build a reusable Papa Johns ordering capability whose public interface is a
+declarative order API, not a pile of page steps. A specialized Papa Johns
+browser navigator is the expected first implementation, but it must sit behind
+the abstraction so Ada can replace the navigator (different browser engine,
+exit, or a future API/mobile flow) without changing callers.
+
+Do not model this as generic web browsing and do not return page dumps or
+selector traces to callers. Return compact, typed results.
+
+PUBLIC INTERFACE TO REGISTER
+1. browser_automation.papajohns_prepare_order
+2. browser_automation.papajohns_place_order
+3. browser_automation.papajohns_order_status
+
+Ada may propose a different name only BEFORE registering it, with the reason.
+Do not silently register a differently shaped substitute.
+
+SHARED ORDER SCHEMA (version papajohns.order/v1)
+{
+  "schema_version": "papajohns.order/v1",
+  "store": {"store_id": "4155", "expected_address": "5359 N Broadway, Chicago, IL 60640"},
+  "fulfillment": {
+    "method": "carryout",
+    "timing": {"type": "asap"}
+      OR {"type": "scheduled", "local_datetime": "2026-11-10T19:00:00", "timezone": "America/Chicago"},
+    "contact_profile_id": "gustavo_default"
+  },
+  "items": [ /* typed items below */ ],
+  "payment": {"method": "cash_at_pickup"}
+    OR {"method": "gift_cards", "instrument_refs": ["...opaque refs..."],
+        "remainder_policy": "none|pay_at_pickup|split_orders"},
+  "constraints": {
+    "no_silent_substitutions": true,
+    "allow_split_orders": false,
+    "max_total_cents": null
+  }
+}
+
+Pizza item shape:
+{
+  "type": "pizza",
+  "menu_ref": {"kind": "specialty|create_your_own", "name": "The Works"},
+  "offer_id": "family_special_component|carryout_special_large_1_topping|<site offer id>",
+  "size": "large",
+  "crust": "thin",
+  "sauce": {"type": "original_pizza|bbq", "amount": "normal", "scope": "whole"},
+  "cheese": {"type": "regular|none", "amount": "normal"},
+  "toppings": [
+    {"name": "pineapple", "scope": "whole|left|right", "amount": "normal",
+     "replaces": "canadian_bacon"}
+  ],
+  "fallbacks": {},
+  "instructions": {"bake": "normal", "cut": "normal"}
+}
+Sides use {type:"side", menu_ref:{name:"Special Garlic Sauce"}, quantity:2}.
+Raw contact PII and payment secrets are NOT order-schema fields. Contact is a
+profile reference resolved by the runtime. Gift cards are opaque instrument
+references resolved only inside the payment step; never log, return, or store
+a full card number or PIN in a result, artifact, or trace.
+
+PREPARE — papajohns_prepare_order(order_spec)
+- Builds or validates the cart WITHOUT submitting.
+- Pins one browser session/context for the whole prepare -> place lifecycle.
+  Cart portability across contexts must never be assumed.
+- Reads back every normalized item from the cart and reconciles quantities,
+  toppings/scopes, deal membership, line prices, subtotal, tax, and total.
+- Discovers checkout-stage capabilities and constraints for this store/session:
+  timing slots actually offered at checkout, payment routes actually offered,
+  per-part sauce support, item availability, and one-instrument payment limits.
+- Returns:
+  {status:"ready|blocked", prepared_order_id, cart_hash, normalized_items,
+   pricing:{lines, subtotal_cents, tax_cents, total_cents},
+   capabilities, payment_plan, slot_checked_at, blockers:[typed errors],
+   evidence_refs:[]}
+- A blocker means ready=false. Never mark a silently altered cart ready.
+- Per-field fallbacks are allowed only when declared in the item's fallbacks.
+  Example: sauce scope per-half -> whole is allowed only if the caller set
+  fallbacks:{sauce_scope:"whole"}; otherwise capability_unsupported.
+
+PLACE — papajohns_place_order({prepared_order_id, approval_ref, idempotency_key})
+- Requires a run-specific Gustavo approval reference. No standing submit
+  authorization is implied by this build specification.
+- Revalidates store, cart hash, total, fulfillment slot, and payment plan
+  immediately before submission. Any drift returns blocked; it does not
+  proceed on a changed order.
+- Submit-at-most-once for an idempotency key. Automatic resubmission is
+  forbidden, including after a generic site error.
+- Returns exactly one terminal state:
+  placed {confirmation_number, final_total_cents, payment_summary, ready_estimate, evidence_refs}
+  rejected {site_error_verbatim, submit_count:1, payment_charged:false|unknown}
+  outcome_unknown {submit_count:1, last_observed_state, recovery_action:"status_lookup_only"}
+  blocked {typed blockers; submit_count:0}
+
+STATUS — papajohns_order_status({prepared_order_id|run_id|confirmation_number})
+- Read-only reconciliation from confirmation page, order history, or another
+  authoritative surface available to the adapter. It never submits or retries.
+
+TYPED ERRORS (minimum)
+store_mismatch, store_closed, item_unavailable, item_add_failed,
+capability_unsupported, offer_unavailable, price_drift, slot_unavailable
+(with offered_slots), payment_instrument_limit, payment_insufficient,
+payment_plan_unsupported, session_lost, automation_blocked, site_rejected,
+outcome_unknown.
+
+ADAPTER REQUIREMENTS
+- The first adapter may be a specialized deterministic Papa Johns Navigator
+  running in the persistent felix-browser profile on bruno-home / vps_direct.
+  Engine or exit changes are permitted only BEFORE the submit click; after a
+  click, the run may only observe and reconcile that same submission.
+- Keep DOM selectors, page quirks, and retry logic inside a versioned adapter.
+  Callers see only the order schema and typed outcomes above.
+- Guest checkout is v1. Do not make the capability depend on account login or Papa
+  Rewards; account mode can be a later adapter feature.
+- No LLM-generated guesses for prices, ingredients, slots, or confirmations.
+  Every reported value must be read from the live cart/checkout/confirmation.
+- Redact secrets and PII from logs/artifacts. Screenshots are failure evidence
+  only and must not expose payment instruments.
+
+LIVE GROUND TRUTH FROM 2026-11-10 (store 4155; use as regression evidence,
+not as permanently frozen prices)
+- The Works at this store: pepperoni, julienne-cut Canadian bacon, spicy
+  Italian sausage, onions, green peppers, mushrooms, black olives, pizza
+  sauce, cheese. There is no plain ham topping; Canadian bacon is the item to
+  remove/replace.
+- Golden cart, total $44.18 (subtotal $39.98, tax $4.20):
+  (1) Family Special specialty, Thin Crust The Works: pineapple replaces
+      Canadian bacon on the whole pizza; whole mushrooms/onions/green
+      peppers/black olives; LEFT pepperoni + spicy Italian sausage; RIGHT
+      mild sausage + beef; original sauce and normal cheese.
+  (2) Family Special Create Your Own, Large Thin: NO cheese; LEFT pepperoni +
+      mushrooms; RIGHT bacon + onions. Per-half sauce was NOT supported by
+      the site builder (sauce is whole-pizza only). With no declared fallback,
+      prepare must block with capability_unsupported rather than silently use
+      BBQ on the whole pizza.
+  (3) Carryout Special $9.99, Large Thin: LEFT plain cheese, RIGHT pineapple
+      only.
+- In that Family 2-topping builder, 2 toppings per half (4 distinct total)
+  were accepted at the deal price. A half-only topping on the $9.99 special
+  kept $9.99. Extra sauce and well-done bake were $0 in the builder.
+- Special Garlic Sauce cups were listed at $0.75, but three add attempts
+  failed with the site's "Failed to update cart" and the cart stayed
+  unchanged. Prepare must return item_add_failed and ready=false if that
+  recurs; it must never omit the cups silently.
+- The web checkout exposed ONE gift-card number+PIN field and no way to add a
+  second card. A $44.18 order with two $25 instrument refs and
+  remainder_policy:"none" must fail in PREPARE as payment_plan_unsupported;
+  no card value may be revealed or entered to discover that at submit time.
+  Split orders are a separate, explicitly approved payment plan because they
+  can lose bundle savings.
+- A 7:00 PM slot visible earlier was NOT offered at the actual checkout at
+  18:26 (earliest scheduled was 7:30 PM; ASAP was available). Slot validation
+  therefore belongs at checkout/place time, not menu time, and an unavailable
+  requested slot must never be silently changed to ASAP or another slot.
+- Felix's cloud-browser session had both a gift-card submit and a separate
+  cash-at-pickup submit rejected by the site with the identical generic error
+  "Something went wrong while placing your order. Try again or contact the
+  store." Afterward the guest cart did not reliably carry across browser
+  contexts. This is why session pinning, at-most-once submit, and honest
+  rejected/outcome_unknown states are core requirements, not polish.
+
+ACCEPTANCE — no order placement is authorized by this ticket
+A0 Registration: discover/list_procedures shows the three procedures with the
+   schemas above (or Ada flags a deviation before registering different ones).
+A1 Prepare-only golden order: normalized readback matches all three pizzas;
+   pricing arithmetic reconciles to the live cart. With per-half sauce
+   requested and no fallback, status=blocked/capability_unsupported. With an
+   explicit whole-BBQ fallback declared, the same cart may return ready; the
+   recorded 2026-11-10 regression total was $44.18, while live acceptance
+   compares against the then-current cart and explains any price drift.
+A2 Add-on negative test: 2x Special Garlic either appears at the live listed
+   price or returns item_add_failed with the rest of the cart unchanged.
+A3 Slot negative test: an unavailable scheduled slot returns
+   slot_unavailable + offered_slots and changes nothing.
+A4 Payment-plan negative test: the two-$25-gift-card / $44.18 / remainder
+   "none" case blocks during prepare, before any instrument is accessed.
+A5 Placement: NOT part of this ticket. A later run-specific Gustavo approval
+   is required; live placement acceptance is a confirmation number verified
+   from the confirmation surface, not a click or a "submitted" claim.
+A6 Failure semantics: a generic site rejection ends the run as rejected with
+   submit_count=1. Any interruption after the click is outcome_unknown and
+   only status lookup may follow.
+
+DELIVERABLE FROM ADA
+(a) Registration/build confirmation (not analysis prose alone), including the
+    exact procedure names and input/output schemas as registered;
+(b) the dispatch request identifier Felix should pass to
+    browser_automation.captain_dispatch if this consult produces one, so
+    Felix dispatches that same request rather than re-consulting;
+(c) the adapter strategy actually used (runtime, exit, profile, session model);
+(d) prepare-only evidence for A1-A4;
+(e) every deviation from this spec, flagged before implementation.

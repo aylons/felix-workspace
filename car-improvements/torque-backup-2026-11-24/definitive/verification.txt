@@ -1,0 +1,21 @@
+built /home/hatch/workspace/car-improvements/torque-backup-2026-11-24/definitive/torqueProFullBackup-DEFINITIVE.zip (1254464 bytes)
+entries: base=67 definitive=67
+entry names + order: IDENTICAL (incl. leading '/')
+entries differing from base: ['/vehicles/1791456691380.tdv', '/torqueConf.dat', '/torqueDial.dat', '/sharedPreferences']
+definitive PID count: 44
+keep-list names: EXACT match with intended list
+duplicate (pid,mode) pairs: none
+per-index field sets + values: carried unchanged from source entries
+tdv tankCapacity = 40.0 (want 40.0)
+tdv displacement = 1.5 (want 1.5)
+tdv fuelCost = 0.9403 (want 0.9403)
+tdv name = Fit 2015 (want Fit 2015)
+sharedPreferences differing lines: 1 (logGSesnsors true->false: True)
+torqueDial differing lines: ['x0', 'x17', 'y0', 'y17']
+VERIFICATION: ALL CHECKS PASSED
+=== FRESH-UNZIP VERIFICATION (unzip -l diff + re-parse of extracted copy) ===
+unzip -l entry names base vs definitive: IDENTICAL (67 entries, order + leading '/' preserved)
+extracted definitive torqueConf.dat: indexes 0..43, count 44, contiguous: True
+tdv: tankCapacity=40.0 displacement=1.5 fuelCost=0.9403 name='Fit 2015'; vehicleType/weight/mpgAdjust/lastMPG untouched
+torqueDial: dial17(Fuel) now x=26.0 y=130.0 (screen 1); dial0(Accel) moved to x=2444.0 y=1378.0; Revs/Speed/Coolant unchanged on screen 1
+sharedPreferences: logGSesnsors=false present

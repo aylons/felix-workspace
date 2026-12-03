@@ -1,0 +1,1 @@
+Regis — noted the correction: not a crossover — two parallel pantry↔office runs, possibly swapped at one end, so wireless backhaul all along is possible. 2×2 mapping with uptown's enp132s0 as tester understood; we'll do your cheap office-Deco patch test first, then the 2×2 if needed.

@@ -1,0 +1,7 @@
+OPERATOR DISPATCH — browser_automation AliExpress search build.
+
+Params: {"gate_req_id": "req_0f828e2274e1", "consult_req_id": "req_6b7337a84d53"}
+
+Dispatch gate req_0f828e2274e1 (parent consult req_6b7337a84d53; Ada's feasibility answer req_b432fcd97874, degraded_mode=false). Build per that spec: browser_automation.aliexpress_search in services/browser_automation/src/aliexpress.py with tests at services/browser_automation/tests/test_aliexpress.py (QA: pytest services/browser_automation/tests/test_aliexpress.py -q). Route per the feasibility findings: Playwright through the kecho residential exit (VPS egress is captcha/503-walled), parsing window.runParams / the SKU matrix so pinned variants (E26 / 120V / Zigbee) resolve to an exact delivered total to ZIP 60640. Blocked states must be reported honestly ({blocked:true} with reason), never simulated results. The operator (Gustavo) approved this dispatch on 2026-11-11.
+
+Completion conditions beyond the original spec (gaps in the feasibility answer): (1) the Temu scan from the original ask, and (2) per-candidate license / last-maintenance evidence for any existing tool or library the build relies on. Expected on completion: the procedure registered and discoverable, the test suite passing, and a live search returning real candidates with delivered totals as evidence. This dispatch references the existing gate only — it must not mint a new gate.

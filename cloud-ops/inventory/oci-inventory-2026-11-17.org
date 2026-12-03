@@ -1,0 +1,42 @@
+#+TITLE: OCI inventory — verified live 2026-11-17 via Félix's oci CLI
+#+AUTHOR: Félix (read-only API calls, tenancy aylons, us-chicago-1)
+
+* Tenancy / compartment
+- Tenancy OCID: ocid1.tenancy.oc1..aaaaaaaaehwir4a5qdnymhuj6xclesydo52cdhmd45gvmjvx7m5j2vt7stfq
+- No sub-compartments (Nov 13 console inventory); everything in root.
+
+* Network (the coordinates the cloud-ops scripts need)
+- VCN: aylons-net
+  ocid1.vcn.oc1.us-chicago-1.amaaaaaapfuwngqajlprys4uk6fpcrnyrzbbutymk33tde4w3mjgql4gnyqq
+  CIDR 10.0.0.0/16
+- Subnet: bruno-net
+  ocid1.subnet.oc1.us-chicago-1.aaaaaaaahvk4woa5e3fb24rzrqvyegvan4fza46d3bm2262nqwnckgyortmq
+  CIDR 10.0.0.0/24, security lists: [Default Security List]
+- Default Security List for aylons-net:
+  ocid1.securitylist.oc1.us-chicago-1.aaaaaaaaz35rwi4yqbwnrpzhrt5a6xctwdrivkkje37663wortbmhcw56j4a
+  16 ingress rules, 1 egress rule (verified 2026-11-17; the 16
+  include the 3 LiveKit rules added 2026-11-13)
+- Instance bruno-home has NO NSGs attached (Nov 13), so this security
+  list is the only VCN-side gate. Host firewall: ufw inactive,
+  INPUT ACCEPT (2026-11-09 assessment) — the security list is the
+  effective firewall for new services.
+
+* Compute
+- bruno-home: RUNNING, VM.Standard.A1.Flex 2 OCPU / 12 GB, Ubuntu
+  24.04, launched 2025-07-09, public 207.211.188.207, private
+  10.0.0.20, AD-1 / FD-3. (Instance OCID to be captured at scaffold
+  time from the instance list call.)
+
+* VPS-side gaps found 2026-11-17 (for the build)
+- aylons on bruno-home has NO ~/.oci and no oci CLI in path — OCI
+  tooling exists only on Félix's VM today.
+- gh CLI is NOT installed on bruno-home; aylons has no git global
+  identity configured. (GitHub SSH keys "bruno-home" /
+  "aylons@bruno-home" exist on Gustavo's GitHub account, Oct 2025.)
+- Félix's VPS user has NOPASSWD: ALL sudo — enough for root log
+  dirs, credential install and script deployment.
+- Proposal: OCI script auth via INSTANCE PRINCIPAL (dynamic group
+  containing bruno-home + a policy scoped to security lists in
+  aylons-net) instead of a stored API keypair. No OCI secret would
+  exist on the VPS at all. Cloudflare has no equivalent — its script
+  token stays a mode-600 file usable only under sudo.

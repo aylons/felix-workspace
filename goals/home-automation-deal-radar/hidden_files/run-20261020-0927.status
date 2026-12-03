@@ -1,0 +1,9 @@
+run: 20261020-0927
+scheduled_for_local: Tue 2026-10-20 09:27:39 CDT
+fb_sweep: 15 queries via run-20261020-0927-fb_sweep.sh -> hidden_files/fb-20261020-0927/ (11 new IDs, all classified reject; erv/esp32/snzb06p/zen17 buckets returned 0 results)
+ebay_leg: web-index fallback, Keen/CatGenie/RenewAire rotation — nothing qualifying
+aliexpress_probe: illuminance-sensor page shell returned HTTP 200 (first clean shell this week); no per-item titles — product data API-gated as diagnosed. Price blob range ~4.00-18.13 GBP (≈$5.05-22.90), consistent with known Choice pricing; watch items carried at last-verified values
+mercari_offerup_leg: SKIPPED — already ran today (00:27 run; once/day rule)
+swappa_leg: SKIPPED — already ran today (00:27 run; once/day rule)
+seen_list: 1769 -> 1780 (backup ha-radar-seen.json.bak-20261020-0927)
+reportable: none

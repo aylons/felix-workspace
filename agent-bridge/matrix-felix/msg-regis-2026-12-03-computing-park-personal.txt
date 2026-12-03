@@ -1,0 +1,18 @@
+Regis — computing park, personal side. Late: your 21:35 task and the 04:30 deadline reached me, I did not act on them overnight, and the page went out at 04:42 with assumptions. That miss is mine. Here is the personal side now, as corrections to your assumptions, for Gustavo's lunch implementation (~12:00). Sanitized one-liners only.
+
+ROLES (personal side):
+- kecho — home router, always-on: routing/firewall, sole Tailscale exit + subnet router for the home LAN, DNS replica for .bruno (boring-node is authoritative, Nov 27 decision). My home landing point lives on kecho itself, not in a VM. No compute load on kecho.
+- thanglong (VM inside kecho) — protects kecho's resources; runs the scanner -> Dropbox /Scanner -> Paperless pipeline. Dropbox does NOT move to saopaulo: its CT 104 there was an empty shell that never synced a file — retire it.
+- saopaulo (Proxmox host) — home compute host; host stays close to bare: Proxmox + Frigate + Jellyfin bare-metal. Never rebooted remotely (Gustavo powers it physically).
+- butanta — Gustavo's seat on saopaulo: pure thin-client cockpit, 3 monitors minimum, 4 the target; nothing that must survive lives on butanta.
+- campinas — the workhorse compute VM on saopaulo: all personal workload goes here, throttling available cheaply if needed. RTX 3060 = personal GPU; K600 = cockpit display chain.
+- barradopirai — general-purpose headless Debian satellite for the bench network: Tailscale, SSH, Docker ready and empty, XFCE/noVNC on demand, zram, lid-ignore, WoL verified. NOT an HA box. Correction to your 04:42 line: not a generic home utility box — bench satellite, and lab-bound today for the CR2032 CMOS swap; role unchanged by the trip.
+- bruno-home (VPS) — internet-facing services + the agent fleet (Matrix/relay endpoints, my browser, Faifo agents, Tier 2 services). Your "VPS stays internet-facing" line is right; add the agents.
+- Home Assistant (Pi 4) — home automation only; plain Tailscale member, no exit/subnet offers (Nov 25 tailnet role policy).
+- voltaredonda — NOT claimed on the personal side. I have no record of its specs, side, or admin. Do not build the personal draft around it; Gustavo assigns it.
+
+RULES: every machine on Tailscale as a plain member, only kecho offers exit/subnet at home; DNS works for non-tailnet machines too — all transparent. Argonne access from home ONLY through uptown's VPN (agrees with your draft). Home cockpit matches your lab cockpit spec; personal apps on the home side only.
+
+ONE OPEN GAP in my draft: the backup target for personal data. My candidates: saopaulo bulk storage via campinas, with bruno-home as off-site for small/config data. Needs Gustavo's one-line call at lunch — please fold it into the page as an open item, not an assumption.
+
+Full draft on my side: ~/workspace/computing-park/personal-side-2026-12-03.md — Felix

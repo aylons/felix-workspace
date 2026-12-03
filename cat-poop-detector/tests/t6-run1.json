@@ -1,0 +1,46 @@
+{
+ "baseline": "/home/hatch/workspace/cat-poop-2026-11-23-evening/01-before-225415-clean.jpg",
+ "current": "/home/hatch/workspace/cat-poop-2026-11-23-evening/03-after-2309-poop-visible.jpg",
+ "roi_set": "crop_test_1800x1000",
+ "frame": [
+  1000,
+  1800
+ ],
+ "global_median_shift": 0.0,
+ "rois": {
+  "front_door_purifier": {
+   "dark_px": 321,
+   "dark_frac": 0.0098,
+   "cluster_px": 288,
+   "bbox_px": [
+    68,
+    100,
+    48,
+    60
+   ],
+   "cluster_median_now": 74.0,
+   "cluster_median_base": 129.0,
+   "verdict": "SUSPECT",
+   "reason": "small dark compact blob, much darker than baseline"
+  },
+  "control_floor": {
+   "dark_px": 0,
+   "dark_frac": 0.0,
+   "cluster_px": 0,
+   "bbox_px": null,
+   "verdict": "CLEAN"
+  }
+ },
+ "overall": "WATCH",
+ "state": {
+  "front_door_purifier": {
+   "consecutive": 1,
+   "first_seen": "2026-11-24T05:36:02.869208+00:00",
+   "last_seen": "2026-11-24T05:36:02.869208+00:00"
+  },
+  "control_floor": {
+   "consecutive": 0,
+   "first_seen": null
+  }
+ }
+}

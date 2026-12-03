@@ -1,0 +1,12 @@
+--- badge_reel2: 1 NEW ---
+  no: $6.99 [seabayusa] 1/2/4Pcs Retractable Heavy Duty Carabiner Reel Keychain Steel Wire Badge Holder
+--- dreame_l40_white: 1 NEW ---
+  no: $11.99 [nj_wholesale_usa] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40 Ultra/L
+--- dreame_x40_white: 1 NEW ---
+  no: $11.99 [nj_wholesale_usa] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40 Ultra/L
+--- dreame_x50_white: 2 NEW ---
+  no: $11.99 [nj_wholesale_usa] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40 Ultra/L
+  no: $14.00 [texanit] 6 Pc Replacement Mop Pads Compatible with Dreame X50/L40/X40/X30/L20/L40S Ultra/
+--- magnets: 1 NEW ---
+  no: $9.00 [splashbrothers] Full Size Neodymium Magnets N52 Disc Round Super Strong Rare Earth Magnet Fridge
+DONE

@@ -1,0 +1,570 @@
+Created At: 2026-12-01T14:41:20Z
+Completed At: 2026-12-01T14:41:23Z
+Command exited with code 0.
+
+Command output:
+=== HOUSEHOLD TIMELINE CHECK ===
+
+GUSTAVO top shipping addresses by first date:
+  2008-01-26 .. 2014-08-14 (  17x): Mrs. Angelita Roy 80 Belmont Dr Torrington
+  2008-03-27 .. 2008-12-10 (   7x): Otto Herbst 100 North Point Center East,Sc
+  2009-10-02 .. 2014-01-20 (  23x): Kathy Smith 100 N POINT CTR E STE 600 ALPH
+  2009-11-27 .. 2009-11-27 (   4x): Ronald Federico 29 CANNON CREEK CT NEWBERR
+  2010-03-24 .. 2010-03-24 (   3x): Te Andre Chittka 100 N POINT CTR E STE 600
+  2010-03-29 .. 2014-03-19 (   3x): Te Andre Chitka 2865 MAPLE VISTA LN LAWREN
+  2010-05-23 .. 2010-12-26 (   7x): Mario A. Cruz 46 LEAR CT EAST BRUNSWICK NE
+  2012-07-15 .. 2017-07-16 (  33x): Renata Nogueira 272 WOODCREEK TER FREMONT 
+  2013-10-30 .. 2013-11-04 (   3x): Gustavo Bruno 272 WOODCREEK TER FREMONT CA
+  2014-02-28 .. 2015-02-18 (   9x): Carolina de Araujo Nogueira Tinen 2600 Jon
+  2014-10-28 .. 2016-07-16 (   3x): Gustavo Barbosa Monteiro Bruno Av Santa Is
+  2015-02-06 .. 2015-02-06 (   5x): Carolina de Araujo Nogueira Tinen 4562 JON
+  2018-12-12 .. 2018-12-20 (   6x): Renata Nogueira 27796 VASONA CT APT 1 HAYW
+  2018-12-19 .. 2026-09-01 (  20x): Not Available
+  2019-01-20 .. 2019-01-28 (   6x): Gustavo Barbosa Monteiro Bruno GUEST AT HI
+  2021-01-01 .. 2021-01-25 (  15x): Gustavo Bruno GUEST AT ALOFT BOLINGBROOK 5
+  2021-02-02 .. 2022-09-14 ( 177x): Gustavo Bruno 865 BENEDETTI DR APT 20-205 
+  2022-08-29 .. 2022-12-19 (  59x): Gustavo Bruno 3220 N HALSTED ST APT 3F CHI
+  2022-10-25 .. 2022-11-01 (   4x): Gustavo Bruno 248 AMHERST RD APT K-1 SUNDE
+  2023-01-10 .. 2026-11-15 ( 812x): Gustavo Bruno 4935 N KENMORE AVE CHICAGO I
+  2023-09-16 .. 2023-09-16 (   7x): Amazon Hub Locker+ (Clark & Diversey) 2728
+  2024-10-15 .. 2024-10-15 (   5x): Caue Miranda 3440 SECOR RD TOLEDO OH 43606
+  2026-02-14 .. 2026-02-14 (   4x): HA Bruno 4933 N KENMORE AVE CHICAGO IL 606
+
+HIENANH top shipping addresses by first date:
+  2013-01-21 .. 2013-01-21 (   5x): NGUYEN Hien-Anh 155 avenue de Choisy chez 
+  2013-12-07 .. 2014-06-09 (  38x): Nguyen Hien-Anh 931 S LAFLIN ST 2 CHICAGO 
+  2014-09-20 .. 2017-07-27 (  59x): Nguyen Hien-Anh 929 S LAFLIN ST Apt 3 CHIC
+  2014-10-09 .. 2015-11-20 ( 103x): Nguyen Hien-Anh 900 S ASHLAND AVE MRBR-M/C
+  2015-02-23 .. 2015-03-01 (   9x): Hien Anh Nguyen 17146 NE Sandy Blvd c/o VN
+  2015-12-08 .. 2018-08-08 ( 241x): Nguyen Hien-Anh 900 S ASHLAND AVE MBRB-M/C
+  2016-09-06 .. 2017-06-22 (   6x): benjamin parpillon 929 S LAFLIN ST APT 3 C
+  2016-12-04 .. 2019-04-06 (   8x): Amazon@UIC Student Center East 750 S Halst
+  2017-07-20 .. 2022-01-25 (1021x): Hien Anh Nguyen 915 S LYTLE ST APT 101 CHI
+  2017-07-27 .. 2017-10-29 (   3x): Benjamin Parpillon 915 s Lytle st unit 101
+  2017-08-20 .. 2024-03-16 (  66x): Not Available
+  2020-12-20 .. 2020-12-20 (   3x): Ashley De Loera 2404 ELMWOOD AVE BERWYN IL
+  2021-05-26 .. 2021-05-26 (   8x): Whole Foods Market - West Loop 1 N Halsted
+  2021-12-02 .. 2022-12-07 ( 228x): Hien-Anh Nguyen 3220 N HALSTED ST APT 3F C
+  2023-01-19 .. 2025-06-04 (  81x): Hien-Anh Nguyen 4935 N KENMORE AVE CHICAGO
+  2023-08-23 .. 2026-10-13 ( 319x): Gustavo 4935 N KENMORE AVE CHICAGO IL 6064
+
+=========================================================================================================
+DEEP FORENSIC AUDIT: GUSTAVO
+=========================================================================================================
+
+--- Shared Contract IDs across >1 Order ID (15) ---
+  CID 0f2680f9-bac1-4975-8c4c-33b5d8f8f76c: Orders=['112-2896674-4750616', '112-4988720-4153858']
+    Order 112-2896674-4750616 (2023-09-13): T1=[('2023-09-22T23:16:23Z', '41.56', 'No longer needed/wanted')] | T2=[('D29kVQdDRRMA', '1Z6V51959021552806', 'LabelLess_UPSDropOff')] | RDB=[('2023-11-18', '42.35')]
+    Order 112-4988720-4153858 (2023-09-19): T1=[('2023-09-22T23:16:23Z', '8.81', 'Missed estimated delivery date')] | T2=[('D89KVkdDRRMA', '1ZR7Y0030337387622', 'PackageLess_UPSDropOff')] | RDB=[('2023-10-08', '8.81')]
+  CID 13c071b1-4d8b-45d8-af48-808f9f70dae7: Orders=['113-2858737-2337055', '113-6710710-2731436', '113-9039071-6449041', '113-9736667-4174667']
+    Order 113-2858737-2337055 (2026-07-01): T1=[('2026-07-13T21:29:19Z', '15.10', 'Different from website description')] | T2=[('DYKqrplQRRMA', '1ZW97V119012657836', 'LabelLess_UPSDropOff')] | RDB=[('2026-07-29', '9.8'), ('2026-07-30', '15.1')]
+    Order 113-6710710-2731436 (2026-07-02): T1=[('2026-07-13T21:29:19Z', '170.83', 'No longer needed/wanted')] | T2=[('D4Rx1PlCRRMA', '1Z8110Y60333569206', 'PackageLess_UPSDropOff')] | RDB=[('2026-07-30', '170.83')]
+    Order 113-9039071-6449041 (2026-06-29): T1=[('2026-07-13T21:29:19Z', '8.04', 'No longer needed/wanted')] | T2=[('Not Applicable', 'Not Applicable', 'Not Applicable')] | RDB=[('2026-07-30', '8.04')]
+    Order 113-9736667-4174667 (2026-07-02): T1=[('2026-07-13T21:29:19Z', '169.72', 'No longer needed/wanted')] | T2=[('DHRY1plCRRMA', '1Z472FE69078057947', 'UPSDropOff')] | RDB=[('2026-07-30', '169.72')]
+  CID 26bb8818-e353-4bc0-bf97-3baca7321515: Orders=['113-2858737-2337055', '113-3723448-7854654']
+    Order 113-2858737-2337055 (2026-07-01): T1=[('2026-07-13T18:44:17Z', '9.80', 'No longer needed/wanted')] | T2=[('DYKqrplQRRMA', '1ZW97V119012657836', 'LabelLess_UPSDropOff')] | RDB=[('2026-07-29', '9.8'), ('2026-07-30', '15.1')]
+    Order 113-3723448-7854654 (2026-07-02): T1=[('2026-07-13T18:44:17Z', '7.66', 'No longer needed/wanted')] | T2=[('Not Applicable', 'Not Applicable', 'Not Applicable')] | RDB=[('2026-07-30', '7.66')]
+  CID 3a6c4815-1c80-4336-a00a-8976d4c72955: Orders=['113-0883513-2721847', '113-7986455-2629047']
+    Order 113-0883513-2721847 (2026-07-20): T1=[('2026-08-15T16:22:33Z', '25.32', 'No longer needed/wanted')] | T2=[('Not Applicable', 'Not Applicable', 'Not Applicable')] | RDB=[('2026-08-18', '25.32')]
+    Order 113-7986455-2629047 (2026-07-21): T1=[('2026-08-15T16:22:33Z', '7.90', 'No longer needed/wanted')] | T2=[('DTBhmzlPRRMA', '1Z8110Y60302180611', 'PackageLess_UPSDropOff')] | RDB=[('2026-07-30', '17.34'), ('2026-08-18', '7.9')]
+  CID 46000c5c-a2fc-498a-b3f0-ef6526a734da: Orders=['111-3773409-1049825', '114-6689526-3042612']
+    Order 111-3773409-1049825 (2023-02-09): T1=[('2023-02-10T14:57:59Z', 'No Refund', 'No longer needed/wanted')] | T2=[('Not Applicable', 'Not Applicable', 'Not Applicable')] | RDB=[]
+    Order 114-6689526-3042612 (2023-02-09): T1=[('2023-02-10T14:57:59Z', 'No Refund', 'No longer needed/wanted')] | T2=[('DpllgLJhRRMA', 'KOH1397558059', 'Label_LabelLess_KohlsUSDropOff')] | RDB=[]
+  CID 55d1d627-20b7-4bff-9e30-c9eed348880f: Orders=['112-7174272-5104248', '113-7669665-8281023']
+    Order 112-7174272-5104248 (2023-11-16): T1=[('2023-11-29T14:46:14Z', '22.04', 'No longer needed/wanted')] | T2=[('Not Applicable', 'Not Applicable', 'Not Applicable')] | RDB=[('2023-12-07', '22.04')]
+    Order 113-7669665-8281023 (2023-11-18): T1=[('2023-11-29T14:46:14Z', '13.49', 'No longer needed/wanted')] | T2=[('D7wTKzdNRRMA', '1ZC6W6269000660034', 'WFMUSDropOff'), ('D7wTKzdNRRMA', '1ZC6W6269000660034', 'WFMUSDropOff')] | RDB=[('2023-12-06', '13.49')]
+  CID 58efa109-b0d3-4370-be08-235e96b521e4: Orders=['113-4846281-2858643', '113-5122035-7393825']
+    Order 113-4846281-2858643 (2026-10-01): T1=[('2026-10-14T18:39:26Z', 'No Refund', 'Different from website description')] | T2=[('Dh8RT3HQRRMA', 'HRWA05087568', 'WFMUSDropOff')] | RDB=[('2026-11-16', '27.51')]
+    Order 113-5122035-7393825 (2026-10-03): T1=[('2026-10-14T18:39:26Z', 'No Refund', 'No longer needed/wanted')] | T2=[('DL8GTMHYRRMA', 'HRWA05087570', 'WFMUSDropOff'), ('DjyWVYHPRRMA', 'DjyWVYHPRRMA', 'WFMUSDropOff')] | RDB=[('2026-11-17', '51.38')]
+  CID 5b11994d-5f5d-4b48-8a95-3059c762cceb: Orders=['112-6105802-4401069', '112-8006822-3129854', '114-8357382-2929823']
+    Order 112-6105802-4401069 (2023-06-08): T1=[('2023-06-11T04:23:16Z', '33.08', 'No longer needed/wanted')] | T2=[('DBQqPKr8RRMA', '1ZR7Y0030334166483', 'PackageLess_UPSDropOff')] | RDB=[('2023-06-25', '33.08')]
+    Order 112-8006822-3129854 (2023-06-08): T1=[('2023-06-11T04:23:16Z', '12.56', 'Defective/Does not work properly')] | T2=[('DpQYPPrgRRMA', '1ZR7Y0030334166483', 'PackageLess_UPSDropOff')] | RDB=[('2023-06-25', '12.56')]
+    Order 114-8357382-2929823 (2023-06-08): T1=[('2023-06-11T04:23:16Z', '13.88', 'Accidental order')] | T2=[('Not Applicable', 'Not Applicable', 'Not Applicable')] | RDB=[('2023-06-25', '13.88')]
+  CID 8cb6dc50-d5e1-49cf-a1cc-64446be00d7e: Orders=['111-4520110-7999465', '113-2099597-4341811']
+    Order 111-4520110-7999465 (2026-07-17): T1=[('2026-07-29T12:32:15Z', '11.01', 'Too large')] | T2=[('Not Applicable', 'Not Applicable', 'Not Applicable')] | RDB=[('2026-08-18', '11.01')]
+    Order 113-2099597-4341811 (2026-07-20): T1=[('2026-07-29T12:32:15Z', '9.91', 'No longer needed/wanted')] | T2=[('DZMzP1lmRRMA', '1Z8110Y60302180611', 'PackageLess_UPSDropOff')] | RDB=[('2026-08-18', '9.91')]
+  CID 986abb92-7142-4acf-a20d-f12d23fec670: Orders=['111-7444854-2812204', '113-6303579-9711443']
+    Order 111-7444854-2812204 (2026-04-12): T1=[('2026-05-02T14:09:48Z', '33.05', 'Different from website description')] | T2=[('Djd0KLY7RRMA', '1Z8110Y60338597506', 'PackageLess_UPSDropOff')] | RDB=[('2026-05-02', '33.05')]
+    Order 113-6303579-9711443 (2026-04-10): T1=[('2026-05-02T14:09:48Z', '54.67', 'Different from website description')] | T2=[('DfdqK0Y7RRMA', 'HRWA01203969', 'WFMUSDropOff')] | RDB=[('2026-05-02', '54.67')]
+  CID c890b694-13e2-4622-9788-55fab8e0ea81: Orders=['113-0931731-6205861', '113-2097895-3598630']
+    Order 113-0931731-6205861 (2026-05-27): T1=[('2026-06-02T16:56:04Z', '35.50', 'No longer needed/wanted')] | T2=[('DLP6kSlfRRMA', '1ZW97V119008888827', 'LabelLess_UPSDropOff')] | RDB=[('2026-06-17', '35.5')]
+    Order 113-2097895-3598630 (2026-05-27): T1=[('2026-06-02T16:56:04Z', '11.01', 'No longer needed/wanted'), ('2026-06-02T16:56:04Z', '13.22', 'No longer needed/wanted')] | T2=[('Not Applicable', 'Not Applicable', 'Not Applicable')] | RDB=[('2026-06-17', '11.01'), ('2026-06-17', '13.22')]
+  CID cb73eca2-9d69-44f1-812b-cd6341dc8451: Orders=['111-7338519-7961031', '113-7674387-1552202', '113-9784389-3834653']
+    Order 111-7338519-7961031 (2026-06-08): T1=[('2026-06-15T15:32:37Z', 'No Refund', 'No longer needed/wanted')] | T2=[('DKcZyClBRRMA', '1Z0367J59034257148', 'PackageLess_UPSDropOff')] | RDB=[]
+    Order 113-7674387-1552202 (2026-06-04): T1=[('2026-06-15T15:32:37Z', '7.15', 'Too large')] | T2=[('Not Applicable', 'Not Applicable', 'Not Applicable')] | RDB=[('2026-06-17', '7.15')]
+    Order 113-9784389-3834653 (2026-06-09): T1=[('2026-06-15T15:32:37Z', '21.04', 'Different from website description')] | T2=[('DWljwNlxRRMA', '1Z8110Y60303279728', 'PackageLess_UPSDropOff')] | RDB=[('2026-06-17', '21.04')]
+  CID dbd1f164-c0ff-478f-a920-67075f610588: Orders=['113-3948990-2655434', '113-9656122-2993809']
+    Order 113-3948990-2655434 (2026-07-25): T1=[('2026-08-04T14:17:20Z', 'No Refund', 'Different from website description')] | T2=[('Not Applicable', 'Not Applicable', 'Not Applicable')] | RDB=[]
+    Order 113-9656122-2993809 (2026-07-22): T1=[('2026-08-04T14:17:20Z', '15.08', 'Different from website description')] | T2=[('DW9YdrlyRRMA', '1Z8110Y60303405466', 'PackageLess_UPSDropOff')] | RDB=[('2026-08-22', '15.08')]
+  CID f30d0d84-2b3c-4739-a54a-0999c5830ba1: Orders=['113-5533847-5365002', '113-9469245-0270610']
+    Order 113-5533847-5365002 (2024-09-13): T1=[('2024-09-18T11:32:42Z', '22.04', 'No longer needed/wanted')] | T2=[('DkSZ8zGrRRMA', '1Z8110Y60337426166', 'PackageLess_UPSDropOff')] | RDB=[('2024-09-19', '22.04')]
+    Order 113-9469245-0270610 (2024-09-16): T1=[('2024-09-18T11:32:42Z', '38.57', 'No longer needed/wanted')] | T2=[('DjSw8bGrRRMA', '1Z030R399064497898', 'LabelLess_UPSDropOff')] | RDB=[('2024-09-19', '38.57')]
+  CID f4bafc8e-99a6-45a8-a6a4-b1e5cea52dc8: Orders=['113-2190420-4700269', '113-7986455-2629047']
+    Order 113-2190420-4700269 (2026-07-20): T1=[('2026-07-26T14:35:47Z', '17.30', 'Accidental order')] | T2=[('DZJ9T0lbRRMA', '1Z8110Y60333569206', 'PackageLess_UPSDropOff')] | RDB=[('2026-07-30', '17.3')]
+    Order 113-7986455-2629047 (2026-07-21): T1=[('2026-07-26T14:35:47Z', '17.34', 'Accidental order')] | T2=[('DTBhmzlPRRMA', '1Z8110Y60302180611', 'PackageLess_UPSDropOff')] | RDB=[('2026-07-30', '17.34'), ('2026-08-18', '7.9')]
+
+--- $0.00 Shipped Orders in Order History (Replacements) ---
+  ReplOrder 104-0829263-9730644 (2010-12-26T17:23:46) ASIN=B002FQJT3Q Name=Kindle 3G Wireless Reading Device, Free 3G +  | InRS=False | EarlierSameASIN=[]
+  ReplOrder 113-5511605-5144202 (2024-08-13T17:36:25) ASIN=B0C6XQ3TP4 Name=EPOMAKER TH80-X Gasket Mechanical Keyboard, 7 | InRS=True | EarlierSameASIN=['112-5802333-4490650(2024-07-24,$55.11)']
+  ReplOrder 113-9738094-7692231 (2023-06-06T22:16:01) ASIN=B000SDTEAG Name=Redi Shade No Tools Original Blackout Pleated | InRS=True | EarlierSameASIN=['112-0974136-3846667(2023-06-01,$49.6)']
+  ReplOrder 114-0839927-9837854 (2025-07-22T00:38:26) ASIN=B002D0ZI7U Name=Vikan 64405 Brush,Nail,Stiff,PP/PBT,White | InRS=False | EarlierSameASIN=[]
+  ReplOrder 114-2876366-8268239 (2026-02-14T09:22:05) ASIN=B00N1NBOV2 Name=Amazon Baby Registry Welcome Box | InRS=False | EarlierSameASIN=[]
+
+--- ALLChargeSuccess (Retrocharge) Orders ---
+  [RETRO #1] Order=112-0974136-3846667 | OrderDate=2023-06-01 | InPeriod=True
+    OH: Qty=1 Total=$49.6 (44.99+4.61 disc 0) Pay=Visa - 7908 Bill=Gustavo N. Bruno 4935 N K Addr=Gustavo Bruno 4935 N KENMORE ASIN=B000SDTEAG Redi Shade No Tools Original Blackout Pleated
+    OH: Qty=1 Total=$49.6 (44.99+4.61 disc 0) Pay=Visa - 7908 Bill=Gustavo N. Bruno 4935 N K Addr=Gustavo Bruno 4935 N KENMORE ASIN=B00XA4S0OG Redi Shade No Tools Original Room Darkening P
+    T1: CID=60d82a9e-d4d7-4b18-8176-e0cc6db9eec1 DateRet=2023-06-06T16:58:47Z RetAmt=49.60 Reason=No longer needed/wanted Res=Refund
+    T1: CID=46f1a834-ed23-4aab-8a23-c91f00854d7f DateRet=2023-06-06T22:15:40Z RetAmt=No Refund Reason=Damaged due to inappropriate packaging Res=Exchange
+    T2: RMA=DrSJnkrqRRMA Created=2023-06-06T16:59:05Z Track=1Z24757W9033339922 Pkg=Not Available Opt=LabelLess_UPSDropOff
+    T2: RMA=DhpmTprrRRMA Created=2023-06-06T22:15:58Z Track=1Z6V51959010457494 Pkg=Not Available Opt=LabelLess_UPSDropOff
+    T3: CUID=46f1a834-ed23-4aab-8a23-c91f00854d7f#f0982cc2-85ec-4843-a452-23b8e66227d9 Reason=ReplacementOrder Init=2023-06-06T22:16:03.072Z State=Closed RecTrack=25203464831
+    T3: CUID=60d82a9e-d4d7-4b18-8176-e0cc6db9eec1#3f21a6f4-d352-49ba-bfcf-f463fa4cbe3e Reason=AdvancedRefund Init=2023-06-09T00:07:23.288Z State=Expired RecTrack=25252984081
+    T4: Charge=ChargeSuccess ContractCreated=2023-06-06T16:58:47Z GC=621115431423 Svc=IdentityService RetroRes=AdvancedRefund
+    RDA: Created=2023-06-09T00:02:22.463Z Qty=1 Reason=Customer return
+    RDA: Created=2023-07-10T07:02:04.720Z Qty=1 Reason=Account adjustment
+    RDA: Created=2023-07-15T17:40:42.625Z Qty=1 Reason=Customer return
+    RDB: RefundDate=2023-06-09T00:08:32.284Z Amt=$49.6 Status=Completed
+    RDB: RefundDate=2023-07-10T09:46:43.492Z Amt=$49.6 Status=Completed
+    RDB: RefundDate=2023-07-15T18:42:28.280Z Amt=$49.6 Status=Completed
+  [RETRO #2] Order=112-6420317-1494618 | OrderDate=2023-07-06 | InPeriod=True
+    OH: Qty=3 Total=$145.77 (89.99+3.6 disc '-135') Pay=Visa - 7908 Bill=Gustavo N. Bruno 4935 N K Addr=Gustavo Bruno 4935 N KENMORE ASIN=B09B2SBHQK All-new Echo Show 5 (3rd Gen, 2023 release) |
+    T1: CID=f8a5c987-8930-416a-80ac-b4590db56f40 DateRet=2023-07-09T20:38:28Z RetAmt=48.59 Reason=No longer needed/wanted Res=Refund
+    T1: CID=8b8df6c4-fcf5-366c-8202-5dba58ce7cc6 DateRet=2023-08-15T08:54:12Z RetAmt=48.59 Reason=No longer needed/wanted Res=Refund
+    T2: RMA=DBFNKQr9RRMA Created=2023-07-09T20:39:21Z Track=DBFNKQr9RRMA Pkg=Not Available Opt=AmazonCampusDropOff
+    T2: RMA=DQFTK9r9RRMA Created=2023-07-09T20:39:22Z Track=DQFTK9r9RRMA Pkg=Not Available Opt=AmazonCampusDropOff
+    T3: CUID=f8a5c987-8930-416a-80ac-b4590db56f40#fcbe7c2c-f20e-483d-9630-52a37a99a3e8 Reason=AdvancedRefund Init=2023-07-27T19:13:37.336Z State=Closed RecTrack=26317072631
+    T3: CUID=f8a5c987-8930-416a-80ac-b4590db56f40#a9030998-2ee9-48d8-9b26-f9d86f9b5e4e Reason=AdvancedRefund Init=2023-07-27T19:15:05.006Z State=Expired RecTrack=26317112441
+    T4: Charge=ChargeSuccess ContractCreated=2023-07-09T20:38:28Z GC=968781963198 Svc=IdentityService RetroRes=AdvancedRefund
+    RDA: Created=2023-07-27T19:08:36.319Z Qty=1 Reason=Customer return
+    RDA: Created=2023-07-27T19:10:03.814Z Qty=1 Reason=Customer return
+    RDA: Created=2023-08-15T08:54:16.145Z Qty=1 Reason=Customer return
+    RDA: Created=2023-09-05T02:08:35.639Z Qty=1 Reason=Account adjustment
+    RDB: RefundDate=2023-07-27T19:14:45.820Z Amt=$48.59 Status=Completed
+    RDB: RefundDate=2023-07-27T19:16:13.635Z Amt=$48.59 Status=Completed
+    RDB: RefundDate=2023-08-15T09:00:25.916Z Amt=$48.59 Status=Completed
+    RDB: RefundDate=2023-09-05T05:24:00.923Z Amt=$48.59 Status=Completed
+  [RETRO #3] Order=113-3322923-3571426 | OrderDate=2024-09-04 | InPeriod=True
+    OH: Qty=1 Total=$8.69 (7.88+0.81 disc 0) Pay=Gift Certificate/Card and Visa - 7908 Bill=Gustavo Bruno 4935 N KENM Addr=Gustavo Bruno 4935 N KENMORE ASIN=B01NCUSC7V Fisher-Price Stacking Toy Baby's First Blocks
+    T1: CID=c1c12335-554d-48f3-b38e-30df34e4e811 DateRet=2024-09-07T00:48:18Z RetAmt=8.69 Reason=Defective/Does not work properly Res=Refund
+    T2: RMA=D44YWgG7RRMA Created=2024-09-07T00:52:32Z Track=1ZC6W6269005097635 Pkg=ARK03f37qmu Opt=WFMUSDropOff
+    T3: CUID=c1c12335-554d-48f3-b38e-30df34e4e811#526eac9e-3ad4-4cdb-bad1-be909cef6726 Reason=AdvancedRefund Init=2024-09-18T00:46:45.866Z State=Expired RecTrack=36164388791
+    T4: Charge=ChargeSuccess ContractCreated=2024-09-07T00:48:18Z GC=Not Applicable Svc=IdentityService RetroRes=AdvancedRefund
+    RDA: Created=2024-09-18T00:45:45.279Z Qty=1 Reason=Customer return
+    RDA: Created=2024-10-15T03:34:04.289Z Qty=1 Reason=Account adjustment
+    RDB: RefundDate=2024-09-18T00:54:54.236Z Amt=$8.69 Status=Completed
+    RDB: RefundDate=2024-10-15T06:39:33.655Z Amt=$8.69 Status=Completed
+
+=========================================================================================================
+DEEP FORENSIC AUDIT: HIENANH
+=========================================================================================================
+
+--- Shared Contract IDs across >1 Order ID (21) ---
+  CID 2217b364-fdcb-40e2-befd-04bfbce9489c: Orders=['111-1939262-6025004', '112-1837476-9209805']
+    Order 111-1939262-6025004 (2019-08-29): T1=[('2019-09-13T21:30:56Z', '13.29', 'Defective/Does not work properly')] | T2=[('DQxkbGn0RRMA', '1Z6E55999017547186', 'UPSDropOff')] | RDB=[('2019-10-08', '13.29')]
+    Order 112-1837476-9209805 (2019-09-03): T1=[('2019-09-13T21:30:56Z', '30.21', 'Different from website description'), ('2019-09-13T21:30:56Z', '31.32', 'Different from website description')] | T2=[('DkxXbGn0RRMA', '1Z6E55999017546918', 'UPSDropOff')] | RDB=[('2019-10-08', '30.21'), ('2019-10-08', '31.32')]
+  CID 248320a0-09cb-43a6-abb5-e66285973266: Orders=['111-8658441-9980221', '113-0391985-3361834', '113-6946546-9275405', '113-7395990-5135418']
+    Order 111-8658441-9980221 (2021-11-27): T1=[('2021-12-27T06:56:33Z', 'No Refund', 'Different from website description')] | T2=[('DqzyW5RlRRMA', '1ZR7X9659021890723', 'UPSDropOff')] | RDB=[('2022-02-23', '8.82')]
+    Order 113-0391985-3361834 (2021-12-09): T1=[('2021-12-27T06:56:33Z', 'No Refund', 'Different from website description')] | T2=[('D7zsW4RtRRMA', '1ZR7X9659021889735', 'UPSDropOff'), ('DL7w6RRSRRMA', '1ZR7Y0129001942766', 'UPSDropOff')] | RDB=[('2022-02-09', '17.63')]
+    Order 113-6946546-9275405 (2021-12-09): T1=[('2021-12-27T06:56:33Z', 'No Refund', 'Different from website description')] | T2=[('Not Applicable', 'Not Applicable', 'Not Applicable')] | RDB=[]
+    Order 113-7395990-5135418 (2021-12-02): T1=[('2021-12-27T06:56:33Z', 'No Refund', 'Different from website description')] | T2=[('Not Applicable', 'Not Applicable', 'Not Applicable')] | RDB=[]
+  CID 38e7fa23-9360-4709-a2ca-5c36b1ff247a: Orders=['112-3009739-4634662', '112-9880451-0215446']
+    Order 112-3009739-4634662 (2019-09-16): T1=[('2019-09-24T02:14:21Z', '5.99', 'Different from website description')] | T2=[('DZt84snBRRMA', '1Z6E55999021200676', 'UPSDropOff'), ('DqspHZn7RRMA', '1Z6E55999019149791', 'UPSDropOff'), ('Dqtx49nBRRMA', '1Z6V51Y19049989535', 'UPSDropOff')] | RDB=[('2019-10-17', '9.69'), ('2019-10-17', '5.99'), ('2019-10-17', '10.9')]
+    Order 112-9880451-0215446 (2019-09-16): T1=[('2019-09-24T02:14:21Z', '14.99', 'Different from website description')] | T2=[('Not Applicable', 'Not Applicable', 'Not Applicable')] | RDB=[('2019-10-17', '14.99')]
+  CID 3d79a5e1-3d52-463b-bd69-ef8035bc1244: Orders=['111-1121296-2187421', '111-6358252-4649816']
+    Order 111-1121296-2187421 (2017-09-15): T1=[('2017-09-21T05:32:19Z', '16.57', 'Different from website description')] | T2=[('Not Applicable', 'Not Applicable', 'Not Applicable')] | RDB=[('2017-09-23', '16.57')]
+    Order 111-6358252-4649816 (2017-09-17): T1=[('2017-09-21T05:32:19Z', '12.95', 'Different from website description')] | T2=[('DL8xRvqnRRMA', '1Z7F75Y72698334439', 'UPSPickUp'), ('Ds84RSqnRRMA', '1Z7F75Y72698334626', 'UPSPickUp')] | RDB=[('2017-09-23', '36.98'), ('2017-09-23', '12.95')]
+  CID 45c2617f-4553-4668-9ed8-26e2a69fed1f: Orders=['112-5411922-1764210', '112-7548491-1645818']
+    Order 112-5411922-1764210 (2018-09-21): T1=[('2018-10-01T04:36:01Z', '3.6', 'Different from website description')] | T2=[('DqVvMYq2RRMA', '1ZE7917X9038878933', 'UPSDropOff')] | RDB=[('2018-11-25', '3.6')]
+    Order 112-7548491-1645818 (2018-09-21): T1=[('2018-10-01T04:36:01Z', '45.73', 'Damaged due to inappropriate packaging'), ('2018-10-01T04:36:01Z', '45.73', 'Different from website description')] | T2=[('Not Applicable', 'Not Applicable', 'Not Applicable')] | RDB=[('2018-11-25', '45.73')]
+  CID 551bd124-92b6-4e63-87d2-6b43f0e7236f: Orders=['002-0397344-5105065', '108-1143389-6526659', '108-4816593-4831427', '108-4889860-2359406']
+    Order 002-0397344-5105065 (2017-03-16): T1=[('2017-04-13T18:29:51Z', '12.71', 'Different from what was ordered')] | T2=[('DQ2k8cPGRRMA', '1Z3Y51832682535020', 'UPSPickUp')] | RDB=[('2017-04-19', '12.71')]
+    Order 108-1143389-6526659 (2017-03-25): T1=[('2017-04-13T18:29:51Z', '37.47', 'Missed estimated delivery date')] | T2=[('Not Applicable', 'Not Applicable', 'Not Applicable')] | RDB=[('2017-04-19', '37.47'), ('2017-06-15', '37.47')]
+    Order 108-4816593-4831427 (2017-03-19): T1=[('2017-04-13T18:29:51Z', '36.94', 'Missed estimated delivery date')] | T2=[('Not Applicable', 'Not Applicable', 'Not Applicable')] | RDB=[('2017-04-19', '36.94')]
+    Order 108-4889860-2359406 (2017-03-23): T1=[('2017-04-13T18:29:51Z', '112', 'Different from website description'), ('2017-04-13T18:29:51Z', '112.00', 'Different from website description'), ('2017-04-13T18:29:51Z', '8.119999999999999', 'Damaged due to inappropriate packaging'), ('2017-04-13T18:29:51Z', '8.12', 'Damaged due to inappropriate packaging')] | T2=[('DQ2J8TPGRRMA', '1Z3Y51812617545805', 'UPSPickUp')] | RDB=[('2017-04-19', '8.12'), ('2017-04-19', '112'), ('2017-06-15', '8.12'), ('2017-06-15', '112')]
+  CID 5cd43b47-4941-4ed7-97d9-fe8864983cba: Orders=['111-1328898-9330660', '112-4376994-6502668']
+    Order 111-1328898-9330660 (2023-09-06): T1=[('2023-09-20T17:47:09Z', '33.01', 'No longer needed/wanted')] | T2=[('DZgB2BddRRMA', '1Z755WF69006904089', 'WFMUSDropOff'), ('DZgB2BddRRMA', '1Z755WF69006904089', 'WFMUSDropOff'), ('DZgB2BddRRMA', '1Z755WF69006904089', 'WFMUSDropOff')] | RDB=[('2023-09-26', '33.01')]
+    Order 112-4376994-6502668 (2023-09-13): T1=[('2023-09-20T17:47:09Z', '58.64', 'No longer needed/wanted'), ('2023-09-20T17:47:09Z', '9.25', 'Missed estimated delivery date')] | T2=[('DHgF2Jd6RRMA', '1Z755WF69006904089', 'WFMUSDropOff'), ('DYgs2pd6RRMA', '1Z755WF69006904187', 'WFMUSDropOff')] | RDB=[('2023-09-20', '58.64'), ('2023-09-21', '9.25')]
+  CID 66d3d0b8-d927-40e3-8ee8-34451fd1f500: Orders=['111-1691324-1627443', '111-6358252-4649816']
+    Order 111-1691324-1627443 (2017-09-15): T1=[('2017-09-21T05:29:51Z', '95.43000000000001', 'Different from website description')] | T2=[('Not Applicable', 'Not Applicable', 'Not Applicable')] | RDB=[('2017-09-23', '95.43')]
+    Order 111-6358252-4649816 (2017-09-17): T1=[('2017-09-21T05:29:51Z', '36.98', 'Different from website description')] | T2=[('DL8xRvqnRRMA', '1Z7F75Y72698334439', 'UPSPickUp'), ('Ds84RSqnRRMA', '1Z7F75Y72698334626', 'UPSPickUp')] | RDB=[('2017-09-23', '36.98'), ('2017-09-23', '12.95')]
+  CID 68d90e89-2aa2-4a7f-99bf-75c9fad59efc: Orders=['112-3677395-5889864', '112-3702919-6789861']
+    Order 112-3677395-5889864 (2019-06-04): T1=[('2019-06-09T19:24:11Z', '6.59', 'Defective/Does not work properly')] | T2=[('D4nYgJq1RRMA', '1Z6E55409006224995', 'UPSDropOff'), ('D8PGg5q7RRMA', '1Z6E55409006211212', 'UPSDropOff'), ('DfPygkqLRRMA', '1Z6E55409006211561', 'UPSDropOff')] | RDB=[('2019-06-21', '19.94'), ('2019-06-22', '6.59')]
+    Order 112-3702919-6789861 (2019-06-04): T1=[('2019-06-09T19:24:11Z', '17.99', 'Defective/Does not work properly')] | T2=[('Not Applicable', 'Not Applicable', 'Not Applicable')] | RDB=[('2019-06-21', '17.99')]
+  CID 74d9c4c1-6ff7-4225-a267-a27892e990cc: Orders=['112-5465929-8800244', '112-8156974-6428266']
+    Order 112-5465929-8800244 (2023-11-08): T1=[('2023-11-29T14:57:05Z', '64.55', 'Missed estimated delivery date'), ('2023-11-29T14:57:05Z', '9.51', 'No longer needed/wanted')] | T2=[('D4wSKzdDRRMA', '1ZC6W7079000070170', 'WFMUSDropOff'), ('D4wSKzdDRRMA', '1ZC6W7079000070170', 'WFMUSDropOff'), ('D4wSKzdDRRMA', '1ZC6W7079000070170', 'WFMUSDropOff'), ('DHwFKwdDRRMA', '1Z4436289002654682', 'LabelLess_UPSDropOff'), ('DrPxF0s4RRMA', '1ZC6W6269002752011', 'WFMUSDropOff')] | RDB=[('2023-12-20', '64.55'), ('2023-12-20', '9.51'), ('2024-03-02', '7.81')]
+    Order 112-8156974-6428266 (2023-11-19): T1=[('2023-11-29T14:57:05Z', '22.02', 'No longer needed/wanted')] | T2=[('Not Applicable', 'Not Applicable', 'Not Applicable')] | RDB=[('2023-12-20', '22.02')]
+  CID 7a5c39d7-947b-4cf4-88ee-3262cf0fcf3c: Orders=['114-3972688-6533037', '114-4234113-1717054']
+    Order 114-3972688-6533037 (2018-09-02): T1=[('2018-09-13T04:29:29Z', '75.7', 'Different from website description')] | T2=[('DvQH1qqSRRMA', '1ZE7917X9032800900', 'UPSDropOff')] | RDB=[('2018-10-06', '75.7')]
+    Order 114-4234113-1717054 (2018-09-02): T1=[('2018-09-13T04:29:29Z', '44.99', 'Different from website description')] | T2=[('D8kz1XqDRRMA', '1ZE7917X9034805438', 'UPSDropOff')] | RDB=[('2018-10-06', '44.99'), ('2018-10-06', '113.39')]
+  CID 9bb91b8d-58b4-4666-ac8d-441745f35e9f: Orders=['111-2932244-0752203', '111-6976370-6228226']
+    Order 111-2932244-0752203 (2023-10-18): T1=[('2023-11-12T19:53:58Z', '36.37', 'Too large'), ('2023-11-12T19:53:58Z', '40.77', 'No longer needed/wanted'), ('2023-11-12T19:53:58Z', '40.78', 'Too small')] | T2=[('DTZNdGd9RRMA', '1Z755WF69011614196', 'WFMUSDropOff'), ('DfZYdrd9RRMA', '1Z755WF69011614196', 'WFMUSDropOff'), ('DjZ4dbd9RRMA', 'DjZ4dbd9RRMA', 'AmazonCampusDropOff')] | RDB=[('2023-11-19', '40.78'), ('2023-11-19', '36.37'), ('2023-11-29', '40.77')]
+    Order 111-6976370-6228226 (2023-10-15): T1=[('2023-11-12T19:53:58Z', '28.65', 'Performance or quality not adequate')] | T2=[('Not Applicable', 'Not Applicable', 'Not Applicable')] | RDB=[('2023-11-29', '28.65')]
+  CID a216de0b-6ba7-471d-b547-58f8fe6022dc: Orders=['114-0399880-5343440', '114-4330162-4627427']
+    Order 114-0399880-5343440 (2021-01-30): T1=[('2021-02-15T21:00:16Z', '108.77', 'Different from website description')] | T2=[('Ds2SMMplRRMA', '1Z6E55409028638560', 'UPSDropOff')] | RDB=[('2021-03-25', '109.37')]
+    Order 114-4330162-4627427 (2021-01-30): T1=[('2021-02-15T21:00:16Z', '30.86', 'Different from website description')] | T2=[('Not Applicable', 'Not Applicable', 'Not Applicable')] | RDB=[('2021-03-26', '31.58')]
+  CID a2bb9a53-ac61-4abc-931f-2b94dc5a6c08: Orders=['114-0449858-1883411', '114-8374336-1116245', '114-9496440-6014643']
+    Order 114-0449858-1883411 (2019-04-01): T1=[('2019-04-15T12:17:30Z', '7.85', 'Different from website description')] | T2=[('DFs0WZqtRRMA', '1Z6E55409004596927', 'UPSDropOff'), ('DHsnWWqtRRMA', '1Z6E55409004596507', 'UPSDropOff'), ('DKs8WhqtRRMA', '1Z6E55409004596347', 'UPSDropOff'), ('DWz4W9qwRRMA', '1Z6E55409004666744', 'UPSDropOff'), ('Djs8W9qtRRMA', '1Z6E55409004596829', 'UPSDropOff')] | RDB=[('2019-04-16', '7.85'), ('2019-04-16', '126'), ('2019-04-17', '98'), ('2019-06-15', '77.6')]
+    Order 114-8374336-1116245 (2019-04-06): T1=[('2019-04-15T12:17:30Z', '6.04', 'Different from website description')] | T2=[('D2sNW8qtRRMA', '1Z6E55409004596758', 'UPSDropOff')] | RDB=[('2019-04-16', '6.04'), ('2019-04-17', '7.49')]
+    Order 114-9496440-6014643 (2019-04-05): T1=[('2019-04-15T12:17:30Z', '5.95', 'Different from website description')] | T2=[('DQs8WqqGRRMA', '1Z6E55409004597499', 'UPSDropOff')] | RDB=[('2019-04-16', '5.95'), ('2019-04-17', '9.71')]
+  CID bc7bd8f3-8ec4-4c2a-9930-24556ddbf247: Orders=['112-0587916-4409053', '112-9058486-4809861']
+    Order 112-0587916-4409053 (2019-06-09): T1=[('2019-06-25T05:28:11Z', '25.48', 'Different from website description')] | T2=[('Not Applicable', 'Not Applicable', 'Not Applicable')] | RDB=[('2019-07-17', '25.48')]
+    Order 112-9058486-4809861 (2019-06-19): T1=[('2019-06-25T05:28:11Z', '37.99', 'Different from website description')] | T2=[('DT9l59qRRRMA', '1Z6E55409006697912', 'UPSDropOff')] | RDB=[('2019-07-17', '37.99')]
+  CID bcd93bc8-4767-4cad-a582-034d3682b904: Orders=['113-5570317-4453030', '113-9816394-1838622', '114-6510017-1829043', '114-8874903-3343407', '114-9998158-6609826']
+    Order 113-5570317-4453030 (2021-07-11): T1=[('2021-07-23T03:06:21Z', 'No Refund', 'Different from website description')] | T2=[('DF1xh7pHRRMA', '1ZR7Y0129000341809', 'UPSDropOff'), ('DqfZNBR1RRMA', '1ZR7Y0129000416578', 'UPSDropOff')] | RDB=[('2021-07-15', '5.28'), ('2021-08-28', '10.82')]
+    Order 113-9816394-1838622 (2021-07-11): T1=[('2021-07-23T03:06:21Z', '22.039999999999999', 'Different from website description')] | T2=[('Not Applicable', 'Not Applicable', 'Not Applicable')] | RDB=[('2021-08-27', '22.55')]
+    Order 114-6510017-1829043 (2021-06-23): T1=[('2021-07-23T03:06:21Z', '28.210000000000001', 'Different from website description')] | T2=[('Not Applicable', 'Not Applicable', 'Not Applicable')] | RDB=[('2021-08-27', '28.87')]
+    Order 114-8874903-3343407 (2021-06-23): T1=[('2021-07-23T03:06:21Z', 'No Refund', 'Damaged due to inappropriate packaging')] | T2=[('Not Applicable', 'Not Applicable', 'Not Applicable')] | RDB=[]
+    Order 114-9998158-6609826 (2021-06-23): T1=[('2021-07-23T03:06:21Z', '16.210000000000001', 'Different from what was ordered')] | T2=[('D4L2ZTpNRRMA', '1ZW995X29088218596', 'UPSDropOff'), ('DBfcNbR1RRMA', '1ZR7Y0129000416925', 'UPSDropOff')] | RDB=[('2021-07-11', '34.39'), ('2021-08-28', '16.59')]
+  CID c1c6064d-6741-4266-8475-3634a5c87307: Orders=['112-3720953-1040267', '112-4562304-6837007', '114-4104855-0665010', '114-8893270-0117051']
+    Order 112-3720953-1040267 (2018-04-08): T1=[('2018-05-01T13:25:19Z', '8.34', 'Different from website description')] | T2=[('Not Applicable', 'Not Applicable', 'Not Applicable')] | RDB=[('2018-05-26', '8.34')]
+    Order 112-4562304-6837007 (2018-04-05): T1=[('2018-05-01T13:25:19Z', '17.92', 'Different from website description'), ('2018-05-01T13:25:19Z', '6.35', 'Different from website description')] | T2=[('DW3dVdqsRRMA', '1Z3Y51819088227986', 'UPSDropOff')] | RDB=[('2018-05-26', '18.18'), ('2018-05-26', '6.35')]
+    Order 114-4104855-0665010 (2018-04-08): T1=[('2018-05-01T13:25:19Z', '10.1', 'Different from website description')] | T2=[('Not Applicable', 'Not Applicable', 'Not Applicable')] | RDB=[('2018-05-26', '10.1')]
+    Order 114-8893270-0117051 (2018-04-03): T1=[('2018-05-01T13:25:19Z', '28.32', 'Different from website description')] | T2=[('Dx3BVqqsRRMA', '1ZEV26189076909761', 'UPSDropOff')] | RDB=[('2018-05-26', '28.32')]
+  CID ec1fd0d3-01fd-4cc0-a167-09ff26c45fed: Orders=['112-0332061-9209840', '113-3140511-1972208', '113-8487341-2921865']
+    Order 112-0332061-9209840 (2019-12-03): T1=[('2019-12-17T05:32:49Z', '26.22', 'Different from website description')] | T2=[('Not Applicable', 'Not Applicable', 'Not Applicable')] | RDB=[('2020-01-08', '26.22')]
+    Order 113-3140511-1972208 (2019-11-22): T1=[('2019-12-17T05:32:49Z', '25.99', 'Different from website description'), ('2019-12-17T05:32:49Z', 'No Refund', 'Different from website description')] | T2=[('DKQfVQnyRRMA', '1Z6E55409010957490', 'UPSDropOff')] | RDB=[('2020-01-04', '25.99'), ('2020-01-08', '11.09')]
+    Order 113-8487341-2921865 (2019-11-22): T1=[('2019-12-17T05:32:49Z', '38.98', 'Different from website description'), ('2019-12-17T05:32:49Z', '69.94', 'Different from website description')] | T2=[('DYQCVDnyRRMA', '1ZWW86659052093683', 'UPSDropOff')] | RDB=[('2020-01-08', '69.94'), ('2020-01-08', '38.98')]
+  CID ef5b4dc0-298c-4812-bc95-f4a9900853b9: Orders=['113-0989262-5115408', '113-5194642-9477063', '113-9811382-6525022']
+    Order 113-0989262-5115408 (2021-04-01): T1=[('2021-04-09T23:00:02Z', '33.06', 'Missing parts or accessories')] | T2=[('Not Applicable', 'Not Applicable', 'Not Applicable')] | RDB=[('2021-04-12', '33.06')]
+    Order 113-5194642-9477063 (2021-04-01): T1=[('2021-04-09T23:00:02Z', '22.04', 'Different from what was ordered')] | T2=[('Not Applicable', 'Not Applicable', 'Not Applicable')] | RDB=[('2021-04-12', '22.04')]
+    Order 113-9811382-6525022 (2021-04-01): T1=[('2021-04-09T23:00:02Z', '17.63', 'Missing parts or accessories'), ('2021-04-09T23:00:02Z', '20.73', 'Different from website description')] | T2=[('DKjpd9p3RRMA', '1Z6E577W9053516738', 'UPSDropOff')] | RDB=[('2021-04-12', '20.73'), ('2021-04-12', '17.63')]
+  CID fa5bc6d3-5b9b-4f8a-a06a-46acc648a3b9: Orders=['113-3711827-8588253', '113-8084049-3040255', '113-9143827-4125830']
+    Order 113-3711827-8588253 (2021-12-31): T1=[('2022-01-16T14:38:59Z', '13.86', 'Different from what was ordered')] | T2=[('Not Applicable', 'Not Applicable', 'Not Applicable')] | RDB=[('2022-01-29', '13.86')]
+    Order 113-8084049-3040255 (2022-01-07): T1=[('2022-01-16T14:38:59Z', '12.34', 'Defective/Does not work properly'), ('2022-01-16T14:38:59Z', '24.69', 'Missing parts or accessories')] | T2=[('DFzkWlRMRRMA', '1ZR7X9659021888807', 'UPSDropOff')] | RDB=[('2022-01-29', '12.34'), ('2022-02-23', '25.26')]
+    Order 113-9143827-4125830 (2022-01-01): T1=[('2022-01-16T14:38:59Z', '12.89', 'Defective/Does not work properly')] | T2=[('D2zXWLRMRRMA', '1ZR7X9659021888718', 'UPSDropOff')] | RDB=[('2022-01-29', '12.89')]
+  CID fc3f72d9-d990-43b0-bb43-b90526f97749: Orders=['113-0515031-6388231', '113-4951268-3411451', '113-8395651-3687421', '114-1755584-1168213']
+    Order 113-0515031-6388231 (2020-08-11): T1=[('2020-08-27T16:29:05Z', 'No Refund', 'Different from website description')] | T2=[('Dj3c5yn0RRMA', '1Z6E55409020807650', 'UPSDropOff')] | RDB=[('2020-09-27', '38.65')]
+    Order 113-4951268-3411451 (2020-08-11): T1=[('2020-08-27T16:29:05Z', 'No Refund', 'Different from website description')] | T2=[('Dp315Wn0RRMA', '1Z6E55409020807338', 'UPSDropOff')] | RDB=[('2020-09-26', '38.65')]
+    Order 113-8395651-3687421 (2020-08-11): T1=[('2020-08-27T16:29:05Z', 'No Refund', 'Different from website description')] | T2=[('D73V5SnSRRMA', '1Z6E55409020806473', 'UPSDropOff')] | RDB=[('2020-09-26', '34.41')]
+    Order 114-1755584-1168213 (2020-08-11): T1=[('2020-08-27T16:29:05Z', 'No Refund', 'Different from website description')] | T2=[('DL3T56nSRRMA', '1Z6E55409020807258', 'UPSDropOff'), ('Dv3P5Cn6RRMA', '1Z6E55409020804171', 'UPSDropOff')] | RDB=[('2020-09-26', '38.65')]
+
+--- $0.00 Shipped Orders in Order History (Replacements) ---
+  ReplOrder 111-5648435-5161847 (2017-11-27T06:55:00) ASIN=B01MFZZ1NU Name=Multicolored Swatch, Nourison ST74 | InRS=False | EarlierSameASIN=[]
+  ReplOrder 111-5648435-5161847 (2017-11-27T06:55:00) ASIN=B01M5ATKVJ Name=Silver Blue Swatch, Nourison ST74 | InRS=False | EarlierSameASIN=[]
+  ReplOrder 112-6541852-4316222 (2017-12-20T06:44:47) ASIN=B01M5ATKVJ Name=Silver Blue Swatch, Nourison ST74 | InRS=True | EarlierSameASIN=['111-5648435-5161847(2017-11-27,$0)']
+  ReplOrder 112-6541852-4316222 (2017-12-20T06:44:47) ASIN=B01MFZZ1NU Name=Multicolored Swatch, Nourison ST74 | InRS=True | EarlierSameASIN=['111-5648435-5161847(2017-11-27,$0)']
+  ReplOrder 112-6541852-4316222 (2017-12-20T06:44:47) ASIN=B01MA3A4EN Name=Flame Swatch, Nourison ST74 | InRS=True | EarlierSameASIN=[]
+  ReplOrder 112-6541852-4316222 (2017-12-20T06:44:47) ASIN=B01M5AZ5DH Name=Latte Swatch, Nourison ST74 | InRS=True | EarlierSameASIN=[]
+  ReplOrder 112-7947348-1139443 (2023-03-25T15:02:59) ASIN=B00N1NBOV2 Name=Baby Registry Welcome Box | InRS=False | EarlierSameASIN=[]
+  ReplOrder 113-0753480-6675452 (2024-01-17T15:29:12) ASIN=B0C5QXPFKB Name=Fshibila 74" ×50" Large Baby Playpen, Baby Pl | InRS=True | EarlierSameASIN=['112-7721317-6646638(2023-11-21,$52.91)']
+  ReplOrder 113-1101152-0078601 (2022-01-19T22:40:26) ASIN=B07GG4JR65 Name=Bag Fee Tax | InRS=False | EarlierSameASIN=['113-5137236-2081030(2020-12-26,$0)']
+  ReplOrder 113-3819551-7426606 (2019-02-03T20:28:24) ASIN=B00TES88AS Name=Maruman 1 Hardcover Executive Notebook (N183A | InRS=False | EarlierSameASIN=['112-9145516-7142618(2019-01-31,$11)']
+  ReplOrder 113-4645704-4892232 (2024-02-17T17:10:51) ASIN=B07WY1PGQC Name=Dr. Brown's Natural Flow Anti-Colic Options+  | InRS=False | EarlierSameASIN=['114-9416911-9455446(2024-02-04,$21.54)', '114-1699204-8737823(2024-02-04,$0)']
+  ReplOrder 113-4694877-7887466 (2021-10-07T21:53:01) ASIN=B07G5DVY89 Name=CUSTOMER SERVICES Bag Refund | InRS=False | EarlierSameASIN=[]
+  ReplOrder 113-5137236-2081030 (2020-12-26T20:21:11) ASIN=B07GG4JR65 Name=BAG FEE TAX | InRS=False | EarlierSameASIN=[]
+  ReplOrder 113-6263312-9772229 (2018-09-15T06:07:45) ASIN=0762441453 Name=Fart Dictionary | InRS=False | EarlierSameASIN=['112-1610383-5869003(2018-09-11,$10.75)']
+  ReplOrder 113-6948030-5300206 (2023-10-28T19:32:21) ASIN=B09MFMTMPD Name=Anker PowerConf C200 2K Webcam for PC, Webcam | InRS=False | EarlierSameASIN=['112-5853972-9541046(2023-10-23,$52.91)']
+  ReplOrder 113-7837483-3353833 (2018-01-08T16:35:35) ASIN=B00UASJM1K Name=U by Kotex Barely There Liners, Light Absorbe | InRS=False | EarlierSameASIN=['112-1489166-6231432(2017-12-14,$4.07)', '106-8730104-5933067(2016-08-01,$3)']
+  ReplOrder 113-9412313-0787456 (2023-06-05T10:17:00) ASIN=B094G43357 Name=TANONE 17.7" X 394" White Wallpaper Self Adhe | InRS=False | EarlierSameASIN=['114-2901118-9669805(2023-05-04,$29.76)']
+  ReplOrder 114-5295166-2177842 (2018-10-07T03:25:23) ASIN=B076WYZBZ9 Name=Bottle Opener, FREE with AmazonFresh orders | InRS=False | EarlierSameASIN=[]
+  ReplOrder 115-1917026-4488220 (2015-06-19T03:26:39) ASIN=B0009X29WK Name=Precious Cat Ultra Premium Clumping Cat Litte | InRS=False | EarlierSameASIN=['110-8749403-4319469(2015-06-17,$16.28)']
+
+--- ALLChargeSuccess (Retrocharge) Orders ---
+  [RETRO #1] Order=002-0397344-5105065 | OrderDate=2017-03-16 | InPeriod=False
+    OH: Qty=1 Total=$12.71 (14.95+0 disc '-2.24') Pay=Gift Certificate/Card and Visa - 2459 Bill=Nguyen Hien-Anh 929 S LAF Addr=Nguyen Hien-Anh 900 S ASHLAN ASIN=B0186U9736 Organic Castor Oil By Sky Organics 16oz: Unre
+    T1: CID=551bd124-92b6-4e63-87d2-6b43f0e7236f DateRet=2017-04-13T18:29:51Z RetAmt=12.71 Reason=Different from what was ordered Res=Refund
+    T2: RMA=DQ2k8cPGRRMA Created=2017-04-13T18:30:59Z Track=1Z3Y51832682535020 Pkg=Not Available Opt=UPSPickUp
+    T3: CUID=551bd124-92b6-4e63-87d2-6b43f0e7236f#bb5c4aa2-f06f-4662-9b74-56ff4c75d93c Reason=AdvancedRefund Init=2017-04-19T01:17:04.141Z State=Expired RecTrack=2154176671
+    T4: Charge=ChargeSuccess ContractCreated=2017-04-13T18:29:51Z GC=Not Applicable Svc=IdentityService RetroRes=AdvancedRefund
+    RDA: Created=2017-04-19T01:12:02Z Qty=1 Reason=Customer return
+    RDB: RefundDate=2017-04-19T03:12:16Z Amt=$12.71 Status=Completed
+  [RETRO #2] Order=108-1143389-6526659 | OrderDate=2017-03-25 | InPeriod=False
+    OH: Qty=1 Total=$37.47 (37.13+2.2 disc '-1.86') Pay=Gift Certificate/Card and Visa - 2459 Bill=Nguyen Hien-Anh 929 S LAF Addr=Nguyen Hien-Anh 900 S ASHLAN ASIN=B0000C4KJV Oral-B Essential Floss, 54 Yards, (Pack of 24
+    T1: CID=551bd124-92b6-4e63-87d2-6b43f0e7236f DateRet=2017-04-13T18:29:51Z RetAmt=37.47 Reason=Missed estimated delivery date Res=Refund
+    T2: RMA=Not Applicable Created=Not Applicable Track=Not Applicable Pkg=Not Applicable Opt=Not Applicable
+    T3: CUID=551bd124-92b6-4e63-87d2-6b43f0e7236f#9ed05603-0fad-4795-ad59-06f20274fd1b Reason=AdvancedRefund Init=2017-04-19T01:17:04.148Z State=Expired RecTrack=2154169751
+    T4: Charge=ChargeSuccess ContractCreated=2017-04-13T18:29:51Z GC=Not Applicable Svc=IdentityService RetroRes=AdvancedRefund
+    RDA: Created=2017-04-19T01:12:02Z Qty=1 Reason=Customer return
+    RDA: Created=2017-06-15T16:46:29Z Qty=1 Reason=Account adjustment
+    RDB: RefundDate=2017-04-19T01:44:12Z Amt=$37.47 Status=Completed
+    RDB: RefundDate=2017-06-15T19:20:10Z Amt=$37.47 Status=Completed
+  [RETRO #3] Order=108-4889860-2359406 | OrderDate=2017-03-23 | InPeriod=False
+    OH: Qty=1 Total=$112 (112+0 disc 0) Pay=Visa - 2459 Bill=Nguyen Hien-Anh 929 S LAF Addr=Nguyen Hien-Anh 929 S LAFLIN ASIN=B01MZ651KI BioChef Arizona Food Dehydrator 6 x BPA FREE 
+    OH: Qty=1 Total=$8.12 (8.12+0 disc 0) Pay=Visa - 2459 Bill=Nguyen Hien-Anh 929 S LAF Addr=Nguyen Hien-Anh 929 S LAFLIN ASIN=B0038TVHGG Shea Moisture Raw Shea Retention Shampoo-13 o
+    T1: CID=551bd124-92b6-4e63-87d2-6b43f0e7236f DateRet=2017-04-13T18:29:51Z RetAmt=112.00 Reason=Different from website description Res=Refund
+    T1: CID=551bd124-92b6-4e63-87d2-6b43f0e7236f DateRet=2017-04-13T18:29:51Z RetAmt=8.12 Reason=Damaged due to inappropriate packaging Res=Refund
+    T1: CID=551bd124-92b6-4e63-87d2-6b43f0e7236f DateRet=2017-04-13T18:29:51Z RetAmt=8.119999999999999 Reason=Damaged due to inappropriate packaging Res=Refund
+    T1: CID=551bd124-92b6-4e63-87d2-6b43f0e7236f DateRet=2017-04-13T18:29:51Z RetAmt=112 Reason=Different from website description Res=Refund
+    T2: RMA=DQ2J8TPGRRMA Created=2017-04-13T18:31:01Z Track=1Z3Y51812617545805 Pkg=Not Available Opt=UPSPickUp
+    T3: CUID=551bd124-92b6-4e63-87d2-6b43f0e7236f#0539a87f-1fbc-4295-b161-63183332e1ff Reason=AdvancedRefund Init=2017-04-19T01:17:04.501Z State=Expired RecTrack=2154178511
+    T3: CUID=551bd124-92b6-4e63-87d2-6b43f0e7236f#30f45dff-d13a-47ac-aca4-4423870f7bf4 Reason=AdvancedRefund Init=2017-04-19T01:17:55.606Z State=Expired RecTrack=2154171701
+    T4: Charge=ChargeSuccess ContractCreated=2017-04-13T18:29:51Z GC=Not Applicable Svc=IdentityService RetroRes=AdvancedRefund
+    RDA: Created=2017-04-19T01:12:02Z Qty=1 Reason=Customer return
+    RDA: Created=2017-04-19T01:12:53Z Qty=1 Reason=Customer return
+    RDA: Created=2017-06-15T16:33:10Z Qty=1 Reason=Account adjustment
+    RDA: Created=2017-06-15T16:44:56Z Qty=1 Reason=Account adjustment
+    RDB: RefundDate=2017-04-19T03:32:12Z Amt=$8.12 Status=Completed
+    RDB: RefundDate=2017-04-19T04:09:37Z Amt=$112 Status=Completed
+    RDB: RefundDate=2017-06-15T19:19:00Z Amt=$8.12 Status=Completed
+    RDB: RefundDate=2017-06-15T19:31:04Z Amt=$112 Status=Completed
+  [RETRO #4] Order=111-0041155-5902648 | OrderDate=2019-07-16 | InPeriod=True
+    OH: Qty=1 Total=$28.36 (27.19+1.7 disc '-0.53') Pay=Visa - 1891 Bill=Hien-Anh Nguyen 915 s Lyt Addr=Hien Anh Nguyen 915 S LYTLE  ASIN=B07LG4PFZ6 Habor Water Flosser, 600mL 8 Jet Tips FDA Ora
+    OH: Qty=1 Total=$7.83 (7.99+0 disc '-0.16') Pay=Visa - 1891 Bill=Hien-Anh Nguyen 915 s Lyt Addr=Hien Anh Nguyen 915 S LYTLE  ASIN=B07SDQ52MB Brown Wood Contact Paper Wood Wallpaper Remov
+    OH: Qty=1 Total=$17.85 (17.13+1.05 disc '-0.33') Pay=Visa - 1891 Bill=Hien-Anh Nguyen 915 s Lyt Addr=Hien Anh Nguyen 915 S LYTLE  ASIN=B01MQGU4LZ Greenco 5 Tier Wall Mount Corner Shelves Waln
+    OH: Qty=1 Total=$18.62 (21.99+0 disc '-3.37') Pay=Visa - 1891 Bill=Hien-Anh Nguyen 915 s Lyt Addr=Hien Anh Nguyen 915 S LYTLE  ASIN=B07KXM6HJQ Wood Contact Paper 17.71" X 32.8 Ft Self-Adhe
+    OH: Qty=1 Total=$6.95 (7.09+0 disc '-0.14') Pay=Visa - 1891 Bill=Hien-Anh Nguyen 915 s Lyt Addr=Hien Anh Nguyen 915 S LYTLE  ASIN=B07F3C1BGS Combination Lock Set, 4 Digit Padlock, 2 Pack
+    OH: Qty=1 Total=$6.26 (7.99+0 disc '-1.73') Pay=Visa - 1891 Bill=Hien-Anh Nguyen 915 s Lyt Addr=Hien Anh Nguyen 915 S LYTLE  ASIN=B07SRRS23P Wallpaper Brown Wood Peel and Stick Wall Pape
+    OH: Qty=1 Total=$17.88 (22.79+0 disc '-4.91') Pay=Visa - 1891 Bill=Hien-Anh Nguyen 915 s Lyt Addr=Hien Anh Nguyen 915 S LYTLE  ASIN=B072BHSXHV SENGE Forest Door Murals Forest Wall Mural 78
+    OH: Qty=1 Total=$14.61 (14.9+0 disc '-0.29') Pay=Visa - 1891 Bill=Hien-Anh Nguyen 915 s Lyt Addr=Hien Anh Nguyen 915 S LYTLE  ASIN=B07G8T5DQC HaokHome 610863-3M Material Faux Wood Wallpap
+    OH: Qty=1 Total=$8.79 (8.97+0 disc '-0.18') Pay=Visa - 1891 Bill=Hien-Anh Nguyen 915 s Lyt Addr=Hien Anh Nguyen 915 S LYTLE  ASIN=B017OUL638 Equinox International 4-Piece Dental Hygiene 
+    OH: Qty=1 Total=$33.34 (34+0 disc '-0.66') Pay=Visa - 1891 Bill=Hien-Anh Nguyen 915 s Lyt Addr=Hien Anh Nguyen 915 S LYTLE  ASIN=B07J694KSS DK SONIC Professional Ultrasonic Jewelry Clea
+    T1: CID=ca0cfdad-fa91-4727-86e2-da483e017ec0 DateRet=2019-07-27T18:27:15Z RetAmt=No Refund Reason=Different from website description Res=Refund
+    T1: CID=ca0cfdad-fa91-4727-86e2-da483e017ec0 DateRet=2019-07-27T18:27:15Z RetAmt=99.5 Reason=Missing parts or accessories Res=Refund
+    T1: CID=ca0cfdad-fa91-4727-86e2-da483e017ec0 DateRet=2019-07-27T18:27:15Z RetAmt=99.5 Reason=Different from website description Res=Refund
+    T1: CID=d60fa819-6a56-4e4c-86ed-c0ee2e44e086 DateRet=2019-08-18T18:04:38Z RetAmt=6.26 Reason=Different from website description Res=Refund
+    T1: CID=4608adad-c9fd-439e-8a16-fdd491934bc4 DateRet=2019-08-18T18:04:41Z RetAmt=No Refund Reason=Missing parts or accessories Res=Refund
+    T1: CID=4608adad-c9fd-439e-8a16-fdd491934bc4 DateRet=2019-08-18T18:04:41Z RetAmt=No Refund Reason=Different from website description Res=Refund
+    T2: RMA=DBkjjlqqRRMA Created=2019-07-27T18:28:58Z Track=1Z6E55999009736595 Pkg=Not Available Opt=UPSDropOff
+    T2: RMA=DYkVjfqqRRMA Created=2019-07-27T18:29:00Z Track=1Z6E55999009737601 Pkg=Not Available Opt=UPSDropOff
+    T2: RMA=Dsr4R1n9RRMA Created=2019-08-18T18:04:39Z Track=1Z6E55999013506594 Pkg=Not Available Opt=UPSDropOff
+    T2: RMA=DjrjRNn9RRMA Created=2019-08-18T18:04:43Z Track=1Z6E55999013506370 Pkg=Not Available Opt=UPSDropOff
+    T3: CUID=ca0cfdad-fa91-4727-86e2-da483e017ec0#e6720a5d-a924-4aec-aebc-a26d22665d3a Reason=AdvancedRefund Init=2019-08-25T16:13:35.074Z State=Closed RecTrack=5741125051
+    T3: CUID=ca0cfdad-fa91-4727-86e2-da483e017ec0#0728f60a-04dc-4e1c-952b-8c6e55b1a050 Reason=AdvancedRefund Init=2019-08-25T16:13:35.300Z State=Closed RecTrack=5741125061
+    T3: CUID=ca0cfdad-fa91-4727-86e2-da483e017ec0#bc38fe69-c2cf-4c00-b531-8d2d25c9522a Reason=AdvancedRefund Init=2019-08-25T16:13:35.521Z State=Closed RecTrack=5741125071
+    T3: CUID=ca0cfdad-fa91-4727-86e2-da483e017ec0#bcf83c71-ece7-490c-84b8-8efe65992a40 Reason=AdvancedRefund Init=2019-08-25T16:13:35.758Z State=Closed RecTrack=5741125081
+    T3: CUID=ca0cfdad-fa91-4727-86e2-da483e017ec0#c4404627-47c9-4a18-b897-5767f3a4ba2d Reason=AdvancedRefund Init=2019-08-25T16:13:35.994Z State=Expired RecTrack=5741125091
+    T3: CUID=ca0cfdad-fa91-4727-86e2-da483e017ec0#6aa0efef-9adb-4509-b71a-1b038cf4d17e Reason=AdvancedRefund Init=2019-08-25T16:13:36.224Z State=Closed RecTrack=5741125101
+    T4: Charge=ChargeSuccess ContractCreated=2019-07-27T18:27:15Z GC=Not Applicable Svc=IdentityService RetroRes=AdvancedRefund
+    RDA: Created=2019-08-25T16:08:33.421Z Qty=1 Reason=Customer return
+    RDA: Created=2019-09-07T16:41:55.708Z Qty=1 Reason=Customer return
+    RDB: RefundDate=2019-08-25T18:50:01.985Z Amt=$99.5 Status=Completed
+    RDB: RefundDate=2019-09-07T19:51:42.726Z Amt=$6.26 Status=Completed
+  [RETRO #5] Order=111-0338581-9055456 | OrderDate=2017-08-05 | InPeriod=False
+    OH: Qty=1 Total=$16.39 (15.43+0.96 disc 0) Pay=Visa - 2459 Bill=Nguyen Hien-Anh 929 S LAF Addr=Nguyen Hien-Anh 900 S ASHLAN ASIN=B002C0A7ZY HM Digital TDS-EZ Water Quality TDS Tester, 0
+    OH: Qty=1 Total=$32.99 (32.99+0 disc 0) Pay=Visa - 2459 Bill=Nguyen Hien-Anh 929 S LAF Addr=Nguyen Hien-Anh 900 S ASHLAN ASIN=B01FSFHV08 VAPSINT Best Stainless Steel Hot& Cold Mixer 
+    T1: CID=2283044b-30b6-4654-980a-fd62ff0e263b DateRet=2017-09-02T16:41:30Z RetAmt=32.99 Reason=No longer needed/wanted Res=Refund
+    T1: CID=2283044b-30b6-4654-980a-fd62ff0e263b DateRet=2017-09-02T16:41:30Z RetAmt=16.39 Reason=No longer needed/wanted Res=Refund
+    T2: RMA=D47BhrPtRRMA Created=2017-09-02T16:44:00Z Track=D47BhrPtRRMA Pkg=Not Available Opt=AmazonCampusDropOff
+    T2: RMA=D47mhRPtRRMA Created=2017-09-02T16:44:01Z Track=D47mhRPtRRMA Pkg=Not Available Opt=AmazonCampusDropOff
+    T3: CUID=2283044b-30b6-4654-980a-fd62ff0e263b#9070c7e2-c6c7-4d5a-b7d0-566c8a3fe34e Reason=AdvancedRefund Init=2017-09-02T18:12:21.542Z State=Expired RecTrack=2510509361
+    T4: Charge=ChargeSuccess ContractCreated=2017-09-02T16:41:30Z GC=Not Applicable Svc=IdentityService RetroRes=AdvancedRefund
+    RDA: Created=2017-09-02T18:07:19Z Qty=1 Reason=Customer return
+    RDA: Created=2017-09-12T11:37:54Z Qty=1 Reason=Customer return
+    RDB: RefundDate=2017-09-02T18:46:14Z Amt=$16.39 Status=Completed
+    RDB: RefundDate=2017-09-12T13:58:39Z Amt=$32.99 Status=Completed
+  [RETRO #6] Order=111-1328898-9330660 | OrderDate=2023-09-06 | InPeriod=True
+    OH: Qty=1 Total=$7.71 (6.99+0.72 disc 0) Pay=Gift Certificate/Card and Visa - 7908 Bill=Gustavo 4935 N KENMORE AV Addr=Gustavo 4935 N KENMORE AVE C ASIN=B00EM5D4GQ Mini Cooler Teether with Clip, Boy, 2+ Months
+    OH: Qty=1 Total=$10.98 (9.96+1.02 disc 0) Pay=Gift Certificate/Card and Visa - 7908 Bill=Gustavo 4935 N KENMORE AV Addr=Gustavo 4935 N KENMORE AVE C ASIN=B08Q2TX35L Frida Baby Not-Too-Cold-to-Hold BPA-Free Sili
+    OH: Qty=1 Total=$14.32 (12.99+1.33 disc 0) Pay=Gift Certificate/Card and Visa - 7908 Bill=Gustavo 4935 N KENMORE AV Addr=Gustavo 4935 N KENMORE AVE C ASIN=B0B129TLPY 3 Pack Baby Teether Teething Toys for Babies 
+    T1: CID=5cd43b47-4941-4ed7-97d9-fe8864983cba DateRet=2023-09-20T17:47:09Z RetAmt=33.01 Reason=No longer needed/wanted Res=Refund
+    T2: RMA=DZgB2BddRRMA Created=2023-09-20T17:47:55Z Track=1Z755WF69006904089 Pkg=APRsH31RTRW Opt=WFMUSDropOff
+    T2: RMA=DZgB2BddRRMA Created=2023-09-20T17:47:55Z Track=1Z755WF69006904089 Pkg=APRsH3pbGMN Opt=WFMUSDropOff
+    T2: RMA=DZgB2BddRRMA Created=2023-09-20T17:47:55Z Track=1Z755WF69006904089 Pkg=APRsH3KfcN2 Opt=WFMUSDropOff
+    T3: CUID=5cd43b47-4941-4ed7-97d9-fe8864983cba#1c138567-faff-4c02-a7af-9d38321c12ee Reason=AdvancedRefund Init=2023-09-20T19:42:03.110Z State=Expired RecTrack=27512955671
+    T3: CUID=5cd43b47-4941-4ed7-97d9-fe8864983cba#694cb6c5-4dfe-4778-a8a9-527f0795f783 Reason=AdvancedRefund Init=2023-09-20T19:42:03.286Z State=Expired RecTrack=27512955681
+    T3: CUID=5cd43b47-4941-4ed7-97d9-fe8864983cba#a641914e-9ec3-4921-89c4-9ca6fca567bb Reason=AdvancedRefund Init=2023-09-20T19:42:03.511Z State=Closed RecTrack=27512955691
+    T4: Charge=ChargeSuccess ContractCreated=2023-09-20T17:47:09Z GC=Not Applicable Svc=IdentityService RetroRes=AdvancedRefund
+    RDA: Created=2023-09-20T19:41:01.570Z Qty=1 Reason=Customer return
+    RDB: RefundDate=2023-09-26T20:59:20.497Z Amt=$33.01 Status=Completed
+  [RETRO #7] Order=111-1691324-1627443 | OrderDate=2017-09-15 | InPeriod=True
+    OH: Qty=1 Total=$19.49 (19.49+0 disc 0) Pay=Visa - 2459 Bill=Nguyen Hien-Anh 929 S LAF Addr=Nguyen Hien-Anh 900 S ASHLAN ASIN=B0151F5QRA Poppy Austin Retinol Cream with Vitamin E, Gr
+    OH: Qty=1 Total=$28.45 (29.95+0 disc '-1.5') Pay=Visa - 2459 Bill=Nguyen Hien-Anh 929 S LAF Addr=Nguyen Hien-Anh 900 S ASHLAN ASIN=B01N1U1U1X Krasr Large 3-in-1 Nano Ionic Warm Mist Facia
+    OH: Qty=1 Total=$47.49 (49.99+0 disc '-2.5') Pay=Visa - 2459 Bill=Nguyen Hien-Anh 929 S LAF Addr=Nguyen Hien-Anh 900 S ASHLAN ASIN=B01N2VNJXC Comedo Suction Microdermabrasion Machine Blac
+    T1: CID=66d3d0b8-d927-40e3-8ee8-34451fd1f500 DateRet=2017-09-21T05:29:51Z RetAmt=95.43000000000001 Reason=Different from website description Res=Refund
+    T2: RMA=Not Applicable Created=Not Applicable Track=Not Applicable Pkg=Not Applicable Opt=Not Applicable
+    T3: CUID=66d3d0b8-d927-40e3-8ee8-34451fd1f500#c1b2779e-3303-4148-b891-c54fac516a56 Reason=AdvancedRefund Init=2017-09-23T00:40:54.631Z State=Expired RecTrack=2565590101
+    T3: CUID=66d3d0b8-d927-40e3-8ee8-34451fd1f500#45d29f81-0778-4d69-bd65-9ca53460eb30 Reason=AdvancedRefund Init=2017-09-23T00:40:54.893Z State=Closed RecTrack=2565590111
+    T3: CUID=66d3d0b8-d927-40e3-8ee8-34451fd1f500#9f7f3584-762e-4735-9dfc-71b08a3ad70c Reason=AdvancedRefund Init=2017-09-23T00:40:55.146Z State=Expired RecTrack=2565590121
+    T4: Charge=ChargeSuccess ContractCreated=2017-09-21T05:29:51Z GC=Not Applicable Svc=IdentityService RetroRes=AdvancedRefund
+    RDA: Created=2017-09-23T00:35:52Z Qty=1 Reason=Customer return
+    RDB: RefundDate=2017-09-23T03:36:13Z Amt=$95.43 Status=Completed
+  [RETRO #8] Order=111-4711854-6488260 | OrderDate=2017-10-08 | InPeriod=True
+    OH: Qty=1 Total=$41.94 (42.93+2.47 disc '-3.46') Pay=Visa - 2459 Bill=Nguyen Hien-Anh 929 S LAF Addr=Hien Anh Nguyen 915 S LYTLE  ASIN=B01DFKC2SO Echo Dot (2nd Generation) - Black
+    OH: Qty=1 Total=$43.96 (44.99+2.59 disc '-3.62') Pay=Visa - 2459 Bill=Nguyen Hien-Anh 929 S LAF Addr=Hien Anh Nguyen 915 S LYTLE  ASIN=B01DFKC2SO Echo Dot (2nd Generation) - Black
+    OH: Qty=1 Total=$8.39 (7.9+0.49 disc 0) Pay=Visa - 2459 Bill=Nguyen Hien-Anh 929 S LAF Addr=Hien Anh Nguyen 915 S LYTLE  ASIN=B00M3A7WRO Boston Warehouse Earthenware Mug, Colorful Ro
+    OH: Qty=1 Total=$35.42 (36.26+2.08 disc '-2.92') Pay=Visa - 2459 Bill=Nguyen Hien-Anh 929 S LAF Addr=Hien Anh Nguyen 915 S LYTLE  ASIN=B01N4TIRUD Sony XB10 Portable Wireless Speaker with Blue
+    OH: Qty=1 Total=$9.99 (9.99+0 disc 0) Pay=Visa - 2459 Bill=Nguyen Hien-Anh 929 S LAF Addr=Hien Anh Nguyen 915 S LYTLE  ASIN=B00QPDEJP8 Premium Organic Moroccan Rose Water - 4oz - I
+    OH: Qty=1 Total=$10.97 (10.97+0 disc 0) Pay=Visa - 2459 Bill=Nguyen Hien-Anh 929 S LAF Addr=Hien Anh Nguyen 915 S LYTLE  ASIN=B00P1OO5VU Boochie's Sweets 3-Piece Silicone Spatula Set
+    T1: CID=663cd9c5-de93-4444-9ebb-64ec1da474f8 DateRet=2017-11-09T03:06:14Z RetAmt=No Refund Reason=Different from website description Res=Refund
+    T1: CID=25eeab40-98b0-47d6-b690-8299fc658dd0 DateRet=2017-11-09T03:09:55Z RetAmt=No Refund Reason=Different from website description Res=Refund
+    T1: CID=70c0363a-7a6b-4c71-ada6-ea0ff7c1be23 DateRet=2017-11-09T03:13:59Z RetAmt=No Refund Reason=Different from website description Res=Refund
+    T1: CID=70bcd6c2-0d43-4669-a54a-1bf8c2a443cc DateRet=2017-11-10T21:02:12Z RetAmt=81.93000000000001 Reason=No longer needed/wanted Res=Refund
+    T1: CID=16b69667-5192-4463-a441-282f0b2aaa97 DateRet=2017-11-10T21:13:16Z RetAmt=19.36 Reason=Different from what was ordered Res=Refund
+    T2: RMA=DYcrbLqNRRMA Created=2017-11-09T03:07:44Z Track=1Z602V192631398518 Pkg=Not Available Opt=UPSPickUp
+    T2: RMA=Dtccb8qNRRMA Created=2017-11-09T03:10:45Z Track=1Z7F75Y82637554715 Pkg=Not Available Opt=UPSPickUp
+    T2: RMA=DxcJbGqkRRMA Created=2017-11-09T03:14:44Z Track=1Z7F75Y82637557212 Pkg=Not Available Opt=UPSPickUp
+    T2: RMA=DpQsbXq4RRMA Created=2017-11-10T21:05:01Z Track=1Z602V199031439755 Pkg=Not Available Opt=UPSDropOff
+    T2: RMA=DsQsbMqBRRMA Created=2017-11-10T21:15:05Z Track=1Z7F75Y89038995662 Pkg=Not Available Opt=UPSDropOff
+    T3: CUID=16b69667-5192-4463-a441-282f0b2aaa97#663dd74f-67dc-477d-9e25-32df77713d04 Reason=AdvancedRefund Init=2017-11-11T22:53:01.637Z State=Expired RecTrack=2714791991
+    T3: CUID=16b69667-5192-4463-a441-282f0b2aaa97#fd75a3dd-97f7-4a15-918c-43bf06311a89 Reason=AdvancedRefund Init=2017-11-11T22:53:01.973Z State=Closed RecTrack=2714792001
+    T3: CUID=70bcd6c2-0d43-4669-a54a-1bf8c2a443cc#b69edec5-0902-4280-906d-0a57eda0b01c Reason=AdvancedRefund Init=2017-11-11T22:57:21.431Z State=Closed RecTrack=2714835341
+    T3: CUID=70bcd6c2-0d43-4669-a54a-1bf8c2a443cc#0ddb2916-4396-4e04-b2e4-ace81c897c8d Reason=AdvancedRefund Init=2017-11-11T22:57:21.762Z State=Closed RecTrack=2714835351
+    T4: Charge=ChargeSuccess ContractCreated=2017-11-10T21:13:16Z GC=Not Applicable Svc=IdentityService RetroRes=AdvancedRefund
+    RDA: Created=2017-11-11T22:47:59Z Qty=1 Reason=Customer return
+    RDA: Created=2017-11-11T22:52:19Z Qty=1 Reason=Customer return
+    RDB: RefundDate=2017-11-11T23:48:07Z Amt=$81.93 Status=Completed
+    RDB: RefundDate=2017-11-12T01:49:11Z Amt=$19.36 Status=Completed
+  [RETRO #9] Order=111-6358252-4649816 | OrderDate=2017-09-17 | InPeriod=True
+    OH: Qty=1 Total=$24.03 (22.62+1.41 disc 0) Pay=Visa - 2459 Bill=Nguyen Hien-Anh 929 S LAF Addr=Hien Anh Nguyen 915 S LYTLE  ASIN=B06WGLLST7 Mary Square 20410 9 Oz. Peach Floral Stainles
+    OH: Qty=2 Total=$25.9 (12.95+0 disc 0) Pay=Visa - 2459 Bill=Nguyen Hien-Anh 929 S LAF Addr=Hien Anh Nguyen 915 S LYTLE  ASIN=B00M2NVB3I Stainless Works(by D.X.-OLDEGG Innovations, L
+    T1: CID=66d3d0b8-d927-40e3-8ee8-34451fd1f500 DateRet=2017-09-21T05:29:51Z RetAmt=36.98 Reason=Different from website description Res=Refund
+    T1: CID=3d79a5e1-3d52-463b-bd69-ef8035bc1244 DateRet=2017-09-21T05:32:19Z RetAmt=12.95 Reason=Different from website description Res=Refund
+    T2: RMA=DL8xRvqnRRMA Created=2017-09-21T05:30:54Z Track=1Z7F75Y72698334439 Pkg=Not Available Opt=UPSPickUp
+    T2: RMA=Ds84RSqnRRMA Created=2017-09-21T05:32:43Z Track=1Z7F75Y72698334626 Pkg=Not Available Opt=UPSPickUp
+    T3: CUID=66d3d0b8-d927-40e3-8ee8-34451fd1f500#96e77a5c-d174-4084-9530-f09c86cb9587 Reason=AdvancedRefund Init=2017-09-23T00:40:54.209Z State=Closed RecTrack=2565580761
+    T3: CUID=66d3d0b8-d927-40e3-8ee8-34451fd1f500#11d99369-1302-4b1a-8cea-66701a4f5463 Reason=AdvancedRefund Init=2017-09-23T00:40:54.486Z State=Expired RecTrack=2565580771
+    T3: CUID=3d79a5e1-3d52-463b-bd69-ef8035bc1244#a65f1287-6155-4a5f-9d7c-579ffcdd8b61 Reason=AdvancedRefund Init=2017-09-23T00:42:53.087Z State=Closed RecTrack=2565579951
+    T4: Charge=ChargeSuccess ContractCreated=2017-09-21T05:29:51Z GC=Not Applicable Svc=IdentityService RetroRes=AdvancedRefund
+    RDA: Created=2017-09-23T00:35:52Z Qty=1 Reason=Customer return
+    RDA: Created=2017-09-23T00:37:51Z Qty=1 Reason=Customer return
+    RDB: RefundDate=2017-09-23T03:26:07Z Amt=$36.98 Status=Completed
+    RDB: RefundDate=2017-09-23T05:30:04Z Amt=$12.95 Status=Completed
+  [RETRO #10] Order=111-8658441-9980221 | OrderDate=2021-11-27 | InPeriod=True
+    OH: Qty=1 Total=$26.45 (23.99+2.46 disc 0) Pay=Visa - 1120 Bill=Hien-Anh Nguyen 915 s Lyt Addr=Hien Anh Nguyen 915 S LYTLE  ASIN=B083568TP3 Amazon Basics Light-Weight Microfiber Duvet C
+    OH: Qty=1 Total=$8.81 (7.99+0.82 disc 0) Pay=Visa - 1120 Bill=Hien-Anh Nguyen 915 s Lyt Addr=Hien Anh Nguyen 915 S LYTLE  ASIN=B08TQMNXCJ Can Opener, Kitchen Stainless Steel Heavy Dut
+    OH: Qty=1 Total=$10.78 (9.78+1 disc 0) Pay=Visa - 1120 Bill=Hien-Anh Nguyen 915 s Lyt Addr=Hien Anh Nguyen 915 S LYTLE  ASIN=B08NPQ1YD8 Swify Fine Mesh Strainer Set of 3 Stainless S
+    OH: Qty=1 Total=$23.14 (29.99+2.15 disc '-9') Pay=Visa - 1120 Bill=Hien-Anh Nguyen 915 s Lyt Addr=Hien Anh Nguyen 915 S LYTLE  ASIN=B08XZDPQV6 FASO Full Body Pillow with Satin FabricStain 
+    T1: CID=248320a0-09cb-43a6-abb5-e66285973266 DateRet=2021-12-27T06:56:33Z RetAmt=No Refund Reason=Different from website description Res=Refund
+    T1: CID=e437b61b-81be-466c-82bd-425a3434ac0c DateRet=2022-01-16T15:28:36Z RetAmt=8.62 Reason=Different from website description Res=Refund
+    T2: RMA=DqzyW5RlRRMA Created=2022-01-16T15:28:51Z Track=1ZR7X9659021890723 Pkg=Not Available Opt=UPSDropOff
+    T3: CUID=e437b61b-81be-466c-82bd-425a3434ac0c#52979a5e-d397-4811-b85a-edd06650c77e Reason=AdvancedRefund Init=2022-02-23T17:19:31.388Z State=Expired RecTrack=16305424201
+    T4: Charge=ChargeSuccess ContractCreated=2022-01-16T15:28:36Z GC=Not Applicable Svc=IdentityService RetroRes=AdvancedRefund
+    RDA: Created=2022-02-23T17:14:30.638Z Qty=1 Reason=Customer return
+    RDB: RefundDate=2022-02-23T20:26:44.567Z Amt=$8.82 Status=Completed
+  [RETRO #11] Order=111-9521546-3465855 | OrderDate=2016-11-16 | InPeriod=False
+    OH: Qty=1 Total=$19.99 (19.99+0 disc 0) Pay=Visa - 2459 Bill=Nguyen Hien-Anh 929 S LAF Addr=Nguyen Hien-Anh 900 S ASHLAN ASIN=B019XI5662 DOUBLE FLAME Culinary Torch for Creme Brulee,
+    OH: Qty=1 Total=$8.69 (8.18+0.51 disc 0) Pay=Visa - 2459 Bill=Nguyen Hien-Anh 929 S LAF Addr=Nguyen Hien-Anh 900 S ASHLAN ASIN=B01DKWR6WE SE 7-In-1 Multifunctional Camping Tool with S
+    OH: Qty=1 Total=$3.45 (3.25+0.2 disc 0) Pay=Visa - 2459 Bill=Nguyen Hien-Anh 929 S LAF Addr=Nguyen Hien-Anh 900 S ASHLAN ASIN=B004K9IJ8M Zippo Butane Fuel, 42 gram
+    T1: CID=668488c8-dea4-4e9d-bcad-a16fdf3a54ca DateRet=2016-11-18T19:31:48Z RetAmt=19.99 Reason=Damaged during shipping Res=Refund
+    T1: CID=7b18731b-32fe-3675-b156-dd4afdd1b2dc DateRet=2016-12-06T14:08:00Z RetAmt=No Refund Reason=No reason given Res=Refund
+    T2: RMA=D7lSlpPJRRMA Created=2016-11-18T19:44:44Z Track=1Z9X00849056858601 Pkg=Not Available Opt=UPSDropOff
+    T3: CUID=668488c8-dea4-4e9d-bcad-a16fdf3a54ca#ca1a70d3-b2d0-4722-9237-61d3fce330f4 Reason=AdvancedRefund Init=2016-12-03T03:21:53Z State=Expired RecTrack=1429125085
+    T4: Charge=ChargeSuccess ContractCreated=2016-11-18T19:31:48Z GC=Not Applicable Svc=IdentityService RetroRes=AdvancedRefund
+    RDA: Created=2016-11-18T19:42:37Z Qty=1 Reason=Item not satisfactory
+    RDA: Created=2016-12-03T03:15:51Z Qty=1 Reason=Customer return
+    RDB: RefundDate=2016-11-18T22:47:47Z Amt=$8.69 Status=Completed
+    RDB: RefundDate=2016-12-03T06:18:30Z Amt=$19.99 Status=Completed
+  [RETRO #12] Order=112-2006584-8409052 | OrderDate=2018-02-10 | InPeriod=True
+    OH: Qty=1 Total=$27.57 (25.53+2.04 disc 0) Pay=Visa - 2459 Bill=Hien Anh Nguyen 915 S LYT Addr=Hien Anh Nguyen 915 S LYTLE  ASIN=B005SRCAHG Arctix 1960  Men's Snow Sports Cargo Pants, M
+    OH: Qty=1 Total=$19.99 (19.99+0 disc 0) Pay=Visa - 2459 Bill=Hien Anh Nguyen 915 S LYT Addr=Hien Anh Nguyen 915 S LYTLE  ASIN=B076MYSCT5 For Fitbit Charge 2 Band, Tomazon Fashion Pea
+    OH: Qty=1 Total=$15.99 (15.99+0 disc 0) Pay=Visa - 2459 Bill=Hien Anh Nguyen 915 S LYT Addr=Hien Anh Nguyen 915 S LYTLE  ASIN=B075R5DSRQ Fitbit Charge 2 Bands (2-Pack), Tecson Stainl
+    OH: Qty=1 Total=$20.29 (20.29+0 disc 0) Pay=Visa - 2459 Bill=Hien Anh Nguyen 915 S LYT Addr=Hien Anh Nguyen 915 S LYTLE  ASIN=B073FS2H74 GLOBALWIN Men's Black 1722 Winter Boots 9M
+    OH: Qty=1 Total=$32.99 (32.99+0 disc 0) Pay=Visa - 2459 Bill=Hien Anh Nguyen 915 S LYT Addr=Hien Anh Nguyen 915 S LYTLE  ASIN=B071DV97M3 Enly Slip-On Waterproof Snow Winter Boots For
+    OH: Qty=1 Total=$7.75 (7.99+0 disc '-0.24') Pay=Visa - 2459 Bill=Hien Anh Nguyen 915 S LYT Addr=Hien Anh Nguyen 915 S LYTLE  ASIN=B06Y5L3CSR AooToo Maternity and Nursing Bras Cotton Wire
+    OH: Qty=1 Total=$71.89 (71.89+0 disc 0) Pay=Visa - 2459 Bill=Hien Anh Nguyen 915 S LYT Addr=Hien Anh Nguyen 915 S LYTLE  ASIN=B00NHO2UNG Wantdo Men's Waterproof Mountain Jacket Fleec
+    OH: Qty=1 Total=$7.75 (7.99+0 disc '-0.24') Pay=Visa - 2459 Bill=Hien Anh Nguyen 915 S LYT Addr=Hien Anh Nguyen 915 S LYTLE  ASIN=B06Y5LX2YJ AooToo Maternity and Nursing Bras Cotton Wire
+    OH: Qty=1 Total=$41.38 (38.95+2.43 disc 0) Pay=Visa - 2459 Bill=Hien Anh Nguyen 915 S LYT Addr=Hien Anh Nguyen 915 S LYTLE  ASIN=B076ZQ9DJP TowelSelections Super Soft Plush Kimono Bathr
+    T1: CID=2fdb501a-6a77-439d-b31a-fb9f9d17243a DateRet=2018-02-20T20:11:33Z RetAmt=19.99 Reason=Different from website description Res=Refund
+    T1: CID=b3374e26-4342-4a6b-be4b-a43d60d87585 DateRet=2018-03-11T06:48:16Z RetAmt=15.5 Reason=Too small Res=Refund
+    T2: RMA=DZgbYMqzRRMA Created=2018-02-20T20:12:03Z Track=1ZEV26189051547243 Pkg=Not Available Opt=UPSDropOff
+    T2: RMA=DLj6Djq1RRMA Created=2018-03-11T06:48:38Z Track=1Z7F75039064533643 Pkg=Not Available Opt=UPSDropOff
+    T3: CUID=b3374e26-4342-4a6b-be4b-a43d60d87585#9c83f455-5d7c-4546-b223-cf2dfbf378b6 Reason=AdvancedRefund Init=2018-03-15T02:05:51.879Z State=Expired RecTrack=3159794701
+    T3: CUID=b3374e26-4342-4a6b-be4b-a43d60d87585#2fd8fdfd-12c2-4a24-90bd-cfbc7a3cc2eb Reason=AdvancedRefund Init=2018-03-15T02:05:52.221Z State=Expired RecTrack=3159794711
+    T4: Charge=ChargeSuccess ContractCreated=2018-03-11T06:48:16Z GC=Not Applicable Svc=IdentityService RetroRes=AdvancedRefund
+    RDA: Created=2018-02-25T01:29:58Z Qty=1 Reason=Customer return
+    RDA: Created=2018-03-15T02:00:50Z Qty=1 Reason=Customer return
+    RDB: RefundDate=2018-02-25T04:35:38Z Amt=$19.99 Status=Completed
+    RDB: RefundDate=2018-03-19T17:44:55Z Amt=$15.5 Status=Completed
+  [RETRO #13] Order=113-3393414-0512268 | OrderDate=2021-12-31 | InPeriod=True
+    OH: Qty=2 Total=$61.72 (27.99+2.87 disc 0) Pay=Visa - 1891 Bill=Benjamin Parpillon 915 s  Addr=Hien-Anh Nguyen 3220 N HALST ASIN=B08XZDPQV6 FASO Full Body Pillow with Pillowcase-Ultra S
+    OH: Qty=1 Total=$20.61 (18.69+1.92 disc 0) Pay=Visa - 1891 Bill=Benjamin Parpillon 915 s  Addr=Hien-Anh Nguyen 3220 N HALST ASIN=B0861B7Z9L Bedsure Twin Duvet Cover Set Grayish Blue - B
+    OH: Qty=1 Total=$27.22 (25.99+2.53 disc '-1.3') Pay=Visa - 1891 Bill=Benjamin Parpillon 915 s  Addr=Hien-Anh Nguyen 3220 N HALST ASIN=B093F493L9 Whale Flotilla 2-Piece Twin Size Quilt Set wi
+    OH: Qty=1 Total=$24.35 (22.09+2.26 disc 0) Pay=Visa - 1891 Bill=Benjamin Parpillon 915 s  Addr=Hien-Anh Nguyen 3220 N HALST ASIN=B01JPECQF8 Utopia Bedding All Season 250 GSM Comforter -
+    T1: CID=86b2fc51-0743-425b-a149-fa9fa6bbbea9 DateRet=2022-01-08T18:01:54Z RetAmt=27.22 Reason=Different from website description Res=Refund
+    T1: CID=5d687b0f-4777-47d7-b1c7-bdbe247a8457 DateRet=2022-01-08T18:11:59Z RetAmt=20.61 Reason=Different from website description Res=Refund
+    T1: CID=986d26dc-e8e1-4cea-96f9-05e833271613 DateRet=2022-01-08T19:22:42Z RetAmt=61.72 Reason=Different from website description Res=Refund
+    T1: CID=280ef6da-a5eb-369a-9fde-84824715318d DateRet=2022-03-14T15:41:23Z RetAmt=19.48 Reason=No reason given Res=Refund
+    T2: RMA=DjcpmbRkRRMA Created=2022-01-08T18:04:16Z Track=1ZR7X9659020995890 Pkg=Not Available Opt=UPSDropOff
+    T2: RMA=D2cfm5RYRRMA Created=2022-01-08T18:12:26Z Track=1ZRW14859015850624 Pkg=Not Available Opt=UPSDropOff
+    T2: RMA=D2TDm8RPRRMA Created=2022-01-08T19:23:03Z Track=1ZR7X9659021006867 Pkg=Not Available Opt=UPSDropOff
+    T3: CUID=986d26dc-e8e1-4cea-96f9-05e833271613#319a6ecc-da71-4c94-93b9-25ca464fbc1e Reason=AdvancedRefund Init=2022-01-10T16:41:05.775Z State=Closed RecTrack=15551479541
+    T3: CUID=986d26dc-e8e1-4cea-96f9-05e833271613#e92014ff-923c-4662-a820-c49f9b3038cd Reason=AdvancedRefund Init=2022-01-10T16:41:05.949Z State=Expired RecTrack=15551479551
+    T3: CUID=5d687b0f-4777-47d7-b1c7-bdbe247a8457#07a84caa-ed6a-40a5-9b2f-c8a664eec698 Reason=AdvancedRefund Init=2022-01-10T16:41:29.591Z State=Closed RecTrack=15551480911
+    T3: CUID=86b2fc51-0743-425b-a149-fa9fa6bbbea9#96410986-da2d-40aa-8d91-d067ce4ba5bb Reason=AdvancedRefund Init=2022-01-10T16:48:50.944Z State=Closed RecTrack=15551690181
+    T4: Charge=ChargeSuccess ContractCreated=2022-01-08T19:22:42Z GC=Not Applicable Svc=IdentityService RetroRes=AdvancedRefund
+    RDA: Created=2022-01-10T16:36:04.952Z Qty=2 Reason=Customer return
+    RDA: Created=2022-01-10T16:36:28.851Z Qty=1 Reason=Customer return
+    RDA: Created=2022-01-10T16:43:50.204Z Qty=1 Reason=Customer return
+    RDA: Created=2022-03-14T15:41:27.235Z Qty=1 Reason=Customer return
+    RDB: RefundDate=2022-01-10T19:53:18.918Z Amt=$27.22 Status=Completed
+    RDB: RefundDate=2022-01-10T19:55:32.647Z Amt=$61.72 Status=Completed
+    RDB: RefundDate=2022-01-10T22:03:42.354Z Amt=$20.61 Status=Completed
+    RDB: RefundDate=2022-03-14T18:23:52.312Z Amt=$19.93 Status=Completed
+  [RETRO #14] Order=113-5194642-9477063 | OrderDate=2021-04-01 | InPeriod=True
+    OH: Qty=1 Total=$22.04 (19.99+2.05 disc 0) Pay=Visa - 1891 Bill=Benjamin Parpillon 915 s  Addr=Hien Anh Nguyen 915 S LYTLE  ASIN=B01G1CDRIC HÖLM 3-Piece Stainless Steel Mesh Micro-Perfo
+    T1: CID=ef5b4dc0-298c-4812-bc95-f4a9900853b9 DateRet=2021-04-09T23:00:02Z RetAmt=22.04 Reason=Different from what was ordered Res=Refund
+    T2: RMA=Not Applicable Created=Not Applicable Track=Not Applicable Pkg=Not Applicable Opt=Not Applicable
+    T3: CUID=ef5b4dc0-298c-4812-bc95-f4a9900853b9#2adaece7-60f3-42d0-be57-28afc7364b3d Reason=AdvancedRefund Init=2021-04-12T14:13:22.478Z State=Expired RecTrack=11492185751
+    T4: Charge=ChargeSuccess ContractCreated=2021-04-09T23:00:02Z GC=Not Applicable Svc=IdentityService RetroRes=AdvancedRefund
+    RDA: Created=2021-04-12T14:08:21.261Z Qty=1 Reason=Customer return
+    RDB: RefundDate=2021-04-12T17:32:50.283Z Amt=$22.04 Status=Completed
+  [RETRO #15] Order=113-6362450-6296216 | OrderDate=2022-10-16 | InPeriod=True
+    OH: Qty=1 Total=$10.5 (9.52+0.98 disc 0) Pay=Visa - 9686 Bill=Hien-Anh Nguyen 915 s Lyt Addr=Hien-Anh Nguyen 3220 N HALST ASIN=B000PKTWPO DMI Waterproof Mattress Protector and Mattres
+    OH: Qty=1 Total=$18.73 (16.99+1.74 disc 0) Pay=Visa - 9686 Bill=Hien-Anh Nguyen 915 s Lyt Addr=Hien-Anh Nguyen 3220 N HALST ASIN=B00SVHTFPU Utopia Bedding Zippered Mattress Encasement T
+    T1: CID=a2597607-8223-4a0f-944c-073aea09413b DateRet=2022-10-19T04:35:39Z RetAmt=18.73 Reason=Different from website description Res=Refund
+    T1: CID=af812ffa-7d05-3ba4-975a-15f60375713f DateRet=2022-10-29T02:43:11Z RetAmt=10.50 Reason=No reason given Res=Refund
+    T2: RMA=DfNl9nJsRRMA Created=2022-10-19T04:35:57Z Track=1ZR7Y0030324479351 Pkg=E59FAD0A6E204B22AC9302EE39F0F10D Opt=PackageLess_UPSDropOff
+    T3: CUID=a2597607-8223-4a0f-944c-073aea09413b#b7983019-f8b8-464a-9fbc-ce268bd96601 Reason=AdvancedRefund Init=2022-10-20T22:06:26.592Z State=Expired RecTrack=20567090971
+    T4: Charge=ChargeSuccess ContractCreated=2022-10-19T04:35:39Z GC=Not Applicable Svc=IdentityService RetroRes=AdvancedRefund
+    RDA: Created=2022-10-20T22:01:25.691Z Qty=1 Reason=Customer return
+    RDA: Created=2022-10-29T02:43:15.104Z Qty=1 Reason=Customer return
+    RDB: RefundDate=2022-10-21T00:57:29.619Z Amt=$18.73 Status=Completed
+    RDB: RefundDate=2022-10-29T04:44:00.848Z Amt=$10.5 Status=Completed
+  [RETRO #16] Order=113-7674913-3239429 | OrderDate=2024-04-06 | InPeriod=True
+    OH: Qty=1 Total=$138.71 (125.81+12.9 disc 0) Pay=Visa - 7908 Bill=Gustavo 4935 N KENMORE AV Addr=Gustavo 4935 N KENMORE AVE C ASIN=B0CW69QCKJ Portable Power Station 300W(Peak 600W), Baili
+    T1: CID=d51389b2-d7b1-4097-b523-491c7067e499 DateRet=2024-04-12T17:32:32Z RetAmt=138.71 Reason=Performance or quality not adequate Res=Refund
+    T1: CID=20d0078e-aaf3-39f5-b956-bff5edd9f024 DateRet=2024-05-05T06:55:40Z RetAmt=No Refund Reason=No reason given Res=Refund
+    T2: RMA=DxTrl2syRRMA Created=2024-04-12T17:33:17Z Track=1ZR7Y1529043673133 Pkg=Not Available Opt=UPSDropOff
+    T3: CUID=d51389b2-d7b1-4097-b523-491c7067e499#7042ab53-424c-463a-a019-871af1978286 Reason=AdvancedRefund Init=2024-04-28T23:26:18.592Z State=Expired RecTrack=32676639341
+    T4: Charge=ChargeSuccess ContractCreated=2024-04-12T17:32:32Z GC=Not Applicable Svc=IdentityService RetroRes=AdvancedRefund
+    RDA: Created=2024-04-28T23:25:17.861Z Qty=1 Reason=Customer return
+    RDA: Created=2024-06-19T12:27:54.046Z Qty=1 Reason=Account adjustment
+    RDB: RefundDate=2024-04-29T02:28:53.826Z Amt=$138.71 Status=Completed
+    RDB: RefundDate=2024-06-19T15:27:08.802Z Amt=$138.71 Status=Completed
+  [RETRO #17] Order=113-9143827-4125830 | OrderDate=2022-01-01 | InPeriod=True
+    OH: Qty=1 Total=$12.89 (12.99+1.2 disc '-1.3') Pay=Visa - 2265 Bill=Hien-Anh Nguyen 3220 N HA Addr=Hien-Anh Nguyen 3220 N HALST ASIN=B095Y7HX5R Adhesive Wall Hooks Hat Hooks 20 Pack, Self A
+    T1: CID=fa5bc6d3-5b9b-4f8a-a06a-46acc648a3b9 DateRet=2022-01-16T14:38:59Z RetAmt=12.89 Reason=Defective/Does not work properly Res=Refund
+    T2: RMA=D2zXWLRMRRMA Created=2022-01-16T14:58:56Z Track=1ZR7X9659021888718 Pkg=Not Available Opt=UPSDropOff
+    T3: CUID=fa5bc6d3-5b9b-4f8a-a06a-46acc648a3b9#2de1e50c-8a9f-4596-ab6f-379cf7dc7080 Reason=AdvancedRefund Init=2022-01-29T17:19:32.564Z State=Expired RecTrack=15924730081
+    T4: Charge=ChargeSuccess ContractCreated=2022-01-16T14:38:59Z GC=4491463635094275 Svc=IdentityService RetroRes=AdvancedRefund
+    RDA: Created=2022-01-29T17:14:31.515Z Qty=1 Reason=Customer return
+    RDB: RefundDate=2022-01-29T19:15:42.535Z Amt=$12.89 Status=Completed
+  [RETRO #18] Order=113-9811382-6525022 | OrderDate=2021-04-01 | InPeriod=True
+    OH: Qty=1 Total=$22.04 (19.99+2.05 disc 0) Pay=Gift Certificate/Card and Visa - 1891 Bill=Benjamin Parpillon 915 s  Addr=Hien Anh Nguyen 915 S LYTLE  ASIN=B08F596KQL Small Dry Erase White Board,12 x 9 Inches,Min
+    OH: Qty=1 Total=$20.73 (18.8+1.93 disc 0) Pay=Gift Certificate/Card and Visa - 1891 Bill=Benjamin Parpillon 915 s  Addr=Hien Anh Nguyen 915 S LYTLE  ASIN=B0812YM38H nu board CE B5 USA Edition [Black] NCEB5WHA08
+    OH: Qty=1 Total=$14.32 (12.99+1.33 disc 0) Pay=Gift Certificate/Card and Visa - 1891 Bill=Benjamin Parpillon 915 s  Addr=Hien Anh Nguyen 915 S LYTLE  ASIN=B08LVXF1XY Large Magnetic Dry Erase Whiteboard Weekly Pl
+    OH: Qty=1 Total=$17.63 (15.99+1.64 disc 0) Pay=Gift Certificate/Card and Visa - 1891 Bill=Benjamin Parpillon 915 s  Addr=Hien Anh Nguyen 915 S LYTLE  ASIN=B089NCWKXT Dry Erase Sticky Notes Pad 8" x 6" - 6 Pack, 
+    T1: CID=ef5b4dc0-298c-4812-bc95-f4a9900853b9 DateRet=2021-04-09T23:00:02Z RetAmt=17.63 Reason=Missing parts or accessories Res=Refund
+    T1: CID=ef5b4dc0-298c-4812-bc95-f4a9900853b9 DateRet=2021-04-09T23:00:02Z RetAmt=20.73 Reason=Different from website description Res=Refund
+    T2: RMA=DKjpd9p3RRMA Created=2021-04-09T23:01:05Z Track=1Z6E577W9053516738 Pkg=Not Available Opt=UPSDropOff
+    T3: CUID=ef5b4dc0-298c-4812-bc95-f4a9900853b9#ae08146f-1d6b-46c0-b7d0-6126049354ad Reason=AdvancedRefund Init=2021-04-12T14:13:26.797Z State=Closed RecTrack=11492177891
+    T3: CUID=ef5b4dc0-298c-4812-bc95-f4a9900853b9#5a027544-dda8-4073-882c-212c636c2876 Reason=AdvancedRefund Init=2021-04-12T14:13:26.988Z State=Expired RecTrack=11492177901
+    T4: Charge=ChargeSuccess ContractCreated=2021-04-09T23:00:02Z GC=Not Applicable Svc=IdentityService RetroRes=AdvancedRefund
+    RDA: Created=2021-04-12T14:08:22.168Z Qty=1 Reason=Customer return
+    RDA: Created=2021-04-12T14:08:25.537Z Qty=1 Reason=Customer return
+    RDB: RefundDate=2021-04-12T17:47:13.477Z Amt=$20.73 Status=Completed
+    RDB: RefundDate=2021-04-12T17:49:17.757Z Amt=$17.63 Status=Completed
+  [RETRO #19] Order=113-9858436-3418610 | OrderDate=2021-04-01 | InPeriod=True
+    OH: Qty=1 Total=$22.04 (19.99+2.05 disc 0) Pay=Gift Certificate/Card and Visa - 1891 Bill=Benjamin Parpillon 915 s  Addr=Hien Anh Nguyen 915 S LYTLE  ASIN=B08F7PJ7DB Magnetic Dry Erase Chore Chart for Multiple K
+    T1: CID=825c14fe-8a03-4749-8486-e52afb407a21 DateRet=2021-04-09T23:04:49Z RetAmt=22.04 Reason=Different from website description Res=Refund
+    T2: RMA=DFjldKpxRRMA Created=2021-04-09T23:05:05Z Track=1Z6E577W9053517344 Pkg=Not Available Opt=UPSDropOff
+    T3: CUID=825c14fe-8a03-4749-8486-e52afb407a21#6145424e-8f1b-475f-b61d-b35561dfb590 Reason=AdvancedRefund Init=2021-04-12T14:19:00.471Z State=Expired RecTrack=11492247171
+    T4: Charge=ChargeSuccess ContractCreated=2021-04-09T23:04:49Z GC=Not Applicable Svc=IdentityService RetroRes=AdvancedRefund
+    RDA: Created=2021-04-12T14:13:59.057Z Qty=1 Reason=Customer return
+    RDB: RefundDate=2021-04-12T16:37:27.419Z Amt=$22.04 Status=Completed
+  [RETRO #20] Order=114-0676927-0325865 | OrderDate=2021-02-16 | InPeriod=True
+    OH: Qty=1 Total=$12.89 (11.69+1.2 disc 0) Pay=Visa - 1891 Bill=Benjamin Parpillon 915 s  Addr=Hien Anh Nguyen 915 S LYTLE  ASIN=B087PTDRHL HOMESTEC Reusable Smart Notebook Erasable Wir
+    OH: Qty=1 Total=$17.53 (15.9+1.63 disc 0) Pay=Visa - 1891 Bill=Benjamin Parpillon 915 s  Addr=Hien Anh Nguyen 915 S LYTLE  ASIN=B07ZHZ925V Rocketbook Smart Reusable Notebook - Dot-Grid
+    OH: Qty=1 Total=$15.39 (13.96+1.43 disc 0) Pay=Visa - 1891 Bill=Benjamin Parpillon 915 s  Addr=Hien Anh Nguyen 915 S LYTLE  ASIN=B08QZLTLKK Reusable Smart Notebook Mini Erasable Waterpr
+    T1: CID=b9b293a0-b4f9-47f1-8b1b-1301aa4577d3 DateRet=2021-02-21T06:36:33Z RetAmt=17.53 Reason=Missed estimated delivery date Res=Refund
+    T1: CID=f0f8a56c-ff1e-3561-84aa-86463c5bf097 DateRet=2021-03-20T20:18:39Z RetAmt=15.39 Reason=No reason given Res=Refund
+    T2: RMA=DQQGJwpNRRMA Created=2021-02-21T06:37:11Z Track=1Z6E577W9040538319 Pkg=Not Available Opt=UPSDropOff
+    T3: CUID=b9b293a0-b4f9-47f1-8b1b-1301aa4577d3#71a0fa39-cf37-4483-900f-357916ece523 Reason=AdvancedRefund Init=2021-03-15T16:07:07.461Z State=Expired RecTrack=11144705361
+    T4: Charge=ChargeSuccess ContractCreated=2021-02-21T06:36:33Z GC=Not Applicable Svc=IdentityService RetroRes=AdvancedRefund
+    RDA: Created=2021-03-15T16:02:06.371Z Qty=1 Reason=Customer return
+    RDA: Created=2021-03-20T21:25:13.469Z Qty=1 Reason=Customer return
+    RDB: RefundDate=2021-03-15T17:01:16.066Z Amt=$17.53 Status=Completed
+    RDB: RefundDate=2021-03-21T00:35:23.330Z Amt=$15.39 Status=Completed
+  [RETRO #21] Order=114-3972688-6533037 | OrderDate=2018-09-02 | InPeriod=True
+    OH: Qty=1 Total=$39.78 (39.78+0 disc 0) Pay=Visa - 1891 Bill=Hien-Anh Nguyen 915 s Lyt Addr=Hien Anh Nguyen 915 S LYTLE  ASIN=B01LRI86TK Xiaomi Mi Band 3 Fitness Tracker 0.78 OLED Di
+    OH: Qty=1 Total=$27.53 (28.98+0 disc '-1.45') Pay=Visa - 1891 Bill=Hien-Anh Nguyen 915 s Lyt Addr=Hien Anh Nguyen 915 S LYTLE  ASIN=B07FK7MVMM LETSCOM Fitness Tracker HR, Heart Rate Monito
+    OH: Qty=1 Total=$8.39 (8.39+0 disc 0) Pay=Visa - 1891 Bill=Hien-Anh Nguyen 915 s Lyt Addr=Hien Anh Nguyen 915 S LYTLE  ASIN=B07F2G9LKC 4Pack Compatible Xiaomi Mi Band 3 Bracelet, S
+    T1: CID=7a5c39d7-947b-4cf4-88ee-3262cf0fcf3c DateRet=2018-09-13T04:29:29Z RetAmt=75.7 Reason=Different from website description Res=Refund
+    T2: RMA=DvQH1qqSRRMA Created=2018-09-13T04:30:04Z Track=1ZE7917X9032800900 Pkg=Not Available Opt=UPSDropOff
+    T3: CUID=7a5c39d7-947b-4cf4-88ee-3262cf0fcf3c#4f34544d-f418-48bf-a6e0-b99cfe36450f Reason=AdvancedRefund Init=2018-10-05T21:54:22.914Z State=Closed RecTrack=3967997841
+    T3: CUID=7a5c39d7-947b-4cf4-88ee-3262cf0fcf3c#7bffc88c-dbdb-4f6f-8acd-048e11944c67 Reason=AdvancedRefund Init=2018-10-05T21:54:23.126Z State=Expired RecTrack=3967997851
+    T3: CUID=7a5c39d7-947b-4cf4-88ee-3262cf0fcf3c#fbba536b-2696-40db-b6fc-0febf2c1ed6d Reason=AdvancedRefund Init=2018-10-05T21:54:23.352Z State=Closed RecTrack=3967997861
+    T4: Charge=ChargeSuccess ContractCreated=2018-09-13T04:29:29Z GC=Not Applicable Svc=IdentityService RetroRes=AdvancedRefund
+    RDA: Created=2018-10-05T21:49:21.397Z Qty=1 Reason=Customer return
+    RDB: RefundDate=2018-10-06T00:36:40.965Z Amt=$75.7 Status=Completed

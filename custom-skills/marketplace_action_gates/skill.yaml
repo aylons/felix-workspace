@@ -1,0 +1,26 @@
+name: marketplace_action_gates
+title: Marketplace action gates
+description: Run the account, fit, exclusion and withdrawal gates before acting on a marketplace listing, draft, message or deal jump.
+category: Shopping
+include_in_prompt: false
+amends:
+  skill: marketplaces
+  reviewed_revision: c9572d870ad0423fa2af9ccb41e1434d8c8df8f5bb1b2a1d8e38e3f5fe7f681d
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - skill_inventory marketplaces revision c9572d870ad0423fa2af9ccb41e1434d8c8df8f5bb1b2a1d8e38e3f5fe7f681d
+  - skill_inventory marketplace_action_gates revision dcfd917aa40609ed87a9a776487eec01553c6c0ae224795a3ec2fac7d0fd93b2
+  - evidence_gate wake_reason amendment_base_changed
+  - /opt/muse/skills/marketplaces/SKILL.md
+  - /home/hatch/workspace/custom-skills/marketplace_action_gates/SKILL.md
+  measurement:
+    proxy_metric_id: marketplace_action_gate_accuracy
+    success_criterion: Over the window, no marketplace draft, message or purchase is created under an account different from the intended account, no interest comment or provisional acceptance is posted for an item whose fit was not verified or that hits a stored exclusion, no vetoed post resurfaces without a named material change, and every withdrawal uses a generic external reason with no private detail. A window with no marketplace actions is inconclusive, not a success.
+    window_days: 21
+  needs_review: false
+  rationale: 'The evidence gate woke partly on amendment_base_changed and the marketplaces inventory entry marks marketplace_action_gates needs_review true: last reviewed against base a062a905ac22bf450048204f779960646234b2fb27d288b21b422b35438201e4, base now c9572d870ad0423fa2af9ccb41e1434d8c8df8f5bb1b2a1d8e38e3f5fe7f681d. I read the current base in full. It covers photo and title agreement, seller history, protected payment, scam signs, handover approval and not reporting payment before confirmation, but it still has no signed in account confirmation before acting, no fit gate before a jump, no stored exclusion or veto suppression check, and no generic external withdrawal reason rule. The amendment is still needed and unchanged, so this renews only its reviewed revision. Other window candidates were rejected: the Heart to Heart standing fact miss and the Papa Johns refund call reporting both fall under source_grounded_claims_and_actions and delegated_phone_call_execution, which already carry the checklist, tentative placeholder and call record rules and are still inside their measurement windows ending 2026-11-27, and the failed papa-johns-refund-call cron run fc768b92 plus the phone.poll_call and phone.call_status failures are worker and tool failures with no new guidance contract.'
+  review_after: 2026-12-02T19:59:43.638712+00:00
+  reviewed_at: 2026-11-11T19:59:43.638712+00:00
+  run_id: sirun_5bf14883abd94f6693ceb535d474a9b5

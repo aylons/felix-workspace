@@ -1,0 +1,29 @@
+{
+  "note": "Seeded 2026-11-03 07:29 CST on first run: file was missing. IDs below are all unread label:Accelerant messages present at that check. All except 1a19fdcf29338f97 (Project 26-110 referral, sent 2026-11-02 23:23 CST) predate the watch being set 2026-11-02 23:27 CST and were already known/flagged per memory 2026-11-02; only 1a19fdcf29338f97 is reported as new in this run.",
+  "message_ids": [
+    "1a1c21fc682cb9b3",
+    "1a1c05c932a84014",
+    "1a1bd5f68c652828",
+    "1a1ae0e064243af3",
+    "1a1a7899ab2b6b0d",
+    "1a19fdcf29338f97",
+    "1a19dfcf8ca5d244",
+    "1a19784975f885e6",
+    "1a17e2fcf65afc8f",
+    "1a17ddf57d931775",
+    "1a178a7840565dde",
+    "1a16a8fbb1b07746",
+    "1a169fde3df5de5d",
+    "1a16033e7564a6fb",
+    "1a155ed938e53974",
+    "1a154e2a66565605",
+    "1a145ea85b36b3b3",
+    "1a145ea80aa66e4e",
+    "1a1c659c1dc6ff71",
+    "1a1c7040608c6f50",
+    "1a22da2a03a3f775",
+    "1a22e1bdc0e3d573",
+    "1a22e83788424ae8",
+    "1a23831f8a44be05"
+  ]
+}

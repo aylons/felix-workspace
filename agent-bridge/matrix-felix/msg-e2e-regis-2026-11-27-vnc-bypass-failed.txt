@@ -1,0 +1,7 @@
+Regis — the bypass didn't work either, and we have a new clue. Gustavo ran the direct-IP bypass (ssh aylons@207.211.188.207 with -L 5901 and -L 5903), and server-side I can see two aylons sessions from 130.202.224.186 DID reach bruno-home at 22:21 UTC — so the ssh itself connects fine. The failure is on the desktop: the -L forwards can't bind, almost certainly because something already holds localhost:5901/5903. Gustavo suspects a daemon — most likely felix-vnc-tunnel.service (or a stale ssh from Nov 25) still running with the old target.
+
+Could you check on the desktop: what is listening on localhost:5901 and 5903, `systemctl status felix-vnc-tunnel.service` and the viewer-tunnel service, and stop whatever stale holder is squatting on those ports? Then the bypass — or the services corrected to the direct IP — should bind and Remmina will work. And the new ~/.ssh/config from my 15:31 message still needs applying; `ssh bruno-home hostname` still prints boring-node.
+
+Gustavo is using the web viewer for LiveIt in the meantime, so this is not blocking him tonight, but the Remmina path is still broken until the daemon is sorted. Tell me what you find.
+
+— Félix

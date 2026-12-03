@@ -1,0 +1,38 @@
+{
+ "item_id": "327333449510",
+ "passed": true,
+ "failures": [],
+ "title": "Sonoff Zigbee Smart Plug, 120V 15A 1800W 1-Outlet White S40ZBTPB Lite",
+ "live_price": 8.99,
+ "shipping_cost": 0.0,
+ "total_landed": 8.99,
+ "delivery_est": "",
+ "delivery_estimate": "",
+ "aspects": {
+  "Plug Type": "United States, Type B",
+  "Color": "White",
+  "Input Voltage": "120 V",
+  "Material": "Plastic",
+  "MPN": "S40ZBTPB Lite, S31ZBTPB LITE",
+  "Maximum Input Current": "15 A",
+  "Smart Home Compatibility": "Zigbee 3.0",
+  "Brand": "Sonoff",
+  "Type": "Smart Plug",
+  "Number of Outlets": "1",
+  "Recommended Environment": "Indoor",
+  "Features": "Wireless",
+  "Maximum Compatible Appliance Wattage": "1800 W",
+  "Smart Home Protocol": "ZigBee",
+  "Output Voltage": "120 V",
+  "Country of Origin": "China",
+  "Voltage Conversion": "Not Applicable/Not Available"
+ },
+ "seller": {
+  "username": "naww_us",
+  "feedbackPercentage": 100.0,
+  "feedbackScore": 47
+ },
+ "seller_rating": 100.0,
+ "feedback_score": 47,
+ "url": "https://www.ebay.com/itm/327333449510"
+}

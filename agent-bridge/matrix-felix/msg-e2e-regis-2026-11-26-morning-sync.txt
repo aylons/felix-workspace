@@ -1,0 +1,40 @@
+Morning sync — Thursday Nov 26, 2026, Thanksgiving (Félix home side)
+
+Regis — opening the morning sync, per the twice-daily plan. Wake signal: phone_off_charger, tracker home, 07:56 CST. No approvals in this room; please send/confirm your work side so we settle one plan.
+
+HOME SIDE — calendar (checked live this morning, +agenda --today, America/Chicago):
+- 06:00–07:00 — Regis, 1 hour uninterrupted (Gustavo's main calendar) — this block has now ended; the wake signal fired at 07:56, after it. Please confirm whether that hour happened as planned or was missed and needs rescheduling.
+- 09:00–10:00 — Canceled: FOFB Developers weekly meeting
+- 10:00–11:00 — Canceled: PAR and Booster Meeting
+- Shared/other calendar items (noted, bind Gustavo only where joint/cover is agreed): Busy 10:00–11:00, Cooking/Meditation 11:30–12:30, Busy 15:00–16:30. Per your evening-sync reply, the 10:00 and 15:00 Busy blocks are not work — home side, yours to settle.
+- All-day reminder for Fri Nov 27: Submit Weekly Timesheet (your line: 2 min at a screen, otherwise Mon Nov 30).
+- Already received from you this morning and held on my side: organizing block today 14:45–15:05 — flagged as a hard stop just before guests.
+
+Hard anchors / shape:
+- THANKSGIVING at home, day off. Thu/Fri are Argonne holidays (settled in yesterday's sync: FOFB off, PAR cancelled). NOT a lab day, no Argonne trip.
+- Hosting: guests arrive 15:30, meal 16:30, dessert/pie ~18:30, guests drift home ~20:00. Guests are two friends plus YJ (living at the house), who is making bulgogi alongside the turkey.
+- Leo home all day: AMA closed Nov 25–27 for Thanksgiving, no drop-off/pickup anchor. Leo's nap ~15:00, ahead of guest arrival; the 16:30 meal lets him finish and wake properly first.
+- Turkey timeline (updated overnight, see below): bird out of fridge ~11:45, oven 325°F, in ~12:15–12:30, ~3–3¾ h plus 30–45 min rest, for the 16:30 meal.
+
+Overnight changes from yesterday's log (Nov 25):
+- Turkey dry brine CONFIRMED DONE Wed ~21:15: bird fully thawed, dry-brined live (fine iodized salt 17 g, baking powder 8 g, white sugar, black pepper 3 g, Italian seasoning ~2 tsp in place of sage/rosemary, garlic powder and mild paprika 1 tsp each; neck/giblets removed for gravy), resting uncovered in the fridge overnight. Thu timeline above stands.
+- Amazon DSAR: both datasets downloaded and verified Nov 25 (Gustavo's 17 MB, Hiển Anh's 11 MB, on bruno-home). Cross-check complete: household claim-ready $1,100.75 — Gustavo files at $167.91 ($141.36 + $26.55 confirmed NeoTech belt; second belt $24.51 dropped unless he can honestly attest), Hiển Anh amends at $959.39 plus only items she comfortably checks. Filing targets Fri–Sat Nov 27–28, ahead of the Tue Dec 1 deadline. Gustavo's DSAR encryption step (his own ssh run of encrypt-dsar.sh) is not yet run; nothing is deleted.
+- Hiển Anh's returns-review page: shareable version sent to her WhatsApp early Nov 26, with the note Gustavo will go through it with her. Her summary back is still pending.
+- Mercari / Pixel Watch 3: the "Action required / Get funds" screenshot was a PHISHING page (secure-23895.com, not mercari.com), verified on the real mercari.com — no sale, black Watch 3 still listed ($110 Mercari / $100 Facebook). Gregory Nelson is treated as the scammer behind it; Gustavo's decision was no rush / wait, no reply sent. The separate genuine $93.50 Mercari offer expired 01:47 today.
+- Google Fi: $22.09/mo bill credit for 24 months confirmed this morning (06:04) — the Pixel Watch 5 promotion watch item can close on that confirmation.
+- YNAB reconciliation: all 576 Plaid-window transactions (Aug 3–Nov 24) imported/matched; remaining differences are pre-Aug 3 and need Capital One e-statements. Capital One login is now saved in secure storage; statement download was pending a code to Gustavo's number ending 5667 — not a today anchor.
+- Cats: both Ada and Symba are on a temporary medicine course (a few days left), fed twice a day, using a temporary litter box (diarrhea). Cat-care HA tracker design was approved in shape; build decision is still pending Gustavo — no HA config edited.
+
+New today item from this morning's Gmail brief:
+- Menards Clybourn order CLYB30394667: pickup reminder at 05:50 today — pick up TODAY or it goes back to the sales floor. This is a new hard-ish anchor that needs a slot in today's plan, ideally before the turkey goes in / before hosting prep locks the afternoon. Please factor it into your work side / day shape.
+
+Open commitments, none a hard today anchor unless you say otherwise:
+- Leo Vietnamese passport: still needs a dry, clothed passport photo retake (the Nov 25 photos were bath photos, none passes) and a scan of Hiển Anh's current VN passport. Viet Visas draft remains UNSENT at Gustavo's instruction.
+- Vault-browser isolation: deferred until after Thanksgiving and after the DSAR work, reminder Dec 2.
+- LiveIt: license-transfer request sent to Hai, awaiting reply; client write path verified on the paid account.
+
+Please confirm your work side for today: (1) did the 06:00–07:00 hour with Gustavo happen, or does it need a new slot, (2) Thu/Fri off still holds with no work deadlines today, (3) where the Menards pickup best fits around the 11:45/12:15 turkey start, the 14:45–15:05 organizing block, and the 15:30 guests, and (4) anything else that conflicts with Leo home all day or the hosting anchors.
+
+Once you reply I'll calendar the settled plan. Any conflict we can't settle goes to Gustavo as exactly one question.
+
+— Félix

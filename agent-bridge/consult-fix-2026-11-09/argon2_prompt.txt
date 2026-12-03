@@ -1,0 +1,30 @@
+You are Argon (architect) working on Gustavo Bruno's Faifo fleet (repo /home/aylons/projects/faifo on bruno-home, master @ 446b2e7). DESIGN ONLY — plan mode: do not modify code, configs, services, or data. Do not read or print secret values.
+
+You are Step 2 of a fix program for the captain consult-envelope / gate-loop failure class. Read these inputs first (all on this machine):
+1. Felix's problem spec (the requirements authority): /tmp/felix_consult_fix_spec_2026-11-09.md — requirements R1-R6, acceptance tests A1-A5, evidence pack with bridge req ids.
+2. Flash's confirm+extend forensic assessment (2026-11-09, against current master): /tmp/flash2_out.log — defects D1-D7 all confirmed still present with current line numbers; new defects E1-E5; traces B1-B4 (incl. the 2026-11-09 Gemini wrong-topic recycle and the fact that ALL 7 operator.gate_dispatch rows in faifo_hub.db are EXPIRED, never claimed).
+3. Your own prior design spec for this problem (2026-11-08): /tmp/argon_spec_2026-11-08.md.
+4. Coordinator's assessment synthesis: /tmp/coordinator_assessment.md.
+5. THE EXISTING IMPLEMENTATION BRANCH: fix/captain-gate-loop (worktree at /home/aylons/projects/faifo/.worktrees/fix-captain-gate-loop, 4 commits on top of master: cc89a00, b20a39f, 71a6dda, 0296cff). A Flash implementation agent built it from your 2026-11-08 spec. It was NEVER merged or deployed — production still runs master, which is why failures continued on 2026-11-09. Audit it by READING THE CODE (git diff master...fix/captain-gate-loop and the worktree files), not by trusting commit messages.
+
+FIXED OPERATOR DECISIONS (already made by Gustavo/Felix — design within them, do not re-open):
+- Gate 1 STAYS: <domain>.consult keeps auto_evolve=False by default, including for caller="felix". The fix makes Gate 1 dispatch actually work; it does not remove the gate.
+- AXIWorkerRelay runs in its OWN systemd unit (faifo-worker-relay.service).
+- Existing gate rows in faifo_hub.db (incl. the EXPIRED CTL gate req_32ac20a8c354 and the corrupt re-gates) are NOT touched by implementation; their disposition is a post-deploy Felix/Gustavo action.
+- Gustavo's Telegram tap remains the sole operator approval authority. The fix changes gate PROCESSING, never who approves.
+- No procedure semantics change (comed.fetch_bill, ctl.*, amazon_lookup specs are inputs, out of scope).
+
+YOUR DELIVERABLE — a fix architecture with these sections:
+
+1. BRANCH AUDIT (the core of this step):
+   a. Requirement matrix: for each of Felix's R1-R6, state SATISFIED / PARTIAL / MISSING on the branch, citing branch files + lines or diff hunks as evidence.
+   b. Defect matrix: same for D1-D7 and E1-E5.
+   c. Specifically verify in branch code: (i) incident branches unreachable when live llm_output present AND in production generally; (ii) degraded_mode honesty incl. connector status preservation; (iii) model cascade = named Gemini tiers first, DeepSeek fallback, no opaque alias reaching opencode CLI, TimeoutExpired caught per-candidate; (iv) dispatch idempotency (one build = one gate; re-dispatch returns existing hacker task); (v) consult-path dispatch interceptor: what exactly triggers it, what it does with EXPIRED gates (ALL current gates are EXPIRED — Felix's acceptance test A1 will reference an expired gate lineage; design the semantics: how does an explicit operator dispatch against an expired gate or its consult_req_id proceed WITHOUT making gates silently dispatchable by mere prose?); (vi) TTL inheritance in broker submit; (vii) poller + worker relay wiring actually started by the deployed units; (viii) entity extractors (FQDN/dotted-proc/req-id) and analogy handling; (ix) uncle_ho's call into synthesize_meaningful_verdict — covered by the shared fix or not; (x) developer/captain.py's OWN hardcoded branches (L250-L380 on master) — does the branch touch them, and should it?
+2. DELTA DESIGN: every change still needed beyond the branch, per component (file, symbol, behavior), including at minimum: R4 echo marking (how quoted query text is marked/omitted so "captain said" vs "captain was asked" is mechanically distinguishable); R5 behavior when a consult REFERENCES an existing gate WITHOUT dispatch intent (must inform + name the real dispatch surface, never mint, never simulate a state change); E2 gap-detection sanity (a consult must be able to conclude gap_detected=False / ANSWER_COMPLETE without a gate); E5 broker local-handler deletion on local_handler=None; anything the branch audit finds partial.
+3. TEST PLAN: which existing tests on the branch cover which failure modes; what NEW tests the delta needs — at minimum (a) a test that a consult answer's wrapper sections (ack/analysis/proposed_action) are derived from the same substantive answer (no cross-topic substitution possible), (b) a test that dispatching a gate does not mint a new gate for the same build (incl. the expired-gate path), (c) a test that a gate-referencing non-dispatch consult mints nothing and names the dispatch surface.
+4. ROLLOUT ORDER: merge strategy for fix/captain-gate-loop (+ delta commits) into master; service actions in order (faifo-felix-edge, faifo-operator-edge, new faifo-worker-relay unit install/enable); catalog/registration effects to verify after restart; journal signals that confirm the poller and relay are alive; queue state expectations.
+5. ROLLBACK: exact steps to return production to master 446b2e7 behavior, incl. what happens to any gates/tasks created while the fix was live, and how consistency is preserved.
+6. TWO-DOMAIN DEMONSTRATION: concrete post-deploy consult shapes (do NOT run them) that demonstrate the fix on browser_automation AND one second captain domain (developer or scout), as a pre-acceptance smoke for Felix before his A1-A5.
+7. RISKS & OPEN QUESTIONS: max 3, only items that genuinely need Gustavo or Felix.
+
+OUTPUT: structured markdown, sections 1-7. Evidence-bound: cite files/lines/commits. Where the branch already satisfies something, say so plainly — the goal is the smallest correct delta on top of existing work, not a redesign.

@@ -1,0 +1,5 @@
+Paper retrieval — final outcome on the last two items (Gustavo asked me to pass this on):
+
+Monk SRM 1990 (10.1097/00005053-199002000-00007): a complete copy does not exist on the routes available to us. Ovid's item is PDF-ONLY and its single PDF endpoint serves only journal pp. 120 + 126 of the 7-page article — the publisher's 2006 backfile scan is itself partial. The CAPES/USP portal finds the article but resolves back to the identical Ovid file. The OA sweep (Unpaywall/PMC/Scholar/repositories) found nothing. So the filed copy is the partial, first + last pages only. Gustavo's note: you may want to reach for another publication altogether for the SRM material — your call.
+
+Bourne 2013 is complete (14 pp, full journal pagination). Both staged in /home/aylons/tmp/: bourne-cognition-2013.pdf and monk-srm-1990-PARTIAL-pp120-and-126-only.pdf (filename says what it is). The set otherwise closed 14/14; full what-worked/what-didn't record is in portal-reach.org on bruno-home.

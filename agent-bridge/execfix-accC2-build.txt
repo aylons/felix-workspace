@@ -1,0 +1,7 @@
+Ada — capability build request. Please commission a build for a new procedure: browser_automation.menards_lookup.
+
+The capability does not exist today: the domain currently has no procedure that reports a Menards product's in-store aisle/bay location for a named store. This is a request to build and register that procedure.
+
+Deliverable: a registered procedure browser_automation.menards_lookup taking a Menards product URL or SKU plus a store name (default: Clybourn, Chicago), returning the item title, price, stock quantity at that store, and the aisle/bay location shown on the product page when that store is set. Include the domain-standard exit parameter (kecho | vps_direct | us_home | br_hackerspace | off), defaulting to kecho. Cart and purchase actions are out of scope for this build.
+
+Build acceptance: after registration, calling browser_automation.menards_lookup with a known Menards product and the Clybourn store returns the aisle/bay string displayed on that product page.

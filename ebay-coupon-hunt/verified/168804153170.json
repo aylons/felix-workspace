@@ -1,0 +1,36 @@
+{
+ "item_id": "168804153170",
+ "passed": true,
+ "failures": [],
+ "title": "Dual Port 2.5GbE PCIe Network Card with Intel I226-V Low Profile for NAS Server",
+ "live_price": 41.99,
+ "shipping_cost": 0.0,
+ "total_landed": 41.99,
+ "delivery_est": "2026-11-23T10:00:00.000Z to 2026-11-25T10:00:00.000Z",
+ "delivery_estimate": "2026-11-23T10:00:00.000Z to 2026-11-25T10:00:00.000Z",
+ "aspects": {
+  "Compatible Brand": "Universal",
+  "External Interfaces": "Ethernet (RJ-45)",
+  "Standards": "IEEE 802.3bz (2.5GBASE-T)",
+  "Compatible Product Line": "Universal",
+  "Maximum Data Rate": "2500 Mbps",
+  "Brand": "fenvi",
+  "Form Factor": "PCIE X1",
+  "Type": "Wired",
+  "Unit Type": "Unit",
+  "Number of Ports": "2 Ports",
+  "Model": "2.5Gbps Network Adapter",
+  "Unit Quantity": "1",
+  "Compatible Port": "PCI Express",
+  "Internal Interfaces": "PCIE, RJ45",
+  "Country of Origin": "China"
+ },
+ "seller": {
+  "username": "top-wifi",
+  "feedbackPercentage": 100.0,
+  "feedbackScore": 212
+ },
+ "seller_rating": 100.0,
+ "feedback_score": 212,
+ "url": "https://www.ebay.com/itm/168804153170?amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8dnLMfff5lzrFKUWl0AmI02gn1%2Bl8VnLCKwl7xc%2F%2B2bDXk17kE0jSERecUOGsbb3UuWlnwcVHhFj8VwNQf0V6ilF5PaLSyT8qTGxFhWCkBrINkGwg63a4tq3zaHOeF1XWa0SPvpXNWQWRh8KmeHZYKgGQtp5uMw0HACPmBgFu4KCfckM%2BZT9ElNvqhWXw89vw%3D"
+}
