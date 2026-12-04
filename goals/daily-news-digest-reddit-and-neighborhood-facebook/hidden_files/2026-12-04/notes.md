@@ -7,3 +7,6 @@
   * Ravenswood — packages opened/rifled at Sunnyside & Paulina, one returned to 4435 N Paulina. Single-source report, phrase as reported, unverified.
   * Skipped: holiday music class birth-5 (already in Dec 3 digest), Howliday Wag N Shop (dog-focused, cut), pop-up market Olive & Hermitage (image-only, no time), Buena Park lakefront parking (image-only), all sale/service/housing.
 - Reddit: pending browser task 39290c56
+- Reddit: live browser task 39290c56, 06:25-06:50 CST (runtime-measured), logged out, Top-Today all 43 subs; MassRapidTransit, DSP, GNURadio had no posts today; running only routine threads.
+- Reddit used: Ravenswood-adjacent none; r/chibike NBT bridge upgrade, r/illinois housing-lag discussion, r/FPGA RISC-V SoC, r/GeminiAI fake-AI-app scam post (phrased as post report, unverified), r/google_antigravity 107-session parse, r/opencodeCLI SQLite memory engine, r/homeassistant Lemon Glass Panes, r/chicagofood Chinatown Nine Bar, r/Cooking capers (light flavor).
+- Skipped Reddit: Chi McBride death (uncorroborated in this run), Bears/Iron Man, most career/Q&A threads.

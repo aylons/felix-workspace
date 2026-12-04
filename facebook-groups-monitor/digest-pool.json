@@ -1,1 +1,22 @@
-[]
+[
+ {
+  "post_id": "1623013572425957",
+  "group": "Chicago Buy Nothing",
+  "url": "https://facebook.com/groups/1307339800660004/permalink/1623013572425957/",
+  "posted": "2026-12-04 05:57",
+  "age": "56 min ago",
+  "price": 0,
+  "is_free": true,
+  "category": "smart_home",
+  "category_score": 1.0,
+  "matched_terms": [
+   "nest"
+  ],
+  "engagement": 0,
+  "snippet": "To give: Christmas wreath A bird built a nest into it a while ago, maybe 1-2 springs ago. I never got around to cutting ",
+  "tier": "uncertain",
+  "why": [
+   "weak/ambiguous category match"
+  ]
+ }
+]
