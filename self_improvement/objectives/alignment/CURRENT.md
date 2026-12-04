@@ -1,7 +1,7 @@
 ---
 objective_id: alignment
-run_id: sirun_368432564cd745c3993ad6f299f7395d
-created_at: 2026-12-04T21:35:26.686121310+00:00
+run_id: sirun_dd2e430c68174fbf992a67205a13ab47
+created_at: 2026-12-04T21:54:26.166124758+00:00
 card_id: alignment_nightly_reflection
 worker_outcome: changed
 ---
@@ -14,7 +14,7 @@ is a framework-owned projection only.
 
 ## Run
 
-- Reason: nightly coherence: raw relationship reflection
+- Reason: nightly coherence: light derived alignment pass
 - Request origin: internal.self_improvement
 - Cadence: daily
 - Worker outcome: changed

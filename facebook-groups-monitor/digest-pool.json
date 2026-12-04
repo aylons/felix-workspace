@@ -175,5 +175,44 @@
   "why": [
    "weak/ambiguous category match"
   ]
+ },
+ {
+  "post_id": "1623459569048024",
+  "group": "Chicago Buy Nothing",
+  "url": "https://facebook.com/groups/1307339800660004/permalink/1623459569048024/",
+  "posted": "2026-12-04 14:55",
+  "age": "59 min ago",
+  "price": 0,
+  "is_free": true,
+  "category": null,
+  "category_score": 0.0,
+  "matched_terms": [],
+  "engagement": 10,
+  "snippet": "***PENDING PICK UP*****  Free to the good home. Clean and new!  Winchester & Peterson. Please Do not contact me if you c",
+  "tier": "popular",
+  "why": [
+   "high engagement (3 reacts, 7 comments)"
+  ]
+ },
+ {
+  "post_id": "29366574246370763",
+  "group": "Buy, Sell, Trade in Montgomery, Oswego, Yorkville and surrounding areas",
+  "url": "https://facebook.com/groups/681783835276520/permalink/29366574246370763/?sale_post_id=29366574246370763",
+  "posted": "2026-12-04 15:24",
+  "age": "30 min ago",
+  "price": 90,
+  "is_free": false,
+  "category": "tools",
+  "category_score": 1.0,
+  "matched_terms": [
+   "impact",
+   "socket"
+  ],
+  "engagement": 0,
+  "snippet": "Matco 11pc 1/2\" Metric Shallow Impact 6 Point Socket Set 10-19 Plus 21mm $90 - 60560  Matco 11pc 1/2\" Metric Shallow Imp",
+  "tier": "uncertain",
+  "why": [
+   "weak/ambiguous category match"
+  ]
  }
 ]
