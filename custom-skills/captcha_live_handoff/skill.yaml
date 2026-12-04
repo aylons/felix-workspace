@@ -5,21 +5,16 @@ category: Work and knowledge
 include_in_prompt: false
 skill_improvement:
   managed: true
-  status: active
+  status: retired
   evidence_handles:
-  - assistant-msg-d984def5 (full desktop link sent for the referral screening CAPTCHA)
-  - 19b33f37-bc05-4a5f-a43d-5f1d5b1b19e9 (user asked for only the CAPTCHA frame region and confirmed the agent clicks submit after)
-  - 'dd6cb365-516e-473d-b59a-209706797675 (user: And you forgot to crop, panel registration)'
-  - assistant-msg-695eec23 (agent admitted the crop was a static screenshot and the live view was the full desktop)
-  - assistant-msg-72744c46 (agent admitted a solve was wasted because the token expired in about two minutes with no runner standing by)
-  - 'assistant-msg-a2f6dcbf (verified success: standby runner, clipped live view on port 6081, Next clicked within a second of the solve, registration completed and submitted)'
-  - 10ebc89b (user Done signal for the successful solve)
+  - skill_inventory captcha_live_handoff revision dd306b8c06d61fc6344e24f1e9d1393319bb73f98b2b1caad9461e33f30b7948
+  - assistant-msg-a2f6dcbf
   measurement:
-    proxy_metric_id: objective_success_rate
-    success_criterion: Over the window, every CAPTCHA met in an agent-run browser or VPS session is handed off with a live view clipped to the CAPTCHA region and a runner standing by before the solve is invited, the agent clicks past the gate within the token window, and no user solve is wasted by token expiry, a static screenshot, or a full desktop only view. A window with no CAPTCHA is inconclusive, not a success.
-    window_days: 21
+    proxy_metric_id: learned_skill_active_count
+    success_criterion: Within 7 days of install, captcha_live_handoff is absent from active skill discovery, the managed learned-skill count falls by one, and no session cites the retired skill as guidance.
+    window_days: 7
+  rationale: 'Retirement half of the browser and CAPTCHA consolidation: every rule from captcha_live_handoff now lives in the merged browser_escalation_before_human_handoff document proposed in the same batch under the same finding, so the separate skill must leave active discovery.'
+  review_after: 2026-12-11T19:59:41.461246+00:00
+  reviewed_at: 2026-12-04T19:59:41.461246+00:00
+  run_id: sirun_ad631cb536864f02b203626520ccdec6
   needs_review: false
-  rationale: 'On 2026-11-10 the CAPTCHA handoff failed twice in one day despite the standing rule already sitting in MEMORY.md. The referral screening handoff linked the full desktop (assistant-msg-d984def5) and the user had to ask for only the CAPTCHA frame region (19b33f37-bc05-4a5f-a43d-5f1d5b1b19e9). At panel registration the user again flagged the missing crop (dd6cb365-516e-473d-b59a-209706797675) and the agent admitted the crop was a static screenshot while the live view stayed full desktop (assistant-msg-695eec23), and admitted a second solve was wasted because the token lives about two minutes and no resume runner was standing by (assistant-msg-72744c46). The method that then worked is procedural and reusable: runner already watching the gate, a live view clipped to the frame on port 6081, and the agent clicking Next within a second of the user Done signal, after which the registration completed and submitted (assistant-msg-a2f6dcbf, 10ebc89b). I searched the skill catalog for CAPTCHA, live view and browser handoff coverage and found no matching skill, and I read source_grounded_claims_and_actions in full: it only says to stop and report when a CAPTCHA blocks an audit scoped delegated check, which is a different situation and does not teach this handoff. A memory fact alone did not produce the sequence, so this skill codifies the order that matters: stand by first, clip the live view, invite the solve, click inside the token window, then verify the gate passed. The related exhaust-before-asking and preponderance lessons from the same day are not proposed here because they were codified into standing memory that day and amending source_grounded_claims_and_actions now would confound its open measurement window ending 2026-11-27.'
-  review_after: 2026-12-01T20:38:13.872320+00:00
-  reviewed_at: 2026-11-10T20:38:13.872320+00:00
-  run_id: sirun_9a3e7506ece3421d9644689481e0f263

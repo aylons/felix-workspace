@@ -1,7 +1,7 @@
 ---
 objective_id: skill_improvement
-run_id: sirun_e9860fc55c4343098c5ac1701b856fcc
-created_at: 2026-12-03T20:18:17.231134998+00:00
+run_id: sirun_ad631cb536864f02b203626520ccdec6
+created_at: 2026-12-04T20:13:49.031684855+00:00
 card_id: skill_improvement
 worker_outcome: changed
 ---

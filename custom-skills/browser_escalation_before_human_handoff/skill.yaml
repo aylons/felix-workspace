@@ -1,24 +1,23 @@
 name: browser_escalation_before_human_handoff
 title: Escalate the browser before calling the user
-description: Escalate a walled browser task through automated routes to a normally launched Firefox with a full profile before asking the user for a human step.
+description: Escalate a walled browser task through automated routes to a normally launched Firefox with a full profile, and hand a CAPTCHA that survives the escalation to the user as a live clipped view, before asking the user for a human step.
 category: Work and knowledge
 include_in_prompt: false
 skill_improvement:
   managed: true
   status: active
   evidence_handles:
+  - skill_inventory browser_escalation_before_human_handoff revision 3c85b46aaa23d74179f42819eb319f258a054ff62a38328a2eb1ea5bd98e2f34
+  - skill_inventory captcha_live_handoff revision dd306b8c06d61fc6344e24f1e9d1393319bb73f98b2b1caad9461e33f30b7948
   - assistant-msg-5b58bf75
-  - assistant-msg-1f94feb3
-  - assistant-msg-5c107369
-  - assistant-msg-fb927b1b
-  - assistant-msg-c4f45664
   - assistant-msg-3ca1d371
+  - assistant-msg-a2f6dcbf
   measurement:
     proxy_metric_id: objective_success_rate
-    success_criterion: Over 21 days, no human browser step is requested before the normally launched Firefox with a full profile has been tried and failed, and every webdriver or headless wall is treated as a fingerprint artifact and escalated first. A window with no bot-walled browser task is inconclusive, not a success.
+    success_criterion: Over 21 days, no human browser step is requested before the normally launched Firefox with a full profile has been tried and failed, every CAPTCHA that survives escalation is handed off with a live clipped view and a runner standing by, the agent clicks past the gate within the token window, and no user solve is wasted. A window with no bot-walled browser task or CAPTCHA is inconclusive, not a success.
     window_days: 21
-  rationale: 'On 2026-12-03 the agent prescribed a human-in-the-loop step for the Wiley and Ovid papers before testing the normally launched Firefox, even though survey work had already proved that a normally launched browser passes where a webdriver browser is walled (assistant-msg-fb927b1b, assistant-msg-c4f45664). The user corrected it twice (assistant-msg-5b58bf75, assistant-msg-1f94feb3) and stated the rule plainly (assistant-msg-5c107369): call the user only after escalating all the way to Firefox with a full profile. The clean launch then loaded both portals with USP entitlement recognized and no bot check (assistant-msg-3ca1d371). The ladder already sat in MEMORY.md and AGENTS.md, yet the agent still prescribed the human step first, so a memory fact alone did not produce the sequence and the ladder needs to live as a discoverable skill. Neither captcha_live_handoff (which assumes the CAPTCHA handoff) nor delegated_survey_completion states the ladder as a gate before calling the user, so this is a new distinct method, not a duplicate.'
-  review_after: 2026-12-24T19:59:41.300904+00:00
+  rationale: With 10 active learned skills the run must consolidate before adding more. browser_escalation_before_human_handoff and captcha_live_handoff are two steps of one workflow, and the merged document carries every rule from both files with no check lost. The other eight active learned skills are topically distinct, so no other honest merge exists.
+  review_after: 2026-12-25T19:59:41.461246+00:00
+  reviewed_at: 2026-12-04T19:59:41.461246+00:00
   needs_review: false
-  reviewed_at: 2026-12-03T19:59:41.300904+00:00
-  run_id: sirun_e9860fc55c4343098c5ac1701b856fcc
+  run_id: sirun_ad631cb536864f02b203626520ccdec6

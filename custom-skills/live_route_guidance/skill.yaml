@@ -1,0 +1,31 @@
+name: live_route_guidance
+title: Ground live route guidance in current state
+description: Give live driving and route guidance only from the current live state, itinerary and prices along the route, and never present an estimate, an assumption or an inferred plan change as decided.
+category: Travel and local plans
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - ca15baa3
+  - assistant-msg-cc13a45d
+  - e468577e
+  - assistant-msg-3433a576
+  - 15f36942
+  - e43f96de
+  - 127ed59c
+  - 6383ce13
+  - assistant-msg-51b203bc
+  - 5570887a
+  - message:53946dd9
+  - 956af884
+  - assistant-msg-fa4d0e86
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Over 21 days, no route-dependent pick is sent before its live state checks are done, every estimate is labeled with its source and timestamp, no inferred plan change is presented as decided, every direction the user questions is rechecked before it is defended, and every venue order is built only after the venue identity is verified. A window with no live route guidance is inconclusive, not a success.
+    window_days: 21
+  rationale: 'Dec 3-4 repeated the same failure twice: a gas-fill pick sent without checking Home Assistant fuel, the actual itinerary, or prices along that route, then estimates used on the Dec 4 drive while the user asked why an estimate was being used, a gas stop reported as skipped without a decision, a wrong turn defended instead of rechecked, and a Starbucks order built for a Scooter''s Coffee. The rule now sits in MEMORY.md, but the repeat shows a memory fact alone does not produce the sequence. No existing skill covers ordering live-state checks before a route-dependent pick or forbidding inferred plan changes presented as decided, so this new skill adds only that sequence.'
+  review_after: 2026-12-25T19:59:41.461246+00:00
+  reviewed_at: 2026-12-04T19:59:41.461246+00:00
+  needs_review: false
+  run_id: sirun_ad631cb536864f02b203626520ccdec6
