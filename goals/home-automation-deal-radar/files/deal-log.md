@@ -1,3 +1,15 @@
+## 2026-12-04 — 14:54 CST run — no new qualifiers
+
+FB (18 legs, ERV rotation = "RenewAire" → 15 results): 149 results total, 5 net-new IDs, NONE qualifying — all noise / details-verified rejects: erv leg = Cement resurfacing $100 Hanover Park IL (fb:1066169373048023) + Timberline shingles / free roof air vents $30 Lake in the Hills IL (fb:29447641271583636); flairvent leg = magnetic baseboard register deflectors, 4 for $5 Batavia IL (fb:1544129770237454, plain deflectors — smart-only rule); smoke leg = Smoke & Carbon Monoxide alarm 2-pack $55 Arlington Heights IL (fb:1531090392409686, details verified: "2 pc for $60, 10 yr battery, manufacture September 5 2026" — NO brand/model, NO Z-Wave/Zigbee radio stated, price over age-weighted cap for an unverified unit — fails the smoke/CO hunt); zoneboard leg = Mini-split installation ad $99 New Berlin WI (fb:2547244765764374). 4 genuine zero-result legs (mmwave, plugs, puck, snzb06p). Rest already-seen.
+
+Mercari/OfferUp + Swappa legs SKIPPED — both already ran today (02:54 run), per once-per-day rule.
+
+eBay probe: 403 bot wall (1,740-byte error page), as usual. AliExpress probe: HTTP 302, 0 bytes — bot redirect this run; watch values carried at last-verified values (plug $9.41, SP3485 $1.88, ESP32-C3 $3.70, puck $5.41, MAX485 $1.22, probe $9.54).
+
+LANDSCAPE: no new qualifiers anywhere. Seen-list 5887 → 5892. Raw: hidden_files/fb-20261204-1454/. Next ERV rotation: "Fantech ERV".
+
+---
+
 ## 2026-12-04 — 08:54 CST run — no new qualifiers
 
 FB (18 legs, ERV rotation = "energy recovery ventilator" → 14 results): 147 results total, 7 net-new IDs, NONE qualifying — 2 details-verified, rest unambiguous keyword noise: smoke leg = Kidde Smoke & Carbon Monoxide Alarm – New in Package $20 Shorewood IL (fb:4537183096553255, details verified: Kidde Worry-Free sealed 10-year battery combo, ~8 years battery left per seller — NO Z-Wave/Zigbee radio, NO manufacture/expiry date — fails the smoke/CO hunt); smoke2 leg = X-Sense SC01 Smoke/CO Detector 5-Pack $120 Montgomery IL (fb:1143932791554645, details verified: standalone 10-year sealed battery, NO radio stated, $120 far over the age-weighted cap — fails). Noise: 1972 Arctic Cat Kitty Cat snowmobile $1,400 Oswego IL; Aprilaire radon fan $90 Mt Prospect IL; standing fans 2-pack $30 Arlington Heights IL; 3/4" thermal immersion probes $20 North Aurora IL (not Zigbee DS18B20, over $10 cap). The new lux-leg hit Samsung SmartThings Hub $38 Chicago IL (fb:2014108396635164) is NOT a steal — above the known $30 Orland Park V3 passive and not ~half of typical used value. 4 genuine zero-result legs (mmwave, plugs, puck, snzb06p). Rest already-seen: known CatGenie A.I. lots, DeKalb ESP32-C3 boards-only, booster fans / plain registers, WiFi pucks, First Alert plain lots, known zone boards incl. the $200 St John TrueZONE kit, known $10 South Holland valve (DN20 3/4"), Zooz ZEN16 $40 Cudahy WI (not ZEN17), Panasonic BalancedHome 210-Elite ERV $800 Aurora IL (over $500 new cap), Lifebreath HRV $500 West Chicago IL (over $300 used cap), known large/commercial dampers.
