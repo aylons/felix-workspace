@@ -1,3 +1,17 @@
+# Geofences
+
+Snapshot: Context gathered: 2026-12-04T00:59:45Z (UTC)
+User local time: 2026-12-03T18:59:45-06:00 (America/Chicago)
+Previous successful research checkpoint: 2026-12-03T17:59:41.715493Z (UTC)
+
+Place notes and tours language: en-US
+
+## Phones
+- Pixel 11 Pro (android): can watch places: background location is allowed
+- Pixel Watch 3 (android): cannot watch places
+- Pixel Watch 5 (android): cannot watch places
+
+
 Stored geofence records; the phone's current inventory may have changed.
 
 ## Active geofences
@@ -22,6 +36,8 @@ Stored geofence records; the phone's current inventory may have changed.
 - Undo: `device.invoke({"command":"geofence.remove","device":"9da8f963ec573349","params_json":{"id":"a2a44042-f886-4d68-a4d4-d9ef80d678c3"}})`
 - Prepared audio: not requested
 
+## Recently removed background setups
+
 ### Lincoln Park Zoo — ZooLights
 - Registry ID: d2ccb557-1713-4723-910f-42ee5cfa2249
 - Phone: 9da8f963ec573349
@@ -33,16 +49,14 @@ Stored geofence records; the phone's current inventory may have changed.
 - Expires: 2026-12-14T21:03:52.116541Z
 - Purpose: ZooLights entry was 16:30 but is flexible — last entry 20:00, zoo to 21:00, so no rush after Leo's 17:00 pickup. Bitter cold tonight (feels like ~1°F on the phone's weather alert): Leo in full warm layers, hat and mittens. One QR covers all three.
 - Outing: Lincoln Park Zoo, Chicago
-- Created: 2026-11-30T21:04:54.185643Z; updated: 2026-11-30T21:04:54.185643Z
+- Created: 2026-11-30T21:04:54.185643Z; updated: 2026-12-03T12:56:53.925132Z
 - Originating run: proactive_notification:phase-498908-o3579:compose
-- Last recorded crossing: not recorded
+- Last recorded crossing: 2026-12-03T12:56:53.925132Z
 - Kind: notify
 - Plan key: zoolights-2026-11-30; place key: lincoln-park-zoo
 - Original sources: [{"quote":"Gustavo's family got 3 free ZooLights tickets for Monday, Nov 30, 2026, with 4:30 p.m. entry, $0 total","reference":"source:218","source":{"briefing_id":null,"candidate_id":"c:110788599503eb498c4f072981df00a9","candidate_key":"110788599503eb498c4f072981df00a9","created_at":"2026-11-23T18:05:51Z","evidence":{"handles":["claim:110788599503eb498c4f072981df00a9"],"quote":"**3 free tickets**, $0 total","valid_until":"2026-11-30T23:59:59Z"},"expires_at":null,"goal_id":null,"grounds":["memory: \"Gustavo's family got 3 free ZooLights tickets for Monday, Nov 30, 2026, with 4:30 p.m. entry, $0 total, order YDK-TS2-BTCN, confirmation sent to lpz@aylons.com;…\"","the user said \"**3 free tickets**, $0 total\""],"kind":"heads_up","lane":"commitment","message":"Heads up: Gustavo's family got 3 free ZooLights tickets for Monday, Nov 30, 2026, with 4:30 p.m. entry, $0 total, order YDK-TS2-BTCN, confirmation sent to lpz@aylons.com; the Dec 7 and Dec 14 free-Monday releases remain upcoming on Nov 30 and Dec 7 at 11 a.m","notes":["memory claim (medium salience, user speaker)","quote: **3 free tickets**, $0 total"],"presentation":null,"source":"system","source_label":null,"suggestion_id":null,"title":"Gustavo's family got 3 free ZooLights tickets for Monday, Nov 30, 2026, with 4:30 p.m. entry, $0 total, order YDK-TS2-BT…","urgency":"regular"}},{"quote":"Feels like 1° in Chicago — device notification 2026-11-30T20:55:47Z","reference":"source:210","source":{"content_hints":["notification"],"index":"9da8f963ec573349 · Google · notifications · 2026-11-30T20:55:47Z (UTC)","markdown":"Device: 9da8f963ec573349\nSource: notifications\nReceived: 2026-11-30T20:55:45.964+00:00\nSource time: 2026-11-30T20:55:47Z (UTC)\nApp: Google\nPackage: com.google.android.googlequicksearchbox\nNotification: 0|com.google.android.googlequicksearchbox|0|-1885129551::a:snotification:[0x394,wx.f,NOTIFICATION]|10210\nBody: 4° · Partly sunny · See full forecast\n","reference":{"event_id":"820079bc-44a9-46f5-81bc-79da78730bb7","kind":"context_event"},"section":"Device notifications","source_domains":["device_sync"],"standing_context":false,"subsection":"","title":"Feels like 1° in Chicago"}},{"quote":"3 free ZooLights tickets for Monday, Nov 30, 2026, with 4:30 p.m. entry","reference":"source:218","source":{"briefing_id":null,"candidate_id":"c:110788599503eb498c4f072981df00a9","candidate_key":"110788599503eb498c4f072981df00a9","created_at":"2026-11-23T18:05:51Z","evidence":{"handles":["claim:110788599503eb498c4f072981df00a9"],"quote":"**3 free tickets**, $0 total","valid_until":"2026-11-30T23:59:59Z"},"expires_at":null,"goal_id":null,"grounds":["memory: \"Gustavo's family got 3 free ZooLights tickets for Monday, Nov 30, 2026, with 4:30 p.m. entry, $0 total, order YDK-TS2-BTCN, confirmation sent to lpz@aylons.com;…\"","the user said \"**3 free tickets**, $0 total\""],"kind":"heads_up","lane":"commitment","message":"Heads up: Gustavo's family got 3 free ZooLights tickets for Monday, Nov 30, 2026, with 4:30 p.m. entry, $0 total, order YDK-TS2-BTCN, confirmation sent to lpz@aylons.com; the Dec 7 and Dec 14 free-Monday releases remain upcoming on Nov 30 and Dec 7 at 11 a.m","notes":["memory claim (medium salience, user speaker)","quote: **3 free tickets**, $0 total"],"presentation":null,"source":"system","source_label":null,"suggestion_id":null,"title":"Gustavo's family got 3 free ZooLights tickets for Monday, Nov 30, 2026, with 4:30 p.m. entry, $0 total, order YDK-TS2-BT…","urgency":"regular"}},{"quote":"Feels like 1° in Chicago","reference":"source:210","source":{"content_hints":["notification"],"index":"9da8f963ec573349 · Google · notifications · 2026-11-30T20:55:47Z (UTC)","markdown":"Device: 9da8f963ec573349\nSource: notifications\nReceived: 2026-11-30T20:55:45.964+00:00\nSource time: 2026-11-30T20:55:47Z (UTC)\nApp: Google\nPackage: com.google.android.googlequicksearchbox\nNotification: 0|com.google.android.googlequicksearchbox|0|-1885129551::a:snotification:[0x394,wx.f,NOTIFICATION]|10210\nBody: 4° · Partly sunny · See full forecast\n","reference":{"event_id":"820079bc-44a9-46f5-81bc-79da78730bb7","kind":"context_event"},"section":"Device notifications","source_domains":["device_sync"],"standing_context":false,"subsection":"","title":"Feels like 1° in Chicago"}}]
-- Undo: `device.invoke({"command":"geofence.remove","device":"9da8f963ec573349","params_json":{"id":"10901d35-d427-408a-82bd-1c320e8dcc6c"}})`
+- Removal reason: one-time region fired
 - Prepared audio: not requested
-
-## Recently removed background setups
 
 ### Jewel-Osco — rib roast pickup #199299761
 - Registry ID: 9909c480-976e-449c-a8c1-9e13151b2697
@@ -334,3 +348,8 @@ Stored geofence records; the phone's current inventory may have changed.
 - Original sources: [{"quote":"Sun, Nov 8, 2026 02:00 PM CST — Adult 2 at $0.00 each, Child 1 at $0.00 each — General Admission Chicago Resident + Children's Garden","reference":"Garfield Park Conservatory order email, Message ID <e1gxHkjXSX6ZZ8afKw1sEw@geopod-ismtpd-26>, order #101057632"},{"quote":"Arrival Time: You signed up for a specific timeslot, but feel free to arrive up to 60 minutes past the start time. Aim to arrive no more than 15 minutes before your reserved time.","reference":"Garfield Park Conservatory order email, Message ID <e1gxHkjXSX6ZZ8afKw1sEw@geopod-ismtpd-26>, order #101057632"},{"quote":"Entrance: Please note, the lobby is under construction so please follow signs to the temporary entrance.","reference":"Garfield Park Conservatory order email, Message ID <e1gxHkjXSX6ZZ8afKw1sEw@geopod-ismtpd-26>, order #101057632"}]
 - Removal reason: one-time region fired
 - Prepared audio: not requested
+
+
+## Proposed places (not installed)
+
+None proposed.

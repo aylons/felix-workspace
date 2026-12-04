@@ -1,14 +1,14 @@
 ## [source:8] Second-floor return-air hub with return-side dampers
 
-active · Updated: 2026-12-02T14:22:54Z · Changed since checkpoint: false · Item details: `user_goal.get({"goal_id":"goal_1068409c398e"})`
+active · Updated: 2026-12-03T15:04:41Z · Changed since checkpoint: false · Item details: `user_goal.get({"goal_id":"goal_1068409c398e"})`
 
 - **Changed since checkpoint:** false
 - **Description:** Evaluate Gustavo's idea of fixing the house's missing return air by adding ceiling return vents in the second-floor rooms, tied to a central hub at the core of the second floor, with motorized dampers on the return lines instead of the supply lines. The house has a single return (hall next to the pantry), so closed rooms pressurize and their supply flow chokes; return-side control attacks that root cause without cutting into the drywall soffit that hides the supply branches. Buildable in phases, starting with a passive second-floor loop, with an ERV connection possible later.
 - **Goal id:** goal_1068409c398e
 - **Momentum status:** on_track
 - **Status:** active
-- **Summary:** Dec 1 Munster meet fell through; reschedule aimed at Dec 3–4 in St. John.
-- **Updated at:** 2026-12-02T14:22:54Z (UTC)
+- **Summary:** Munster meet fell through; the 7 AM St. John meet on Dec 3 or 4 still awaits Bob's pick.
+- **Updated at:** 2026-12-03T15:04:41Z (UTC)
 
 ## [source:44] Job-search screening service for Hiển Anh
 
@@ -24,29 +24,29 @@ active · Updated: 2026-11-11T05:25:14Z · Changed since checkpoint: false · It
 
 ## [source:67] Daily news digest — Reddit and neighborhood Facebook
 
-active · Updated: 2026-12-02T20:57:01Z · Changed since checkpoint: true · Item details: `user_goal.get({"goal_id":"goal_59f7b8f99499"})`
+active · Updated: 2026-12-03T12:36:52Z · Changed since checkpoint: false · Item details: `user_goal.get({"goal_id":"goal_59f7b8f99499"})`
 
-- **Changed since checkpoint:** true
+- **Changed since checkpoint:** false
 - **Description:** A daily morning digest replaces Gustavo's compulsive Reddit and Facebook checking: Félix reads his subreddits and the Uptown-area neighborhood discussion groups, and surfaces only what's worth his attention — local news that affects him, family-fit events, and the best of his interest areas including engineering and AI. A credible "nothing worth your time today" is a success, not a failure. Gustavo's own words for why: the digest removes his excuses to open Reddit, and with Félix filtering he can widen the intake while keeping the signal-to-noise ratio good.
 - **Goal id:** goal_59f7b8f99499
 - **Momentum status:** on_track
 - **Status:** active
-- **Summary:** Dec 2 digest covered the Antigravity ToS rewrite, Home Assistant Marketplace shift, and Bears stadium agreement; the next digest lands Dec 3.
-- **Updated at:** 2026-12-02T20:57:01Z (UTC)
+- **Summary:** Dec 3 digest covered street-sweeping extension, the Han Bat break-in, two family events, and the best engineering/AI posts.
+- **Updated at:** 2026-12-03T12:36:52Z (UTC)
 
-## [source:106] Complete French Monsieur Madame book collection
+## [source:107] Complete French Monsieur Madame book collection
 
-active · Updated: 2026-12-02T14:22:54Z · Changed since checkpoint: false · Item details: `user_goal.get({"goal_id":"goal_95f05e283bd9"})`
+active · Updated: 2026-12-03T15:04:41Z · Changed since checkpoint: false · Item details: `user_goal.get({"goal_id":"goal_95f05e283bd9"})`
 
 - **Changed since checkpoint:** false
 - **Description:** Buy the whole French-language "Monsieur Madame" collection (Roger Hargreaves / Hachette Jeunesse) for Leo, cheapest delivered wins. Keep a running catalog of owned vs. needed titles and keep hunting lots and singles, optimizing for the cheapest combination that completes the set — overlap between lots is expected, so duplicates get resold.
 - **Goal id:** goal_95f05e283bd9
 - **Momentum status:** on_track
 - **Status:** active
-- **Summary:** The 41-book lot is 28 days past its November 4 due date and still not confirmed in; hunt stays paused.
-- **Updated at:** 2026-12-02T14:22:54Z (UTC)
+- **Summary:** The 41-book lot is 29 days past its November 4 due date and still not confirmed in; hunt stays paused.
+- **Updated at:** 2026-12-03T15:04:41Z (UTC)
 
-## [source:144] SFF edge router + NIC deal hunt
+## [source:146] SFF edge router + NIC deal hunt
 
 active · Updated: 2026-11-11T21:56:37Z · Changed since checkpoint: false · Item details: `user_goal.get({"goal_id":"goal_c28838f509a8"})`
 

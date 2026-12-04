@@ -2,42 +2,6 @@
 
 Only the updates this proactive pipeline delivered in the last 7 days. Muse's ordinary chat replies, including results a task reported back in the conversation, are not listed here, so a message missing from this list may still have reached the user: check the conversation and search Past conversations with `muse.memory_search` before treating something as undelivered.
 
-## 2026-11-26T12:59:45.430Z
-
-message_id: `assistant-msg-3a9980aa-66f2-5a57-2448-cb011adcbe26`
-
-One mismatch on the Jewel roasts: your plan was to take only yesterday's new order and leave the Nov 24 order unclaimed, but Jewel's receipts show **both** orders closed as "picked up at 10:50 AM" — #199509137 ($57.08) and #199299761 ($39.23), same minute. The receipts only prove Jewel's system closed them, not what actually left the store — your count is what counts. Which was it?
-
-[[hatch_widget:widget-be5e357a-9905-4de0-ab36-fb8d6d98fde5]]
-
-Also, behind the scenes: I've set a reminder for Mon Nov 30, 09:30 to check the Temu Dorothy + wrench return ahead of its 13:44 Happy Returns deadline that day.
-
-## 2026-11-26T14:42:03.036Z
-
-message_id: `assistant-msg-dea6dde8-5045-b3fa-cb39-07db234ef947`
-
-Correction to this morning's card: **don't make the Menards trip.** The reminder email said "pick up today or it goes back to the sales floor," and my card repeated that — but Menards is closed all day today for Thanksgiving, chain-wide. The trip would be wasted.
-
-The fallback: Menards reopens Friday at 06:00. If you're passing Clybourn Friday or Saturday, try the pickup then, quoting **CLYB30394667** at the desk — no guarantee they'll still honor it past today's wording, but worth the attempt since you're nearby anyway. And the stakes are low either way: it's a $6.99 J-channel for the paused mudroom, re-orderable if it does get restocked.
-
-That frees up your morning — the rest of today stands as planned (bird out 11:45, in around 12:15–12:30), and the organizing block stays off, as you set.
-
-If you want, I can have Brett call Clybourn Friday morning to ask them to hold it one extra day, since the deadline fell on their own closure day.
-
-[[hatch_widget:widget-dcf81346-ff38-417d-a0e2-5bbe1c0f127a]]
-
-## 2026-11-27T00:55:08.028Z
-
-message_id: `assistant-msg-a37d86aa-5c82-4fb5-a320-ffd381d90ff0`
-
-Two Marketplace replies from last night are still waiting on you — one matters tonight:
-
-**Bob Wernersbach (TrueZONE kit, $200):** he messaged Wednesday evening, "I'm available Friday if that works for you." Friday is tomorrow, Nov 27, and you're off. The standing terms were $200 cash, Munster police station, ~4:30 PM — he cancelled the Nov 17 meet and never set a new time, so this is his proposal to revive it. My recommendation: accept as-is; the terms were already agreed and you're free. If you tap accept, I'll send: "Friday 4:30 PM at the Munster police station works — $200 cash. See you there."
-
-**Khawar (black Pixel Watch 3):** his $70 cash offer is well under your $95 floor — the first watch went for $95 on Tuesday and you declined $93.50 on Mercari for this one. You already replied "Lol" last night, so he's not exactly hanging; if you want, I'll send a firm counter: "Thanks for the offer — $70 is too low for this one. I can do $95 cash, pickup near Argyle & Kenmore." Just say the word.
-
-[[hatch_widget:widget-b142a3b4-f102-4042-9968-c4dc3e7de144]]
-
 ## 2026-11-27T13:01:16.246Z
 
 message_id: `assistant-msg-8b610dfd-bded-6fc1-2660-7d617ecbd504`
@@ -234,3 +198,29 @@ One money item worth a decision while it's fresh: ProjectionLab Premium renewed 
 My recommendation: turn off auto-renew now. You keep the full paid year of access through Nov 30, 2027, and if the finance work turns you into a real user, re-subscribing is one click. Say the word and I'll switch it off and confirm the access-until date on screen.
 
 [[hatch_widget:widget-9a4af77d-9f9c-4a4f-abc3-ed5059cd0f1e]]
+
+## 2026-12-03T01:10:17.004Z
+
+message_id: `assistant-msg-22f056c1-846d-4886-3bc2-a80508efd761`
+
+Quick heads-up on something that landed in your inbox a few minutes ago and is worth a look tonight rather than in the morning, since it may close a loop you opened earlier today.
+
+A new MyChart message from Duly arrived at 15:39 — right after your call with them. The notification email doesn't show the contents, so I can't confirm it's Dr. Mertdogan's reply about updating referral #27601119 to name Kathleen Griffin, but the timing points that way. When you get a moment, open MyChart and tell me what it says: if it names her, tomorrow's first move is calling Duly scheduling about the Monday, January 4 slot; if it doesn't, the gate is still Mertdogan acting on the referral.
+
+## 2026-12-03T14:25:08.290Z
+
+message_id: `assistant-msg-71f5448c-ed7a-465c-74ba-6f76ddfc44a5`
+
+One thing from this morning's mail worth a second look: the Lycée Open House this **Sunday, Dec 6, 10:00–1:00** (1929 W. Wilson Ave). You were already there in October, so a second visit isn't about the tour — it's that Leo's Jr-K application is still blocked on the missing Finalsite password, with the application and $155 fee due Dec 31. Admissions in person is the fastest way to get that reset sorted and confirm 2027-28 placement and costs face to face.
+
+Registration is required — say the word and I'll register the family using the link from their email.
+
+[[hatch_widget:widget-5a5884d1-4dc1-43e9-a888-d94e5ec1e9c6]]
+
+## 2026-12-03T16:12:58.610Z
+
+message_id: `assistant-msg-196d3b65-cd03-9867-510a-ec8c2fb0b671`
+
+For today's GTD session — the Temu question from Dec 1 is settled: that USPS package delivered in Addison was **Hiển Anh's return** (her Label Broker code, dropped at the Uptown post office Nov 25), not your scat-mat return. That return is complete.
+
+Your D03 (the two scat mats, $29.06) is still open and still at home — it was never dropped. Tomorrow, Fri Dec 4 at 13:01, is only the filed request's auto-close; the purchase's actual return window runs to Dec 30. So the session decision is just: confirm D03 in the app tomorrow to keep the request alive, or let it lapse and file one combined mats + cat-stairs return before Dec 30 once the stairs test is possible. No drop-off trip is needed tomorrow either way — the only Temu return ready to drop is Hiển Anh's pan/pot set (UPS, 5315 N Clark).
