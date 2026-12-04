@@ -22,7 +22,7 @@ summary: "Gustavo's wife; her free 2027 Spark Centennial Wheel ticket is order 8
 - Sensitive to SLS (sodium lauryl sulfate) — Gustavo, 2026-11-29: "my wife is sensitive to sls". For bath/skin products pick no-SLS/SLES, glucoside-based formulas; avoid "sodium coco-sulfate" too.
 - Bubble bath sensitivity (2026-11-30): Gustavo said she mentioned she felt sensitive to the current bubble bath, and that it does not matter if it is SLS or not — he wants something she may feel more comfortable with.
 - Very light sleep — Gustavo, 2026-11-30: "My wife has very light sleep".
-- 2026-12-03 06:41: the patio door opened for about 2 minutes while she was sleeping; the SimpliSafe has been disarmed since Nov 26, so no siren sounded — the base station's chime (volume high) plus the voice announcement ("Patio door") woke her; the sensors do not record who opened it (message:assistant-msg-2f6d8b35-dea9-d312-48ab-8fb0a422eb1d).
+- 2026-12-03 06:41: the patio door opened for about 2 minutes while she was sleeping; the SimpliSafe has been disarmed since Nov 26, so no siren sounded — the base station's chime (volume high) plus the voice announcement ("Patio door") woke her; the sensors do not record who opened it.
 - Chewy is her domain — hands off entirely (2026-10-23); she runs the cat-supply account and its autoship cancel/reopen discount strategy. Cake/cookie tools are also her domain (2026-11-03).
 - She doesn't want to hear about home automation; HA purchases route through Gustavo's accounts, nothing on hers (2026-10-28).
 - She gave Gustavo a Breville Barista Express as his birthday gift this year (2026-10-27).
@@ -42,7 +42,7 @@ summary: "Gustavo's wife; her free 2027 Spark Centennial Wheel ticket is order 8
 - Amazon class action: her attested list totalled $454.96 across 17 items; her amendment stood at $1,314.50 on 2026-11-30; final paper filing $1,640.66 as of 2026-12-01, portal $279.88.
 - Her MacBook Pro (2026-11-30): LAN 192.168.68.128; tailnet 100.94.253.0; Remote Login never confirmed on, short username unknown.
 - White robot vacuum (2026-12-01): Gustavo said she "is still looking for a nice white one", with "the required characteristics, like camera and mop extend and hit water".
-- 2026-12-04: Navy Pier Pier Passport — free Spark tier Centennial Wheel ticket signed up for her, $0, order 89602987, Booking ID HBBhnvypr-bdc25f0575a2d642566, confirmation to navypier-ha@aylons.com; single-use, valid Jan 1–Dec 31, 2027 (message:assistant-msg-e6b5ac9b-d5e9-48a0-aba7-18a1e8fc2fd6). Gustavo also saved navypier@aylons.com as his own Navy Pier alias, with navypier-ha@ and navypier-leo@ for her and Leo (message:assistant-msg-9d504040-eac4-516c-b5e9-4120a8b7ae59).
+- 2026-12-04: Navy Pier Pier Passport — free Spark tier Centennial Wheel ticket signed up for her, $0, order 89602987, confirmation to navypier-ha@aylons.com; single-use, valid Jan 1–Dec 31, 2027. Gustavo also saved navypier@aylons.com as his own Navy Pier alias, with navypier-ha@ and navypier-leo@ for her and Leo.
 
 ## History
 - 2026-10-14: upset about the housework backlog → low-visibility fortnight began.

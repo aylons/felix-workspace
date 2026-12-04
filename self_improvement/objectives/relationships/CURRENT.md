@@ -1,7 +1,7 @@
 ---
 objective_id: relationships
-run_id: sirun_326ee3adf1ef49d28595032a02774e9f
-created_at: 2026-12-04T17:08:14.806807381+00:00
+run_id: sirun_b9729f85f0d64ee3bb073d65cd4ce33e
+created_at: 2026-12-04T18:17:36.031232299+00:00
 card_id: relationships
 worker_outcome: insufficient
 ---
