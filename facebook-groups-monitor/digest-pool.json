@@ -377,5 +377,43 @@
   "why": [
    "high engagement (4 reacts, 7 comments)"
   ]
+ },
+ {
+  "post_id": "3030600053966347",
+  "group": "Brookfield, IL Free Swap",
+  "url": "https://facebook.com/groups/454632648229780/permalink/3030600053966347/",
+  "posted": "2026-12-03 20:08",
+  "age": "45 min ago",
+  "price": 0,
+  "is_free": true,
+  "category": null,
+  "category_score": 0.0,
+  "matched_terms": [],
+  "engagement": 20,
+  "snippet": "Gonna post because I guess not everyone realizes.   1. If you block a mod or admin we can still see you. Blocking a mod ",
+  "tier": "popular",
+  "why": [
+   "high engagement (17 reacts, 3 comments)"
+  ]
+ },
+ {
+  "post_id": "29356721624022692",
+  "group": "Buy, Sell, Trade in Montgomery, Oswego, Yorkville and surrounding areas",
+  "url": "https://facebook.com/groups/681783835276520/permalink/29356721624022692/?sale_post_id=29356721624022692",
+  "posted": "2026-12-03 20:26",
+  "age": "28 min ago",
+  "price": 180,
+  "is_free": false,
+  "category": "tools",
+  "category_score": 1.0,
+  "matched_terms": [
+   "multimeter"
+  ],
+  "engagement": 0,
+  "snippet": "Duracell Ultra Group 48/H6 Battery $180 - 60586  Selling a like-new Duracell Ultra Gold Automotive Battery (Part # SLI48",
+  "tier": "uncertain",
+  "why": [
+   "weak/ambiguous category match"
+  ]
  }
 ]
