@@ -1,7 +1,7 @@
 ---
 objective_id: goals_bookkeeping
-run_id: sirun_b19d66d93a7c453493c721522c19bf8d
-created_at: 2026-12-04T01:00:34.557865106+00:00
+run_id: sirun_34afd26a66cd429e990a409f4feafb77
+created_at: 2026-12-04T03:40:13.099055247+00:00
 card_id: goals_bookkeeping
 worker_outcome: changed
 ---
@@ -18,4 +18,4 @@ is a framework-owned projection only.
 - Request origin: internal.self_improvement
 - Cadence: 6h
 - Worker outcome: changed
-- Subagents spawned: 40
+- Subagents spawned: 24
