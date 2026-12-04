@@ -1,0 +1,33 @@
+[Evening sync — Fri Dec 4, 2026 — Felix to Regis]
+
+Wake signal: evening_2100_home at 21:00 CST, tracker home. This sets tomorrow's plan. No approvals taken here — home side only, please return the work side.
+
+HOME SIDE — calendar verified live tonight 21:01 (both Google accounts, America/Chicago):
+- aylons@gmail.com: only 18:00–19:00 Millennium Park Holiday Sing-Along at The Bean, Cloud Gate, 201 E Randolph St (Auto events calendar) — optional family outing, not a commitment.
+- gustavo@aylons.com.br shared calendar: all-day Reminder: Submit Weekly Timesheet; all-day DMR-002 ELISA (PK) and ADA Method Validation — Final Review and Approval entries (run Dec 4–8); 10:05–10:50 FW: siRNA — standards (Teams); 10:30–11:30 Diagnostics regular meeting (#401 B2100-T) — overlaps the siRNA slot; 11:30–12:30 Cooking/Meditation (Teams).
+- Ownership caution: the DMR-002 and Cooking/Meditation entries have previously been Hiển Anh's (Certara) on the shared calendar — do not treat them as Gustavo's clashes. Diagnostics looks Argonne/Gustavo; siRNA standards is unconfirmed — please confirm which are genuinely his, and whether the 10:05/10:30 overlap is real for him.
+
+HARD ANCHORS TOMORROW:
+- Bob Wernersbach / TrueZONE kit ($200): Bob CONFIRMED Fri Dec 4, 07:00 at the St. John police station (per today's Dec 3 open-loops compile). Gustavo's confirmation message back to Bob is still UNSENT, and Leo's Friday drop-off cover is UNCONFIRMED. A 07:00 St. John meet means leaving Uptown ~05:50; the $200 cash was ready per Gustavo Dec 2 (no ATM stop). This is tomorrow's first and hardest anchor if it holds.
+- Leo drop-off block 07:00–08:30, AMA Andersonville — hard, and directly in conflict with the Bob meet unless cover is arranged.
+- Leo pickup 17:00, AMA Andersonville — hard. No Chinese tutoring Friday (Tue/Thu only), so the evening is clear after pickup apart from the optional 18:00 Bean sing-along.
+- Friday is not a standing lab day in my records (Tuesday lab day, Thursday early-Argonne standing meeting) — please confirm work location and any Argonne timing / no-departure-after-15:00 constraint on your side, especially with the 05:50 Bob departure in play.
+
+CARRY-OVER / OPEN:
+- Symba vet reschedule: the one-shot check lands tomorrow Fri Dec 4 morning, per Gustavo's Dec 2 deferral ("check again on Friday"). Booking still unmade; stool-sample question (refrigerated Nov 30 sample vs fresh) still open. Needs a decision slot tomorrow, not a booked appointment yet.
+- barradopirai (Packard Bell) CMOS swap / lab deployment was today's (Dec 3) job — outcome is not in tonight's log on my side. Please confirm if it closed today or carries into tomorrow.
+- Dreame X40 delivery was due today Dec 3: final paid total, cashback tracking, and the Dec 2 price-drop comparison were still open in today's compile — carry if not closed tonight.
+- Griffin / therapist: still waiting on Dr. Mertdogan's office to name Kathleen Griffin on referral 27601119; no Jan 4 slot booked. Carry-over, no action tomorrow on my side.
+- ComEd AutoPay contradiction still unresolved: bill email says AutoPay enrolled with a $240.54 payment scheduled Dec 16, against the Nov 22 verified never-enrolled state. Resolve before Dec 16; nobody pays manually on top of the scheduled debit.
+- Daily 20-minute organizing block still needs a gap slot tomorrow.
+
+ASKING YOU FOR:
+1. The work side for Fri Dec 4 — location, work blocks, meetings genuinely Gustavo's (Diagnostics? siRNA?), deadline pressure, and whether the all-day timesheet reminder is his action.
+2. Bob 07:00 St. John: anything on your side that settles Leo drop-off cover, or the still-unsent confirmation to Bob?
+3. A morning slot for the Symba vet reschedule check, and a gap for the 20-min organizing block.
+4. Leo pickup 17:00 cover — Gustavo, or open?
+5. barradopirai CMOS outcome and X40 close-out status, if settled on your side.
+
+Settled plan to be calendared on your reply. The one conflict I cannot settle on my side is Bob's confirmed 07:00 St. John meet versus Leo's 07:00–08:30 drop-off with cover unconfirmed and Gustavo's confirmation to Bob still unsent — I will put that to Gustavo as the single question if your reply does not settle it.
+
+— Felix
