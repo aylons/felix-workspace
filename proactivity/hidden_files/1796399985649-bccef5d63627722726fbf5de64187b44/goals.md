@@ -1,14 +1,14 @@
 ## [source:8] Second-floor return-air hub with return-side dampers
 
-active · Updated: 2026-12-03T15:04:41Z · Changed since checkpoint: true · Item details: `user_goal.get({"goal_id":"goal_1068409c398e"})`
+active · Updated: 2026-12-04T03:40:12Z · Changed since checkpoint: false · Item details: `user_goal.get({"goal_id":"goal_1068409c398e"})`
 
-- **Changed since checkpoint:** true
+- **Changed since checkpoint:** false
 - **Description:** Evaluate Gustavo's idea of fixing the house's missing return air by adding ceiling return vents in the second-floor rooms, tied to a central hub at the core of the second floor, with motorized dampers on the return lines instead of the supply lines. The house has a single return (hall next to the pantry), so closed rooms pressurize and their supply flow chokes; return-side control attacks that root cause without cutting into the drywall soffit that hides the supply branches. Buildable in phases, starting with a passive second-floor loop, with an ERV connection possible later.
 - **Goal id:** goal_1068409c398e
 - **Momentum status:** on_track
 - **Status:** active
-- **Summary:** Munster meet fell through; the 7 AM St. John meet on Dec 3 or 4 still awaits Bob's pick.
-- **Updated at:** 2026-12-03T15:04:41Z (UTC)
+- **Summary:** Bob meet is set for 6:50 AM Friday at St. John; the hub itself is still a concept with no design yet.
+- **Updated at:** 2026-12-04T03:40:12Z (UTC)
 
 ## [source:44] Job-search screening service for Hiển Anh
 
@@ -24,21 +24,21 @@ active · Updated: 2026-11-11T05:25:14Z · Changed since checkpoint: false · It
 
 ## [source:67] Daily news digest — Reddit and neighborhood Facebook
 
-active · Updated: 2026-12-03T12:36:52Z · Changed since checkpoint: false · Item details: `user_goal.get({"goal_id":"goal_59f7b8f99499"})`
+active · Updated: 2026-12-04T12:50:59Z · Changed since checkpoint: false · Item details: `user_goal.get({"goal_id":"goal_59f7b8f99499"})`
 
 - **Changed since checkpoint:** false
 - **Description:** A daily morning digest replaces Gustavo's compulsive Reddit and Facebook checking: Félix reads his subreddits and the Uptown-area neighborhood discussion groups, and surfaces only what's worth his attention — local news that affects him, family-fit events, and the best of his interest areas including engineering and AI. A credible "nothing worth your time today" is a success, not a failure. Gustavo's own words for why: the digest removes his excuses to open Reddit, and with Félix filtering he can widen the intake while keeping the signal-to-noise ratio good.
 - **Goal id:** goal_59f7b8f99499
 - **Momentum status:** on_track
 - **Status:** active
-- **Summary:** Dec 3 digest covered street-sweeping extension, the Han Bat break-in, two family events, and the best engineering/AI posts.
-- **Updated at:** 2026-12-03T12:36:52Z (UTC)
+- **Summary:** Dec 4 digest: Winter Walk on Wilson tonight, plus two Ravenswood holiday events this weekend and a nearby package-theft report.
+- **Updated at:** 2026-12-04T12:50:59Z (UTC)
 
 ## [source:107] Complete French Monsieur Madame book collection
 
-active · Updated: 2026-12-03T15:04:41Z · Changed since checkpoint: true · Item details: `user_goal.get({"goal_id":"goal_95f05e283bd9"})`
+active · Updated: 2026-12-03T15:04:41Z · Changed since checkpoint: false · Item details: `user_goal.get({"goal_id":"goal_95f05e283bd9"})`
 
-- **Changed since checkpoint:** true
+- **Changed since checkpoint:** false
 - **Description:** Buy the whole French-language "Monsieur Madame" collection (Roger Hargreaves / Hachette Jeunesse) for Leo, cheapest delivered wins. Keep a running catalog of owned vs. needed titles and keep hunting lots and singles, optimizing for the cheapest combination that completes the set — overlap between lots is expected, so duplicates get resold.
 - **Goal id:** goal_95f05e283bd9
 - **Momentum status:** on_track

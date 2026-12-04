@@ -36,7 +36,7 @@ On November 18, 2026, Capital One Shopping terminated my account by email. The n
 
 On November 21, 2026, a Senior Manager denied the appeal, stating the account "will remain terminated" and that all rewards, "whether pending or earned," are forfeited. The denial quoted a Terms paragraph about referral fraud and duplicate accounts but did not state what I am alleged to have actually done, and did not address the company's own October 14 account review, the itemized rewards, or my November 17 explanation.
 
-I have also sent Capital One Shopping Holdings, LLC a signed Claim Notice under Section 31.9 of its Terms of Service (dated November 23, 2026; mailed November 25, 2026 by USPS Certified Mail, article 9589 0710 5270 3699 9197 42, delivered [INSERT DELIVERY DATE]). Capital One Shopping has forfeited rewards documented in its own confirmation emails while refusing either to provide an itemized balance as of termination or to state any factual basis for the termination. Please send all responses in writing, by email to gustavo@aylons.com or by mail to the address above, so I have a complete written record.
+I have also sent Capital One Shopping Holdings, LLC a signed Claim Notice under Section 31.9 of its Terms of Service (dated November 23, 2026; mailed November 25, 2026 by USPS Certified Mail, article 9589 0710 5270 3699 9197 42, delivered December 1, 2026). Capital One Shopping has forfeited rewards documented in its own confirmation emails while refusing either to provide an itemized balance as of termination or to state any factual basis for the termination. Please send all responses in writing, by email to gustavo@aylons.com or by mail to the address above, so I have a complete written record.
 
 ### "Fair resolution" — paste-ready
 
@@ -85,7 +85,7 @@ The same single 23-page packet PDF (Exhibits A–I, in the order listed in the C
 ---
 
 ## Notes for Gustavo
-- Both are free to file; neither is gated by the §31.9 30-day clock (arbitration is — earliest filing is delivery + 30 days). Claim Notice delivery was still pending at the Dec 1, 2026 check (last scan Coppell, TX, Nov 30); next check Dec 4. When the delivery scan lands, insert that date in the CFPB narrative's Claim Notice sentence (marked [INSERT DELIVERY DATE]) before filing.
+- Both are free to file; neither is gated by the §31.9 30-day clock (arbitration is — earliest filing is delivery + 30 days). Claim Notice DELIVERED December 1, 2026 (USPS scan, 11:07 AM, Plano, TX PO Box) — that date is now inserted in the CFPB narrative's Claim Notice sentence. The §31.9 clock runs from Dec 1; earliest arbitration filing is December 31, 2026. A follow-up is set for Dec 31 to decide on arbitration and/or filing the complaints (sequence: IL AG first, CFPB held).
 - PRE-FILING GATE — CLOSED Dec 1, 2026: the returns audit is complete (see Shared facts). One cancelled order found (the $0.53 eBay order, cancelled the same day) and disclosed in both complaint texts; the claimed total is now $127.03. The remaining pre-filing item is inserting the Claim Notice delivery date when the USPS scan lands.
 - FILING SEQUENCE (decided 2026-12-01): Illinois AG first; CFPB held in reserve. On the Hiển Anh precaution: Gustavo notes she redeems frequently — most recently Nov 30, 2026 — so no special cash-out step is needed before filing.
 - CFPB: expect the company to be asked to respond within ~15 days. AG: informal mediation track, slower.
