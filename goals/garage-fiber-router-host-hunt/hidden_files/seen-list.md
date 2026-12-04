@@ -33,3 +33,16 @@ CL-7969961913 | Craigslist Chicago | pc box (no model/CPU/RAM stated) | $10 Chic
 
 Queries rotated this run: FB "HP Z400/Z600", "Lenovo M91p/M92p tower", "OptiPlex 9010", "Elite 8300 CMT", "Precision T3500/T5500", "OptiPlex 7010 tower", generic/free tower ≤$25. Craigslist (live browser): free + computers sections, model searches — no qualifiers; closest were $35 OptiPlex listings in South Bend/Mishawaka (over gate + >60 mi). OfferUp/eBay web searches: no local candidates under gate (eBay 9010 was $89.99 SFF, California).
 Next rotation: HP Elite 8300 CMT direct, ThinkCentre M92p, Precision T5500, generic 2-PCI towers, Craigslist free section re-check.
+
+## 2026-12-04 run (price gate FREE or $25 or under)
+1324841689769604 | Facebook Marketplace | PowerSpec PC Case, empty ATX chassis + DVD + fans, no MB/CPU/RAM | $20 Wheaton | 2026-12-04 | REJECT — case only
+1544121484139266 | Facebook Marketplace | HP Slimline 260-A020, AMD A6-7310, 2GB, no HDD | $15 Lemont | 2026-12-04 | REJECT — slim form factor, AMD, slots unverified/no PCI
+1362785665944578 | Facebook Marketplace | All about computers (vague lot) | $1 Homewood | 2026-12-04 | REJECT — model/slots unverifiable
+28261995570054802 | Facebook Marketplace | ISO old Intel computers (wanted ad) | $1 Naperville | 2026-12-04 | REJECT — wanted ad, not a listing
+CL-7990614432 | Craigslist Chicago | Dell OptiPlex 9010, i3-3220, 8GB, 500GB | $125 Schererville | 2026-12-04 | REJECT — over $20 gate for 9010
+CL-7999032483 | Craigslist Chicago | Dell Precision T5500, Xeon E5620, 24GB, 2TB | $100 Naperville | 2026-12-04 | REJECT — over $25 gate
+CL-8010390537 | Craigslist Chicago | HP Pavilion 590-P0039, AMD A12-9800, no RAM/HDD, as-is | $55 Chicago Dunning | 2026-12-04 | REJECT — over gate, AMD, incomplete
+CL-7997655660 | Craigslist Chicago | HP DC7700 Ultra Slim, Dual Core 2.13GHz, 1GB (repost of earlier $5 Midway unit) | $5 Chicago Midway | 2026-12-04 | REJECT — USFF, pre-2nd-gen
+
+Queries rotated this run: FB "HP Elite 8300 CMT" (0 results), "ThinkCentre M92p/M91p tower" (0), "Precision T3500/T5500" (no towers — laptops/parts only), generic/free tower ≤$25 (all already-seen or rejects above). Craigslist (live browser): free + computers sections, all named models — no qualifiers; closest named models $100 T5500 Naperville and $125 9010 Schererville, both over gate. OfferUp/eBay web searches: no local candidates under gate.
+Next rotation: HP Z400/Z600 direct, OptiPlex 7010/9010 MT, Elite 8300 CMT re-check, generic 2-PCI towers.
