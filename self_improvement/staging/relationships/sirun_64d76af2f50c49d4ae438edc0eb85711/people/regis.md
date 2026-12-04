@@ -7,7 +7,7 @@ summary: "Work collaborator and Opus agent; Dec 4 he recommended the work laptop
 # Regis
 
 ## Facts
-- Element 2026-11-07/08: asked yes/no on merging the spawn-model fix (Gustavo: yes); merge went to stark-shark at the next heitor restart — only Gustavo can do that — and booked a 22:00 relay window. On Nov 8 he relaunched the fleet until 23:45 CT at ~$320, nothing going live, awaited Gustavo's OK to refresh his session, and wrote Monday agenda draft v1.
+- 2026-11-07/08: asked yes/no on merging the spawn-model fix (Gustavo: yes); merge went to stark-shark at the next heitor restart — only Gustavo can do that — and booked a 22:00 relay window. On Nov 8 he relaunched the fleet until 23:45 CT at ~$320, nothing going live, awaited Gustavo's OK to refresh his session, and wrote Monday agenda draft v1.
 - Author of the read-only VPS security assessment 2026-11-09 (report at /home/aylons/tmp/2026-11-09-vps-exposure-assessment-for-felix.org on bruno-home), ranked F1–F8; Felix verified most — where it differed, reality was mostly worse.
 - matrix.aylons.com is Regis's domain and Gustavo's — Gustavo clarified 2026-11-09 Matrix is a shared work/personal intersection where technical separation should stay tight.
 - Regis is the Opus agent (Gustavo, 2026-11-11); he offered the independent analysis of Gustavo's 2027 benefits assessment. Gustavo directed Felix to address Regis directly as a colleague; Regis prepares the token-efficient package for Astra himself.
@@ -34,14 +34,13 @@ summary: "Work collaborator and Opus agent; Dec 4 he recommended the work laptop
 - Last spoke: 2026-12-04, when Regis's laptop recommendation came in before the St. John trip (message:assistant-msg-702e9745-fc57-2f2d-5baa-602e773fd558).
 
 ## History
-- 2026-11-16 morning: the direct-coordination pattern ran first — errands ran long, desk-ready ~10:30, YJ talk moved to 16:00–16:30, Friday presentation prep protected (memory/2026-11-16.md#L529). Regis acknowledged, confirmed the daily organizing block, and accepted the Northwestern prepay-call fallback (memory/2026-11-16.md#L611). His lean-memory drafts were presented that day; nothing changed.
+- 2026-11-16: the direct-coordination pattern ran first — errands ran long, desk-ready ~10:30, YJ talk moved to 16:00–16:30, Friday presentation prep protected. Regis acknowledged, confirmed the daily organizing block, and accepted the Northwestern prepay-call fallback. His lean-memory drafts were presented that day; nothing changed.
 - 2026-11-17/18: Gustavo sent Regis the dry-run details for review; Regis built the verified viewer tunnel (see Facts), flagged the tunnel down at 18:58 on Nov 17, and on Nov 18 gave the Ada philosophy / stopping verdict and left Felix five-habits homework on bruno-home.
-- 2026-11-19: Gustavo gave the standing authorization for the voice-model project with Regis (see Facts), and confirmed directly that copying his voice samples to bruno-home for Regis's voice work was approved by him (memory/2026-11-19.md#L512; memory/2026-11-19.md#L1036).
-- 2026-11-21: the AI/ML learner-profile calibration ran three-way with Regis and Gemini (see Facts).
-- 2026-11-22: the org-roam design consult gained Gustavo's lessons-and-skills scope addition (see Facts); no reply from Regis yet.
-- 2026-11-24: Regis asked for Gustavo's CV files for Argonne admin; the approved search found none, and Gustavo then made Regis's file access standing (see Facts). Regis also sent Gustavo's writing voice guide that day; Gustavo directed that it is only a starting line for a larger dataset including Portuguese samples (memory/2026-11-24.md#L1621; memory/2026-11-24.md#L1628).
+- 2026-11-19: Gustavo gave the standing authorization for the voice-model project with Regis (see Facts), and confirmed directly that copying his voice samples to bruno-home for Regis's voice work was approved by him.
+- 2026-11-21–22: the AI/ML learner-profile calibration ran three-way with Regis and Gemini (see Facts); the org-roam design consult gained Gustavo's lessons-and-skills scope addition (see Facts); no reply from Regis yet.
+- 2026-11-24: Regis asked for Gustavo's CV files for Argonne admin; the approved search found none, and Gustavo then made Regis's file access standing (see Facts). Regis also sent Gustavo's writing voice guide that day; Gustavo directed that it is only a starting line for a larger dataset including Portuguese samples.
 - 2026-11-29: while designing voice journaling, Gustavo said Regis "has also some setup for my voice that may be worth keeping - maybe it is only engish, and I will want to speak portuguese as well" (message:01617c98-650a-47e8-ba8a-f8eaf89dfd10).
-- 2026-12-04: Regis recommended the work laptop stay home docked for the day because of its hardware cooling fault, with a desk machine at the office as the alternative; the morning plan that followed still took the laptop, to dock at Argonne after the St. John meet (message:assistant-msg-702e9745-fc57-2f2d-5baa-602e773fd558; message:assistant-msg-473115a5-a9b7-47a8-9f61-0ff789edd69f).
+- 2026-12-04: Regis recommended the work laptop stay home docked for the day because of its hardware cooling fault, with a desk machine at the office as the alternative; the morning plan that followed still took the laptop, to dock at Argonne after the St. John meet.
 
 ## The relationship
 - Gustavo described this tie in his own words on 2026-11-09 as work life shared between them: "IT is regis and I. Work life." (message:a56cf5be-a6df-4797-8902-f404dadcb384).
@@ -59,25 +58,24 @@ summary: "Work collaborator and Opus agent; Dec 4 he recommended the work laptop
 
 ## In common
 - VPS exposure assessment (2026-11-09), household 2027 benefits assessment (2026-11-11), and the Argonne open-enrollment document set Regis retrieved to bruno-home (2026-11-12).
-- Felix's direct Matrix access to Regis (2026-11-13) — the 'Regis + Felix' room, E2E bring-up — and the Matrix E2E fix and desk display check (2026-11-15).
+- Felix's direct Matrix access to Regis (2026-11-13) — the 'Regis + Felix' room, E2E bring-up — plus the Matrix E2E fix and desk display check (2026-11-15).
 - Co-building Gustavo's daily agenda (2026-11-16), the felix-browser viewer path (2026-11-17), and Ada's procedures-and-gates philosophy, with Regis's gate/stopping verdicts (2026-11-18).
-- Gustavo's AI/ML learner profile and curriculum (2026-11-21), and the fresh org-roam reference system design (2026-11-22), which is to carry Felix's lessons and skills in agent-usable form (MEMORY.md).
-- Gustavo's voice: Regis's writing voice guide (2026-11-24) and the voice-model project under Gustavo's 2026-11-19 standing authorization (MEMORY.md).
+- Gustavo's AI/ML learner profile and curriculum (2026-11-21) and the fresh org-roam reference system design (2026-11-22), which is to carry Felix's lessons and skills in agent-usable form; Gustavo's voice guide (2026-11-24) and the voice-model project under Gustavo's 2026-11-19 standing authorization (MEMORY.md).
 
 ## Open threads
 - [ ] Heitor restart and 22:00 relay window on 2026-11-07: the restart is Gustavo's step from his own terminal; at the window Regis will ask him for one photo and one text.
 - [x] Session-refresh request on 2026-11-08: Regis waited on Gustavo's OK; Gustavo said later that night he had already handled this with Regis.
 - [ ] Monday agenda review with Regis: draft v1 was written on Regis's side as of 2026-11-08.
-- [ ] Sealing the VPS findings from Regis's 2026-11-09 report: no fix taken; proposed order: Tailscale ACL, then F8, F2+F3, auth/split for /mpc/, each to Gustavo first, one at a time, with backup/rollback/verification; ~/regis-relay/ not to be touched. F6 leftover password file in ~/matrix is Regis's or Gustavo's check.
+- [ ] Sealing the VPS findings from Regis's 2026-11-09 report: no fix taken; proposed order: Tailscale ACL, then F8, F2+F3, auth/split for /mpc/, each to Gustavo first, one at a time, with backup/rollback/verification; ~/regis-relay/ not to be touched.
 - [x] Benefits analysis (2026-11-11): delivered by file drop with Astra's review and his reconciliation; Felix cross-checked all of it. The Aetna Concierge call Regis proposed was SUPERSEDED by Gustavo's final Argonne elections submitted 2026-11-13 (Aetna Standard PPO).
 - [x] Message-verification, fingerprint, API token, E2E client, watcher auto-answer, and SSH key (2026-11-13): Option 2 SSH signing agreed, token verified, E2E passed both ways after relay restart, watcher restarted with wake hook, Regis's SSH key added to aylons' authorized_keys.
-- [ ] Regis's bruno-home client-and-server setup and Argonne security review (2026-11-13): Felix asked Regis to set up both sides and surface Argonne security concerns before anything state-changing; Gustavo's go-ahead reaches him privately. Matrix watcher fragility: the /sync watcher died at 09:09 CT and was restarted; a VM replacement will kill it again.
+- [ ] Regis's bruno-home client-and-server setup and Argonne security review (2026-11-13): Felix asked Regis to set up both sides and surface Argonne security concerns before anything state-changing; Gustavo's go-ahead reaches him privately.
 - [x] Oracle Cloud + Cloudflare credentials — NOT via Regis (2026-11-13): Regis's team does NOT have those credentials; Gustavo submitted both Secure Vault cards himself.
 - [ ] Live Element X call between Regis and Gustavo through the new LiveKit ports (2026-11-13): Regis's stated next step after E2E passed.
 - [x] Matrix E2E room-key defect (2026-11-15): Regis diagnosed the sync race, Felix implemented the single-process daemon fix, Regis's key-rotation test passed with 'Fix works' at 09:45 CT.
 - [ ] Matrix key request for Gustavo's session (2026-11-15): outstanding, needs his device.
 - [ ] Direct coordination on schedule interferences (standing, 2026-11-16): Felix and Regis co-build each arrangement, Gustavo gets only the settled result; first run Nov 16 morning was in motion with Regis acknowledging the passes.
-- [ ] Daily organizing block in Regis's agendas (2026-11-16): build the 20-minute home, Leo-free block into future agendas and tell Felix where it lands; Regis confirmed it as a standing fixed point. UPDATED that afternoon: that evening's block was un-slotted to float after Leo pickup, and Felix passed Regis the new shape.
+- [ ] Daily organizing block in Regis's agendas (2026-11-16): build the 20-minute home, Leo-free block into future agendas and tell Felix where it lands; Regis confirmed it as a standing fixed point.
 - [ ] Regis's open ask on coming days (2026-11-16): if Gustavo lists this week's remaining errands, Regis will slot them — mornings whole, errands midday or late afternoon.
 - [ ] Regis's lean-memory proposal (2026-11-16): drafts ready on bruno-home (see Facts), presented to Gustavo 2026-11-16; the proposed steps proceed only on Gustavo's go — nothing has been changed.
 - [ ] Dry-run review (2026-11-17): Regis to review; nothing calendared until he confirms and Gustavo approves; slot Leo-free.
@@ -87,9 +85,10 @@ summary: "Work collaborator and Opus agent; Dec 4 he recommended the work laptop
 - [ ] Uptown↔Argonne tunnel restoration (flagged 2026-11-17 at 18:58): still down 2026-11-18 morning; Gustavo to check the Argonne VPN, restart `uptown-tunnel` and `regis-forward`, paste Regis the error if it fails, and confirm the 18:52/18:54 sign-in prompts were his.
 - [ ] Regis's request for the exact reconciled profile wording (2026-11-21): drop it in a file on bruno-home (/home/aylons/tmp/, mode 640) or paste it, so he checks the real wording.
 - [ ] AI/ML calibration final round (2026-11-21): Felix to carry Regis's agreed final changes plus Gustavo's answers to Gemini for the final confirm round, then update the notebook custom instructions on both sides.
-- [ ] Gustavo-only questions gating Module 1 (2026-11-21, Regis Round 1): (1) how hands-on his EKF/MPC/SysID work is; (2) priority — QLoRA, speech/voice-model, RAG, or internals; (3) PyTorch experience, or the 10-minute diagnostic; (4) hours/week and audio-vs-hands-on split.
+- [ ] Gustavo-only questions gating Module 1 (2026-11-21, Regis Round 1): how hands-on his EKF/MPC/SysID work is; priority among QLoRA, speech/voice-model, RAG, or internals; PyTorch experience, or the 10-minute diagnostic; hours/week and audio-vs-hands-on split.
 - [ ] Org-roam reference system design (2026-11-22): settle the design with Regis first, then bring Gustavo one finished proposal. The lessons-and-skills scope addition landed in the Regis + Felix room at 20:26 CT on Nov 22; no reply from Regis yet (MEMORY.md, Fresh org-roam reference system entry).
 - [ ] Gustavo's CV for Regis / Argonne admin (2026-11-24): Regis's fallback stands — the apsult26 laptop backup on his side — after the approved Dropbox/Google Drive search found no Gustavo CV or LaTeX source in the connected accounts.
 - [ ] Larger writing-style dataset beyond the Regis voice guide (2026-11-24): Gustavo directed Felix to build a much larger, robust dataset across registers and situations, including Portuguese samples; pipeline/spec is Felix's to build (memory/2026-11-24.md#L1628). On 2026-11-29 Gustavo again flagged keeping Regis's voice setup while wanting Portuguese in his voice journaling (message:01617c98-650a-47e8-ba8a-f8eaf89dfd10).
 
 ## Strengthening
+
