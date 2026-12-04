@@ -42,7 +42,7 @@ summary: "Gustavo's wife; the patio-door chime woke her at 06:41 on Dec 3 with t
 - Amazon class action: her attested list totalled $454.96 across 17 items; her amendment stood at $1,314.50 on 2026-11-30, with three portal retrocharges ($22.04 + $22.04 + $12.89) left out at Gustavo's direction; final paper filing $1,640.66 ($1,002.66 Part 1 + $638.00 supplement) as of 2026-12-01, portal $279.88.
 - Her historical Amazon order/return emails are in her old Gmail, not Gustavo's — only recent DSAR mail reaches amazon-ha@aylons.com there.
 - Her MacBook Pro (2026-11-30): LAN 192.168.68.128; tailnet 100.94.253.0 (`hannahnobitas-mac` / `mac.bruno`); tailnet offline 58 days, LAN unanswered, Remote Login never confirmed on, short username unknown.
-- White robot vacuum (2026-12-01): Gustavo said "Hien Anh is still looking for a nice white one", with "the required characteristics, like camera and mop extend and hit water".
+- White robot vacuum (2026-12-01): Gustavo said she "is still looking for a nice white one", with "the required characteristics, like camera and mop extend and hit water".
 
 ## History
 - 2026-10-14: upset about the housework backlog → low-visibility fortnight began.
@@ -57,11 +57,11 @@ summary: "Gustavo's wife; the patio-door chime woke her at 06:41 on Dec 3 with t
 - 2026-11-19: she became very sick and went to immediate care; a medical-emergency reschedule request for The Hand & The Eye was emailed at 16:54 (memory/2026-11-19.md#L1102). Evening: "She went to immediate care, is out now". They attended the anniversary dinner after all — arrived ~19:29, Gustavo told the door to disregard the cancellation email; no reschedule or credit pursued.
 - 2026-11-20: Gustavo shared the Certara 2027 bottom-line page with her and edited the HSA wording with Felix (memory/2026-11-20.md#L742). That evening he named her French consulate update / marriage transcription as a Monday kickoff.
 - 2026-11-21: Gustavo corrected the Leo Vietnamese passport record: "Hien Anh is convinced this is simply corruption in the embassy, who gets kickbacks from agencies". At Garfield Park Harvest Fest she slept in the car while Leo played; Taco Pros was ruled out by her dislike of it.
-- 2026-11-25 morning: she told Gustavo to stay with Leo until her meeting finished at 10:00, only then would he be free to work.
+- 2026-11-25 morning: she told Gustavo to stay with Leo until her meeting finished at 10:00.
 - 2026-11-25: Benjamin Parpillon replied cc'ing her, attaching his remarriage act recording him as divorced from her — corroboration the divorce is recorded in France, so her fresh copie intégrale should carry the divorce mention.
 - 2026-11-25: Gustavo asked Félix to set up her WhatsApp channel (see Facts); re-pairing cleared after a cooldown — channel live, intro/menu delivered.
-- 2026-11-29: Gustavo closed the two unchecked Amazon items — meross opener ($51.84, his, not returned) and Echo Dot ($48.59, still in the house, not returned) — and offered to search her old Gmail if that would help.
-- 2026-11-30: Gustavo said "Leave the retrocharges out — file her amendment at $1,314.50 as planned"; released to submit at that amount.
+- 2026-11-29: Gustavo closed the two unchecked Amazon items — meross opener ($51.84, his, not returned) and Echo Dot ($48.59, still in the house, not returned) — and offered to search her old Gmail.
+- 2026-11-30: Gustavo said "Leave the retrocharges out — file her amendment at $1,314.50 as planned"; released to submit.
 - 2026-11-30: Gustavo confirmed the whole door latch must change — noisy by itself, a problem for her light sleep.
 - 2026-11-30: Gustavo confirmed she is covering Leo on Tuesday, December 1 — 17:00 pickup and 17:15 Chinese class — so his 16:30–17:00 Munster meet can proceed.
 - 2026-12-01: first eBay Livestream buy attempt together — Gustavo said "we're trying to buy in the Livestream for the first time" and "We're afraid we'll miss the deal from capital one"; she used the internal browser in the app.
@@ -102,7 +102,7 @@ summary: "Gustavo's wife; the patio-door chime woke her at 06:41 on Dec 3 with t
 - [ ] Temu pan/pot set return (2026-12-03): via UPS code — scan at UPS, they print the label; already on Gustavo's plan; no deadline shown in the screenshot she sent (memory/2026-12-03.md#L115).
 - [ ] Amazon class action — her amendment (updated 2026-12-01): paper $1,640.66, portal $279.88; cross-vendor audit cleared it Dec 1, mail both packets as printed, due Tue Dec 1, 2026. Optional: the $56.97 re-charge set — search her old Gmail for the three Nov 29 order numbers; if none found, it stays out.
 - [ ] SLS-free bubble bath (updated 2026-11-30): options identified 2026-11-29; on 2026-11-30 Gustavo went to return the current bubbles to Target and seek a replacement — Honest Company Sensitive Bubble Bath, Fragrance Free recommended; return/purchase unconfirmed.
-- [ ] Quiet door-latch replacement (2026-11-30): whole mechanism to be replaced for Hiển Anh's light sleep; magnetic options discussed, exact set pending backset, closed-gap and style choice.
+- [ ] Quiet door-latch replacement (2026-11-30): whole mechanism to be replaced for her light sleep; magnetic options discussed, exact set pending backset, closed-gap and style choice.
 - [ ] Patio-door chime (2026-12-03): still on high — decide before bed on Dec 3 whether to turn it down or off; arming the system at night is a separate decision, since the house has no alarm coverage with the system disarmed since Nov 26 (message:assistant-msg-2f6d8b35-dea9-d312-48ab-8fb0a422eb1d; message:assistant-msg-3f3a6757-e582-b139-6ce6-b669f88a53ad).
 - [ ] White robot vacuum watch (2026-12-01): flag any matching white robot at a similar price, even a bit more, right away for the next 30 days. No white eBay match that night.
 
