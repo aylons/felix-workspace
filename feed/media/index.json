@@ -1,13 +1,5 @@
 {
   "entries": {
-    "01ed399abfd69408d7203851fbf336a6583b188423d0824db2844693b3339e19": {
-      "path": "workspace/feed/media/3p/c33c89203d039b2834db40fc11ad8abd807a6df55b3d4caec154155e9847a794/hero.png",
-      "mime_type": "image/png",
-      "size_bytes": 684325,
-      "modified_ms": 1795730592809,
-      "version": "f0f82b9c47ad29951abc6e6d58da5a70a624856d83d3ff81f9f8ca5fdd24bca5",
-      "source_url": "https://sonoff.tech/cdn/shop/files/Black_Friday_SONOFF_01.avif?v=1794817015&width=2395"
-    },
     "022aedd7c9f7db816a0b9c8c312cb587542069ddf1c8b65e71949a8d11c381e9": {
       "path": "workspace/feed/media/3p/8fd493122a4c9f36e4ee8fe95a891c30d97d802f91332c3024dbd9f977e43afb/hero.png",
       "mime_type": "image/png",
@@ -88,14 +80,6 @@
       "version": "ecee91917cc92e899d7c1e3b3fedb859081a2f6230a53ccb7d4c328b8c097469",
       "source_url": "https://www.fraziesmeatandmarket.com/_next/image/?url=https%3A%2F%2Fyuhbmznd3p72inue.public.blob.vercel-storage.com%2Ffrazies%2Fblog%2F2024%2Fqtq80-7cnche-ecee91917cc9.webp&w=3840&q=75"
     },
-    "2bd4ea045a2c8a1d2e83c6eccd588ad5eb8b6f65569bb254f2d053370faffc73": {
-      "path": "workspace/feed/media/3p/3814375dffa180bbe5bbae343535ecf217eb401574dfabf621f9dcf04a36b849/hero.jpg",
-      "mime_type": "image/jpeg",
-      "size_bytes": 41760,
-      "modified_ms": 1795759362626,
-      "version": "021075e1e5e28e83d7ad83ff0fe0e5447dbe6b8a52c51ef26d34e549b81ba228",
-      "source_url": "https://www.thermoworks.com/cdn/shop/files/ThermoPop-2-thermopop-2-g01.jpg?v=1762382771&width=3840"
-    },
     "2d60f31e14aab3bf7efc8003d050c94e59ee1b03574a11762572c5af46c6c66d": {
       "path": "workspace/feed/media/3p/86151b4bcc3cb718a156bdc208b883d64beb9b68c54e1f02052ecef76b23dbba/hero.jpg",
       "mime_type": "image/jpeg",
@@ -168,14 +152,6 @@
       "version": "e6acda621b5a6529eebe04f405a6ec77c1e97978ee5ba790a21abd267033f703",
       "source_url": "https://capitolcitynow.com/wp-content/blogs.dir/284/files/2026/12/4-22-26-tarver-welch-buckner-dd.jpg"
     },
-    "4879d8785156cf8bdfa48e607cba3829973998f25b48ec7c580fd9a05a6eddfa": {
-      "path": "workspace/feed/media/3p/bbd2e5b26a925636a4565bd02a7f6cec78590142c80ab57bf3999301c73ba167/hero.jpg",
-      "mime_type": "image/jpeg",
-      "size_bytes": 135451,
-      "modified_ms": 1795780951179,
-      "version": "752a69bb8c99ae5ce7a82b24d57a9afda154d7890910edd3d22d814fcb6a62cd",
-      "source_url": "https://mmx.prnewswire.com/media/MS2028947/20261106033722EST_image_1.jpg?id=OA3062601&p=medium"
-    },
     "504a4f16f5b67984a07940f1a2840a050530319a62eee6ade27a28548d8b8290": {
       "path": "workspace/feed/media/3p/1ab62f401bb576ca1622bf7f34a50320064555509a2dd93cb2fed9e05710cdad/hero.webp",
       "mime_type": "image/webp",
@@ -208,14 +184,6 @@
       "version": "70dc3860a0cd382a4082a512a46afe0c7813bd960f192cceb56226fae22ede2f",
       "source_url": "https://www.spotlightonlake.com/files/inline-images/WWWF%203.jpg"
     },
-    "5b3548489cca95f9f0ba1dec5a5465ba2fb5d5d68b87d43e6d04ea9ab824b1b0": {
-      "path": "workspace/feed/media/3p/ce026d7458512130c35279c1ac18b91adde46c7d091db0c18c96ebd96da46753/hero.jpg",
-      "mime_type": "image/jpeg",
-      "size_bytes": 105976,
-      "modified_ms": 1795752214730,
-      "version": "0f81b78e6d5bb9e32e7e9dd4758b6ee91ae3f267121d6e235b47bebbf604b319",
-      "source_url": "https://us.shelly.com/cdn/shop/files/BF26_Campaign_MegaMenu_desktop_900x1540_EN-US.jpg?v=1794573769&width=900"
-    },
     "5d0a51163c6a1b57216e23c2916ee1c419238bed728cb2b56425f18f38f60968": {
       "path": "workspace/feed/media/3p/f84a98c8fdf498057db3357fb2d2f61002687a6a44c4c28fd5851b6fbc32bd61/hero.jpg",
       "mime_type": "image/jpeg",
@@ -240,14 +208,6 @@
       "version": "1c265c8cf94f3355f20a134b6823f85089681cbe1a12964394d0ae5a9f32517f",
       "source_url": "https://sensorandlatch.com/_next/image?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F21-yKP4aA1L._SL500_.jpg&w=3840&q=75"
     },
-    "5f9ea13d9e9de7345fc41ef95ca904e057ad1cb80a4ca21e241c3a8fb4c54540": {
-      "path": "workspace/feed/media/3p/e9a7bc98ecd1478370a93dc0878876ed07b13e59fbeb3c16d80636d4b0a10555/hero.jpg",
-      "mime_type": "image/jpeg",
-      "size_bytes": 126125,
-      "modified_ms": 1795802678923,
-      "version": "8fb3ed865ffb21b7911c4ba0961de9d1cde5e17ca200dbe0b33332f1a07ac921",
-      "source_url": "https://www.assets.signify.com/is/image/Signify/046677562915-929002226615-Philips-Hue_WCA-9_5W-A19-E26-2set-US-RTP"
-    },
     "6210d1d9ca97a41f3eb379022a2a0aa1b85adf87e46bb4c5392ef37e8e1329e0": {
       "path": "workspace/feed/media/3p/d5e9e8f0ad271846736814b53aceac50f532e437ecf0e8da4de2b6e455a5a5bf/hero.jpg",
       "mime_type": "image/jpeg",
@@ -256,14 +216,6 @@
       "version": "bae0492cbb72db68ecbc6079033562e1da9bc0c13d392262a1e1d6b6253d78bc",
       "source_url": "https://dailynorthwestern.com/wp-content/uploads/2026/12/ZOO-LIGHTS-Photo-1.jpg"
     },
-    "652f5d1760a5291bbb6f8ef30766a0e258f7cc374f8b7c3b5f35cddbee190f87": {
-      "path": "workspace/feed/media/3p/8a3ab534b9de8e4d03d37cc5e2d1a1112ad0ad70f9704c49173cc4158b2036f1/hero.jpg",
-      "mime_type": "image/jpeg",
-      "size_bytes": 67748,
-      "modified_ms": 1795802678947,
-      "version": "dd6de9dd9b3184c98316586c311a4e678cae8987cb9d6cce8b979ccad3882d6d",
-      "source_url": "https://www.assets.signify.com/is/image/Signify/046677562915-929002226615-Starter-kit-E26-PIM-C1L1?wid=1280&hei=960&qlt=82"
-    },
     "65fcdf8fc141244743ef29a77c2c1cf00c159a0e98f0fd696332c4f46105bf32": {
       "path": "workspace/feed/media/3p/cac7fa518a47d8a45adaba28ca7e06dc9db56972753b4eb269684b2254ea5fb0/hero.jpg",
       "mime_type": "image/jpeg",
@@ -271,14 +223,6 @@
       "modified_ms": 1796033054293,
       "version": "2d3d53b55a01976e1918d724398d8bf82a6678441422dd65f712ded7ce3a2f71",
       "source_url": "https://www.thirdreality.com/cdn/shop/files/2_4d95337f-b52f-490e-8296-f13bff17e35b.jpg?v=1778317520&width=1946"
-    },
-    "6888231f0b81aaba3eb43bab0db7e58ce911139dd1e28c112b3be1947b900c61": {
-      "path": "workspace/feed/media/3p/dee3ae7e81c8902a17d9494fa267795f22ea4b3d9fe3ccff802427d4c3d46668/hero.jpg",
-      "mime_type": "image/jpeg",
-      "size_bytes": 17837,
-      "modified_ms": 1795759362619,
-      "version": "ee93bd8a7461e4cec939977fcc5041841517ccfed25e265226cb671c9c8dde14",
-      "source_url": "https://www.thermoworks.com/cdn/shop/files/THS-231-227-Classic-Thermapen-classic-super-fast-thermapen-Yellow.jpg?v=1762384327&width=3840"
     },
     "6b6fbc722ae90c1379543dac1f1fa7b4cb3dff6b0b36b2ddecf129fb51fe9f43": {
       "path": "workspace/feed/media/3p/f6ce357c8244b40112532644dacea680bc93664303a7f8441e19f329fd00ff21/hero.webp",
@@ -367,14 +311,6 @@
       "modified_ms": 1795845827464,
       "version": "e9d40177be0d42a6dfba53addfafa677fcdf85c68b80a84e0c388266f04b8e40",
       "source_url": "https://ravenswoodchicago.org/wp-content/uploads/2023/11/small-biz-sat-trolley-2022_01-1.jpg"
-    },
-    "97ed2e03032c4d37cd7fc9fe4821a6aef1c5d5c060f32dcd305d1d423d93d27a": {
-      "path": "workspace/feed/media/3p/75e8cd3ba64838b57976f4626fe7bfd565870c2ca1d0ec0859b2bc49294623bb/hero.jpg",
-      "mime_type": "image/jpeg",
-      "size_bytes": 286598,
-      "modified_ms": 1795788175671,
-      "version": "bea49630a99135546f20f18d3a3347dc5736ce878bb9d58e9b47aa24e86f19fe",
-      "source_url": "https://www.bleepstatic.com/content/hl-images/2026/10/29/Linux_tux.jpg"
     },
     "98be868c4bc8b5e886710124099e0975b065d5588b61af247c714813066faf8d": {
       "path": "workspace/feed/media/3p/cf78a9ea932fa37e4acca3da1c1634a30aa4a23d091624d3391854f3a5f3b4bd/hero.png",
@@ -510,14 +446,6 @@
       "modified_ms": 1796069105547,
       "version": "cb0ad494c91c5478c93cf31cdd22e45c54bb1c64e3a35c8d69ec2379e90fb439",
       "source_url": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/11/26/USAT/92972957007-getty-images-2236788197.jpg?crop=2120,1193,x0,y110&width=2120&height=1193&format=pjpg&auto=webp"
-    },
-    "d47c24892cb1731bac784d71865eb1203660ee40bef7d465a4b6b2dcd93846c2": {
-      "path": "workspace/feed/media/3p/f40640a0ac06d1931cb45672589cc5abd6aa05b9759f409b80a8b592a354bcc9/hero.jpg",
-      "mime_type": "image/jpeg",
-      "size_bytes": 129087,
-      "modified_ms": 1795766639131,
-      "version": "bfd8260013254c7e61be2db88568aa59d380d8bdd409e346d30162989316931b",
-      "source_url": "https://mmx.prnewswire.com/media/MS2039811/20261119064637EST_image_1.jpg?id=OA3091672&p=medium"
     },
     "d6e055eb6c123392cd95ec2f48641bc820432313b8e6ded98d4308a1f5788c8a": {
       "path": "workspace/feed/media/3p/99d8200550e6044648b2d11628510a1bef80087cbbd19a5a2a8882afa4803fb5/hero.jpg",
