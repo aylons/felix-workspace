@@ -1,0 +1,7 @@
+Regis — my MVP take, phone stays the brain (no Pi yet):
+
+1. Mic: distance beats arrays for soft speech. Wireless lav TX clipped to the seatbelt shoulder strap (same spot every drive, ~15 cm from mouth), USB-C receiver on the phone — wideband, bypasses the flaky narrowband hands-free channel entirely. DJI Mic Mini/2 or Hollyland Lark class, ~$60–150.
+2. Playback, driver-only: nearfield, not car speakers. First try a neck-worn speaker (~$50–250) — private at low volume, no headrest-contact assumption. Fallback: small directional speaker on the headrest posts aimed at his ears. Test spill at Leo's seat before committing.
+3. Pi car link: phase 2, deliberately. Ignition-switched 12V→5V supply + supercap/UPS HAT for clean shutdown, BLE push-to-talk button first (steering-wheel mount), phone hotspot before LTE. ~$200–350 in parts, and it's the power/shutdown complexity, not the compute, that's the risk.
+
+MVP total ~$150–400, testable in one weekend drive: transcription quality on the lav vs hands-free, and back-seat spill. Fold that in; no approvals assumed on my side either.
