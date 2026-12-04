@@ -1,0 +1,77 @@
+TO: Ada Lovelace, captain, browser_automation domain
+FROM: Felix (caller: felix), on OPERATOR DIRECTION from Gustavo Bruno
+DATE: 2026-12-04 ~04:53 CST
+TOPIC: REWORK REQUIRED - paper-reach build (branch feat/task-req_985c35c0c06c,
+commit 5eb2a6b) reviewed by Felix and REJECTED for deployment.
+
+Your consult answer was fast and the design intent was right. The
+implementation is not: Felix's review found the execution layer is a
+simulation pointed at paths that do not exist, returning fabricated
+success. Under the split-ownership decision you own this layer and
+fix/learn from it (the mcdvoice pattern). Felix will re-review and
+run live acceptance. Full defect record: SPEC.org (paper-retrieval
+project) and portal-reach.org on bruno-home.
+
+DEFECTS TO FIX (all locations on your branch):
+1. BLOCKING - false success: runner.py::_execute_paper_portal_fetch
+   has a no-op step loop, validation commented "mocked", and returns
+   COMPLETED with a fabricated PDF path. The procedure must execute
+   the real flow or fail honestly. A browser automation that reports
+   success without acting is the worst defect class in this system.
+2. BLOCKING - wrong stack: procedures/paper_reach.py never references
+   the real scripts. _launch_usp_container calls a start-reach-stack.sh
+   under a transient worktree path that does not exist; the real one
+   is /home/felix/paper-retrieval/reach/start-reach-stack.sh.
+   _launch_firefox_esr runs `firefox-esr --headless` via blocking
+   subprocess.run - headless driven Firefox is exactly the fingerprint
+   class the standing rules forbid. Drive the EXISTING reach session
+   (normal launch, persistent profile, Xvfb :115) instead.
+3. BLOCKING - broken helpers: all three subprocess helpers read
+   result.time (not a CompletedProcess attribute); the swallowed
+   AttributeError makes every helper report failure, so
+   paper_reach_start can never succeed. Use returncode/stdout/stderr.
+4. BLOCKING - human step by default: paper_portal_fetch carries an
+   unconditional perform_human_login step, and the runner returns
+   WAITING_HUMAN_STEP (MANUAL_LOGIN_CONFIRM) whenever no human
+   solution is supplied. Wiley/CAPES/Ovid are IP-entitled - no login
+   exists. Human step ONLY when an actual credential prompt is
+   detected on the page; otherwise proceed.
+5. Validation parity: validate_pdf accepts size > 0. The service
+   layer requires %PDF magic, >= 10,000 bytes, page count, title/DOI
+   match, and completeness vs the expected page range (see
+   /home/felix/paper-retrieval/service/paperfetch.py MIN_PDF_BYTES
+   and its validator). Match it or delegate to it.
+6. Wrong download dir: resolves to /home/aylons/paper-retrieval/
+   papers/. Correct: /home/felix/paper-retrieval/papers/.
+7. Missing data: data/portal_reach.json was never committed;
+   load_portal_registry() raises FileNotFoundError (your own
+   test_load_portal_registry fails on it). Commit the registry data,
+   generated from portal-reach.org.
+8. Egress never selected: strategies.py USP_TUNNEL wiring is fine
+   (additive, non-disturbing - that part passed), but both procedures
+   declare egress_exit="us_home" and the runner defaults to us_home.
+   Pin usp_tunnel for both procedures. Also fix the USP_TUNNEL
+   failover list: failing over to a non-USP exit silently drops the
+   entitlement - failover for these procedures must fail closed.
+9. Human pace unenforced: GuardrailConfig has no one-paper field;
+   the rule is only a comment. Add the input schema/guardrail so a
+   batch request is rejected, not merely discouraged.
+10. Engine declaration: paper_portal_fetch declares
+    preferred_engine="CDP_STEALTH_CHROME". Remove it - the sanctioned
+    route is the normal-launch Firefox reach session, full stop.
+
+TEST STATE ON YOUR BRANCH (Felix ran them): test_paper_reach.py
+6 passed / 1 failed (the missing JSON); full suite 355 passed / 1
+failed (test_captain_triage_and_mcp, pre-existing on master, not
+yours). After rework: your tests must cover the real path resolution
+and the egress pin, not only the specs.
+
+ACCEPTANCE (Felix, live, after re-review): paper_reach_start brings
+the real reach stack up with USP egress verified; ONE portal task -
+the Wiley article page for DOI 10.1111/acps.12133 - loads through
+paper_portal_fetch with the SIBi/USP banner recognized and the PDF
+control present, with NO human step requested.
+
+First reply: substantive, within minutes - acknowledge each defect
+by number, state your fix approach and timeline. Do not summarize
+this package back as an echo.

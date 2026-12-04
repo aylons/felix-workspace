@@ -296,3 +296,81 @@ bind exactly as decided above.
   acceptance tests (service/test_paperfetch.py must stay green).
 - Faifo catalog registration, if pursued, belongs to Faifo governance
   (Uncle Ho / Faifo repo owner), not to this service's maintenance.
+
+* Ada paper-reach build — Felix review, deploy & acceptance (2026-12-04)
+Ada's build (req_985c35c0c06c, commit 5eb2a6b, branch
+feat/task-req_985c35c0c06c in the Faifo repo) was reviewed file by
+file against Gustavo's rules. Verdict: DO NOT DEPLOY. The branch is
+left unmerged; the procedures are not live (AXI discover 2026-12-04:
+browser_automation catalog has no paper_* procedures).
+
+** Review verdicts
+- (a) WAITING_HUMAN_STEP — FAIL (blocking). paper_portal_fetch
+  carries an unconditional perform_human_login step
+  (procedures/paper_reach.py), and runner._execute_paper_portal_fetch
+  returns WAITING_HUMAN_STEP with a MANUAL_LOGIN_CONFIRM challenge
+  whenever human_solution/mfa_solution is absent — i.e. on every
+  normal run, with no check for an actual credential prompt.
+  IP-entitled portals (Wiley, CAPES, Ovid) would stall awaiting a
+  login nobody needs. Exact locations: services/browser_automation/
+  procedures/paper_reach.py (paper_portal_fetch steps[2]) and
+  services/browser_automation/runner.py (_execute_paper_portal_fetch,
+  "Human step for credentials" block).
+- (b) One-paper-per-run — FAIL. GuardrailConfig (models.py) has no
+  such field; the rule appears only in code comments. No input
+  schema, no batch rejection — nothing enforces human pace.
+- (c) Drives the existing reach stack / no webdriver — FAIL
+  (blocking). _launch_usp_container invokes a start-reach-stack.sh
+  under a transient task worktree path
+  (/home/aylons/projects/faifo/.worktrees/task-req_985c35c0c06c/
+  scripts/...) that does not exist; the real script
+  (/home/felix/paper-retrieval/reach/start-reach-stack.sh) is never
+  referenced. _launch_firefox_esr runs "firefox-esr --headless" via
+  blocking subprocess.run — headless, not the normal launch on
+  Xvfb :115. All three subprocess helpers read result.time (no such
+  attribute on CompletedProcess); the AttributeError is swallowed
+  and every helper reports failure, so paper_reach_start can never
+  succeed. paper_portal_fetch declares preferred_engine
+  CDP_STEALTH_CHROME. Worst: the fetch executor's post-login steps
+  are simulated (step loop is a no-op, validation "mocked") and it
+  returns COMPLETED with a fabricated PDF path — a false-success
+  implementation.
+- (d) Downloads + validation — FAIL (blocking). Download dir is
+  ~/paper-retrieval/papers/ under the service user's home (aylons),
+  not /home/felix/paper-retrieval/papers/. validate_pdf accepts
+  size > 0 (service layer: MIN_PDF_BYTES = 10_000) and has no
+  title/DOI match and no completeness-vs-expected-pages check.
+  data/portal_reach.json was never committed, so
+  load_portal_registry() raises FileNotFoundError and the fetch
+  path dies before its first step.
+- (e) USP_TUNNEL exit wiring — PASS on non-disturbance (strategies.py
+  changes are purely additive; existing exits/failover untouched;
+  module-level resolve_exit intact), FAIL on use: both procedures
+  declare egress_exit="us_home" and the runner defaults exit_node
+  to "us_home" — the tunnel exit is registered but never selected.
+  (Also: USP_TUNNEL's failover list points at non-USP exits, which
+  would silently drop entitlement if it ever fired.)
+
+** Tests (repo environment, branch worktree)
+- tests/browser_automation/test_paper_reach.py: 6 passed, 1 failed
+  (test_load_portal_registry — the missing data file).
+- Rest of the suite on the branch: 355 passed, 1 failed
+  (tests/test_captain_triage_and_mcp.py::
+  test_felix_edge_async_triage_and_dual_delivery) — the identical
+  failure occurs on master, so it is pre-existing, not a regression.
+  Master has no tests/browser_automation/ at all (0 collected); the
+  directory is new with this branch.
+
+** Deploy / acceptance
+- Not merged, not deployed: review and tests do not pass, and the
+  defects are in Ada's execution layer, which is hers to fix under
+  the split-ownership decision (Felix reviews and acceptance-tests;
+  the mcdvoice pattern). Live acceptance via the procedures is
+  therefore not applicable; the working portal route remains the
+  reach session + this registry, unchanged.
+- Next step: defect list back to Ada for a rewrite of the execution
+  layer around the real reach scripts (correct script path,
+  normal-launch Firefox via the reach session, usp_tunnel egress
+  pinned, human step only on an actual credential prompt, service-
+  layer validation parity, portal_reach.json committed or loaded
+  from portal-reach.org). Felix re-reviews on the new commit.
