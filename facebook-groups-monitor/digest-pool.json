@@ -214,5 +214,29 @@
   "why": [
    "weak/ambiguous category match"
   ]
+ },
+ {
+  "post_id": "1623500392377275",
+  "group": "Chicago Buy Nothing",
+  "url": "https://facebook.com/groups/1307339800660004/permalink/1623500392377275/",
+  "posted": "2026-12-04 16:03",
+  "age": "50 min ago",
+  "price": 0,
+  "is_free": true,
+  "category": "household",
+  "category_score": 2.0,
+  "matched_terms": [
+   "dresser",
+   "furniture",
+   "mirror",
+   "nightstand",
+   "wardrobe"
+  ],
+  "engagement": 4,
+  "snippet": "COMPLETE BEDROOM SET -- King Size Sleigh Bedframe, Dresser w/ Mirror, Wardrobe & TWO Nightstands! Solid Wood - Cherry fi",
+  "tier": "fast",
+  "why": [
+   "free item in category"
+  ]
  }
 ]
