@@ -415,5 +415,45 @@
   "why": [
    "weak/ambiguous category match"
   ]
+ },
+ {
+  "post_id": "29357796570581864",
+  "group": "Buy, Sell, Trade in Montgomery, Oswego, Yorkville and surrounding areas",
+  "url": "https://facebook.com/groups/681783835276520/permalink/29357796570581864/?sale_post_id=29357796570581864",
+  "posted": "2026-12-03 22:46",
+  "age": "7 min ago",
+  "price": 95,
+  "is_free": false,
+  "category": "smart_home",
+  "category_score": 1.0,
+  "matched_terms": [
+   "raspberry"
+  ],
+  "engagement": 0,
+  "snippet": "Vibrant Raspberry Pink Coffee Table with Drawers $95 - 60506  Vibrant Raspberry Pink Coffee Table with Drawers  Beautifu",
+  "tier": "uncertain",
+  "why": [
+   "weak/ambiguous category match"
+  ]
+ },
+ {
+  "post_id": "29357704830591038",
+  "group": "Buy, Sell, Trade in Montgomery, Oswego, Yorkville and surrounding areas",
+  "url": "https://facebook.com/groups/681783835276520/permalink/29357704830591038/?sale_post_id=29357704830591038",
+  "posted": "2026-12-03 22:33",
+  "age": "20 min ago",
+  "price": 10,
+  "is_free": false,
+  "category": "tools",
+  "category_score": 1.0,
+  "matched_terms": [
+   "miter"
+  ],
+  "engagement": 0,
+  "snippet": "plastic miter box $10 - 60435  miter box $10 obo",
+  "tier": "uncertain",
+  "why": [
+   "weak/ambiguous category match"
+  ]
  }
 ]
