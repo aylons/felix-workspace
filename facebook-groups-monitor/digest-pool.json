@@ -238,5 +238,69 @@
   "why": [
    "free item in category"
   ]
+ },
+ {
+  "post_id": "1623531305707517",
+  "group": "Chicago Buy Nothing",
+  "url": "https://facebook.com/groups/1307339800660004/permalink/1623531305707517/",
+  "posted": "2026-12-04 16:54",
+  "age": "59 min ago",
+  "price": 0,
+  "is_free": true,
+  "category": null,
+  "category_score": 0.0,
+  "matched_terms": [],
+  "engagement": 12,
+  "snippet": "Free items Free 2 twin warm blankets never been used.   6 sealed bath and body works sealed scents.   Located gage park",
+  "tier": "popular",
+  "why": [
+   "high engagement (1 reacts, 11 comments)"
+  ]
+ },
+ {
+  "post_id": "29367460312948823",
+  "group": "Buy, Sell, Trade in Montgomery, Oswego, Yorkville and surrounding areas",
+  "url": "https://facebook.com/groups/681783835276520/permalink/29367460312948823/?sale_post_id=29367460312948823",
+  "posted": "2026-12-04 17:16",
+  "age": "37 min ago",
+  "price": 160,
+  "is_free": false,
+  "category": "smart_home",
+  "category_score": 1.0,
+  "matched_terms": [
+   "matter"
+  ],
+  "engagement": 0,
+  "snippet": "96 Inch Industrial Ceiling Fan without Light, 8 Aluminum Blades With Remote $160  Robust and unbendable Aluminum Blades:",
+  "tier": "uncertain",
+  "why": [
+   "weak/ambiguous category match"
+  ]
+ },
+ {
+  "post_id": "4216753531961109",
+  "group": "Naperville, IL - Buy, Sell & Trade: $10+",
+  "url": "https://facebook.com/groups/napervilletrades/permalink/4216753531961109/?sale_post_id=4216753531961109",
+  "posted": "2026-12-04 17:33",
+  "age": "20 min ago",
+  "price": 35,
+  "is_free": false,
+  "category": "electronics",
+  "category_score": 4.59,
+  "matched_terms": [
+   "audio",
+   "console",
+   "laptop",
+   "phone",
+   "speaker",
+   "stereo",
+   "tv"
+  ],
+  "engagement": 0,
+  "snippet": "Creative GigaWorks T20 Desktop Speakers MF1545 w/ Power Supply & Optical dac $35  Creative GigaWorks T20 (Model MF1545) ",
+  "tier": "fast",
+  "why": [
+   "very good deal in category"
+  ]
  }
 ]

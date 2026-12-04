@@ -1,0 +1,6 @@
+--- bulb_zigbee_e26: 1 NEW ---
+  no: $26.78 [raz.-77] ERIA 65-Watt Equivalent BR30 Dimmable CRI 90 plus Wireless Smart LED Light Bulb
+--- leak_sonoff: 2 NEW ---
+  no: $33.38 [shlomo-5999] SNZB-05P Zigbee Water Leak Sensor for Alarm System and Smart Home Automation,...
+  no: $34.99 [edane2627] SONOFF SNZB-05P Zigbee Water Leak Sensor, Real-Time Leak & Drip Alarm
+DONE

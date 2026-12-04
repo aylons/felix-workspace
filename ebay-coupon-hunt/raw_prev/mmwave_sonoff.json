@@ -93,6 +93,15 @@
    "url": "https://www.ebay.com/itm/298489418716?_skw=SONOFF+SNZB-06P+Zigbee+presence+sensor&hash=item457f5b13dc:g:BkkAAeSwKXpqMLdD"
   },
   {
+   "item_id": "v1|206746691906|0",
+   "title": "SONOFF Zigbee Human Presence Sensor, SNZB-06P Zigbee Smart Motion Detector with",
+   "price": 25.45,
+   "shipping": 0.0,
+   "total": 25.45,
+   "seller": "cutup3443",
+   "url": "https://www.ebay.com/itm/206746691906?_skw=SONOFF+SNZB-06P+Zigbee+presence+sensor&hash=item3023102942:g:5mMAAeSwv9JrEvq4"
+  },
+  {
    "item_id": "v1|237063658624|0",
    "title": "SONOFF Zigbee Human Presence Sensor, SNZB-06P Zigbee Smart Motion Detector with",
    "price": 26.99,
@@ -109,6 +118,15 @@
    "total": 29.95,
    "seller": "eglaptopparts",
    "url": "https://www.ebay.com/itm/137590357115?_skw=SONOFF+SNZB-06P+Zigbee+presence+sensor&hash=item2009063c7b:g:B5sAAeSw5oRqc6T8"
+  },
+  {
+   "item_id": "v1|206746691999|0",
+   "title": "SONOFF SNZB-06P24 Zigbee Presence Sensor, 24Ghz Mmwave & Light Sensor, Zone Posi",
+   "price": 35.26,
+   "shipping": 0.0,
+   "total": 35.26,
+   "seller": "cutup3443",
+   "url": "https://www.ebay.com/itm/206746691999?_skw=SONOFF+SNZB-06P+Zigbee+presence+sensor&hash=item302310299f:g:mnYAAeSwbIxrEvq4"
   },
   {
    "item_id": "v1|407306402572|0",
@@ -163,24 +181,6 @@
    "total": 37.9,
    "seller": "respectech",
    "url": "https://www.ebay.com/itm/227320537417?_skw=SONOFF+SNZB-06P+Zigbee+presence+sensor&hash=item34ed5c2149:g:J6IAAeSwhANp79vm"
-  },
-  {
-   "item_id": "v1|227494606696|0",
-   "title": "SONOFF SenseGuard Presence Core 24GHz Zigbee Human Presence Sensor | SNZB-06P24",
-   "price": 34.95,
-   "shipping": 9.95,
-   "total": 44.9,
-   "seller": "respectech",
-   "url": "https://www.ebay.com/itm/227494606696?_skw=SONOFF+SNZB-06P+Zigbee+presence+sensor&hash=item34f7bc3768:g:j~0AAeSwSytqlBj3"
-  },
-  {
-   "item_id": "v1|800974750229|0",
-   "title": "SONOFF Human presence sensor SNZB-06P, wireless, Zigbee 3.0, USB-C 5V, 1A",
-   "price": 17.47,
-   "shipping": 27.54,
-   "total": 45.01,
-   "seller": "lemona_electronics_uk",
-   "url": "https://www.ebay.com/itm/800974750229?_skw=SONOFF+SNZB-06P+Zigbee+presence+sensor&hash=itemba7dd0c215:i:800974750229"
   }
  ]
 }
