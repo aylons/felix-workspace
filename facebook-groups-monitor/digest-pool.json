@@ -36,5 +36,88 @@
   "why": [
    "high engagement (0 reacts, 11 comments)"
   ]
+ },
+ {
+  "post_id": "40562940653351317",
+  "group": "Easy buy/sell-Lemont, Bolingbrook, Romeoville Area",
+  "url": "https://facebook.com/groups/816709315067944/permalink/40562940653351317/?sale_post_id=40562940653351317",
+  "posted": "2026-12-04 08:54",
+  "age": "59 min ago",
+  "price": 20,
+  "is_free": false,
+  "category": "smart_home",
+  "category_score": 1.0,
+  "matched_terms": [
+   "hue"
+  ],
+  "engagement": 0,
+  "snippet": "Handmade Afghan/Throw - New (46 in) $20  Cute and colorful crocheted throw just in time for chillier temps!  Approximate",
+  "tier": "uncertain",
+  "why": [
+   "weak/ambiguous category match"
+  ]
+ },
+ {
+  "post_id": "29363254200036101",
+  "group": "Buy, Sell, Trade in Montgomery, Oswego, Yorkville and surrounding areas",
+  "url": "https://facebook.com/groups/681783835276520/permalink/29363254200036101/?sale_post_id=29363254200036101",
+  "posted": "2026-12-04 09:33",
+  "age": "21 min ago",
+  "price": 20,
+  "is_free": false,
+  "category": "electronics",
+  "category_score": 2.98,
+  "matched_terms": [
+   "audio",
+   "camera",
+   "monitor",
+   "speaker"
+  ],
+  "engagement": 0,
+  "snippet": "HP 23” Full HD 1080p LCD Computer Monitor – HDMI, VGA & Built-In Speakers $20  HP w2338h 23-inch widescreen LCD computer",
+  "tier": "fast",
+  "why": [
+   "very good deal in category"
+  ]
+ },
+ {
+  "post_id": "4216330892003373",
+  "group": "Naperville, IL - Buy, Sell & Trade: $10+",
+  "url": "https://facebook.com/groups/napervilletrades/permalink/4216330892003373/?sale_post_id=4216330892003373",
+  "posted": "2026-12-04 09:35",
+  "age": "18 min ago",
+  "price": 170,
+  "is_free": false,
+  "category": "tools",
+  "category_score": 1.0,
+  "matched_terms": [
+   "drill"
+  ],
+  "engagement": 0,
+  "snippet": "Milwaukee 12V Drill Set - BRAND NEW (Open Box) $170 - 60090  Selling Brand New (Open Box) Milwaukee 12V Drill Set, 2 bat",
+  "tier": "uncertain",
+  "why": [
+   "weak/ambiguous category match"
+  ]
+ },
+ {
+  "post_id": "4216328132003649",
+  "group": "Naperville, IL - Buy, Sell & Trade: $10+",
+  "url": "https://facebook.com/groups/napervilletrades/permalink/4216328132003649/?sale_post_id=4216328132003649",
+  "posted": "2026-12-04 09:32",
+  "age": "21 min ago",
+  "price": 180,
+  "is_free": false,
+  "category": "tools",
+  "category_score": 1.0,
+  "matched_terms": [
+   "drill"
+  ],
+  "engagement": 0,
+  "snippet": "Milwaukee 12V Drill Combo (2Ah + 3Ah Batteries) NEW Open Box $180 - 60090  Selling Brand New (Open Box) Milwaukee 12V Dr",
+  "tier": "uncertain",
+  "why": [
+   "weak/ambiguous category match"
+  ]
  }
 ]
