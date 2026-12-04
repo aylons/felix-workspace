@@ -1,6 +1,6 @@
 {
  "query": "SONOFF Zigbee smart plug S31",
- "count": 6,
+ "count": 5,
  "items": [
   {
    "item_id": "v1|227534214724|0",
@@ -19,15 +19,6 @@
    "total": 41.95,
    "seller": "jospra_1981",
    "url": "https://www.ebay.com/itm/336747504678?_skw=SONOFF+Zigbee+smart+plug+S31&hash=item4e67b72426:g:56UAAeSw1ihqWQqa"
-  },
-  {
-   "item_id": "v1|168896995909|0",
-   "title": "SONOFF S31 Lite zb Zigbee Smart Plug - 15A 120V - White",
-   "price": 7.99,
-   "shipping": 0.0,
-   "total": 7.99,
-   "seller": "chrispsmooth7",
-   "url": "https://www.ebay.com/itm/168896995909?_skw=SONOFF+Zigbee+smart+plug+S31&hash=item27530ba245:g:J-MAAeSwaBRrCi~8"
   },
   {
    "item_id": "v1|327333449510|0",

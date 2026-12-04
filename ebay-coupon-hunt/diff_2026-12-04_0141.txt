@@ -1,0 +1,13 @@
+--- dji_micmini: 1 NEW ---
+  no: $10.75 [kingmerchandisestore] Littlefixer USB C to Lighting OTG Adapter for Connecting DJI Mic Mini and DJI Mi
+--- dreame_l40_white: 1 NEW ---
+  no: $10.52 [zur089] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40 Ultra/L
+--- dreame_x40_white: 1 NEW ---
+  no: $10.52 [zur089] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40 Ultra/L
+--- dreame_x50_white: 1 NEW ---
+  no: $10.52 [zur089] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40 Ultra/L
+--- microswitch: 1 NEW ---
+  no: $9.83 [al858419] Omron Electronic Components SS-5 Micro Switch, Pin Plunger, SPDT, 5A 250V
+--- smoke_zwave: 1 NEW ---
+  no: $59.99 [gabocue_70] First Alert 2-in-1 Smoke & CO Detector 2 Pack w/ Voice & Location Alerts
+DONE
