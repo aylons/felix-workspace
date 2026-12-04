@@ -6,7 +6,7 @@ Device: 9da8f963ec573349
 
 Platform: android
 
-Last seen: 2026-12-03T13:58:04.098684946+00:00 (UTC)
+Last seen: 2026-12-04T13:47:18.118910016+00:00 (UTC)
 
 Capabilities: alarm.dismiss: Dismiss an upcoming alarm. Target by alarm_id (from alarm.list, or from alarm.set only when the alarm was scheduled in-app) or by label. In-app alarms are dismissed directly, including on devices with a clock app; alarms in the device's clock app must be dismissed via that app. Use this for requests like 'Dismiss my alarm', 'Cancel the 7am alarm', 'Turn off the alarm'. Always pass `targets_json`, a JSON array string of target objects, even for one alarm. Each object must include `alarm_id` or `message`.
 alarm.dismiss_all: Dismiss every scheduled ALARM on the device at once (reminders are NOT affected — use reminder.dismiss_all for those). Use this for requests like 'cancel all my alarms', 'clear my alarms', 'remove every alarm'. For a single specific alarm use alarm.dismiss instead. In-app alarms are always dismissed directly, even when a clock app is present. Returns dismissed_count when there is no clock app; when a clock app is present, a card is shown so the user can finish clearing that app's alarms. Those Clock app alarms have not been dismissed by this command.
@@ -99,7 +99,7 @@ Device: 6ef974693d7840d1
 
 Platform: android
 
-Last seen: 2026-12-02T20:31:54.726557444+00:00 (UTC)
+Last seen: 2026-12-04T04:30:07.443036264+00:00 (UTC)
 
 Capabilities: alarm.dismiss: Dismiss an upcoming alarm. Target by alarm_id (from alarm.list, or from alarm.set only when the alarm was scheduled in-app) or by label. In-app alarms (set on devices with no clock app) are dismissed directly; alarms in the device's clock app are dismissed via that app. Use this for requests like 'Dismiss my alarm', 'Cancel the 7am alarm', 'Turn off the alarm'. Always pass `targets_json`, a JSON array string of target objects, even for one alarm. Each object must include `alarm_id` or `message`.
 alarm.dismiss_all: Dismiss every scheduled ALARM on the device at once (reminders are NOT affected — use reminder.dismiss_all for those). Use this for requests like 'cancel all my alarms', 'clear my alarms', 'remove every alarm'. For a single specific alarm use alarm.dismiss instead. Returns dismissed_count when there is no clock app; when a clock app is present, a card is shown so the user can finish clearing alarms in it.

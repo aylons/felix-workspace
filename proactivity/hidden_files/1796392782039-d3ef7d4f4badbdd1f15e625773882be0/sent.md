@@ -2,48 +2,6 @@
 
 Only the updates this proactive pipeline delivered in the last 7 days. Muse's ordinary chat replies, including results a task reported back in the conversation, are not listed here, so a message missing from this list may still have reached the user: check the conversation and search Past conversations with `muse.memory_search` before treating something as undelivered.
 
-## 2026-11-26T14:42:03.036Z
-
-message_id: `assistant-msg-dea6dde8-5045-b3fa-cb39-07db234ef947`
-
-Correction to this morning's card: **don't make the Menards trip.** The reminder email said "pick up today or it goes back to the sales floor," and my card repeated that — but Menards is closed all day today for Thanksgiving, chain-wide. The trip would be wasted.
-
-The fallback: Menards reopens Friday at 06:00. If you're passing Clybourn Friday or Saturday, try the pickup then, quoting **CLYB30394667** at the desk — no guarantee they'll still honor it past today's wording, but worth the attempt since you're nearby anyway. And the stakes are low either way: it's a $6.99 J-channel for the paused mudroom, re-orderable if it does get restocked.
-
-That frees up your morning — the rest of today stands as planned (bird out 11:45, in around 12:15–12:30), and the organizing block stays off, as you set.
-
-If you want, I can have Brett call Clybourn Friday morning to ask them to hold it one extra day, since the deadline fell on their own closure day.
-
-[[hatch_widget:widget-dcf81346-ff38-417d-a0e2-5bbe1c0f127a]]
-
-## 2026-11-27T00:55:08.028Z
-
-message_id: `assistant-msg-a37d86aa-5c82-4fb5-a320-ffd381d90ff0`
-
-Two Marketplace replies from last night are still waiting on you — one matters tonight:
-
-**Bob Wernersbach (TrueZONE kit, $200):** he messaged Wednesday evening, "I'm available Friday if that works for you." Friday is tomorrow, Nov 27, and you're off. The standing terms were $200 cash, Munster police station, ~4:30 PM — he cancelled the Nov 17 meet and never set a new time, so this is his proposal to revive it. My recommendation: accept as-is; the terms were already agreed and you're free. If you tap accept, I'll send: "Friday 4:30 PM at the Munster police station works — $200 cash. See you there."
-
-**Khawar (black Pixel Watch 3):** his $70 cash offer is well under your $95 floor — the first watch went for $95 on Tuesday and you declined $93.50 on Mercari for this one. You already replied "Lol" last night, so he's not exactly hanging; if you want, I'll send a firm counter: "Thanks for the offer — $70 is too low for this one. I can do $95 cash, pickup near Argyle & Kenmore." Just say the word.
-
-[[hatch_widget:widget-b142a3b4-f102-4042-9968-c4dc3e7de144]]
-
-## 2026-11-27T13:01:16.246Z
-
-message_id: `assistant-msg-8b610dfd-bded-6fc1-2660-7d617ecbd504`
-
-One reply still owed: **Benjamin texted you Wednesday evening** (Google Voice): "Hey Gustavo, did you get my email? Let me know if that's enough." I checked the French civil-status thread — no answer from you recorded yet.
-
-The answer is yes: the remarriage act plus his forward of the Nantes parquet reply (2022/EC/7531, with the parquet's 8 June 2023 instruction to add the divorce mention) close the question on your side. The only step left is Hiển Anh's copie intégrale request, which you're handling yourself. Draft's ready below, friendly register — if you tap send, I'll reply on the same Google Voice thread as you.
-
-[[hatch_widget:widget-70e6ff98-7594-48bb-860f-f0d073912414]]
-
-## 2026-11-27T13:01:16.651Z
-
-message_id: `assistant-msg-122589f1-1357-456d-8048-5f5d6fbcc7cf`
-
-Hi Benjamin, yes — got both, thank you so much. The remarriage act plus the Nantes forward (2022/EC/7531, with the parquet's 8 June 2023 instruction to add the mention) are more than enough — that closes the question on our side. The only step left is Hiển Anh requesting her fresh copie intégrale, which should now carry the divorce mention. Really appreciate you digging through your records for us. — Gustavo
-
 ## 2026-11-27T14:42:31.104Z
 
 message_id: `assistant-msg-d81a548e-90a7-a1b2-3855-e5d261b4ffbd`
@@ -232,3 +190,29 @@ message_id: `assistant-msg-22f056c1-846d-4886-3bc2-a80508efd761`
 Quick heads-up on something that landed in your inbox a few minutes ago and is worth a look tonight rather than in the morning, since it may close a loop you opened earlier today.
 
 A new MyChart message from Duly arrived at 15:39 — right after your call with them. The notification email doesn't show the contents, so I can't confirm it's Dr. Mertdogan's reply about updating referral #27601119 to name Kathleen Griffin, but the timing points that way. When you get a moment, open MyChart and tell me what it says: if it names her, tomorrow's first move is calling Duly scheduling about the Monday, January 4 slot; if it doesn't, the gate is still Mertdogan acting on the referral.
+
+## 2026-12-03T14:25:08.290Z
+
+message_id: `assistant-msg-71f5448c-ed7a-465c-74ba-6f76ddfc44a5`
+
+One thing from this morning's mail worth a second look: the Lycée Open House this **Sunday, Dec 6, 10:00–1:00** (1929 W. Wilson Ave). You were already there in October, so a second visit isn't about the tour — it's that Leo's Jr-K application is still blocked on the missing Finalsite password, with the application and $155 fee due Dec 31. Admissions in person is the fastest way to get that reset sorted and confirm 2027-28 placement and costs face to face.
+
+Registration is required — say the word and I'll register the family using the link from their email.
+
+[[hatch_widget:widget-5a5884d1-4dc1-43e9-a888-d94e5ec1e9c6]]
+
+## 2026-12-03T16:12:58.610Z
+
+message_id: `assistant-msg-196d3b65-cd03-9867-510a-ec8c2fb0b671`
+
+For today's GTD session — the Temu question from Dec 1 is settled: that USPS package delivered in Addison was **Hiển Anh's return** (her Label Broker code, dropped at the Uptown post office Nov 25), not your scat-mat return. That return is complete.
+
+Your D03 (the two scat mats, $29.06) is still open and still at home — it was never dropped. Tomorrow, Fri Dec 4 at 13:01, is only the filed request's auto-close; the purchase's actual return window runs to Dec 30. So the session decision is just: confirm D03 in the app tomorrow to keep the request alive, or let it lapse and file one combined mats + cat-stairs return before Dec 30 once the stairs test is possible. No drop-off trip is needed tomorrow either way — the only Temu return ready to drop is Hiển Anh's pan/pot set (UPS, 5315 N Clark).
+
+## 2026-12-04T01:17:34.226Z
+
+message_id: `assistant-msg-3f3a6757-e582-b139-6ce6-b669f88a53ad`
+
+One thing still open from this afternoon, and tonight's the moment it matters: the patio-door chime. It's still on high — that's what woke Hiển Anh at 06:41 this morning (the panel has been disarmed since Nov 26, so no siren, just the chime and voice announcement). With YJ in the house, an early opening tomorrow would do it again. Decide before bed and I'll set it:
+
+[[hatch_widget:widget-81de0dc5-4e4d-43b1-8d86-71dbf47abb5c]]
