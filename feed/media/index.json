@@ -376,6 +376,14 @@
       "version": "bea49630a99135546f20f18d3a3347dc5736ce878bb9d58e9b47aa24e86f19fe",
       "source_url": "https://www.bleepstatic.com/content/hl-images/2026/10/29/Linux_tux.jpg"
     },
+    "98be868c4bc8b5e886710124099e0975b065d5588b61af247c714813066faf8d": {
+      "path": "workspace/feed/media/3p/cf78a9ea932fa37e4acca3da1c1634a30aa4a23d091624d3391854f3a5f3b4bd/hero.png",
+      "mime_type": "image/png",
+      "size_bytes": 117104,
+      "modified_ms": 1796371436198,
+      "version": "f190ffa7690fe466bed62f071b0787cf2eb81773e732481f34292ff115976159",
+      "source_url": "https://www.home-assistant.io/images/blog/2026-12/cover-more-info.png"
+    },
     "9d93a1ff482afd409e86d5a200a4b160ab9e4790110114e5f3696624f0ff1624": {
       "path": "workspace/feed/media/3p/3e01291a0c42b8ad58aa72ca0c554868b9596e450f0ec3318f84e1396da82398/hero.jpg",
       "mime_type": "image/jpeg",
