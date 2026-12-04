@@ -1,0 +1,14 @@
+--- bulb_zigbee_e26: 1 NEW ---
+  no: $19.99 [cl_hause] Sengled Zigbee Smart Bulb Amber Warm Edison 60W 1 Pack
+--- dreame_x40_white: 1 NEW ---
+  no: $16.00 [shop-foryou36] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40 Ultr...
+--- dreame_x50_white: 1 NEW ---
+  no: $14.00 [texanit] 6 Pc Replacement Mop Pads Compatible with Dreame X50/L40/X40/X30/L20/L40S Ultra/
+--- esp32c6: 1 NEW ---
+  no: $10.85 [szying1964] ESP32-C6-TINY Mini Development Board ESP32-C6FH4 WIFI Bluetooth Module Type-C
+--- magnets: 2 NEW ---
+  no: $8.90 [mall-accessory] Small Large Neodymium Magnets N52 Disc Round Super Strong Rare Earth Magnet lot
+  no: $8.90 [mall-accessory] Small Large Super Strong Lot Neodymium Magnets Disc Round Rare Earth Hot
+--- reed: 1 NEW ---
+  no: $11.95 [voxmax] MC-31 Magnetic Door Window Alarm Contact Sensor Wired Reed Switch White 5 Pack
+DONE

@@ -1,6 +1,6 @@
 {
  "query": "Z-Wave smoke CO detector First Alert",
- "count": 7,
+ "count": 8,
  "items": [
   {
    "item_id": "v1|267575578384|0",
@@ -55,6 +55,15 @@
    "total": 19.99,
    "seller": "chenami-968",
    "url": "https://www.ebay.com/itm/374431147712?_skw=Z-Wave+smoke+CO+detector+First+Alert&hash=item572dd5e6c0:g:KCsAAOSwl8ljq0oI"
+  },
+  {
+   "item_id": "v1|336928538659|0",
+   "title": "First Alert 2-in-1 Smoke & CO Detector 2 Pack w/ Voice & Location Alerts",
+   "price": 59.99,
+   "shipping": 0.0,
+   "total": 59.99,
+   "seller": "gabocue_70",
+   "url": "https://www.ebay.com/itm/336928538659?_skw=Z-Wave+smoke+CO+detector+First+Alert&hash=item4e72818023:g:XHAAAeSwsRlrEmH5"
   },
   {
    "item_id": "v1|158158309976|0",
