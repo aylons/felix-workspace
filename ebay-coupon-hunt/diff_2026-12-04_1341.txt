@@ -1,0 +1,12 @@
+--- bulb_zigbee_e26: 1 NEW ---
+  no: $17.86 [cutup3443] Sengled Zigbee Smart Bulb, Smart Hub Required, Works with Smartthings and Echo w
+--- dreame_l40_white: 1 NEW ---
+  no: $16.99 [ad-179670] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40
+--- dreame_x40_white: 1 NEW ---
+  no: $16.00 [shop-foryou36] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40 Ultr...
+--- dreame_x50_white: 1 NEW ---
+  no: $14.00 [texanit] 6 Pc Replacement Mop Pads Compatible with Dreame X50/L40/X40/X30/L20/L40S Ultra/
+--- mmwave_sonoff: 2 NEW ---
+  no: $25.45 [cutup3443] SONOFF Zigbee Human Presence Sensor, SNZB-06P Zigbee Smart Motion Detector with
+  no: $35.26 [cutup3443] SONOFF SNZB-06P24 Zigbee Presence Sensor, 24Ghz Mmwave & Light Sensor, Zone Posi
+DONE

@@ -1,6 +1,6 @@
 {
  "query": "SONOFF Zigbee smart plug S31",
- "count": 5,
+ "count": 4,
  "items": [
   {
    "item_id": "v1|227534214724|0",
@@ -10,15 +10,6 @@
    "total": 29.9,
    "seller": "respectech",
    "url": "https://www.ebay.com/itm/227534214724?_skw=SONOFF+Zigbee+smart+plug+S31&hash=item34fa189644:g:yzYAAeSwzelqo0gN"
-  },
-  {
-   "item_id": "v1|336747504678|0",
-   "title": "SONOFF S31 LITE 4 PACK/Zigbee Smart Plug/Energy Monitors,15A Smart Outlet Socket",
-   "price": 41.95,
-   "shipping": 0.0,
-   "total": 41.95,
-   "seller": "jospra_1981",
-   "url": "https://www.ebay.com/itm/336747504678?_skw=SONOFF+Zigbee+smart+plug+S31&hash=item4e67b72426:g:56UAAeSw1ihqWQqa"
   },
   {
    "item_id": "v1|327333449510|0",

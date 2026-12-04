@@ -1,6 +1,6 @@
 {
  "query": "Z-Wave smoke CO detector First Alert",
- "count": 8,
+ "count": 7,
  "items": [
   {
    "item_id": "v1|267575578384|0",
@@ -45,7 +45,7 @@
    "shipping": 0.0,
    "total": 58.99,
    "seller": "diddlydealsllc",
-   "url": "https://www.ebay.com/itm/960079091839?_skw=Z-Wave+smoke+CO+detector+First+Alert&hash=itemdf892c587f:g:52gAAeSw~ZZrEWFm"
+   "url": "https://www.ebay.com/itm/960079091839?_skw=Z-Wave+smoke+CO+detector+First+Alert&hash=itemdf892c587f:g:JOUAAeSwGkprErMN"
   },
   {
    "item_id": "v1|374431147712|0",
@@ -64,15 +64,6 @@
    "total": 59.99,
    "seller": "gabocue_70",
    "url": "https://www.ebay.com/itm/336928538659?_skw=Z-Wave+smoke+CO+detector+First+Alert&hash=item4e72818023:g:XHAAAeSwsRlrEmH5"
-  },
-  {
-   "item_id": "v1|158158309976|0",
-   "title": "First Alert Smoke & CO Detector 2-Pack 10-Year Battery Voice Alerts White",
-   "price": 60.0,
-   "shipping": 0.0,
-   "total": 60.0,
-   "seller": "moongoddess_33",
-   "url": "https://www.ebay.com/itm/158158309976?_skw=Z-Wave+smoke+CO+detector+First+Alert&hash=item24d2f84a58:g:wBMAAeSw-jdqc6az"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "query": "First Alert ZCOMBO Z-Wave smoke carbon monoxide",
- "count": 7,
+ "count": 6,
  "items": [
   {
    "item_id": "v1|900138865088|0",
@@ -28,15 +28,6 @@
    "total": 29.99,
    "seller": "mattmackel",
    "url": "https://www.ebay.com/itm/880072227366?_skw=First+Alert+ZCOMBO+Z-Wave+smoke+carbon+monoxide&hash=itemcce8647a26:g:WcEAAeSwf5Bq52rC"
-  },
-  {
-   "item_id": "v1|820410489642|0",
-   "title": "First Alert ZCOMBO Smoke & Carbon Monoxide Alarm Photoelectric, Battery, Z-Wave",
-   "price": 40.0,
-   "shipping": 0.0,
-   "total": 40.0,
-   "seller": "tomlaz0",
-   "url": "https://www.ebay.com/itm/820410489642?_skw=First+Alert+ZCOMBO+Z-Wave+smoke+carbon+monoxide&hash=itembf04469b2a:g:jg8AAeSwJRFrCzWF"
   },
   {
    "item_id": "v1|377697533409|0",
