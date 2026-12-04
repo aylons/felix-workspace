@@ -1,9 +1,9 @@
 ---
 objective_id: relationships
-run_id: sirun_3ab75ff1d922496fac250eaea7131506
-created_at: 2026-12-04T15:17:32.857390185+00:00
+run_id: sirun_326ee3adf1ef49d28595032a02774e9f
+created_at: 2026-12-04T17:08:14.806807381+00:00
 card_id: relationships
-worker_outcome: changed
+worker_outcome: insufficient
 ---
 
 # Relationships
@@ -17,5 +17,5 @@ is a framework-owned projection only.
 - Reason: baseline cadence self-improvement run
 - Request origin: internal.self_improvement
 - Cadence: hourly
-- Worker outcome: changed
+- Worker outcome: insufficient
 - Subagents spawned: 2
