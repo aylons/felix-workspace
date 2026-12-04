@@ -9,7 +9,7 @@
 #      sensitive paths in SENSITIVE_PATHS below (the single canonical list)
 #      and any credential-pattern files; commit the mirror if changed.
 #   4. Push the mirror to its GitHub origin. Until Gustavo runs
-#      `gh auth login` on this VM (and the private repo exists), this push
+#      `gh auth login` on this VM (done 2026-12-03, HTTPS), this push
 #      fails: the failure is reported on stderr and the script exits 3,
 #      after every other leg has completed. It is not retried in a loop.
 #
@@ -28,7 +28,7 @@ SSH_WRAPPER="$HOME/workspace/agent-bridge/ssh-vps.sh"
 BRUNO_HOST="100.78.234.86"
 BRUNO_BARE="/home/felix/felix-workspace.git"
 BRUNO_CLONE="/home/felix/felix-workspace"
-GITHUB_REMOTE="git@github.com:aylons/felix-workspace.git"
+GITHUB_REMOTE="https://github.com/aylons/felix-workspace.git"
 MAX_BYTES=$((50 * 1024 * 1024))
 
 # === THE sensitive path list (single canonical copy — mirror exclusions

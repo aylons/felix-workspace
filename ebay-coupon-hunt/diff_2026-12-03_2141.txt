@@ -1,0 +1,17 @@
+--- dreame_l40_white: 1 NEW ---
+  no: $14.00 [texanit] 6 Pc Replacement Mop Pads Compatible with Dreame X50/L40/X40/X30/L20/L40S Ultra/
+--- dreame_x40_white: 3 NEW ---
+  no: $10.52 [primesource-market] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 10 pack, White
+  no: $11.99 [barbourshopping] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 10 pack, White
+  no: $14.00 [texanit] 6 Pc Replacement Mop Pads Compatible with Dreame X50/L40/X40/X30/L20/L40S Ultra/
+--- dreame_x50_white: 2 NEW ---
+  no: $10.52 [primesource-market] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 10 pack, White
+  no: $11.99 [barbourshopping] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 10 pack, White
+--- esp32c6: 2 NEW ---
+  no: $11.47 [omama85] ESP32-C6 WiFi Bluetooth Development Board ESP32 Module Dual TYPE-C
+  no: $11.56 [omama85] ESP32-C6 WiFi Bluetooth Development Board ESP32 Module Dual TYPE-C
+--- leak_sonoff: 1 NEW ---
+  no: $32.56 [naftalysigal] SNZB-05P Zigbee Water Leak Sensor with Detection Cable for Alarm System and S...
+--- leak_zigbee: 1 NEW ---
+  no: $16.14 [bioexpress] Zigbee 3.0 Water Leak Sensor with App Alerts and Remote Detection
+DONE
