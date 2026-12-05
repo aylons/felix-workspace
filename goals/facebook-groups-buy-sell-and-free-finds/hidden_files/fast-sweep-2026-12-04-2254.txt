@@ -1,0 +1,1 @@
+FAST sweep 2026-12-04 22:54 America/Chicago: Groups OK 16, failed 1 (CHICAGO & SUBURBS CLASSIFIEDS COMMUNITY BOARD, HTTP 404 GROUP_NOT_FOUND). Posts scanned 29, fresh 29, FAST ALERTS 0, digest candidates 0. Pickup check: no new seller reply / pickup proposal on non-vetoed jumped posts. Nothing sent to user.
