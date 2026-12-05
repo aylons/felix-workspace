@@ -2,38 +2,6 @@
 
 Only the updates this proactive pipeline delivered in the last 7 days. Muse's ordinary chat replies, including results a task reported back in the conversation, are not listed here, so a message missing from this list may still have reached the user: check the conversation and search Past conversations with `muse.memory_search` before treating something as undelivered.
 
-## 2026-11-27T13:01:16.246Z
-
-message_id: `assistant-msg-8b610dfd-bded-6fc1-2660-7d617ecbd504`
-
-One reply still owed: **Benjamin texted you Wednesday evening** (Google Voice): "Hey Gustavo, did you get my email? Let me know if that's enough." I checked the French civil-status thread — no answer from you recorded yet.
-
-The answer is yes: the remarriage act plus his forward of the Nantes parquet reply (2022/EC/7531, with the parquet's 8 June 2023 instruction to add the divorce mention) close the question on your side. The only step left is Hiển Anh's copie intégrale request, which you're handling yourself. Draft's ready below, friendly register — if you tap send, I'll reply on the same Google Voice thread as you.
-
-[[hatch_widget:widget-70e6ff98-7594-48bb-860f-f0d073912414]]
-
-## 2026-11-27T13:01:16.651Z
-
-message_id: `assistant-msg-122589f1-1357-456d-8048-5f5d6fbcc7cf`
-
-Hi Benjamin, yes — got both, thank you so much. The remarriage act plus the Nantes forward (2022/EC/7531, with the parquet's 8 June 2023 instruction to add the mention) are more than enough — that closes the question on our side. The only step left is Hiển Anh requesting her fresh copie intégrale, which should now carry the divorce mention. Really appreciate you digging through your records for us. — Gustavo
-
-## 2026-11-27T14:42:31.104Z
-
-message_id: `assistant-msg-d81a548e-90a7-a1b2-3855-e5d261b4ffbd`
-
-One mismatch worth your eye: **ComEd's new bill email (04:11 UTC today) says you're enrolled in AutoPay, with a $240.54 payment scheduled for Dec 16** — but the Nov 22 check verified AutoPay was never enrolled and the $120.90 bill was sitting past due, with your call that the bill stays with you and Hiển Anh.
-
-The $240.54 plausibly folds in that unpaid $120.90 plus a new month, but I haven't opened the bill to confirm the split. What I need to know: did you or Hiển Anh enroll AutoPay or pay the $120.90 since Nov 22? If neither of you touched it, this needs a look before Dec 16 — an automatic debit is now scheduled on an account that was AutoPay-off five days ago, and nobody should pay manually on top of it.
-
-[[hatch_widget:widget-2efa62f9-2f61-4186-a73b-ab4ccb631c9b]]
-
-## 2026-11-28T00:56:12.806Z
-
-message_id: `assistant-msg-c3f1a3b3-53fa-d2e9-9ff0-ead197f1877f`
-
-Good news on this one — I just checked and you have no active Muse subscription, so Power's cancellation went through before today's renewal and the $20 didn't post.
-
 ## 2026-11-28T13:11:30.040Z
 
 message_id: `assistant-msg-68e55cbe-ab18-9d84-ea3d-b8572ee37ea6`
@@ -224,3 +192,32 @@ message_id: `assistant-msg-196d3b65-cd03-9867-510a-ec8c2fb0b671`
 For today's GTD session — the Temu question from Dec 1 is settled: that USPS package delivered in Addison was **Hiển Anh's return** (her Label Broker code, dropped at the Uptown post office Nov 25), not your scat-mat return. That return is complete.
 
 Your D03 (the two scat mats, $29.06) is still open and still at home — it was never dropped. Tomorrow, Fri Dec 4 at 13:01, is only the filed request's auto-close; the purchase's actual return window runs to Dec 30. So the session decision is just: confirm D03 in the app tomorrow to keep the request alive, or let it lapse and file one combined mats + cat-stairs return before Dec 30 once the stairs test is possible. No drop-off trip is needed tomorrow either way — the only Temu return ready to drop is Hiển Anh's pan/pot set (UPS, 5315 N Clark).
+
+## 2026-12-04T01:17:34.226Z
+
+message_id: `assistant-msg-3f3a6757-e582-b139-6ce6-b669f88a53ad`
+
+One thing still open from this afternoon, and tonight's the moment it matters: the patio-door chime. It's still on high — that's what woke Hiển Anh at 06:41 this morning (the panel has been disarmed since Nov 26, so no siren, just the chime and voice announcement). With YJ in the house, an early opening tomorrow would do it again. Decide before bed and I'll set it:
+
+[[hatch_widget:widget-81de0dc5-4e4d-43b1-8d86-71dbf47abb5c]]
+
+## 2026-12-04T14:25:29.029Z
+
+message_id: `assistant-msg-8507b29e-17b9-505c-957d-02f9174a82aa`
+
+One follow-up on the Accelerant invite from this morning's brief: **26-003Dec, $2, ~15 min** — the invite landed in your .com.br mailbox, which the hourly Accelerant watch doesn't scan, so it won't be tracked there. Here's the link:
+
+
+Given what happened with 26-004(12) — the background attempt hit the entry gate and the link was consumed server-side — I don't recommend burning this one the same way. Space is limited, no stated deadline.
+
+[[hatch_widget:widget-6257ef02-7b98-4909-9923-e74f77cae91d]]
+
+## 2026-12-04T16:13:14.208Z
+
+message_id: `assistant-msg-4e36355d-47fe-42bc-768a-ee5dc91e3bd1`
+
+**ACTION:** Temu D03 (the two scat mats, $29.06) — the filed return request auto-closes **today at 13:01 CT**. That's the request's confirm-by deadline, not the purchase return window: the mats stay returnable until **Dec 30**, and no drop-off trip is needed today either way.
+
+Your lean on Nov 29 was to let it lapse and file one combined mats + cat-stairs return ($40.93) before Dec 30, once the stairs can be tested. If you've already confirmed it in the app, tell me and I'll close the loop.
+
+[[hatch_widget:widget-e1c932af-91bc-43c4-9fd1-c7e05b73db1d]]

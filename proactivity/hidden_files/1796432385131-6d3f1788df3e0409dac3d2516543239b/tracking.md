@@ -26,15 +26,16 @@ completed · Updated: 2026-11-25T17:40:54Z · Changed since checkpoint: false ·
 
 ## [source:3] Christmas cards and small gifts
 
-active · Updated: 2026-11-21T08:26:57Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_04537d22e995"})`
+active · Updated: 2026-12-04T08:23:14Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_04537d22e995"})`
 
 - **Changed since checkpoint:** false
 - **Description:** Gustavo wants to send Christmas cards and maybe a small gift to the people they like more. Starting preparation in the next few days keeps the cards and gifts from becoming a last-minute rush.
+- **Due at:** 2026-12-25 23:59:59+00
 - **Goal id:** goal_04537d22e995
 - **Momentum status:** on_track
 - **Status:** active
-- **Summary:** Custom Walgreens photo prints planned; funny edit of the blurred three-person photo requested.
-- **Updated at:** 2026-11-21T08:26:57Z (UTC)
+- **Summary:** 21 days to Christmas and the custom Walgreens photo cards are still unprinted.
+- **Updated at:** 2026-12-04T08:23:14Z (UTC)
 
 ## [source:4] Office Run B Ethernet backhaul
 
@@ -87,15 +88,15 @@ completed · Updated: 2026-11-03T20:39:31Z · Changed since checkpoint: false ·
 
 ## [source:9] Coolo mmWave sensor installation
 
-active · Updated: 2026-12-03T15:04:40Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_10f32aa31010"})`
+active · Updated: 2026-12-04T23:39:04Z · Changed since checkpoint: true · Item details: `tracking.get({"goal_id":"goal_10f32aa31010"})`
 
-- **Changed since checkpoint:** false
+- **Changed since checkpoint:** true
 - **Description:** Gustavo plans to install the Coolo mmWave sensor himself today or tomorrow. The first-floor toilet, which has no shower, is the location he raised, while the sensor at his wife's desk stays in place for thermal modeling.
 - **Goal id:** goal_10f32aa31010
 - **Momentum status:** on_track
 - **Status:** active
-- **Summary:** Installation in the second-floor bathroom is 15 days overdue — it was planned for November 17–18.
-- **Updated at:** 2026-12-03T15:04:40Z (UTC)
+- **Summary:** Installation in the second-floor bathroom is 16 days overdue — it was planned for November 17–18.
+- **Updated at:** 2026-12-04T23:39:04Z (UTC)
 
 ## [source:10] Bitwarden PIN tap-to-unlock for the VPS human browser
 
@@ -123,15 +124,15 @@ active · Updated: 2026-11-25T08:26:18Z · Changed since checkpoint: false · It
 
 ## [source:12] Light-bulb fleet local-control migration
 
-active · Updated: 2026-11-24T14:37:37Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_18542066e1a3"})`
+active · Updated: 2026-12-04T08:23:14Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_18542066e1a3"})`
 
 - **Changed since checkpoint:** false
 - **Description:** Move the whole light-bulb fleet to local control in Home Assistant, starting with the Sengled Bluetooth Mesh bulbs that have no local control and no ESP32 workaround. Wi-Fi bulbs that Home Assistant already controls locally are deferrable unless a larger pack is a clearly better deal.
 - **Goal id:** goal_18542066e1a3
 - **Momentum status:** on_track
 - **Status:** active
-- **Summary:** ZL1 purchase is postponed, not rushed, after the gateway bulb quote was dropped.
-- **Updated at:** 2026-11-24T14:37:37Z (UTC)
+- **Summary:** Boxed Feit units to be plugged back in for LocalTuya migration, with a sleep latch to block the patio-door chime while Hiển Anh is asleep.
+- **Updated at:** 2026-12-04T08:23:14Z (UTC)
 
 ## [source:13] Heavy-duty work bags research
 
@@ -184,15 +185,15 @@ completed · Updated: 2026-11-19T02:24:13Z · Changed since checkpoint: false ·
 
 ## [source:17] Captain system re-architecture
 
-active · Updated: 2026-11-11T09:07:49Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_1f9fb409d373"})`
+active · Updated: 2026-12-04T23:39:04Z · Changed since checkpoint: true · Item details: `tracking.get({"goal_id":"goal_1f9fb409d373"})`
 
-- **Changed since checkpoint:** false
+- **Changed since checkpoint:** true
 - **Description:** Re-architect the Faifo captain system so the LLM owns understanding while deterministic code owns only validation, persistence, and state transitions on typed records. Gates become first-class typed records, dispatch becomes an explicit procedure call, and captains get per-captain process isolation. This is distinct from the earlier gate-loop fix.
 - **Goal id:** goal_1f9fb409d373
 - **Momentum status:** on_track
 - **Status:** active
-- **Summary:** Re-architecture decided: LLM owns understanding, deterministic code owns validation and state on typed records.
-- **Updated at:** 2026-11-11T09:07:49Z (UTC)
+- **Summary:** Architecture session owed by Gustavo; captain-system discussion parked for later.
+- **Updated at:** 2026-12-04T23:39:04Z (UTC)
 
 ## [source:18] Temu Q7 robot consumables order
 
@@ -370,15 +371,15 @@ completed · Updated: 2026-11-24T14:37:36Z · Changed since checkpoint: false ·
 
 ## [source:32] Burlington $5 coat coupon complaint
 
-active · Updated: 2026-11-29T11:38:57Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_2e9b8fb34998"})`
+active · Updated: 2026-12-04T23:39:04Z · Changed since checkpoint: true · Item details: `tracking.get({"goal_id":"goal_2e9b8fb34998"})`
 
-- **Changed since checkpoint:** false
+- **Changed since checkpoint:** true
 - **Description:** Complaint submitted to Burlington Customer Relations about Store #1481 refusing the Coat Event $5 coupon on 11/28/2026 for Transaction #96877 (yellow canvas parka, $14.99). Emailed from aylons@gmail.com to customerservice@burlington.com on Nov 29 with receipt and sign photos attached, because the online form has no attachment field. No Burlington case number yet; coupon would be valid for a $25+ purchase Dec 5-24, 2026.
 - **Goal id:** goal_2e9b8fb34998
 - **Momentum status:** on_track
 - **Status:** active
-- **Summary:** Complaint stays as sent Nov 29 from aylons@gmail.com; awaiting Burlington reply / $5 coupon
-- **Updated at:** 2026-11-29T11:38:57Z (UTC)
+- **Summary:** Complaint sent Nov 29; still awaiting Burlington's reply, with the $5 coupon window opening Dec 5.
+- **Updated at:** 2026-12-04T23:39:04Z (UTC)
 
 ## [source:33] Muse Mail rollout watch
 
@@ -727,7 +728,7 @@ active · Updated: 2026-11-12T08:47:42Z · Changed since checkpoint: false · It
 
 ## [source:62] Facebook groups buy, sell and free finds
 
-active · Updated: 2026-12-03T18:55:56Z · Changed since checkpoint: true · Item details: `tracking.get({"goal_id":"goal_54002f7292ff"})`
+active · Updated: 2026-12-04T22:55:40Z · Changed since checkpoint: true · Item details: `tracking.get({"goal_id":"goal_54002f7292ff"})`
 
 - **Changed since checkpoint:** true
 - **Description:** Handle Facebook group buying, selling and giving so Gustavo does not have to open Facebook, including fast monitoring for deals and free items and managing posts and replies for items to sell or donate. Monitoring is live across nine groups with broad, fuzzy categories — smart home, electronics, tools and test gear, kids' stuff, and furniture and household — and clear very-good deals get an immediate interest comment under strict no-payment, no-negotiation safeguards. Toy picks are judged against Leo's advanced bar — spelling animal names and reading — after a specific toy was vetoed without demoting the category.
@@ -735,19 +736,19 @@ active · Updated: 2026-12-03T18:55:56Z · Changed since checkpoint: true · Ite
 - **Momentum status:** on_track
 - **Status:** active
 - **Summary:** Interest posted on the $50 KNIPEX pliers set in Naperville; Gustavo was alerted and can veto or reschedule if the seller replies.
-- **Updated at:** 2026-12-03T18:55:56Z (UTC)
+- **Updated at:** 2026-12-04T22:55:40Z (UTC)
 
 ## [source:63] Therapist search — Griffin referral
 
-active · Updated: 2026-12-03T02:15:54Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_548d869d58bd"})`
+active · Updated: 2026-12-04T01:00:34Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_548d869d58bd"})`
 
 - **Changed since checkpoint:** false
 - **Description:** Gustavo chose Griffin first while a fresh therapist search runs in parallel, with a kill rule if Griffin opens and her consult is sharp. The fresh search found no Chicago candidate combining verifiable certification, bipolar specialization, and Aetna Choice POS II coverage, so the ranked fallback list follows Griffin.
 - **Goal id:** goal_548d869d58bd
 - **Momentum status:** on_track
 - **Status:** active
-- **Summary:** Waiting on Mertdogan's office to name Kathleen Griffin on referral #27601119; Duly's MyChart reply offered only outside resources.
-- **Updated at:** 2026-12-03T02:15:54Z (UTC)
+- **Summary:** Waiting on Mertdogan's office to name Kathleen Griffin on referral #27601119; Duly has no clinicians available, next check Friday.
+- **Updated at:** 2026-12-04T01:00:34Z (UTC)
 
 ## [source:64] Home Tailscale exit-node reconfiguration
 
@@ -775,15 +776,15 @@ active · Updated: 2026-11-26T14:26:12Z · Changed since checkpoint: false · It
 
 ## [source:66] Dreame robot launch hold
 
-active · Updated: 2026-12-02T20:57:01Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_57cf2f848981"})`
+active · Updated: 2026-12-04T12:24:32Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_57cf2f848981"})`
 
 - **Changed since checkpoint:** false
 - **Description:** Gustavo reported a situation lasting days, likely longer, in which the Dreame robot launching automatically could be disastrous. The robot's Home Assistant and internal auto-launch paths must stay off until Gustavo tells Felix to re-enable them.
 - **Goal id:** goal_57cf2f848981
 - **Momentum status:** on_track
 - **Status:** active
-- **Summary:** Stair-climbing watch set today — no US-buyable climber yet; Hien Anh's Dreame arrives Thu Dec 3.
-- **Updated at:** 2026-12-02T20:57:01Z (UTC)
+- **Summary:** X40 refurb sold out; white L40s Ultra AE refurb at $449.99 is the new white-hunt candidate.
+- **Updated at:** 2026-12-04T12:24:32Z (UTC)
 
 ## [source:68] Revive the dead iMac
 
@@ -799,16 +800,16 @@ active · Updated: 2026-12-02T10:28:44Z · Changed since checkpoint: false · It
 
 ## [source:69] NPR Insider Experience Giveaway entry
 
-active · Updated: 2026-12-03T15:04:40Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_5b2a810ed98f"})`
+active · Updated: 2026-12-04T23:39:04Z · Changed since checkpoint: true · Item details: `tracking.get({"goal_id":"goal_5b2a810ed98f"})`
 
-- **Changed since checkpoint:** false
+- **Changed since checkpoint:** true
 - **Description:** Gustavo was entered in the NPR Insider Experience Giveaway for a trip for two to Washington, D.C. to watch All Things Considered recorded live, tour NPR HQ, and have lunch with a journalist. His intended guest is his wife, Hiển Anh Bruno. Entry was via the free Alternative Method of Entry; the drawing is Dec 8, 2026, with the experience to be scheduled Feb–Dec 2027 if he wins.
 - **Due at:** 2026-12-08 23:59:59+00
 - **Goal id:** goal_5b2a810ed98f
 - **Momentum status:** on_track
 - **Status:** active
-- **Summary:** Entered with 250 free entries; the drawing is in 5 days, on Dec 8.
-- **Updated at:** 2026-12-03T15:04:40Z (UTC)
+- **Summary:** Entered with 250 free entries; the drawing is in 4 days, on Dec 8.
+- **Updated at:** 2026-12-04T23:39:04Z (UTC)
 
 ## [source:70] Wife's small-iPhone upgrade watch
 
@@ -861,16 +862,16 @@ completed · Updated: 2026-11-24T21:14:48Z · Changed since checkpoint: false ·
 
 ## [source:74] Menards Clybourn pickup — J-channel
 
-active · Updated: 2026-12-03T15:04:40Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_6213d37de246"})`
+active · Updated: 2026-12-04T23:39:04Z · Changed since checkpoint: true · Item details: `tracking.get({"goal_id":"goal_6213d37de246"})`
 
-- **Changed since checkpoint:** false
+- **Changed since checkpoint:** true
 - **Description:** A Menards Clybourn pickup (order CLYB30394667, $6.99 J-channel) planned for Tuesday, November 17 as part of the lab-day trip home, alongside the day's returns. This is a different order from the already-tracked Menards pickup 77764777.
 - **Due at:** 2026-11-17 23:59:59+00
 - **Goal id:** goal_6213d37de246
 - **Momentum status:** on_track
 - **Status:** active
-- **Summary:** The $6.99 J-channel pickup is 16 days overdue, with no confirmation since the November 21 chance.
-- **Updated at:** 2026-12-03T15:04:40Z (UTC)
+- **Summary:** The $6.99 J-channel pickup is 17 days overdue, with no confirmation since the November 21 chance.
+- **Updated at:** 2026-12-04T23:39:04Z (UTC)
 
 ## [source:75] Monthly ComEd bill to Hoan Kiem
 
@@ -911,27 +912,27 @@ active · Updated: 2026-11-19T02:24:14Z · Changed since checkpoint: false · It
 
 ## [source:78] Packard Bell lab satellite outpost computer
 
-active · Updated: 2026-12-03T23:52:36Z · Changed since checkpoint: true · Item details: `tracking.get({"goal_id":"goal_67a0379dd72d"})`
+active · Updated: 2026-12-04T16:44:40Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_67a0379dd72d"})`
 
-- **Changed since checkpoint:** true
+- **Changed since checkpoint:** false
 - **Description:** A basement Packard Bell EasyNote is being repurposed as a general-purpose headless satellite computer for Gustavo's lab bench network. It will run Debian with Tailscale, SSH and Docker ready, plus XFCE/noVNC on demand, rather than serving as a Home Assistant box on day one. Home Assistant Container can be added later only if a local device needs it.
 - **Goal id:** goal_67a0379dd72d
 - **Momentum status:** on_track
 - **Status:** active
-- **Summary:** Router SSH verified reachable; Gustavo can install etherwake on the GL.iNet from home and test-wake barradopirai
-- **Updated at:** 2026-12-03T23:52:36Z (UTC)
+- **Summary:** barradopirai back online; future wake and remote recovery can be done via the GL.iNet
+- **Updated at:** 2026-12-04T16:44:40Z (UTC)
 
 ## [source:79] Garage fiber-router host hunt
 
-active · Updated: 2026-12-02T20:57:01Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_68554c7b5f3a"})`
+active · Updated: 2026-12-04T01:00:34Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_68554c7b5f3a"})`
 
 - **Changed since checkpoint:** false
 - **Description:** Find a free or very cheap tower computer to host Gustavo's free SFP fiber cards for a garage router/bench box linking the garage to the house by fiber for electrical safety. The card's edge-connector keying is not yet confirmed, so the hunt covers both universal-PCI desktops and PCI-X workstations until he sends that photo. Read-only search only — no seller contact or purchases.
 - **Goal id:** goal_68554c7b5f3a
 - **Momentum status:** on_track
 - **Status:** active
-- **Summary:** T3500 at $50 passed as too pricey; tightened watch reports only free or $25-or-under hosts, next run Thursday morning.
-- **Updated at:** 2026-12-02T20:57:01Z (UTC)
+- **Summary:** T3500 at $50 passed as too pricey; tightened watch reports only free or $25-or-under hosts, next run Friday morning.
+- **Updated at:** 2026-12-04T01:00:34Z (UTC)
 
 ## [source:80] Sell second Pixel Watch 3
 
@@ -960,15 +961,15 @@ active · Updated: 2026-11-20T00:00:10Z · Changed since checkpoint: false · It
 
 ## [source:82] Marketplace message watcher
 
-active · Updated: 2026-12-03T20:43:00Z · Changed since checkpoint: true · Item details: `tracking.get({"goal_id":"goal_6b632ab3e6bd"})`
+active · Updated: 2026-12-04T17:13:23Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_6b632ab3e6bd"})`
 
-- **Changed since checkpoint:** true
+- **Changed since checkpoint:** false
 - **Description:** A persistent watcher checks Marketplace Messenger and OfferUp, eBay, and Mercari notices, keeps inbound buyer and seller messages on an open-items list, and re-flags unanswered items about every four hours. Outbound sends are verified in-thread afterward.
 - **Goal id:** goal_6b632ab3e6bd
 - **Momentum status:** on_track
 - **Status:** active
-- **Summary:** Marketplace watcher list is clear; Gustavo accepted 6:50 AM Friday at the St. John police station.
-- **Updated at:** 2026-12-03T20:43:00Z (UTC)
+- **Summary:** No new Marketplace messages; Bob Wernersbach's 'Ok' on the TrueZONE kit is still open and re-flagged at 4 hours.
+- **Updated at:** 2026-12-04T17:13:23Z (UTC)
 
 ## [source:83] Airthings Wave Home Assistant integration
 
@@ -984,27 +985,27 @@ active · Updated: 2026-11-09T14:18:37Z · Changed since checkpoint: false · It
 
 ## [source:84] Pixel Watch 5 Fi order and stacked-credit verification
 
-active · Updated: 2026-12-02T20:57:00Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_6d25f288e96e"})`
+active · Updated: 2026-12-04T23:39:04Z · Changed since checkpoint: true · Item details: `tracking.get({"goal_id":"goal_6d25f288e96e"})`
 
-- **Changed since checkpoint:** false
+- **Changed since checkpoint:** true
 - **Description:** Gustavo bought the Pixel Watch 5 LTE 45mm (Satin Pyrite / Olive) on Google Fi under the $529.99-back-over-24-credits promotion, order GS.0471-4585-4794, $33.12 tax paid, delivers Nov 24–25, 2026. Felix watches for shipment, delivery, and the Fi activation/promotion confirmation email, then verifies on the first Fi statement after activation that both credits stack: the existing Pixel 11 Pro service credit (-$33.30/mo) and the new watch financing (~$22.08) offset by its promo credit (~-$22.09).
 - **Goal id:** goal_6d25f288e96e
 - **Momentum status:** on_track
 - **Status:** active
-- **Summary:** Fi confirmed the $22.09 monthly credit November 26; the next statement check runs December 3.
-- **Updated at:** 2026-12-02T20:57:00Z (UTC)
+- **Summary:** Fi confirmed the $22.09 monthly credit on November 26; the next statement check runs December 5.
+- **Updated at:** 2026-12-04T23:39:04Z (UTC)
 
 ## [source:85] Computing-park design
 
-active · Updated: 2026-12-03T15:04:40Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_7178edc36e94"})`
+active · Updated: 2026-12-04T01:00:34Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_7178edc36e94"})`
 
 - **Changed since checkpoint:** false
 - **Description:** Gustavo assigned Regis and Felix to design the shape of his computing park, split by the firewall with Regis drafting the ANL side and Felix the personal side. Felix's personal-side draft was sent to Regis and verified landed. The personal backup target is still open for Gustavo's lunch call around 12:00 on December 3.
 - **Goal id:** goal_7178edc36e94
 - **Momentum status:** on_track
 - **Status:** active
-- **Summary:** Personal-side draft sent to Regis; backup target still open for the ~12:00 lunch call.
-- **Updated at:** 2026-12-03T15:04:40Z (UTC)
+- **Summary:** Personal-side draft is with Regis; the backup target is still undecided.
+- **Updated at:** 2026-12-04T01:00:34Z (UTC)
 
 ## [source:86] Menards lookup procedure build
 
@@ -1180,15 +1181,16 @@ active · Updated: 2026-11-20T00:00:11Z · Changed since checkpoint: false · It
 
 ## [source:100] Temu returns drop-off
 
-active · Updated: 2026-12-03T11:49:07Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_8f2b9f803aa3"})`
+active · Updated: 2026-12-04T17:15:18Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_8f2b9f803aa3"})`
 
 - **Changed since checkpoint:** false
 - **Description:** Gustavo has three open Temu returns still at home, each packed separately. The first two deadlines fall on November 6 and 7, and the third on November 17.
+- **Due at:** 2026-12-30 23:59:59+00
 - **Goal id:** goal_8f2b9f803aa3
 - **Momentum status:** on_track
 - **Status:** active
-- **Summary:** Pan/pot set return is ready to drop at UPS with code UNPK-1Z0JA1729070489820_5972; Scat mats and cat stairs still hold for the December 30 deadline.
-- **Updated at:** 2026-12-03T11:49:07Z (UTC)
+- **Summary:** D03 scat-mat return lapsed; pan/pot set still ready for UPS with code UNPK-1Z0JA1729070489820_5972, and the mats + cat stairs wait on the stairs test before a combined return by December 30.
+- **Updated at:** 2026-12-04T17:15:18Z (UTC)
 
 ## [source:101] Bedroom door repair
 
@@ -1228,15 +1230,15 @@ active · Updated: 2026-11-25T08:26:18Z · Changed since checkpoint: false · It
 
 ## [source:104] Communications messaging domain
 
-active · Updated: 2026-11-24T14:37:37Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_91f58d52ff42"})`
+active · Updated: 2026-12-04T01:00:33Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_91f58d52ff42"})`
 
 - **Changed since checkpoint:** false
 - **Description:** Gustavo is pursuing a communications messaging domain through the agent fleet. An Argon consult on its architecture and library has been queued, and Telegram is already in progress separately.
 - **Goal id:** goal_91f58d52ff42
 - **Momentum status:** on_track
 - **Status:** active
-- **Summary:** Scope clarified: Google Voice via its internal API, Matrix puppeting for Voice and Fi SMS, and email in the same domain outside Matrix.
-- **Updated at:** 2026-11-24T14:37:37Z (UTC)
+- **Summary:** Scope settled November 24; still awaiting Argon's response on the messaging domain proposal.
+- **Updated at:** 2026-12-04T01:00:33Z (UTC)
 
 ## [source:105] Argonne 2027 open enrollment
 
@@ -1290,15 +1292,15 @@ active · Updated: 2026-12-01T21:45:05Z · Changed since checkpoint: false · It
 
 ## [source:110] Auto Events daily check
 
-active · Updated: 2026-12-03T02:15:54Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_9a301f09f79e"})`
+active · Updated: 2026-12-04T12:25:39Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_9a301f09f79e"})`
 
 - **Changed since checkpoint:** false
 - **Description:** Spark posts local event finds to Gustavo's Auto Events calendar on aylons@gmail.com. Felix runs a daily morning check of that calendar so same-day finds, and upcoming finds that need a reservation, surface in time to act on them as practical options.
 - **Goal id:** goal_9a301f09f79e
 - **Momentum status:** on_track
 - **Status:** active
-- **Summary:** Field Museum was free Dec 2 and a new Dec 16 event entered the window; next check lands Dec 3 morning.
-- **Updated at:** 2026-12-03T02:15:54Z (UTC)
+- **Summary:** Today's Millennium Park Holiday Sing-Along is free 6–7pm, plus a new Dec 18 sing-along surfaced; tomorrow's Christmas Tree Ship needs no reservation.
+- **Updated at:** 2026-12-04T12:25:39Z (UTC)
 
 ## [source:111] Hiển Anh iPhone Home Assistant presence fix
 
@@ -1363,20 +1365,20 @@ active · Updated: 2026-11-26T02:34:41Z · Changed since checkpoint: false · It
 
 ## [source:116] Return AliExpress phone case at USPS
 
-active · Updated: 2026-12-03T15:04:40Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_9fc6bd6a3581"})`
+active · Updated: 2026-12-04T23:39:04Z · Changed since checkpoint: true · Item details: `tracking.get({"goal_id":"goal_9fc6bd6a3581"})`
 
-- **Changed since checkpoint:** false
+- **Changed since checkpoint:** true
 - **Description:** Gustavo needs to return a phone case to AliExpress at USPS. The original QR code never generated (only a printable label did), and after the return window expired, support sent a new QR code with a written promise of a full refund if he returns using it. He doubts the promise will hold and asked whether to go to USPS now, feeling he has time tonight.
 - **Due at:** 2026-11-18 23:59:59+00
 - **Goal id:** goal_9fc6bd6a3581
 - **Momentum status:** on_track
 - **Status:** active
-- **Summary:** USPS drop is 15 days overdue; QR code is in hand for the counter.
-- **Updated at:** 2026-12-03T15:04:40Z (UTC)
+- **Summary:** USPS drop is 16 days overdue; QR code is in hand for the counter.
+- **Updated at:** 2026-12-04T23:39:04Z (UTC)
 
 ## [source:117] Home automation deal radar
 
-active · Updated: 2026-12-03T20:55:40Z · Changed since checkpoint: true · Item details: `tracking.get({"goal_id":"goal_a1cf5515062a"})`
+active · Updated: 2026-12-04T20:56:41Z · Changed since checkpoint: true · Item details: `tracking.get({"goal_id":"goal_a1cf5515062a"})`
 
 - **Changed since checkpoint:** true
 - **Description:** Standing deal radar for Gustavo's Home Assistant build. Two modes: ACTIVE HUNT for temperature/humidity sensors, presence sensors, air quality sensors, door/window contact sensors, plus ERV/HRV units, ducting, and vents — all must have a local path to Home Assistant (Zigbee, Z-Wave, ESPHome/Tasmota-flashable, or documented local API; no cloud-only gear). PASSIVE RADAR for everything else HA-compatible, reported only when it's a genuine steal at roughly half of typical retail or better — the $60 motorized screen is the reference deal. Sweeps Marketplace around Chicago every 3 hours (plus eBay for the active categories); read-only, never message sellers.
@@ -1384,7 +1386,7 @@ active · Updated: 2026-12-03T20:55:40Z · Changed since checkpoint: true · Ite
 - **Momentum status:** on_track
 - **Status:** active
 - **Summary:** No new qualifying deals this sweep; known watch items unchanged.
-- **Updated at:** 2026-12-03T20:55:40Z (UTC)
+- **Updated at:** 2026-12-04T20:56:41Z (UTC)
 
 ## [source:118] Sell SodaStream + 2 CO2 canisters
 
@@ -1487,15 +1489,15 @@ active · Updated: 2026-11-25T14:21:31Z · Changed since checkpoint: false · It
 
 ## [source:126] Daily 20-minute organizing block
 
-active · Updated: 2026-11-25T14:53:02Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_adb1b87a9d5f"})`
+active · Updated: 2026-12-04T23:39:04Z · Changed since checkpoint: true · Item details: `tracking.get({"goal_id":"goal_adb1b87a9d5f"})`
 
-- **Changed since checkpoint:** false
+- **Changed since checkpoint:** true
 - **Description:** Gustavo's standing daily habit from 2026-11-16: a 20-minute block every day for organizing his living space — decluttering and putting things in place — with a hard stop at 20 minutes. It must fall at a time when he is at home and Leo is not around. Felix slots it into each day's plan (Regis coordinates the work agenda) and pings him when the 20 minutes are up.
 - **Goal id:** goal_adb1b87a9d5f
 - **Momentum status:** on_track
 - **Status:** active
-- **Summary:** No block recorded since November 23; today's slot is not yet posted.
-- **Updated at:** 2026-11-25T14:53:02Z (UTC)
+- **Summary:** No organizing block recorded since November 23.
+- **Updated at:** 2026-12-04T23:39:04Z (UTC)
 
 ## [source:127] Borg backup system for all machines
 
@@ -1560,16 +1562,16 @@ completed · Updated: 2026-11-26T15:25:16Z · Changed since checkpoint: false ·
 
 ## [source:132] Anniversary gift and bath kit for Hiển Anh
 
-active · Updated: 2026-12-03T15:04:40Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_b5faf2a67c88"})`
+active · Updated: 2026-12-04T23:39:04Z · Changed since checkpoint: true · Item details: `tracking.get({"goal_id":"goal_b5faf2a67c88"})`
 
-- **Changed since checkpoint:** false
+- **Changed since checkpoint:** true
 - **Description:** Gustavo needs an anniversary gift for Hiển Anh for Thursday: spray carnations plus a solo bath kit built around bubble bath, since baths are new to her. She likes jasmine or fragrance-free and does not like lavender much; a spout cover for the small tub, which has a pull-up diverter, is also part of the plan because they hit the spout when bathing Leo.
 - **Due at:** 2026-11-19 23:59:59+00
 - **Goal id:** goal_b5faf2a67c88
 - **Momentum status:** on_track
 - **Status:** active
-- **Summary:** Anniversary was November 19; the gift run is 14 days overdue with no delivery recorded.
-- **Updated at:** 2026-12-03T15:04:40Z (UTC)
+- **Summary:** Anniversary was November 19; the gift run is 15 days overdue with no delivery recorded.
+- **Updated at:** 2026-12-04T23:39:04Z (UTC)
 
 ## [source:133] Jewel roast reorder — Nov 24 pickup
 
@@ -1611,15 +1613,15 @@ active · Updated: 2026-11-08T14:15:20Z · Changed since checkpoint: false · It
 
 ## [source:136] Inventory cleanup - Phase 2 triage of 248 open loops
 
-active · Updated: 2026-12-03T15:04:40Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_ba22ef878542"})`
+active · Updated: 2026-12-04T03:40:12Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_ba22ef878542"})`
 
 - **Changed since checkpoint:** false
 - **Description:** Gustavo commissioned a full inventory of everything incomplete, starting with a read-only sweep. Phase 1 finished on December 3, reducing 371 raw listings to 248 unique open loops. Regis moved the open-loops session to today, 11:00-14:30, and Felix compiled the personal-side list — 68 open loops, 11 urgent, 14 important — in LiveIt ahead of the 10:30 handoff to Regis.
 - **Goal id:** goal_ba22ef878542
 - **Momentum status:** on_track
 - **Status:** active
-- **Summary:** 248 unique open loops found in Phase 1; personal-side list of 68 loops ready for today's 11:00-14:30 triage session.
-- **Updated at:** 2026-12-03T15:04:40Z (UTC)
+- **Summary:** Today's 11:00–14:30 triage window has closed; the personal list holds 68 loops, with 11 urgent and 14 important.
+- **Updated at:** 2026-12-04T03:40:12Z (UTC)
 
 ## [source:137] Temu orders and returns automation
 
@@ -1722,15 +1724,15 @@ active · Updated: 2026-11-30T20:49:25Z · Changed since checkpoint: false · It
 
 ## [source:145] ESP32-H2 10-pack delivery (AliExpress 8216256521442736)
 
-active · Updated: 2026-12-03T15:04:40Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_c10d4111a7ca"})`
+active · Updated: 2026-12-04T23:39:04Z · Changed since checkpoint: true · Item details: `tracking.get({"goal_id":"goal_c10d4111a7ca"})`
 
-- **Changed since checkpoint:** false
+- **Changed since checkpoint:** true
 - **Description:** Ten ESP32-H2 SuperMini boards (1× 10PCS, Nextronics Store, AliExpress order 8216256521442736) bought Nov 13, 2026 for $41.76 total with coupon USD1107, paid via Link Mastercard. These boards are the Zigbee nodes for the AprilAire 700 humidifier integration and the Navien RS485 serial bridge; the remaining 8 are fleet spares. Delivery estimated Nov 21–26, 2026 to 4935 N Kenmore Ave, Chicago.
 - **Goal id:** goal_c10d4111a7ca
 - **Momentum status:** on_track
 - **Status:** active
-- **Summary:** 7 days past the November 26 delivery window; arrival still not confirmed.
-- **Updated at:** 2026-12-03T15:04:40Z (UTC)
+- **Summary:** 8 days past the November 26 delivery window; arrival still not confirmed.
+- **Updated at:** 2026-12-04T23:39:04Z (UTC)
 
 ## [source:147] Classical piano recital interest
 
@@ -1797,15 +1799,15 @@ active · Updated: 2026-11-21T14:16:37Z · Changed since checkpoint: false · It
 
 ## [source:152] Lux sensor procurement (4x Zigbee)
 
-active · Updated: 2026-12-03T15:04:40Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_c8c5b3c0cf11"})`
+active · Updated: 2026-12-04T23:39:04Z · Changed since checkpoint: true · Item details: `tracking.get({"goal_id":"goal_c8c5b3c0cf11"})`
 
-- **Changed since checkpoint:** false
+- **Changed since checkpoint:** true
 - **Description:** Procuring 4 wide-range lux sensors for the home-automation build via the TOAM requisition pipeline. After the ONENUO sensors' 1,000-lux clamp killed the Zigbee pick, Gustavo chose the wired route: VEML7700 modules on ESP32 nodes shared with the Hall door/window sensors via ESPHome. The wrong ONENUO sensors were deleted from the cart; 4 VEML7700 modules are staged at $11.20.
 - **Goal id:** goal_c8c5b3c0cf11
 - **Momentum status:** on_track
 - **Status:** active
-- **Summary:** Shipped October 8; 42 days past the October 22 delivery window, with no arrival logged.
-- **Updated at:** 2026-12-03T15:04:40Z (UTC)
+- **Summary:** Shipped October 8; 43 days past the October 22 delivery window, with no arrival logged.
+- **Updated at:** 2026-12-04T23:39:04Z (UTC)
 
 ## [source:153] Projector screen 433 MHz control setup
 
@@ -1845,15 +1847,15 @@ active · Updated: 2026-10-19T13:08:32Z · Changed since checkpoint: false · It
 
 ## [source:156] Automatic call-recording retrieval via Syncthing
 
-active · Updated: 2026-12-03T15:04:40Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_cdb19eebe358"})`
+active · Updated: 2026-12-04T23:39:04Z · Changed since checkpoint: true · Item details: `tracking.get({"goal_id":"goal_cdb19eebe358"})`
 
-- **Changed since checkpoint:** false
+- **Changed since checkpoint:** true
 - **Description:** Set up automatic retrieval and transcription of Gustavo's Pixel call recordings via Syncthing to bruno-home. Recordings should land, transcribe locally, and file with summaries without hand-sharing each file.
 - **Goal id:** goal_cdb19eebe358
 - **Momentum status:** on_track
 - **Status:** active
-- **Summary:** JemRec identified as the recorder that writes straight to CallRecordings; parallel test with Pixel Recorder requested.
-- **Updated at:** 2026-12-03T15:04:40Z (UTC)
+- **Summary:** Waiting for Gustavo's one-call parallel test of JemRec against Pixel Recorder.
+- **Updated at:** 2026-12-04T23:39:04Z (UTC)
 
 ## [source:157] Amazon Return Policy settlement claims (both spouses)
 
@@ -1916,7 +1918,19 @@ active · Updated: 2026-12-03T02:15:54Z · Changed since checkpoint: false · It
 - **Summary:** Merged LiveIt proposal awaits Gustavo's yes.
 - **Updated at:** 2026-12-03T02:15:54Z (UTC)
 
-## [source:162] Accelerant Spark fast-alert setup
+## [source:162] USP automated paper retrieval system
+
+active · Updated: 2026-12-04T23:39:04Z · Changed since checkpoint: true · Item details: `tracking.get({"goal_id":"goal_d7a5e47d5646"})`
+
+- **Changed since checkpoint:** true
+- **Description:** Gustavo has active USP alumni access and wants an automated system to retrieve academic papers through USP's subscriptions, plus standing portal reach — not just one-off clicks — for Wiley and Ovid. A fetcher container and specification are built on bruno-home, the FortiGate tunnel path is alive, the author-copy sweep filed 5 more papers for 12 of 14, and a clean normally-launched Firefox through the tunnel loads Wiley (Bourne 2013, Free Access) and Ovid (Monk 1990) with USP entitlement recognized. The last two papers need Gustavo's clicks in the parked VNC session.
+- **Goal id:** goal_d7a5e47d5646
+- **Momentum status:** on_track
+- **Status:** active
+- **Summary:** Ada's paper-reach build rejected on review; rework package sent, nothing merged or deployed.
+- **Updated at:** 2026-12-04T23:39:04Z (UTC)
+
+## [source:163] Accelerant Spark fast-alert setup
 
 active · Updated: 2026-11-10T22:09:42Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_d852bcd2d17a"})`
 
@@ -1928,19 +1942,19 @@ active · Updated: 2026-11-10T22:09:42Z · Changed since checkpoint: false · It
 - **Summary:** Waiting for Hiển Anh's phone number to continue her referral screening.
 - **Updated at:** 2026-11-10T22:09:42Z (UTC)
 
-## [source:163] ATX House Brain Proxmox setup
+## [source:164] ATX House Brain Proxmox setup
 
-active · Updated: 2026-11-30T20:49:25Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_d898166993c0"})`
+active · Updated: 2026-12-04T23:39:04Z · Changed since checkpoint: true · Item details: `tracking.get({"goal_id":"goal_d898166993c0"})`
 
-- **Changed since checkpoint:** false
+- **Changed since checkpoint:** true
 - **Description:** Set up the ATX machine as the Proxmox host saopaulo.bruno at 192.168.68.10, with the RTX 3060 staged for GPU passthrough to a GPU VM and the Intel iGPU for Frigate via OpenVINO. The Toshiba drive is not empty bulk — it holds a pre-2021 archive and an NTFS partition — so its storage role awaits Gustavo's decision before any formatting or backup configuration.
 - **Goal id:** goal_d898166993c0
 - **Momentum status:** on_track
 - **Status:** active
-- **Summary:** Butanta client work is parked while Gustavo works from uptown; saopaulo layout is recut to campinas as workhorse with bare-metal Frigate and Jellyfin.
-- **Updated at:** 2026-11-30T20:49:25Z (UTC)
+- **Summary:** Waiting for Gustavo's decision on the Toshiba archive drive before formatting or backup setup.
+- **Updated at:** 2026-12-04T23:39:04Z (UTC)
 
-## [source:164] Sensor-node and mmWave hardware staging
+## [source:165] Sensor-node and mmWave hardware staging
 
 active · Updated: 2026-11-02T14:59:16Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_d99071ab7789"})`
 
@@ -1952,7 +1966,7 @@ active · Updated: 2026-11-02T14:59:16Z · Changed since checkpoint: false · It
 - **Summary:** Waiting for your call on paying $17.77 for the 3 HLK-5M05 modules.
 - **Updated at:** 2026-11-02T14:59:16Z (UTC)
 
-## [source:165] Door/window contact sensing (DIY jamb microswitches)
+## [source:166] Door/window contact sensing (DIY jamb microswitches)
 
 active · Updated: 2026-11-14T02:45:05Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_d9e48db2cd30"})`
 
@@ -1964,7 +1978,7 @@ active · Updated: 2026-11-14T02:45:05Z · Changed since checkpoint: false · It
 - **Summary:** Prototype buy staged for track-hidden reed sensing; bulk sourcing to check on Alibaba and eBay.
 - **Updated at:** 2026-11-14T02:45:05Z (UTC)
 
-## [source:166] Voice-dictated AI work setups
+## [source:167] Voice-dictated AI work setups
 
 active · Updated: 2026-11-03T23:14:35Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_db5490e7e6b2"})`
 
@@ -1976,20 +1990,32 @@ active · Updated: 2026-11-03T23:14:35Z · Changed since checkpoint: false · It
 - **Summary:** Two opposite setups scoped — whole-office capture at work, quiet private dictation at home.
 - **Updated at:** 2026-11-03T23:14:35Z (UTC)
 
-## [source:167] Erie auto policy review and agent call
+## [source:168] Book club — Attention Span by Gloria Mark
 
-active · Updated: 2026-12-03T15:04:40Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_de295e8a0ba8"})`
+active · Updated: 2026-12-04T03:40:12Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_dca206aec5de"})`
 
 - **Changed since checkpoint:** false
+- **Description:** Gustavo and Regis are starting a weekly book club on Attention Span by Gloria Mark, covering about two chapters per episode over six to seven episodes. Felix prepares a chapter page for each episode, beginning with the introduction and chapter 1 for the first episode.
+- **Goal id:** goal_dca206aec5de
+- **Momentum status:** on_track
+- **Status:** active
+- **Summary:** Episode 1 is Tuesday, December 8; read the introduction and chapter 1 by Monday, December 7.
+- **Updated at:** 2026-12-04T03:40:12Z (UTC)
+
+## [source:169] Erie auto policy review and agent call
+
+active · Updated: 2026-12-04T23:39:04Z · Changed since checkpoint: true · Item details: `tracking.get({"goal_id":"goal_de295e8a0ba8"})`
+
+- **Changed since checkpoint:** true
 - **Description:** Gustavo discussed his Erie auto policy (Q12-1316535) and optimization options with Gemini. Next week he wants to go through that optimization discussion with Felix first, then call his insurance agent. He explicitly postponed it from the week of Nov 10 to the week of Nov 16 and asked to be reminded then. The Erie declarations email was archived Nov 10.
 - **Due at:** 2026-11-16 23:59:59+00
 - **Goal id:** goal_de295e8a0ba8
 - **Momentum status:** on_track
 - **Status:** active
-- **Summary:** Erie optimization review is 17 days overdue — review it together, then call the agent.
-- **Updated at:** 2026-12-03T15:04:40Z (UTC)
+- **Summary:** Erie optimization review is 18 days overdue — review it together, then call the agent.
+- **Updated at:** 2026-12-04T23:39:04Z (UTC)
 
-## [source:168] Amazon DSAR download
+## [source:170] Amazon DSAR download
 
 completed · Updated: 2026-11-26T02:34:39Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_e0049b0fa88c"})`
 
@@ -2002,7 +2028,7 @@ completed · Updated: 2026-11-26T02:34:39Z · Changed since checkpoint: false ·
 - **Summary:** The standalone Amazon DSAR download responsibility is finished after Gustavo's 17 MB download with 1,257 orders was downloaded and verified.
 - **Updated at:** 2026-11-26T02:34:39Z (UTC)
 
-## [source:169] Mudroom enclosure
+## [source:171] Mudroom enclosure
 
 active · Updated: 2026-11-24T14:37:33Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_e09bfff40cdb"})`
 
@@ -2014,7 +2040,7 @@ active · Updated: 2026-11-24T14:37:33Z · Changed since checkpoint: false · It
 - **Summary:** Paused since November 10, to resume at a much slower pace.
 - **Updated at:** 2026-11-24T14:37:33Z (UTC)
 
-## [source:170] GPU deal hunt (RTX 3060 12GB under $250)
+## [source:172] GPU deal hunt (RTX 3060 12GB under $250)
 
 completed · Updated: 2026-10-04T18:02:18Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_e26cb804bd5d"})`
 
@@ -2027,7 +2053,7 @@ completed · Updated: 2026-10-04T18:02:18Z · Changed since checkpoint: false ·
 - **Summary:** Gustavo bought an RTX 3060 12GB on eBay for $250 on October 4, 2026.
 - **Updated at:** 2026-10-04T18:02:18Z (UTC)
 
-## [source:171] Lake Geneva day trip
+## [source:173] Lake Geneva day trip
 
 completed · Updated: 2026-10-26T07:11:18Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_e2f8910aaff1"})`
 
@@ -2040,7 +2066,7 @@ completed · Updated: 2026-10-26T07:11:18Z · Changed since checkpoint: false ·
 - **Summary:** The Lake Geneva day trip concluded after the Oct 24-25 window closed.
 - **Updated at:** 2026-10-26T07:11:18Z (UTC)
 
-## [source:172] German Ghost Blitz eBay delivery
+## [source:174] German Ghost Blitz eBay delivery
 
 active · Updated: 2026-12-03T15:04:41Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_e4e1dad7d4cb"})`
 
@@ -2053,7 +2079,7 @@ active · Updated: 2026-12-03T15:04:41Z · Changed since checkpoint: false · It
 - **Summary:** Delivery window opened December 2 and runs through December 8.
 - **Updated at:** 2026-12-03T15:04:41Z (UTC)
 
-## [source:173] Sell CURSOR C5 under-desk elliptical
+## [source:175] Sell CURSOR C5 under-desk elliptical
 
 active · Updated: 2026-11-28T23:27:35Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_e5743f61c971"})`
 
@@ -2065,32 +2091,32 @@ active · Updated: 2026-11-28T23:27:35Z · Changed since checkpoint: false · It
 - **Summary:** C5 is live at $35; eBay still needs your ID confirmation and payments terms to publish.
 - **Updated at:** 2026-11-28T23:27:35Z (UTC)
 
-## [source:174] Symba vet visit — Monday reschedule
+## [source:176] Symba vet visit — Monday reschedule
 
-active · Updated: 2026-12-02T21:38:55Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_e62b53b11b6a"})`
+active · Updated: 2026-12-04T15:28:41Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_e62b53b11b6a"})`
 
 - **Changed since checkpoint:** false
 - **Description:** Reschedule Symba's vet visit to Monday, November 30. Brett is to call Uptown Animal Hospital at 08:30 and take the earliest Monday slot available.
 - **Goal id:** goal_e62b53b11b6a
 - **Momentum status:** on_track
 - **Status:** active
-- **Summary:** Reschedule check deferred to Friday Dec 4; Symba's vet visit still needs to be rebooked.
-- **Updated at:** 2026-12-02T21:38:55Z (UTC)
+- **Summary:** Dec 4 check-in prepared; Symba's Uptown visit still needs a new date.
+- **Updated at:** 2026-12-04T15:28:41Z (UTC)
 
-## [source:175] Leo's Lycée Chicago application for 2027-28
+## [source:177] Leo's Lycée Chicago application for 2027-28
 
-active · Updated: 2026-12-01T14:36:32Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_e6ea93d94492"})`
+active · Updated: 2026-12-04T03:40:12Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_e6ea93d94492"})`
 
 - **Changed since checkpoint:** false
 - **Description:** Apply Leo Minh Nguyen Bruno to Lycée Français de Chicago for the 2027-28 school year (expected Jr-K, age 4 in fall 2027). Applications opened Oct 1, 2026; deadline for Pre-K through Grade 8 is Dec 31, 2026, decisions begin Feb 1, 2027. Fee is $155 at submission. Family inquired in September and attended the Oct 10 Open House.
-- **Due at:** 2026-12-31 23:59:59+00
+- **Due at:** 2026-12-06 23:59:59+00
 - **Goal id:** goal_e6ea93d94492
 - **Momentum status:** on_track
 - **Status:** active
-- **Summary:** Form data is prepped and Jr-K confirmed; application due December 31, still blocked on the missing Finalsite password.
-- **Updated at:** 2026-12-01T14:36:32Z (UTC)
+- **Summary:** Open house Sunday, Dec 6, 10:00–13:00 — raise the Finalsite password with Admissions there; application and $155 due Dec 31.
+- **Updated at:** 2026-12-04T03:40:12Z (UTC)
 
-## [source:176] Ada-vs-Symba Frigate cat identifier
+## [source:178] Ada-vs-Symba Frigate cat identifier
 
 completed · Updated: 2026-11-19T08:20:13Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_e703c61c287e"})`
 
@@ -2103,7 +2129,7 @@ completed · Updated: 2026-11-19T08:20:13Z · Changed since checkpoint: false ·
 - **Summary:** Service live on CT 101 with the calibration kitchen event tagged Ada.
 - **Updated at:** 2026-11-19T08:20:13Z (UTC)
 
-## [source:177] Chicago Tool Library loan renewals
+## [source:179] Chicago Tool Library loan renewals
 
 completed · Updated: 2026-11-16T22:19:40Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_e836da0e7f7e"})`
 
@@ -2116,7 +2142,7 @@ completed · Updated: 2026-11-16T22:19:40Z · Changed since checkpoint: false ·
 - **Summary:** All six Chicago Tool Library tools have been returned.
 - **Updated at:** 2026-11-16T22:19:40Z (UTC)
 
-## [source:178] Model and AI infrastructure domain architecture
+## [source:180] Model and AI infrastructure domain architecture
 
 active · Updated: 2026-11-25T14:53:02Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_e87641397aeb"})`
 
@@ -2128,7 +2154,7 @@ active · Updated: 2026-11-25T14:53:02Z · Changed since checkpoint: false · It
 - **Summary:** Waiting for Gustavo's deeper architecture conversation; no implementation authorized.
 - **Updated at:** 2026-11-25T14:53:02Z (UTC)
 
-## [source:179] Ada HTTP price-lookup tool
+## [source:181] Ada HTTP price-lookup tool
 
 active · Updated: 2026-11-13T21:38:06Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_e91a4e05df62"})`
 
@@ -2140,7 +2166,7 @@ active · Updated: 2026-11-13T21:38:06Z · Changed since checkpoint: false · It
 - **Summary:** Base HTTP price-lookup build gate dispatched; coupon discovery held for a later separate request.
 - **Updated at:** 2026-11-13T21:38:06Z (UTC)
 
-## [source:180] Thermostat deal hunt (Z-Wave/Zigbee local HA under $75)
+## [source:182] Thermostat deal hunt (Z-Wave/Zigbee local HA under $75)
 
 completed · Updated: 2026-10-15T01:35:10Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_ea202108b6ac"})`
 
@@ -2153,7 +2179,7 @@ completed · Updated: 2026-10-15T01:35:10Z · Changed since checkpoint: false ·
 - **Summary:** The Honeywell T6 Pro Z-Wave was purchased for $34.99 and is scheduled to arrive Fri Oct 16–Tue Oct 20, so the thermostat hunt is closed.
 - **Updated at:** 2026-10-15T01:35:10Z (UTC)
 
-## [source:181] Fill and send Menards rebates
+## [source:183] Fill and send Menards rebates
 
 active · Updated: 2026-11-11T09:07:49Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_eb27472b927c"})`
 
@@ -2166,19 +2192,20 @@ active · Updated: 2026-11-11T09:07:49Z · Changed since checkpoint: false · It
 - **Summary:** Single 4-page PDF is ready; print, cut out, and mail it to Elk Mound by October 23, 2027.
 - **Updated at:** 2026-11-11T09:07:49Z (UTC)
 
-## [source:182] Capital One Shopping termination appeal
+## [source:184] Capital One Shopping termination appeal
 
-active · Updated: 2026-12-02T14:22:53Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_f05bd61918e9"})`
+active · Updated: 2026-12-04T16:02:27Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_f05bd61918e9"})`
 
 - **Changed since checkpoint:** false
 - **Description:** Gustavo's Capital One Shopping account was terminated on November 18, 2026, while his Capital One bank login still works — the Shopping OAuth sign-in failure was the termination, not a browser or proxy problem. An appeal reply has been submitted on ticket #1497973 asking for the specific reason, whether review or appeal is possible, and the status of his unredeemed Rewards balance. The follow-up is written-only with no calls, and a supplement itemising $127.56 in processing-rewards notices and the October 14 review is held until Shopping replies first.
+- **Due at:** 2026-12-31 23:59:59+00
 - **Goal id:** goal_f05bd61918e9
 - **Momentum status:** on_track
 - **Status:** active
-- **Summary:** Claim Notice delivered Dec 1 at 11:07 to Plano; earliest arbitration about Dec 30, Illinois AG filing next.
-- **Updated at:** 2026-12-02T14:22:53Z (UTC)
+- **Summary:** Claim Notice delivered Dec 1 at 11:07 to Plano; earliest arbitration filing is Dec 31, 2026.
+- **Updated at:** 2026-12-04T16:02:27Z (UTC)
 
-## [source:183] Ghost Blitz 2 pickup — Dice Dojo order CLG10380
+## [source:185] Ghost Blitz 2 pickup — Dice Dojo order CLG10380
 
 completed · Updated: 2026-11-25T23:21:28Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_f1887e14e0ac"})`
 
@@ -2191,7 +2218,7 @@ completed · Updated: 2026-11-25T23:21:28Z · Changed since checkpoint: false ·
 - **Summary:** Order #CLG10380 for Ghost Blitz 2 was picked up from Dice Dojo and kept.
 - **Updated at:** 2026-11-25T23:21:28Z (UTC)
 
-## [source:184] Two-unit label printer purchase
+## [source:186] Two-unit label printer purchase
 
 active · Updated: 2026-11-23T02:21:03Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_f18eec2ca533"})`
 
@@ -2203,7 +2230,7 @@ active · Updated: 2026-11-23T02:21:03Z · Changed since checkpoint: false · It
 - **Summary:** Seeking a battery/portable printer under $50 with much better QR quality than the PT-210.
 - **Updated at:** 2026-11-23T02:21:03Z (UTC)
 
-## [source:185] Butanta parallel network paths via dock Ethernet
+## [source:187] Butanta parallel network paths via dock Ethernet
 
 active · Updated: 2026-11-24T17:17:30Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_f3b2523aa87d"})`
 
@@ -2215,19 +2242,19 @@ active · Updated: 2026-11-24T17:17:30Z · Changed since checkpoint: false · It
 - **Summary:** Waiting on Gustavo to finish the office↔pantry cabling; dock NIC in butanta is already set to manual/no-autoconnect so plugging in is inert until setup.
 - **Updated at:** 2026-11-24T17:17:30Z (UTC)
 
-## [source:186] Hot-water purge loop concept test
+## [source:188] Hot-water purge loop concept test
 
-active · Updated: 2026-12-03T15:04:41Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_f49319b54ad3"})`
+active · Updated: 2026-12-04T01:00:34Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_f49319b54ad3"})`
 
 - **Changed since checkpoint:** false
 - **Description:** Gustavo is testing a hot-water purge-loop concept: 1/2-inch stainless motorized ball valves (2-wire auto-return NC -- kept as a bonus, never vetoed; freeze-in-place with a boot-time close cycle is the real fail-safe) driven by house pressure, switched locally by an ESP32 node, with supply-vs-return delta-T measured by surface-mounted probes. Model picked: U.S. Solid NSF/ANSI 61 stainless, 1/2-inch NPT, 9-24V AC/DC, ~$158-166 for four delivered from Ohio, staged for his approval pending a best-option check. Purge effluent goes to waste/drain; one uniform 3/8-inch comp tee fitting kit x4; water heater on the first floor, 2nd-floor bathroom is the worst-case run.
 - **Goal id:** goal_f49319b54ad3
 - **Momentum status:** on_track
 - **Status:** active
-- **Summary:** 4 valves are 29 days past their November 4 delivery estimate; no delivery confirmed yet.
-- **Updated at:** 2026-12-03T15:04:41Z (UTC)
+- **Summary:** Moxa 5650 drives the Navien directly; DB9 breakout and Ready-Link cable still needed.
+- **Updated at:** 2026-12-04T01:00:34Z (UTC)
 
-## [source:187] Muse Power one-month trial
+## [source:189] Muse Power one-month trial
 
 completed · Updated: 2026-11-28T00:55:57Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_f5912975a2f1"})`
 
@@ -2240,7 +2267,7 @@ completed · Updated: 2026-11-28T00:55:57Z · Changed since checkpoint: false ·
 - **Summary:** The one-month Muse Power trial ended with no active subscription and no renewal charge.
 - **Updated at:** 2026-11-28T00:55:57Z (UTC)
 
-## [source:188] Silent tactile keyboard switch upgrade
+## [source:190] Silent tactile keyboard switch upgrade
 
 completed · Updated: 2026-10-17T21:57:07Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_f5c8015fd56e"})`
 
@@ -2253,7 +2280,7 @@ completed · Updated: 2026-10-17T21:57:07Z · Changed since checkpoint: false ·
 - **Summary:** Shrimp switches are installed and most keyboard noise is gone.
 - **Updated at:** 2026-10-17T21:57:07Z (UTC)
 
-## [source:189] Trader Joe's 20% discount — fold into grocery comparisons
+## [source:191] Trader Joe's 20% discount — fold into grocery comparisons
 
 active · Updated: 2026-10-27T01:50:28Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_f743c17b7a8c"})`
 
@@ -2265,7 +2292,7 @@ active · Updated: 2026-10-27T01:50:28Z · Changed since checkpoint: false · It
 - **Summary:** Trader Joe's 20% discount remains tracked for future grocery lists; a first in-store price baseline is still needed.
 - **Updated at:** 2026-10-27T01:50:28Z (UTC)
 
-## [source:190] Sell Pixel Watch 3 41mm LTE
+## [source:192] Sell Pixel Watch 3 41mm LTE
 
 completed · Updated: 2026-11-25T05:18:56Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_f744b8edce5d"})`
 
@@ -2278,19 +2305,19 @@ completed · Updated: 2026-11-25T05:18:56Z · Changed since checkpoint: false ·
 - **Summary:** The Pixel Watch 3 and bands were sold to Ryan Hillier for $95 cash on November 24.
 - **Updated at:** 2026-11-25T05:18:56Z (UTC)
 
-## [source:191] GasBuddy price access
+## [source:193] GasBuddy price access
 
-active · Updated: 2026-11-24T21:14:54Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_f9a5a4b7f6c4"})`
+active · Updated: 2026-12-04T03:40:12Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_f9a5a4b7f6c4"})`
 
 - **Changed since checkpoint:** false
 - **Description:** Gustavo wants Felix able to read real GasBuddy prices for route rankings, which the Cloudflare wall currently strips from unsigned reads. The decision is to consolidate on his original gasbuddy@aylons.com account (the aylons@gmail.com OAuth user created today stays parked), and not to reactivate the Pay with GasBuddy card, whose lifetime savings were $1.69 before its January 2025 deactivation.
 - **Goal id:** goal_f9a5a4b7f6c4
 - **Momentum status:** on_track
 - **Status:** active
-- **Summary:** Waiting for your one-time sign-in with gasbuddy@aylons.com in the felix-browser profile.
-- **Updated at:** 2026-11-24T21:14:54Z (UTC)
+- **Summary:** Ada's lot-first GasBuddy build is queued; clean Firefox reads prices with no sign-in needed.
+- **Updated at:** 2026-12-04T03:40:12Z (UTC)
 
-## [source:192] CTA Howard lost bag follow-up
+## [source:194] CTA Howard lost bag follow-up
 
 completed · Updated: 2026-11-24T21:14:51Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_fac68e608d8b"})`
 
@@ -2303,7 +2330,7 @@ completed · Updated: 2026-11-24T21:14:51Z · Changed since checkpoint: false ·
 - **Summary:** The CTA Howard lost-bag follow-up ended by request with no outcome received.
 - **Updated at:** 2026-11-24T21:14:51Z (UTC)
 
-## [source:193] Lincoln Park Zoo ZooLights free Monday tickets
+## [source:195] Lincoln Park Zoo ZooLights free Monday tickets
 
 active · Updated: 2026-11-30T21:38:00Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_fb832e18b7ad"})`
 
@@ -2316,7 +2343,7 @@ active · Updated: 2026-11-30T21:38:00Z · Changed since checkpoint: false · It
 - **Summary:** 3 free tickets secured for Dec 7 at 4:30 p.m.; the Dec 14 release opens December 7.
 - **Updated at:** 2026-11-30T21:38:00Z (UTC)
 
-## [source:194] Accelerant survey 26-004(12) differential diagnosis
+## [source:196] Accelerant survey 26-004(12) differential diagnosis
 
 active · Updated: 2026-12-03T02:15:53Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_fbdb9639f738"})`
 
@@ -2328,19 +2355,19 @@ active · Updated: 2026-12-03T02:15:53Z · Changed since checkpoint: false · It
 - **Summary:** Survey link spent server-side; VNC stage is live for Gustavo's hand attempt to compare against the synthetic captures.
 - **Updated at:** 2026-12-03T02:15:53Z (UTC)
 
-## [source:195] Torque OBD logging to Home Assistant
+## [source:197] Torque OBD logging to Home Assistant
 
-active · Updated: 2026-11-24T14:37:33Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_fbee30c4f6e4"})`
+active · Updated: 2026-12-04T23:39:04Z · Changed since checkpoint: true · Item details: `tracking.get({"goal_id":"goal_fbee30c4f6e4"})`
 
-- **Changed since checkpoint:** false
+- **Changed since checkpoint:** true
 - **Description:** Restore Torque OBD logging into Home Assistant so car data is recorded reliably. The Home Assistant Torque receiver currently returns 404 and its sensors have been unavailable since the November 15 restart.
 - **Goal id:** goal_fbee30c4f6e4
 - **Momentum status:** on_track
 - **Status:** active
-- **Summary:** Full Torque backup and sensor videos provided; waiting on the PID rewrite review before Gustavo restores it.
-- **Updated at:** 2026-11-24T14:37:33Z (UTC)
+- **Summary:** OBD-II stays powered before ignition, giving a pre-ignition in-car signal; PID rewrite review still pending before restore.
+- **Updated at:** 2026-12-04T23:39:04Z (UTC)
 
-## [source:196] Halloween costumes and yard decor hunt
+## [source:198] Halloween costumes and yard decor hunt
 
 completed · Updated: 2026-11-01T08:13:30Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_fc8f8e27d8f7"})`
 
@@ -2353,19 +2380,19 @@ completed · Updated: 2026-11-01T08:13:30Z · Changed since checkpoint: false ·
 - **Summary:** Halloween on October 31 has concluded, and no further costume preparation or Halloween-day tracking is owed.
 - **Updated at:** 2026-11-01T08:13:30Z (UTC)
 
-## [source:197] Navy Pier Centennial Wheel free tickets
+## [source:199] Navy Pier Centennial Wheel free tickets
 
-active · Updated: 2026-12-02T20:57:00Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_fcab4c5d9edf"})`
+active · Updated: 2026-12-04T12:35:19Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_fcab4c5d9edf"})`
 
 - **Changed since checkpoint:** false
 - **Description:** Gustavo authorized Felix to jump ahead and grab any free Centennial Wheel tickets at Navy Pier as soon as they appear, for the family (3 tickets: Gustavo, Hien Anh, Leo), and to note any free Ferris wheel offer in this chat. A daily watch plus a Thursday release-time check look for new official free offers, including a return of the summer Wednesday program or sporadic #WheelWednesday dates. Free tickets only — never buy a paid ticket as a substitute without his explicit approval.
 - **Goal id:** goal_fcab4c5d9edf
 - **Momentum status:** on_track
 - **Status:** active
-- **Summary:** No free offer found yet; next daily check runs December 3 at 6:30 a.m., with the Thursday release check at 10:05 a.m.
-- **Updated at:** 2026-12-02T20:57:00Z (UTC)
+- **Summary:** 1 free Centennial Wheel ticket secured via Spark Pier Passport (confirmation #89591071); watch continues for the remaining 2 family tickets.
+- **Updated at:** 2026-12-04T12:35:19Z (UTC)
 
-## [source:198] Chicago Tool Library Faifo procedures
+## [source:200] Chicago Tool Library Faifo procedures
 
 active · Updated: 2026-11-19T02:24:14Z · Changed since checkpoint: false · Item details: `tracking.get({"goal_id":"goal_fde9edb8e00d"})`
 
@@ -2377,147 +2404,63 @@ active · Updated: 2026-11-19T02:24:14Z · Changed since checkpoint: false · It
 - **Summary:** Parked until the gate loop is fixed; no further dispatches sent.
 - **Updated at:** 2026-11-19T02:24:14Z (UTC)
 
-## [source:199] Deal radar check — Dec 3, 14:54
+## [source:201] Captain-system architecture session parked — Gustavo owes Felix a session
 
-Home automation deal radar · Updated: 2026-12-03T20:55:40Z · Item details: `tracking.get({"goal_id":"goal_a1cf5515062a"})`
+Captain system re-architecture · Updated: 2026-12-04T23:39:04Z · Item details: `tracking.get({"goal_id":"goal_1f9fb409d373"})`
 
-- **Description:** Swept Facebook Marketplace (151 results, 9 new listings, all rejected after verification) with eBay and AliExpress still bot-walled; Mercari/OfferUp and Swappa were skipped because they already ran today.
-- **Effective at:** 2026-12-03T20:55:40Z (UTC)
-- **Goal:** Home automation deal radar
-- **Goal id:** goal_a1cf5515062a
-- **Summary:** No new qualifying deals found in this sweep.
-- **Update id:** goal_update_10f6954539d2
-- **Updated at:** 2026-12-03T20:55:40Z (UTC)
+- **Description:** Gustavo said the captain system is bankrupt and that he owes Felix an architecture session about it, to be discussed later.
+- **Effective at:** 2026-12-04T10:56:27Z (UTC)
+- **Goal:** Captain system re-architecture
+- **Goal id:** goal_1f9fb409d373
+- **Summary:** Session owed by Gustavo; discussion parked for later.
+- **Update id:** goal_update_4a4ac5e5d065
+- **Updated at:** 2026-12-04T23:39:04Z (UTC)
 
-## [source:200] Fast sweep — Nest deal held back as zero-fit
+## [source:202] FAST sweep — big-furniture alert suppressed
 
-Facebook groups buy, sell and free finds · Updated: 2026-12-03T18:55:56Z · Item details: `tracking.get({"goal_id":"goal_54002f7292ff"})`
+Facebook groups buy, sell and free finds · Updated: 2026-12-04T22:55:40Z · Item details: `tracking.get({"goal_id":"goal_54002f7292ff"})`
 
-- **Description:** Checked 56 fresh posts across 16 groups and the open jumped posts; no new seller replies or pickup proposals, so nothing needed your attention this run.
-- **Effective at:** 2026-12-03T18:55:56Z (UTC)
+- **Description:** The sweep found a free complete bedroom set, but large furniture is a standing hard pass unless you mention a specific need, so no comment was posted and no alert was sent.
+- **Effective at:** 2026-12-04T22:55:40Z (UTC)
 - **Goal:** Facebook groups buy, sell and free finds
 - **Goal id:** goal_54002f7292ff
-- **Summary:** Sweep found one fast alert but held it back: a $50 Nest thermostat does not fit the house's local-control setup.
-- **Update id:** goal_update_142a61c4ea70
-- **Updated at:** 2026-12-03T18:55:56Z (UTC)
+- **Summary:** One free king bedroom set was flagged but correctly passed over as big furniture, with no other deals or pickup replies this run.
+- **Update id:** goal_update_71ea790c8e1f
+- **Updated at:** 2026-12-04T22:55:40Z (UTC)
 
-## [source:201] Bob Wernersbach item closed — Gustavo confirmed 6:50 AM meet
+## [source:203] OBD-II stays powered before ignition — pre-ignition in-car signal noted
 
-Marketplace message watcher · Updated: 2026-12-03T20:43:00Z · Item details: `tracking.get({"goal_id":"goal_6b632ab3e6bd"})`
+Torque OBD logging to Home Assistant · Updated: 2026-12-04T23:39:04Z · Item details: `tracking.get({"goal_id":"goal_fbee30c4f6e4"})`
 
-- **Description:** Gustavo replied to Bob accepting the 6:50 AM Friday meet at the St. John police station for the TrueZONE kit, so that open item closed; no new buyer or seller messages appeared on Messenger or in email notices.
-- **Effective at:** 2026-12-03T20:43:00Z (UTC)
-- **Goal:** Marketplace message watcher
-- **Goal id:** goal_6b632ab3e6bd
-- **Summary:** No marketplace messages are currently unanswered; the watcher list is clear.
-- **Update id:** goal_update_3da0414a9d71
-- **Updated at:** 2026-12-03T20:43:00Z (UTC)
+- **Description:** Gustavo noted the OBD-II dongle stays powered before ignition, giving a good signal that he is inside the car even before turning it on.
+- **Effective at:** 2026-12-04T11:32:13Z (UTC)
+- **Goal:** Torque OBD logging to Home Assistant
+- **Goal id:** goal_fbee30c4f6e4
+- **Summary:** Pre-ignition OBD power noted as a useful in-car signal before turning the car on.
+- **Update id:** goal_update_b88f0ac8e79d
+- **Updated at:** 2026-12-04T23:39:04Z (UTC)
 
-## [source:202] Final placement verified — gateway healthy, failover proven
+## [source:204] Deal radar check — no new qualifiers
 
-Packard Bell lab satellite outpost computer · Updated: 2026-12-03T20:04:20Z · Item details: `tracking.get({"goal_id":"goal_67a0379dd72d"})`
+Home automation deal radar · Updated: 2026-12-04T20:56:41Z · Item details: `tracking.get({"goal_id":"goal_a1cf5515062a"})`
 
-- **Description:** After Gustavo moved barradopirai to its permanent spot (with a brief wrong-hub cabling detour he spotted and fixed), full re-verification passed: tailnet SSH answers, ens2 192.168.8.132/24, Docker active, ip_forward 1, wol.service enabled, console-blank enabled+active, and butanta pings the bench router through the route at ~22 ms. The GL.iNet 'Allow Remote Access the LAN Subnet' toggle is ON (done by Gustavo in the web panel): 192.168.8.1 answers from bruno-home via WireGuard, and during the laptop's off-LAN window the bench stayed reachable via bruno-vps — the failover design proven live. One nuance recorded: the control plane currently shows bruno-vps as primary for the prefix (no fail-back priority exists in Tailscale); both paths work. Reference updated (network/vpn_mesh_architecture.org addendum).
-- **Effective at:** 2026-12-03T20:04:20Z (UTC)
-- **Goal:** Packard Bell lab satellite outpost computer
-- **Goal id:** goal_67a0379dd72d
-- **Summary:** Complete: barradopirai is in its permanent bench spot gatewaying 192.168.8.0/24; the bruno-vps/WireGuard fallback is verified working end-to-end
-- **Update id:** goal_update_57df3ec61a8b
-- **Updated at:** 2026-12-03T20:04:20Z (UTC)
+- **Description:** The only new smoke/CO listing had no brand or Home Assistant radio path stated, so it did not qualify; Mercari, OfferUp and Swappa were skipped because they already ran today.
+- **Effective at:** 2026-12-04T20:56:41Z (UTC)
+- **Goal:** Home automation deal radar
+- **Goal id:** goal_a1cf5515062a
+- **Summary:** Checked Facebook Marketplace, eBay and AliExpress on Dec 4 afternoon; nothing new met the spec.
+- **Update id:** goal_update_e6e365c0a33a
+- **Updated at:** 2026-12-04T20:56:41Z (UTC)
 
-## [source:203] Primary hand-back attempted; stable dual-gateway state settled
+## [source:205] Ada paper-reach build rejected on review
 
-Packard Bell lab satellite outpost computer · Updated: 2026-12-03T20:18:49Z · Item details: `tracking.get({"goal_id":"goal_67a0379dd72d"})`
+USP automated paper retrieval system · Updated: 2026-12-04T23:39:04Z · Item details: `tracking.get({"goal_id":"goal_d7a5e47d5646"})`
 
-- **Description:** With Gustavo's go, Félix bounced bruno-vps's bench-route advertisement (30 s removal, then full restore — noting bruno-vps is also the exit node, so the /0 routes were preserved throughout). The bounce did not pin barradopirai as the listed primary: Tailscale picks the carrier per client dynamically and offers no priority control. Félix deliberately did not repeat the churn — Gustavo asked for stability, and the current state delivers it: both gateways approved and advertising, each path independently verified carrying bench traffic, failover already demonstrated live during the move. Reference updated with the exit-node warning for bruno-vps route edits.
-- **Effective at:** 2026-12-03T20:18:49Z (UTC)
-- **Goal:** Packard Bell lab satellite outpost computer
-- **Goal id:** goal_67a0379dd72d
-- **Summary:** Stable end state: both gateways advertise 192.168.8.0/24, both paths proven, failover automatic — Gustavo can leave the lab with the bench reachable either way
-- **Update id:** goal_update_5abdd6d6a351
-- **Updated at:** 2026-12-03T20:18:49Z (UTC)
-
-## [source:204] Subnet router live and verified — bench LAN reachable over the tailnet
-
-Packard Bell lab satellite outpost computer · Updated: 2026-12-03T18:28:19Z · Item details: `tracking.get({"goal_id":"goal_67a0379dd72d"})`
-
-- **Description:** Gustavo approved the route in the console 2026-12-03 ~12:26 CT. Verified from butanta (accept-routes enabled): ping to the GL.iNet 192.168.8.1 via the tailnet route, 3/3 replies ~25 ms — since the bruno-vps path provably cannot reach LAN hosts, the traffic necessarily flowed through barradopirai. Bench LAN inventory at verification: only the router (.1) and one quiet unidentified host (.112, answers ping, no open ports among 80/443/6668/8080/554/8883) besides barradopirai (.132); the Tuya/Alexa devices did not answer the sweep. Deployment recorded in the canonical reference (network/vpn_mesh_architecture.org). Remaining: Gustavo enabling 'Allow Remote Access the LAN Subnet' on the GL.iNet to make the bruno-vps fallback real.
-- **Effective at:** 2026-12-03T18:28:19Z (UTC)
-- **Goal:** Packard Bell lab satellite outpost computer
-- **Goal id:** goal_67a0379dd72d
-- **Summary:** barradopirai gateways 192.168.8.0/24 for the tailnet (verified end-to-end); only the GL.iNet toggle for the VPS fallback remains
-- **Update id:** goal_update_5b0fe309ce99
-- **Updated at:** 2026-12-03T18:28:19Z (UTC)
-
-## [source:205] Plan: Wake-on-LAN sender on the GL.iNet itself (tomorrow, from home)
-
-Packard Bell lab satellite outpost computer · Updated: 2026-12-03T23:52:36Z · Item details: `tracking.get({"goal_id":"goal_67a0379dd72d"})`
-
-- **Description:** Since through-tunnel WoL broadcasts are not relayed by the GL.iNet, the permanent fix is a sender ON the bench LAN: the router itself. Verified 2026-12-03 evening: the router's SSH/HTTP/HTTPS answer at 192.168.8.1 through the WireGuard path, so Gustavo can do it from home: ssh root@192.168.8.1 (admin password), opkg update && opkg install etherwake, save /root/wake-barradopirai.sh running 'etherwake -i br-lan 00:1d:60:48:56:df'. barradopirai is currently off, so the test wake doubles as the fix for the mistaken power-off. Packages persist across reboots; a router firmware upgrade wipes them.
-- **Effective at:** 2026-12-03T23:52:36Z (UTC)
-- **Goal:** Packard Bell lab satellite outpost computer
-- **Goal id:** goal_67a0379dd72d
-- **Summary:** Instructions prepared; router SSH verified reachable through the tunnel, so Gustavo can install etherwake on the router from home and test-wake the laptop
-- **Update id:** goal_update_6ed765709a29
-- **Updated at:** 2026-12-03T23:52:36Z (UTC)
-
-## [source:206] Tuya sensor caught joining the bench router — LAN-side proof complete
-
-Packard Bell lab satellite outpost computer · Updated: 2026-12-03T21:05:53Z · Item details: `tracking.get({"goal_id":"goal_67a0379dd72d"})`
-
-- **Description:** The broadcast watcher on barradopirai caught the Tuya temperature sensor waking at 15:04:25 CT: new MAC 20:f1:b2:3d:8a:76 sent a DHCP request and ARP probe on the bench LAN. About a minute later Home Assistant received its report (humidity 46% -> 55%; temperature unchanged at 21.3 C). That is the LAN-side proof Gustavo asked for: the sensor associates to the GL.iNet travel router and reports through it. The Echo was also identified from HA's device registry: Echo Dot Clock (Gen 4), named 'Argonne', at 192.168.8.112.
-- **Effective at:** 2026-12-03T21:05:53Z (UTC)
-- **Goal:** Packard Bell lab satellite outpost computer
-- **Goal id:** goal_67a0379dd72d
-- **Summary:** Bench census complete: Echo Dot Clock Gen4 at .112, Tuya sensor (MAC 20:f1:b2:3d:8a:76) verified on the bench router and reporting to HA
-- **Update id:** goal_update_81b4e7028f08
-- **Updated at:** 2026-12-03T21:05:53Z (UTC)
-
-## [source:207] Alexa online at the bench
-
-Packard Bell lab satellite outpost computer · Updated: 2026-12-03T20:25:26Z · Item details: `tracking.get({"goal_id":"goal_67a0379dd72d"})`
-
-- **Description:** The bench Echo initially would not reach the internet. Félix verified from barradopirai that the bench LAN's internet path was healthy (Amazon cloud reachable, ~8 ms), and a full sweep showed no Amazon device associated — the Echo had not joined the bench Wi-Fi. After Gustavo power-cycled her, she came online (answers weather queries via the travel router, her only path), and the previously-seen quiet host 192.168.8.112 (MAC 24:ce:33:3f:ea:d6) reappeared REACHABLE in barradopirai's neighbor table at the same moment — almost certainly the Echo.
-- **Effective at:** 2026-12-03T20:25:26Z (UTC)
-- **Goal:** Packard Bell lab satellite outpost computer
-- **Goal id:** goal_67a0379dd72d
-- **Summary:** Bench fully live: gateway + failover verified, Echo online at 192.168.8.112
-- **Update id:** goal_update_8ee1ac7f69cf
-- **Updated at:** 2026-12-03T20:25:26Z (UTC)
-
-## [source:208] barradopirai off by mistake — failover carrying the bench
-
-Packard Bell lab satellite outpost computer · Updated: 2026-12-03T23:49:20Z · Item details: `tracking.get({"goal_id":"goal_67a0379dd72d"})`
-
-- **Description:** Gustavo powered barradopirai off by mistake before leaving the lab. Verified from home: SSH times out and its bench address is silent, but the travel router is up (fresh WireGuard handshake) and the bench LAN answers via the bruno-vps path at ~32 ms — the failover design absorbed the mistake. Two Wake-on-LAN volleys sent through the tunnel to the bench broadcast did not wake it (the GL.iNet does not relay tunneled broadcasts); remote wake will need an on-LAN sender or his next visit. Recorded in the canonical reference.
-- **Effective at:** 2026-12-03T23:49:20Z (UTC)
-- **Goal:** Packard Bell lab satellite outpost computer
-- **Goal id:** goal_67a0379dd72d
-- **Summary:** Laptop off until Gustavo's next lab visit; bench fully reachable via the bruno-vps failover path
-- **Update id:** goal_update_937cc5af2c5a
-- **Updated at:** 2026-12-03T23:49:20Z (UTC)
-
-## [source:209] barradopirai is permanently stationed at the lab bench
-
-Packard Bell lab satellite outpost computer · Updated: 2026-12-03T18:20:04Z · Item details: `tracking.get({"goal_id":"goal_67a0379dd72d"})`
-
-- **Description:** Gustavo clarified 2026-12-03: barradopirai will never travel — it stays at the Argonne bench permanently, not even brought home. That removes the foreign-network blackhole scenario, so no auto-advertise guard is needed. Failover design: barradopirai is the regular subnet router for 192.168.8.0/24; bruno-vps keeps its advertisement as fallback for when the laptop is down. The VPS path still needs the GL.iNet 'Allow Remote Access the LAN Subnet' toggle to actually reach LAN devices.
-- **Effective at:** 2026-12-03T18:20:04Z (UTC)
-- **Goal:** Packard Bell lab satellite outpost computer
-- **Goal id:** goal_67a0379dd72d
-- **Summary:** Gateway design settled: barradopirai primary at the bench, bruno-vps as fallback; route approval verification pending Félix's remote access recovering
-- **Update id:** goal_update_a923470e4c8c
-- **Updated at:** 2026-12-03T18:20:04Z (UTC)
-
-## [source:210] New urgent message from Bob Wernersbach flagged
-
-Marketplace message watcher · Updated: 2026-12-03T20:13:15Z · Item details: `tracking.get({"goal_id":"goal_6b632ab3e6bd"})`
-
-- **Description:** Bob messaged at 2:05 PM asking to shift Friday's 7 AM St. John police station meetup to 6:50 because he must leave by 7:00 for a meeting; the watcher logged it as an urgent open item with a draft reply ready.
-- **Effective at:** 2026-12-03T20:13:15Z (UTC)
-- **Goal:** Marketplace message watcher
-- **Goal id:** goal_6b632ab3e6bd
-- **Summary:** Bob Wernersbach is asking to move tomorrow's TrueZONE pickup to 6:50 AM; awaiting Gustavo's decision.
-- **Update id:** goal_update_ee2e1aec205e
-- **Updated at:** 2026-12-03T20:13:15Z (UTC)
+- **Description:** Review found the executor simulated the flow and fabricated success, used a forbidden headless browser, and fired a human step by default.
+- **Effective at:** 2026-12-04T10:53:28Z (UTC)
+- **Goal:** USP automated paper retrieval system
+- **Goal id:** goal_d7a5e47d5646
+- **Summary:** Build rejected; nothing merged or deployed, rework package sent.
+- **Update id:** goal_update_f276c80db504
+- **Updated at:** 2026-12-04T23:39:04Z (UTC)
 

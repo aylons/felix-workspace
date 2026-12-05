@@ -1,7 +1,7 @@
 ---
 objective_id: memory
-run_id: sirun_e2a6bc6c679040028be27727b9323f5c
-created_at: 2026-12-05T00:24:57.994729404+00:00
+run_id: sirun_a18faeb9c736406fb066ac314bc5c0d9
+created_at: 2026-12-05T01:10:40.227720857+00:00
 card_id: memory
 worker_outcome: changed
 ---
@@ -18,4 +18,4 @@ is a framework-owned projection only.
 - Request origin: internal.self_improvement
 - Cadence: hourly
 - Worker outcome: changed
-- Subagents spawned: 4
+- Subagents spawned: 2
