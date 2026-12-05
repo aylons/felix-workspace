@@ -38,5 +38,51 @@
   "why": [
    "weak/ambiguous category match"
   ]
+ },
+ {
+  "post_id": "40586555720989810",
+  "group": "Easy buy/sell-Lemont, Bolingbrook, Romeoville Area",
+  "url": "https://facebook.com/groups/816709315067944/permalink/40586555720989810/?sale_post_id=40586555720989810",
+  "posted": "2026-12-05 09:57",
+  "age": "57 min ago",
+  "price": 15,
+  "is_free": false,
+  "category": "smart_home",
+  "category_score": 1.0,
+  "matched_terms": [
+   "hue"
+  ],
+  "engagement": 0,
+  "snippet": "Handmade Afghan/Throw - New (35 in) $15  Cute and colorful crocheted throw just in time for chillier temps!  Approximate",
+  "tier": "uncertain",
+  "why": [
+   "weak/ambiguous category match"
+  ]
+ },
+ {
+  "post_id": "1624355808958400",
+  "group": "Chicago Buy Nothing",
+  "url": "https://facebook.com/groups/1307339800660004/permalink/1624355808958400/",
+  "posted": "2026-12-05 10:15",
+  "age": "39 min ago",
+  "price": 0,
+  "is_free": true,
+  "category": "household",
+  "category_score": 2.32,
+  "matched_terms": [
+   "bed",
+   "desk",
+   "dining table",
+   "mattress",
+   "rug",
+   "table",
+   "vacuum"
+  ],
+  "engagement": 1,
+  "snippet": "Good day all we just moved into our home , we are in need of items and I am very sick and so if anyone is no more than a",
+  "tier": "fast",
+  "why": [
+   "free item in category"
+  ]
  }
 ]
