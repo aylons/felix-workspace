@@ -16,6 +16,14 @@
       "version": "f1a9fe1398afa5e79fd3e71bb0da03de3f52d72c7af51e2240ae9f3d5b238780",
       "source_url": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/01/USAT/93030200007-20261130-t-205611-z-1952436925-rc-2-cyoa-4-xnx-3-rtrmadp-3-holidayshoppingretailcybermonday.JPG?crop=3201,1802,x0,y166&width=3200&height=1802&format=pjpg&auto=webp"
     },
+    "037208a344016015ee1fdc367ac8a85d153c92323aa0b0adcd8c6a3292d7dfe8": {
+      "path": "workspace/feed/media/3p/5b90d7d228330a92ec2642e5d1bc5e7dbd9b2a7ccdbfe2a503bb9ecf74ce3304/hero.png",
+      "mime_type": "image/png",
+      "size_bytes": 2774461,
+      "modified_ms": 1796457937822,
+      "version": "e191469e2034ab2bc99c05dddcd0d7d994f153c73c06dd86ad36c6464778344e",
+      "source_url": "https://lumaapp.pro/api/projects/ece56669-06ff-4178-9800-ba825880b37e/uploads/7e3df791-1b46-4106-848b-2108cbe1d6d3"
+    },
     "05d9d9a25e743ceef7846279473d51340b329e2439cb1b2d4260a657bcfb0caf": {
       "path": "workspace/feed/media/3p/432529f87a331ef8a754820f444ba1a3c59791329968867eef363d3673e47b02/hero.jpg",
       "mime_type": "image/jpeg",
@@ -406,6 +414,14 @@
       "modified_ms": 1796033054276,
       "version": "49c7bcbc4238503e2d36e71ad21c5abe3e4187cda9dfb0cef069ccb5ee1e70de",
       "source_url": "https://www.thirdreality.com/cdn/shop/files/1_6e8c52f7-61f3-4ed0-8bb0-2b3884d4c8a7.jpg?v=1778317520"
+    },
+    "bc536f958d2590a6bd9ab514de0bc6c31ed33f2480d05402fd2deb461079bbdb": {
+      "path": "workspace/feed/media/3p/1f68ca110f6172898d3e02532cf1c22b39d0fd2d29e03d7b18305a99b3bd0c7f/hero.png",
+      "mime_type": "image/png",
+      "size_bytes": 2073625,
+      "modified_ms": 1796457937851,
+      "version": "327768443e10957659b87964c2373b045c8d3c3cb16b5b97ba15f2b5b56110e8",
+      "source_url": "https://lumaapp.pro/api/projects/ece56669-06ff-4178-9800-ba825880b37e/uploads/e1652bf7-e280-488f-acea-ac8e74193640"
     },
     "bd7bdb058081001a1f0a6f71dabdc9bb7e17a9d04be2ab9f871df9fa248b050e": {
       "path": "workspace/feed/media/3p/a03f4cb7415e718c87c39bb28b5a45db91b66b5bf1efcbcece1a6d39fabfc7ca/hero.jpg",
