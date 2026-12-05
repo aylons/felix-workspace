@@ -112,6 +112,14 @@
       "version": "f7c60e061aee342fbeeebd7431897809da677d8113aaa4c6f1219fe3b256b057",
       "source_url": "https://openclassactions.com/assets/images/clock.webp"
     },
+    "3ad8ef45730c9a53b6071e5bda2b37d7c891e3d047046d84cff5754920ae6289": {
+      "path": "workspace/feed/media/3p/2bba704434487ff42517ce0fc45dc33288734d3b271e15703e6ba4f805dc43bb/hero.webp",
+      "mime_type": "image/webp",
+      "size_bytes": 115726,
+      "modified_ms": 1796436326830,
+      "version": "0ad79d2ff6c0459d87f0ad786578c263f2943ab332ee1c2fc36c64f6e3e58b2c",
+      "source_url": "https://offloadmedia.feverup.com/secretchicago.com/wp-content/uploads/2026/12/04120932/winter-walk-on-wilson-1024x783.webp"
+    },
     "3be79e3bd1af9678d927f3bbebbc96f00802a9223f74a5e837dcce8eab3de44e": {
       "path": "workspace/feed/media/3p/8b657045ca4e09c7cfc1dfdd3f4c6955a2032e275a6fd6b1e7fda12a1ce43dfb/hero.jpg",
       "mime_type": "image/jpeg",
@@ -143,6 +151,14 @@
       "modified_ms": 1796256914290,
       "version": "f1aa785b2228f99594dae46bb7a9656c2a15b2f4ec10bcb5c848a27b264a98ae",
       "source_url": "https://www.wisebuyai.com/_next/image?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31sfyfMqTuL._SL500_.jpg&w=3840&q=75"
+    },
+    "44246f466c88dabfecca191e66bf7362884bd9a96a1a546fdce7b908fd41cd72": {
+      "path": "workspace/feed/media/3p/ca61635be4cdd60ff4aedd69427981e1651bc6f3a9409996627e351882c9bb0b/hero.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 111654,
+      "modified_ms": 1796436326813,
+      "version": "e0ce2e5c57df0e7652119ed600fbd19b21de8722908c9bfeccdeb034680c977b",
+      "source_url": "https://offloadmedia.feverup.com/secretchicago.com/wp-content/uploads/2026/12/04120523/walk-on-wilson.jpg"
     },
     "47790f476f7f9e8efd9fb70bf3380d14d8e0868890e555ee0c155cf09eed6f84": {
       "path": "workspace/feed/media/3p/b248c068b43e03a3d962ca8c0bb609e119a1742365655df9c7e58480f0d9b0bc/hero.jpg",
