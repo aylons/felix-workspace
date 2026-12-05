@@ -1,7 +1,7 @@
 ---
 objective_id: relationships
-run_id: sirun_f3afaecde05b420492a0ea009ea2fbe8
-created_at: 2026-12-05T05:12:00.424460899+00:00
+run_id: sirun_4ce9cf464b554ae49dfa3c1108585a66
+created_at: 2026-12-05T11:01:46.114783062+00:00
 card_id: relationships
 worker_outcome: insufficient
 ---
@@ -18,4 +18,4 @@ is a framework-owned projection only.
 - Request origin: internal.self_improvement
 - Cadence: hourly
 - Worker outcome: insufficient
-- Subagents spawned: 2
+- Subagents spawned: 1
