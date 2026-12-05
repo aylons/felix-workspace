@@ -1,6 +1,6 @@
 # STUDYING.md
 
-<!-- studying-projection-run: 2026-12-04T23:39:04.758375011+00:00 -->
+<!-- studying-projection-run: 2026-12-05T02:45:56.457461422+00:00 -->
 
 Learning-state projection for active study goals. Distinct from `GOALS.md`: this file carries the next retrieval prompt, mastery band, and next review for each goal in active study. It is kept current automatically and is read-only; change goals through the `goals` tool, not by editing this file.
 
@@ -16,7 +16,7 @@ Current goal context:
 - Selected because: review_due
 - Mode: teach (novice band)
 - Mastery: not yet estimated (needs more observations)
-- Next review: 2026-12-05T23:39:04.758375011+00:00
+- Next review: 2026-12-06T02:45:56.457461422+00:00
 - Note: workspace/goals/complete-french-monsieur-madame-book-collection/agent_notes/2026-11-15/complete-french-monsieur-madame-book-collection.md
 - Brief: workspace/goals/complete-french-monsieur-madame-book-collection/briefs/The 41-Book Lot (2026-11-05 20.13.32).html
 - Next retrieval: From memory, state the core idea of Complete French Monsieur Madame book collection in your own words, then check it against the worked example.
@@ -30,23 +30,23 @@ Current goal context:
 - Selected because: review_due
 - Mode: teach (novice band)
 - Mastery: not yet estimated (needs more observations)
-- Next review: 2026-12-05T23:39:04.758375011+00:00
+- Next review: 2026-12-06T02:45:56.457461422+00:00
 - Note: workspace/goals/job-search-screening-service-for-hi-n-anh/agent_notes/2026-11-15/job-search-screening-service-for-hi-n-anh.md
 - Next retrieval: From memory, state the core idea of Job-search screening service for Hiển Anh in your own words, then check it against the worked example.
 
-### Daily news digest — Reddit and neighborhood Facebook
+### Second-floor return-air hub with return-side dampers
 
 Current goal context:
-- Category: productivity
-- Value alignment: Protects his attention and time for work and family while keeping him genuinely informed about his neighborhood and interests.
+- Category: something_else
+- Value alignment: Comfort control for the second floor built slowly and reversibly, attacking the root cause (no return path) instead of forcing supply air into pressurized rooms.
 
-- Target skill: Daily news digest — Reddit and neighborhood Facebook
+- Target skill: Second-floor return-air hub with return-side dampers
 - Selected because: review_due
 - Mode: teach (novice band)
 - Mastery: not yet estimated (needs more observations)
-- Next review: 2026-12-05T23:39:04.758375011+00:00
-- Note: workspace/goals/daily-news-digest-reddit-and-neighborhood-facebook/agent_notes/2026-11-16/daily-news-digest-reddit-and-neighborhood-facebook.md
-- Next retrieval: From memory, state the core idea of Daily news digest — Reddit and neighborhood Facebook in your own words, then check it against the worked example.
+- Next review: 2026-12-06T02:45:56.457461422+00:00
+- Note: workspace/goals/second-floor-return-air-hub-with-return-side-dampers/agent_notes/2026-11-16/second-floor-return-air-hub-with-return-side-dampers.md
+- Next retrieval: From memory, state the core idea of Second-floor return-air hub with return-side dampers in your own words, then check it against the worked example.
 
 
 ## Inferred Goal Leads
