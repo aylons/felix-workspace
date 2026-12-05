@@ -156,15 +156,6 @@
    "url": "https://www.ebay.com/itm/800829487189?_skw=SONOFF+SNZB-05P+water+leak+sensor&hash=itemba75283855:g:2zcAAeSw3rBLp"
   },
   {
-   "item_id": "v1|257815207220|558357568066",
-   "title": "SONOFF SNZB-05P Zigbee Water Leak Sensor Smart Detector for Home Assistant",
-   "price": 30.99,
-   "shipping": 0.0,
-   "total": 30.99,
-   "seller": "nomadshop83",
-   "url": "https://www.ebay.com/itm/257815207220?_skw=SONOFF+SNZB-05P+water+leak+sensor&hash=item3c06fbdd34:g:j2MAAeSwnMdq3KS0"
-  },
-  {
    "item_id": "v1|860100038520|617253209058",
    "title": "Sonoff SNZB-05P Zigbee 3.0 Water Leak Sensor Leaking and Dripping Detection",
    "price": 32.39,
@@ -181,6 +172,15 @@
    "total": 33.38,
    "seller": "shlomo-5999",
    "url": "https://www.ebay.com/itm/227645973301?_skw=SONOFF+SNZB-05P+water+leak+sensor&hash=item3500c1e335:g:Av0AAeSw-SlrEms6"
+  },
+  {
+   "item_id": "v1|840040155154|696195848828",
+   "title": "SONOFF SNZB-05P Zigbee Water Leak Sensor, Real-Time Leak & Drip Alarm",
+   "price": 34.99,
+   "shipping": 0.0,
+   "total": 34.99,
+   "seller": "edane2627",
+   "url": "https://www.ebay.com/itm/840040155154?_skw=SONOFF+SNZB-05P+water+leak+sensor&hash=itemc3964b8812:g:UpcAAeSwAAdq1xH8"
   }
  ]
 }

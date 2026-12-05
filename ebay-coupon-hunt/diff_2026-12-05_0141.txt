@@ -1,0 +1,26 @@
+--- dreame_l40_white: 4 NEW ---
+  no: $17.80 [freefordiscounts] For Dreame L40s for ultra AE Robot Vacuum Side Brush Motor Replacement Kit
+  no: $17.80 [dailylife001] For Dreame L40s for ultra AE Robot Vacuum Side Brush Motor Replacement Kit
+  no: $17.82 [kleinesschaf189] For Dreame L40s for ultra AE Robot Vacuum Side Brush Motor Replacement Kit
+  no: $17.82 [autopartstore8] Replacement Side Brush Motor Compatible with For Dreame L40s for ultra AE Vacuum
+--- dreame_x40_white: 5 NEW ---
+  no: $16.14 [rivasniaus] Main Rolling Brush Cover For Dreame X40 X40 Pro X40Ultra D20 Ultra S30 X30 X30
+  no: $16.98 [primeglow_shop] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40
+  no: $16.99 [freefordiscounts] For Dreame For X40 for ultra for ultra for x10 for x20 S10 for s20 W10S
+  no: $17.09 [autopartstore8] Deodorizing Water Tank Accessory for Dreame For X40 Ultra Ultra for x10 for x20
+  no: $17.51 [foreveryoung888] For Dreame For X40 Ultra Ultra for x10 for x20 S10 S20 W10S Deodorization Module
+--- dreame_x50_white: 6 NEW ---
+  no: $16.98 [primeglow_shop] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40
+  no: $17.98 [jwade406] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 10 pack, White
+  no: $19.14 [7729c82] 10 Pack Dust Bags for Dreame X30/X40/X50/L40/L50 Ultra
+  no: $21.79 [omamasattic] FILTERIST 4 Replacement HEPA Filters, Dreame X50 Ultra/L40S Pro Ultra/X50 Master
+  no: $22.64 [co_848365] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 Ultra/L40
+  no: $23.91 [shahida2312] 10-Pack Dust Bags for Dreame L40 Ultra Gen 2 L40s L60 Ultra X50 Ultra
+--- leak_sonoff: 1 NEW ---
+  no: $34.99 [edane2627] SONOFF SNZB-05P Zigbee Water Leak Sensor, Real-Time Leak & Drip Alarm
+--- magnets: 2 NEW ---
+  no: $8.36 [bearbear-2010] Super Strong N35 Round Disc Neodymium Mini Fridge Magnet Rare Earth 10x3mm 4x2mm
+  no: $9.00 [petdash20] 5-200Pcs N35 Super Strong Block Round Disc Magnets Neodymium Rare-Earth Magnet
+--- plug_thirdreality: 1 NEW ---
+  no: $19.28 [albrivo] THIRDREALITY Zigbee Smart Plug with Real-time Power Monitoring,15A Smart Outlet,
+DONE
