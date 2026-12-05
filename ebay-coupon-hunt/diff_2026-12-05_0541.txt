@@ -1,0 +1,10 @@
+--- bulb_zigbee_e26: 1 NEW ---
+  no: $24.11 [onesourcefor] Smart Color Bulb ZL1,Zigbee hub Required,Compatible with Home Assistant(ZHA&Z...
+--- dreame_x40_white: 1 NEW ---
+  no: $17.98 [jwade406] 10 Pack Dust Bags for Dreame X50 Ultra/X40 Ultra/X30 Ultra/L50 10 pack, White
+--- dreame_x50_white: 1 NEW ---
+  no: $14.00 [texanit] 6 Pc Replacement Mop Pads Compatible with Dreame X50/L40/X40/X30/L20/L40S Ultra/
+--- magnets: 2 NEW ---
+  no: $9.00 [petdash20] N52 Full Size Neodymium Magnets Disc Round Super Strong Rare Earth Magnet LOT
+  no: $9.00 [usacyber] N52/N35 LOT Neodymium Magnets Disc Round Super Strong Rare Earth Small Large
+DONE
