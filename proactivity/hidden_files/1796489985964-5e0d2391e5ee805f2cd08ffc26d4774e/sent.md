@@ -2,30 +2,6 @@
 
 Only the updates this proactive pipeline delivered in the last 7 days. Muse's ordinary chat replies, including results a task reported back in the conversation, are not listed here, so a message missing from this list may still have reached the user: check the conversation and search Past conversations with `muse.memory_search` before treating something as undelivered.
 
-## 2026-11-28T00:56:12.806Z
-
-message_id: `assistant-msg-c3f1a3b3-53fa-d2e9-9ff0-ead197f1877f`
-
-Good news on this one — I just checked and you have no active Muse subscription, so Power's cancellation went through before today's renewal and the $20 didn't post.
-
-## 2026-11-28T13:11:30.040Z
-
-message_id: `assistant-msg-68e55cbe-ab18-9d84-ea3d-b8572ee37ea6`
-
-Quick check before anyone buys the Yedi: last night at 17:02, one minute after I told Hiển Anh the $98 Yedi was the only Temu option meeting both must-haves, a Capital One notification came in — her $111.45 purchase at Temu was approved. The timing points at the Yedi, and Chicago tax explains about $10 of the gap over the $98 list price, but it's not proven. I checked your main inbox and there's no Temu order confirmation there; the other mailbox check is paused on Gmail's side right now, so I couldn't confirm it that way either.
-
-One quick ask to her settles it: was the $111.45 the Yedi? If yes, it's already bought and I'll track the delivery instead — no second one. If it was something else, the Yedi call is still open, and it's listed as almost sold out.
-
-## 2026-11-28T14:43:22.503Z
-
-message_id: `assistant-msg-40dbaa2b-a2f8-9a37-a5aa-e9773cc79a9b`
-
-Quick update on the 09:30 hour, for when class ends at 09:10:
-
-Brett's call didn't get through — the clinic was still closed at 08:29, so the vet is still Saturday 09:30 as it stands. Plan is straight from Musicologie to the vet; the turn works, it's about 10 minutes from Edgewater.
-
-The one fork left is the retry from my last message: if you want me to call the vet again now and Brett lands a Monday slot, the 09:30 hour frees up — and that's your last planned shot at the Menards J-channel pickup on the way home. Clybourn, order CLYB30394667, $6.99, quote that number at the desk. Best effort only, it may have been restocked since Thanksgiving.
-
 ## 2026-11-29T01:06:16.655Z
 
 message_id: `assistant-msg-a42b58b8-ac23-a5c0-f3a0-ae3dde46cf97`
@@ -227,3 +203,46 @@ message_id: `assistant-msg-4e36355d-47fe-42bc-768a-ee5dc91e3bd1`
 Your lean on Nov 29 was to let it lapse and file one combined mats + cat-stairs return ($40.93) before Dec 30, once the stairs can be tested. If you've already confirmed it in the app, tell me and I'll close the loop.
 
 [[hatch_widget:widget-e1c932af-91bc-43c4-9fd1-c7e05b73db1d]]
+
+## 2026-12-05T01:18:23.167Z
+
+message_id: `assistant-msg-d95d01bd-d53f-0234-0af5-8ea178dd771c`
+
+Heads-up for tomorrow morning: **Leo's Musicologie class is canceled.** Musicologie emailed at 10:32 this morning — Indira canceled tomorrow's 08:30 Junior class in Edgewater. So no Edgewater drive, and no ParkChicago payment on Broadway tomorrow.
+
+The email only offers rescheduling through your myMusicologie account — no credit or make-up is mentioned, and I haven't checked what slots it offers. Two things I can do with the freed morning if you want:
+
+[[hatch_widget:widget-21b49594-0478-45c4-9f7e-d3443a021783]]
+
+## 2026-12-05T14:53:40.969Z
+
+message_id: `assistant-msg-b373e7cf-e524-c324-1501-49e73b4a2ed6`
+
+One Leo-admin bundle, with the main piece ready to go:
+
+**Shuang Huang's reply is still owed.** She nudged on Dec 3 about the November payment; your $105 Zelle went out that evening, but she never got a confirmation — and Hiển Anh forwarded the thread urging it be sorted quickly, since Shuang feeling awkward about chasing payment is exactly what sours a good tutor. I checked her Dec 3 email: it names no amount, just points back to her November pay-history note. So the draft deliberately confirms the payment without claiming it settles the count — your $105 covers 6 sessions, and her tally may run higher:
+
+> Hi Shuang,
+>
+> Thanks for following up. I sent $105 via Zelle on Dec 3, with the note "Leo up to today". Please let me know if it hasn't arrived, or if the count still doesn't match on your side.
+>
+> Thanks,
+> Gustavo Bruno
+
+Two smaller taps from the same school mail, in case they're not already done: the **RSVP for the virtual "Montessori at Home" family enrichment session, Wed Dec 9, 12:00–13:00** (it was listed as due two days ago; the Calendly link is in the AMA mail), and **signing the Musicologie policy contract** in MyMusicologie. Tell me if you've already handled either and I'll close them out.
+
+[[hatch_widget:widget-46b1bc29-c7b0-4fc8-a262-8c29f61b05f8]]
+
+## 2026-12-05T16:14:40.067Z
+
+message_id: `assistant-msg-9c936456-6c48-0b74-510a-2fc4a09e6ba2`
+
+First, a correction to something I told you Thursday night: I said the Musicologie cancellation email mentioned no credit. It did — Indira has a fever, and the studio is **crediting everyone's account for one class automatically**, applied to the next billing cycle. So no reschedule is owed; those 09:30 make-up slots are purely optional if Leo wants an extra class. The studio is also open today 09:00–11:00 for free play, if the freed morning wants a destination.
+
+The weekend, briefly:
+
+**Today** — Christkindlmarket at 13:00 as you planned. Mild (12 °C, mostly cloudy), and with no capacity cap this year the gate isn't the wait — the Glühwein and food stalls inside are, at Saturday lunch peak. The **Menards Clybourn pickup** (the $6.99 J-channel, order CLYB30394667) can ride along on the freed morning or the trip home — but fair warning: it's 17 days past its pickup window and I can't verify the hold survived; worst case it's a $6.99 re-buy at the desk. Want me to have Brett call the store first and check the order's status? That's a two-minute call.
+
+**Sunday** — Lycée open house 10:00–13:00; rain all day (a full inch, feels like 6 °C with the wind), so rain gear for Leo. You're already registered.
+
+**Monday** — ZooLights at 16:30 with your 3 free tickets; sunny but bitter (feels like −5 °C), so Leo bundled. One thing to know: **NERP is on your calendar 19:00–22:00 that evening**, so ZooLights has a hard out. Also due Monday: the Attention Span intro + chapter 1 reading for Tuesday's book-club episode.
