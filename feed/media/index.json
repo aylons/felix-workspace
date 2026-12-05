@@ -296,6 +296,14 @@
       "version": "8c4eb6dc10fcbb82ef9bba9a72d544cd4cb5e4c285fc5576e87edfae5dbd12e5",
       "source_url": "https://se-cdn.djiits.com/tpc/uploads/spu/cover/cc67a84b8908fc97d07e5d607d4679b3@ultra.png?format=webp"
     },
+    "817076fabecaf6db61903a08b9779f6db8d8a588313d3c170e760f6c7496a369": {
+      "path": "workspace/feed/media/3p/7cd9eb1e130b60fd5943c46f1378b25baec68e6e051a893a88867bb8126046ac/hero.png",
+      "mime_type": "image/png",
+      "size_bytes": 346084,
+      "modified_ms": 1796479592086,
+      "version": "d40fa056edbc5d9ec0c723e10598147036cf7ef67c72eee5e0c5fd22f26544d2",
+      "source_url": "https://ravenswoodchicago.org/wp-content/uploads/2026/12/40th-Ward-DWM-Slide-Deck-1-2048x1152.png"
+    },
     "84701e2bf4ef38afdd6706dcadbee9dbcf1a60c2a1f43d49cb70fd03f76bc7fb": {
       "path": "workspace/feed/media/3p/9c09e17df4e61ed4063afcd5b89a52ecf16258cf6dc96f5ae19e428da74794cc/hero.png",
       "mime_type": "image/png",
@@ -375,6 +383,14 @@
       "modified_ms": 1796061777714,
       "version": "f355e03ef985d7d5104657d853c59e6edda567045578abf2e895744af51d8024",
       "source_url": "https://images.foxtv.com/static.fox32chicago.com/www.fox32chicago.com/content/uploads/2019/12/1200/630/winter-parking-ban-e1796043106800.jpg?ve=1&tl=1"
+    },
+    "ab2dc559bd512a851639ccd4ec5752659e5a3303debac0605bcdace72e0a6e38": {
+      "path": "workspace/feed/media/3p/f39fa1b4178f121a73614f08318761dd4fb24db8c5fb50f71646415dd029dc1e/hero.png",
+      "mime_type": "image/png",
+      "size_bytes": 220920,
+      "modified_ms": 1796479592105,
+      "version": "a2bc71c09bca2f47711dfa31ab3b4dc234a899dc65155930bb73f0e2c0a33346",
+      "source_url": "https://ravenswoodchicago.org/wp-content/uploads/2026/12/Slide-1-1-2048x1152.png"
     },
     "afc6ad491d6a9332b7b1719dba9c3af43907b3e5fc3df3d7e8b149711e968b7a": {
       "path": "workspace/feed/media/1p/132cb6ba479a034d37ba0fde5d87112476e9f21ccc6263ca97b165faec94f07f/clip.mp4",
