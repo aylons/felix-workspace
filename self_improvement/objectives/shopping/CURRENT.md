@@ -1,7 +1,7 @@
 ---
 objective_id: shopping
-run_id: sirun_a021e3618d5c4f35b191414b71f6017a
-created_at: 2026-12-05T05:15:14.804975973+00:00
+run_id: sirun_7d3a282d512149049f956a15ff0cfe9a
+created_at: 2026-12-05T05:28:28.598342657+00:00
 card_id: shopping
 worker_outcome: insufficient
 ---
@@ -14,8 +14,8 @@ is a framework-owned projection only.
 
 ## Run
 
-- Reason: baseline cadence self-improvement run
+- Reason: shopping activity reached the idle boundary
 - Request origin: internal.self_improvement
 - Cadence: hourly
 - Worker outcome: insufficient
-- Subagents spawned: 1
+- Subagents spawned: 0
