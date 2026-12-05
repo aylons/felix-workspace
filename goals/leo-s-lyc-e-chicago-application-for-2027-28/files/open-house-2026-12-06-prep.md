@@ -1,5 +1,7 @@
 # Lycée Chicago Open House — prep for Sunday, December 6, 2026
 
+**Decision confirmed Dec 5:** Gustavo said "We have decided, I'm just procrastinating" — the application goes ahead; the only friction left is the Finalsite login and getting the form filled.
+
 **When:** Sunday, December 6, 10:00–13:00 (arrive ~10:00 — the welcome presentation and guided program begin shortly after)
 **Where:** Lycée Chicago, 1929 W. Wilson Ave, Chicago, IL 60640 (a few minutes from home)
 **Who:** Gustavo (registered contact), Hiển Anh, Leo — registered as Leo Bruno, Jr-K, apply year 2027–28
