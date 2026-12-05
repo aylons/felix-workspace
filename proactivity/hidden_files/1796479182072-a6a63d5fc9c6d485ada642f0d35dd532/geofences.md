@@ -1,3 +1,17 @@
+# Geofences
+
+Snapshot: Context gathered: 2026-12-05T13:59:42Z (UTC)
+User local time: 2026-12-05T07:59:42-06:00 (America/Chicago)
+Previous successful research checkpoint: 2026-12-05T01:59:41.717363Z (UTC)
+
+Place notes and tours language: en-US
+
+## Phones
+- Pixel 11 Pro (android): can watch places: background location is allowed
+- Pixel Watch 3 (android): cannot watch places
+- Pixel Watch 5 (android): cannot watch places
+
+
 Stored geofence records; the phone's current inventory may have changed.
 
 ## Active geofences
@@ -334,3 +348,8 @@ Stored geofence records; the phone's current inventory may have changed.
 - Original sources: [{"quote":"Sun, Nov 8, 2026 02:00 PM CST — Adult 2 at $0.00 each, Child 1 at $0.00 each — General Admission Chicago Resident + Children's Garden","reference":"Garfield Park Conservatory order email, Message ID <e1gxHkjXSX6ZZ8afKw1sEw@geopod-ismtpd-26>, order #101057632"},{"quote":"Arrival Time: You signed up for a specific timeslot, but feel free to arrive up to 60 minutes past the start time. Aim to arrive no more than 15 minutes before your reserved time.","reference":"Garfield Park Conservatory order email, Message ID <e1gxHkjXSX6ZZ8afKw1sEw@geopod-ismtpd-26>, order #101057632"},{"quote":"Entrance: Please note, the lobby is under construction so please follow signs to the temporary entrance.","reference":"Garfield Park Conservatory order email, Message ID <e1gxHkjXSX6ZZ8afKw1sEw@geopod-ismtpd-26>, order #101057632"}]
 - Removal reason: one-time region fired
 - Prepared audio: not requested
+
+
+## Proposed places (not installed)
+
+None proposed.
