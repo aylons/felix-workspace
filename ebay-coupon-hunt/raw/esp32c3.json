@@ -93,15 +93,6 @@
    "url": "https://www.ebay.com/itm/407329105610?_skw=ESP32-C3+SuperMini+development+board&hash=item5ed6b4e6ca:g:cfAAAeSwSMRq5eJm"
   },
   {
-   "item_id": "v1|206611929406|0",
-   "title": "ESP32-C3 OLED Development Board 0.42 Inch WiFi Bluetooth Supermini Board",
-   "price": 6.15,
-   "shipping": 0.0,
-   "total": 6.15,
-   "seller": "muha144943",
-   "url": "https://www.ebay.com/itm/206611929406?_skw=ESP32-C3+SuperMini+development+board&hash=item301b07d93e:g:-j0AAeSw9Kxqx4s2"
-  },
-  {
    "item_id": "v1|920122655871|0",
    "title": "Share ESP32-C3 Development Board Super Mini - WiFi Bluetooth 5.0 Type-C USB",
    "price": 6.79,
@@ -109,6 +100,15 @@
    "total": 6.79,
    "seller": "akobigb-0",
    "url": "https://www.ebay.com/itm/920122655871?_skw=ESP32-C3+SuperMini+development+board&hash=itemd63b95847f:g:0sUAAeSwfGRq8hRh"
+  },
+  {
+   "item_id": "v1|206611929406|0",
+   "title": "ESP32-C3 OLED Development Board 0.42 Inch WiFi Bluetooth Supermini Board",
+   "price": 6.99,
+   "shipping": 0.0,
+   "total": 6.99,
+   "seller": "muha144943",
+   "url": "https://www.ebay.com/itm/206611929406?_skw=ESP32-C3+SuperMini+development+board&hash=item301b07d93e:g:-j0AAeSw9Kxqx4s2"
   },
   {
    "item_id": "v1|206628603399|0",

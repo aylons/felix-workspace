@@ -1,0 +1,13 @@
+--- dreame_l40_white: 1 NEW ---
+  no: $18.23 [magictown] Replacement Side Brush Motor Compatible with For Dreame L40s for ultra AE Vacuum
+--- dreame_x40_white: 1 NEW ---
+  no: $19.14 [7729c82] 10 Pack Dust Bags for Dreame X30/X40/X50/L40/L50 Ultra
+--- dreame_x50_white: 1 NEW ---
+  no: $23.91 [shahida2312] 10-Pack Dust Bags for Dreame L40 Ultra Gen 2 L40s L60 Ultra X50 Ultra
+--- leak_sonoff: 2 NEW ---
+  no: $32.56 [naftalysigal] SNZB-05P Zigbee Water Leak Sensor with Detection Cable for Alarm System and S...
+  no: $32.57 [chaga9858] SNZB-05P Zigbee Water Leak Sensor with Detection Cable for Alarm System and S...
+--- magnets: 2 NEW ---
+  no: $8.90 [laptop-cyber] Lot 50-200 Pcs Neodymium Magnets Round Disc N52 Super Strong Rare Earth Magnet
+  no: $8.90 [laptop-cyber] 20-200pcs Round N52 Strong Disc Rare Earth Neodymium Magnet Crafts DIY Projects
+DONE

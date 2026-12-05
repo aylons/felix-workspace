@@ -1,1 +1,42 @@
-[]
+[
+ {
+  "post_id": "40586282814350434",
+  "group": "Easy buy/sell-Lemont, Bolingbrook, Romeoville Area",
+  "url": "https://facebook.com/groups/816709315067944/permalink/40586282814350434/?sale_post_id=40586282814350434",
+  "posted": "2026-12-05 09:41",
+  "age": "13 min ago",
+  "price": 25,
+  "is_free": false,
+  "category": "smart_home",
+  "category_score": 1.0,
+  "matched_terms": [
+   "doorbell"
+  ],
+  "engagement": 0,
+  "snippet": "Ring Video Doorbell Pro $25 - 60517  Works-just don’t use it.",
+  "tier": "uncertain",
+  "why": [
+   "weak/ambiguous category match"
+  ]
+ },
+ {
+  "post_id": "4217630381873424",
+  "group": "Naperville, IL - Buy, Sell & Trade: $10+",
+  "url": "https://facebook.com/groups/napervilletrades/permalink/4217630381873424/?sale_post_id=4217630381873424",
+  "posted": "2026-12-05 09:41",
+  "age": "13 min ago",
+  "price": 25,
+  "is_free": false,
+  "category": "smart_home",
+  "category_score": 1.0,
+  "matched_terms": [
+   "doorbell"
+  ],
+  "engagement": 0,
+  "snippet": "Ring Video Doorbell Pro $25 - 60517  Works-just don’t use it.",
+  "tier": "uncertain",
+  "why": [
+   "weak/ambiguous category match"
+  ]
+ }
+]
