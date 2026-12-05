@@ -2,7 +2,7 @@
 
 ID: `accelerant-label-watch`
 Cadence: interval@1h (America/Chicago)
-Next run: 2026-12-04T16:54:00Z (UTC) · 2026-12-04T10:54:00-06:00 (America/Chicago)
+Next run: 2026-12-05T16:54:00Z (UTC) · 2026-12-05T10:54:00-06:00 (America/Chicago)
 Definition file: `/home/hatch/workspace/cron.d/hourly/accelerant-label-watch__interval@1h.md`
 Details: `cron.view({"id":"accelerant-label-watch"})`
 Edit: `cron.update` with this ID.
@@ -11,25 +11,25 @@ Edit: `cron.update` with this ID.
 
 ID: `auto-events-daily-check`
 Cadence: daily@06:24:00 (@user.current)
-Next run: 2026-12-05T12:24:00Z (UTC) · 2026-12-05T06:24:00-06:00 (America/Chicago)
+Next run: 2026-12-06T12:24:00Z (UTC) · 2026-12-06T06:24:00-06:00 (America/Chicago)
 Definition file: `/home/hatch/workspace/goals/auto-events-daily-check/crons/daily/auto-events-daily-check__daily@06:24:00_user_current.md`
 Details: `cron.view({"id":"auto-events-daily-check"})`
 Edit: `cron.update` with this ID.
 
-## Capital One Claim Notice — delivery check and 30-day clock
+## Capital One — arbitration window opens (Dec 31)
 
-ID: `capital-one-claim-delivery-check-dec04`
-Cadence: runonce@2026-12-04T10:00:30 (America/Chicago)
-Next run: 2026-12-04T16:00:30Z (UTC) · 2026-12-04T10:00:30-06:00 (America/Chicago)
-Definition file: `/home/hatch/workspace/goals/capital-one-shopping-termination-appeal/crons/runonce/capital-one-claim-delivery-check-dec04__runonce@2026-12-04T10:00:30.md`
-Details: `cron.view({"id":"capital-one-claim-delivery-check-dec04"})`
+ID: `capital-one-arbitration-followup-dec31`
+Cadence: runonce@2026-12-31T09:00:00 (America/Chicago)
+Next run: 2026-12-31T15:00:00Z (UTC) · 2026-12-31T09:00:00-06:00 (America/Chicago)
+Definition file: `/home/hatch/workspace/goals/capital-one-shopping-termination-appeal/crons/runonce/capital-one-arbitration-followup-dec31__runonce@2026-12-31T09:00:00.md`
+Details: `cron.view({"id":"capital-one-arbitration-followup-dec31"})`
 Edit: `cron.update` with this ID.
 
 ## Centennial Wheel free ticket daily watch
 
 ID: `centennial-wheel-free-ticket-daily-watch`
 Cadence: daily@06:30:00 (America/Chicago)
-Next run: 2026-12-05T12:30:00Z (UTC) · 2026-12-05T06:30:00-06:00 (America/Chicago)
+Next run: 2026-12-06T12:30:00Z (UTC) · 2026-12-06T06:30:00-06:00 (America/Chicago)
 Definition file: `/home/hatch/workspace/goals/navy-pier-centennial-wheel-free-tickets/crons/daily/centennial-wheel-free-ticket-daily-watch__daily@06:30:00.md`
 Details: `cron.view({"id":"centennial-wheel-free-ticket-daily-watch"})`
 Edit: `cron.update` with this ID.
@@ -47,7 +47,7 @@ Edit: `cron.update` with this ID.
 
 ID: `daily-gmail-summary`
 Cadence: daily@06:30:00 (@user.current)
-Next run: 2026-12-05T12:30:00Z (UTC) · 2026-12-05T06:30:00-06:00 (America/Chicago)
+Next run: 2026-12-06T12:30:00Z (UTC) · 2026-12-06T06:30:00-06:00 (America/Chicago)
 Definition file: `/home/hatch/workspace/cron.d/daily/daily-gmail-summary__daily@06:30:00_user_current.md`
 Details: `cron.view({"id":"daily-gmail-summary"})`
 Edit: `cron.update` with this ID.
@@ -56,7 +56,7 @@ Edit: `cron.update` with this ID.
 
 ID: `daily-news-digest`
 Cadence: daily@06:24:00 (@user.current)
-Next run: 2026-12-05T12:24:00Z (UTC) · 2026-12-05T06:24:00-06:00 (America/Chicago)
+Next run: 2026-12-06T12:24:00Z (UTC) · 2026-12-06T06:24:00-06:00 (America/Chicago)
 Definition file: `/home/hatch/workspace/goals/daily-news-digest-reddit-and-neighborhood-facebook/crons/daily/daily-news-digest__daily@06:24:00_user_current.md`
 Details: `cron.view({"id":"daily-news-digest"})`
 Edit: `cron.update` with this ID.
@@ -65,7 +65,7 @@ Edit: `cron.update` with this ID.
 
 ID: `dreame-x40-deal-watch`
 Cadence: daily@06:14:45 (@user.current)
-Next run: 2026-12-05T12:14:45Z (UTC) · 2026-12-05T06:14:45-06:00 (America/Chicago)
+Next run: 2026-12-06T12:14:45Z (UTC) · 2026-12-06T06:14:45-06:00 (America/Chicago)
 Definition file: `/home/hatch/workspace/goals/dreame-robot-launch-hold/crons/daily/dreame-x40-deal-watch__daily@06:14:45_user_current.md`
 Details: `cron.view({"id":"dreame-x40-deal-watch"})`
 Edit: `cron.update` with this ID.
@@ -74,7 +74,7 @@ Edit: `cron.update` with this ID.
 
 ID: `ebay-api-hunt-sweep`
 Cadence: interval@4h (America/Chicago)
-Next run: 2026-12-04T19:41:23Z (UTC) · 2026-12-04T13:41:23-06:00 (America/Chicago)
+Next run: 2026-12-05T19:41:23Z (UTC) · 2026-12-05T13:41:23-06:00 (America/Chicago)
 Definition file: `/home/hatch/workspace/goals/home-automation-deal-radar/crons/hourly/ebay-api-hunt-sweep__interval@4h.md`
 Details: `cron.view({"id":"ebay-api-hunt-sweep"})`
 Edit: `cron.update` with this ID.
@@ -83,7 +83,7 @@ Edit: `cron.update` with this ID.
 
 ID: `fb-groups-daily-digest`
 Cadence: daily@06:30:00 (@user.current)
-Next run: 2026-12-05T12:30:00Z (UTC) · 2026-12-05T06:30:00-06:00 (America/Chicago)
+Next run: 2026-12-06T12:30:00Z (UTC) · 2026-12-06T06:30:00-06:00 (America/Chicago)
 Definition file: `/home/hatch/workspace/goals/facebook-groups-buy-sell-and-free-finds/crons/daily/fb-groups-daily-digest__daily@06:30:00_user_current.md`
 Details: `cron.view({"id":"fb-groups-daily-digest"})`
 Edit: `cron.update` with this ID.
@@ -92,7 +92,7 @@ Edit: `cron.update` with this ID.
 
 ID: `fb-groups-fast-sweep`
 Cadence: interval@1h (America/Chicago)
-Next run: 2026-12-04T16:54:00Z (UTC) · 2026-12-04T10:54:00-06:00 (America/Chicago)
+Next run: 2026-12-05T16:54:00Z (UTC) · 2026-12-05T10:54:00-06:00 (America/Chicago)
 Definition file: `/home/hatch/workspace/goals/facebook-groups-buy-sell-and-free-finds/crons/hourly/fb-groups-fast-sweep__interval@1h.md`
 Details: `cron.view({"id":"fb-groups-fast-sweep"})`
 Edit: `cron.update` with this ID.
@@ -101,7 +101,7 @@ Edit: `cron.update` with this ID.
 
 ID: `feed-pulse-00`
 Cadence: daily@00:00:00 (@user.current)
-Next run: 2026-12-05T06:59:39Z (UTC) · 2026-12-05T00:59:39-06:00 (America/Chicago)
+Next run: 2026-12-06T06:59:39Z (UTC) · 2026-12-06T00:59:39-06:00 (America/Chicago)
 Definition file: `/home/hatch/workspace/system-cron.d/daily/feed-pulse-00__daily@00:00:00_user_current.md`
 Details: `cron.view({"id":"feed-pulse-00"})`
 Managed by the runtime; cron tools cannot change it.
@@ -110,7 +110,7 @@ Managed by the runtime; cron tools cannot change it.
 
 ID: `feed-pulse-01`
 Cadence: daily@01:00:00 (@user.current)
-Next run: 2026-12-05T07:59:39Z (UTC) · 2026-12-05T01:59:39-06:00 (America/Chicago)
+Next run: 2026-12-06T07:59:39Z (UTC) · 2026-12-06T01:59:39-06:00 (America/Chicago)
 Definition file: `/home/hatch/workspace/system-cron.d/daily/feed-pulse-01__daily@01:00:00_user_current.md`
 Details: `cron.view({"id":"feed-pulse-01"})`
 Managed by the runtime; cron tools cannot change it.
@@ -119,7 +119,7 @@ Managed by the runtime; cron tools cannot change it.
 
 ID: `feed-pulse-02`
 Cadence: daily@02:00:00 (@user.current)
-Next run: 2026-12-05T08:59:39Z (UTC) · 2026-12-05T02:59:39-06:00 (America/Chicago)
+Next run: 2026-12-06T08:59:39Z (UTC) · 2026-12-06T02:59:39-06:00 (America/Chicago)
 Definition file: `/home/hatch/workspace/system-cron.d/daily/feed-pulse-02__daily@02:00:00_user_current.md`
 Details: `cron.view({"id":"feed-pulse-02"})`
 Managed by the runtime; cron tools cannot change it.
@@ -128,7 +128,7 @@ Managed by the runtime; cron tools cannot change it.
 
 ID: `feed-pulse-03`
 Cadence: daily@03:00:00 (@user.current)
-Next run: 2026-12-05T09:59:39Z (UTC) · 2026-12-05T03:59:39-06:00 (America/Chicago)
+Next run: 2026-12-06T09:59:39Z (UTC) · 2026-12-06T03:59:39-06:00 (America/Chicago)
 Definition file: `/home/hatch/workspace/system-cron.d/daily/feed-pulse-03__daily@03:00:00_user_current.md`
 Details: `cron.view({"id":"feed-pulse-03"})`
 Managed by the runtime; cron tools cannot change it.
@@ -137,7 +137,7 @@ Managed by the runtime; cron tools cannot change it.
 
 ID: `feed-pulse-04`
 Cadence: daily@04:00:00 (@user.current)
-Next run: 2026-12-05T10:59:39Z (UTC) · 2026-12-05T04:59:39-06:00 (America/Chicago)
+Next run: 2026-12-06T10:59:39Z (UTC) · 2026-12-06T04:59:39-06:00 (America/Chicago)
 Definition file: `/home/hatch/workspace/system-cron.d/daily/feed-pulse-04__daily@04:00:00_user_current.md`
 Details: `cron.view({"id":"feed-pulse-04"})`
 Managed by the runtime; cron tools cannot change it.
@@ -146,7 +146,7 @@ Managed by the runtime; cron tools cannot change it.
 
 ID: `feed-pulse-05`
 Cadence: daily@05:00:00 (@user.current)
-Next run: 2026-12-05T11:59:39Z (UTC) · 2026-12-05T05:59:39-06:00 (America/Chicago)
+Next run: 2026-12-06T11:59:39Z (UTC) · 2026-12-06T05:59:39-06:00 (America/Chicago)
 Definition file: `/home/hatch/workspace/system-cron.d/daily/feed-pulse-05__daily@05:00:00_user_current.md`
 Details: `cron.view({"id":"feed-pulse-05"})`
 Managed by the runtime; cron tools cannot change it.
@@ -155,7 +155,7 @@ Managed by the runtime; cron tools cannot change it.
 
 ID: `feed-pulse-06`
 Cadence: daily@06:00:00 (@user.current)
-Next run: 2026-12-05T12:59:39Z (UTC) · 2026-12-05T06:59:39-06:00 (America/Chicago)
+Next run: 2026-12-06T12:59:39Z (UTC) · 2026-12-06T06:59:39-06:00 (America/Chicago)
 Definition file: `/home/hatch/workspace/system-cron.d/daily/feed-pulse-06__daily@06:00:00_user_current.md`
 Details: `cron.view({"id":"feed-pulse-06"})`
 Managed by the runtime; cron tools cannot change it.
@@ -164,7 +164,7 @@ Managed by the runtime; cron tools cannot change it.
 
 ID: `feed-pulse-07`
 Cadence: daily@07:00:00 (@user.current)
-Next run: 2026-12-05T13:59:39Z (UTC) · 2026-12-05T07:59:39-06:00 (America/Chicago)
+Next run: 2026-12-06T13:59:39Z (UTC) · 2026-12-06T07:59:39-06:00 (America/Chicago)
 Definition file: `/home/hatch/workspace/system-cron.d/daily/feed-pulse-07__daily@07:00:00_user_current.md`
 Details: `cron.view({"id":"feed-pulse-07"})`
 Managed by the runtime; cron tools cannot change it.
@@ -173,7 +173,7 @@ Managed by the runtime; cron tools cannot change it.
 
 ID: `feed-pulse-08`
 Cadence: daily@08:00:00 (@user.current)
-Next run: 2026-12-05T14:59:39Z (UTC) · 2026-12-05T08:59:39-06:00 (America/Chicago)
+Next run: 2026-12-06T14:59:39Z (UTC) · 2026-12-06T08:59:39-06:00 (America/Chicago)
 Definition file: `/home/hatch/workspace/system-cron.d/daily/feed-pulse-08__daily@08:00:00_user_current.md`
 Details: `cron.view({"id":"feed-pulse-08"})`
 Managed by the runtime; cron tools cannot change it.
@@ -182,7 +182,7 @@ Managed by the runtime; cron tools cannot change it.
 
 ID: `feed-pulse-09`
 Cadence: daily@09:00:00 (@user.current)
-Next run: 2026-12-05T15:59:39Z (UTC) · 2026-12-05T09:59:39-06:00 (America/Chicago)
+Next run: 2026-12-06T15:59:39Z (UTC) · 2026-12-06T09:59:39-06:00 (America/Chicago)
 Definition file: `/home/hatch/workspace/system-cron.d/daily/feed-pulse-09__daily@09:00:00_user_current.md`
 Details: `cron.view({"id":"feed-pulse-09"})`
 Managed by the runtime; cron tools cannot change it.
@@ -191,7 +191,7 @@ Managed by the runtime; cron tools cannot change it.
 
 ID: `feed-pulse-10`
 Cadence: daily@10:00:00 (@user.current)
-Next run: 2026-12-04T16:59:39Z (UTC) · 2026-12-04T10:59:39-06:00 (America/Chicago)
+Next run: 2026-12-05T16:59:39Z (UTC) · 2026-12-05T10:59:39-06:00 (America/Chicago)
 Definition file: `/home/hatch/workspace/system-cron.d/daily/feed-pulse-10__daily@10:00:00_user_current.md`
 Details: `cron.view({"id":"feed-pulse-10"})`
 Managed by the runtime; cron tools cannot change it.
@@ -200,7 +200,7 @@ Managed by the runtime; cron tools cannot change it.
 
 ID: `feed-pulse-11`
 Cadence: daily@11:00:00 (@user.current)
-Next run: 2026-12-04T17:59:39Z (UTC) · 2026-12-04T11:59:39-06:00 (America/Chicago)
+Next run: 2026-12-05T17:59:39Z (UTC) · 2026-12-05T11:59:39-06:00 (America/Chicago)
 Definition file: `/home/hatch/workspace/system-cron.d/daily/feed-pulse-11__daily@11:00:00_user_current.md`
 Details: `cron.view({"id":"feed-pulse-11"})`
 Managed by the runtime; cron tools cannot change it.
@@ -209,7 +209,7 @@ Managed by the runtime; cron tools cannot change it.
 
 ID: `feed-pulse-12`
 Cadence: daily@12:00:00 (@user.current)
-Next run: 2026-12-04T18:59:39Z (UTC) · 2026-12-04T12:59:39-06:00 (America/Chicago)
+Next run: 2026-12-05T18:59:39Z (UTC) · 2026-12-05T12:59:39-06:00 (America/Chicago)
 Definition file: `/home/hatch/workspace/system-cron.d/daily/feed-pulse-12__daily@12:00:00_user_current.md`
 Details: `cron.view({"id":"feed-pulse-12"})`
 Managed by the runtime; cron tools cannot change it.
@@ -218,7 +218,7 @@ Managed by the runtime; cron tools cannot change it.
 
 ID: `feed-pulse-13`
 Cadence: daily@13:00:00 (@user.current)
-Next run: 2026-12-04T19:59:39Z (UTC) · 2026-12-04T13:59:39-06:00 (America/Chicago)
+Next run: 2026-12-05T19:59:39Z (UTC) · 2026-12-05T13:59:39-06:00 (America/Chicago)
 Definition file: `/home/hatch/workspace/system-cron.d/daily/feed-pulse-13__daily@13:00:00_user_current.md`
 Details: `cron.view({"id":"feed-pulse-13"})`
 Managed by the runtime; cron tools cannot change it.
@@ -227,7 +227,7 @@ Managed by the runtime; cron tools cannot change it.
 
 ID: `feed-pulse-14`
 Cadence: daily@14:00:00 (@user.current)
-Next run: 2026-12-04T20:59:39Z (UTC) · 2026-12-04T14:59:39-06:00 (America/Chicago)
+Next run: 2026-12-05T20:59:39Z (UTC) · 2026-12-05T14:59:39-06:00 (America/Chicago)
 Definition file: `/home/hatch/workspace/system-cron.d/daily/feed-pulse-14__daily@14:00:00_user_current.md`
 Details: `cron.view({"id":"feed-pulse-14"})`
 Managed by the runtime; cron tools cannot change it.
@@ -236,7 +236,7 @@ Managed by the runtime; cron tools cannot change it.
 
 ID: `feed-pulse-15`
 Cadence: daily@15:00:00 (@user.current)
-Next run: 2026-12-04T21:59:39Z (UTC) · 2026-12-04T15:59:39-06:00 (America/Chicago)
+Next run: 2026-12-05T21:59:39Z (UTC) · 2026-12-05T15:59:39-06:00 (America/Chicago)
 Definition file: `/home/hatch/workspace/system-cron.d/daily/feed-pulse-15__daily@15:00:00_user_current.md`
 Details: `cron.view({"id":"feed-pulse-15"})`
 Managed by the runtime; cron tools cannot change it.
@@ -245,7 +245,7 @@ Managed by the runtime; cron tools cannot change it.
 
 ID: `feed-pulse-16`
 Cadence: daily@16:00:00 (@user.current)
-Next run: 2026-12-04T22:59:39Z (UTC) · 2026-12-04T16:59:39-06:00 (America/Chicago)
+Next run: 2026-12-05T22:59:39Z (UTC) · 2026-12-05T16:59:39-06:00 (America/Chicago)
 Definition file: `/home/hatch/workspace/system-cron.d/daily/feed-pulse-16__daily@16:00:00_user_current.md`
 Details: `cron.view({"id":"feed-pulse-16"})`
 Managed by the runtime; cron tools cannot change it.
@@ -254,7 +254,7 @@ Managed by the runtime; cron tools cannot change it.
 
 ID: `feed-pulse-17`
 Cadence: daily@17:00:00 (@user.current)
-Next run: 2026-12-04T23:59:39Z (UTC) · 2026-12-04T17:59:39-06:00 (America/Chicago)
+Next run: 2026-12-05T23:59:39Z (UTC) · 2026-12-05T17:59:39-06:00 (America/Chicago)
 Definition file: `/home/hatch/workspace/system-cron.d/daily/feed-pulse-17__daily@17:00:00_user_current.md`
 Details: `cron.view({"id":"feed-pulse-17"})`
 Managed by the runtime; cron tools cannot change it.
@@ -263,7 +263,7 @@ Managed by the runtime; cron tools cannot change it.
 
 ID: `feed-pulse-18`
 Cadence: daily@18:00:00 (@user.current)
-Next run: 2026-12-05T00:59:39Z (UTC) · 2026-12-04T18:59:39-06:00 (America/Chicago)
+Next run: 2026-12-06T00:59:39Z (UTC) · 2026-12-05T18:59:39-06:00 (America/Chicago)
 Definition file: `/home/hatch/workspace/system-cron.d/daily/feed-pulse-18__daily@18:00:00_user_current.md`
 Details: `cron.view({"id":"feed-pulse-18"})`
 Managed by the runtime; cron tools cannot change it.
@@ -272,7 +272,7 @@ Managed by the runtime; cron tools cannot change it.
 
 ID: `feed-pulse-19`
 Cadence: daily@19:00:00 (@user.current)
-Next run: 2026-12-05T01:59:39Z (UTC) · 2026-12-04T19:59:39-06:00 (America/Chicago)
+Next run: 2026-12-06T01:59:39Z (UTC) · 2026-12-05T19:59:39-06:00 (America/Chicago)
 Definition file: `/home/hatch/workspace/system-cron.d/daily/feed-pulse-19__daily@19:00:00_user_current.md`
 Details: `cron.view({"id":"feed-pulse-19"})`
 Managed by the runtime; cron tools cannot change it.
@@ -281,7 +281,7 @@ Managed by the runtime; cron tools cannot change it.
 
 ID: `feed-pulse-20`
 Cadence: daily@20:00:00 (@user.current)
-Next run: 2026-12-05T02:59:39Z (UTC) · 2026-12-04T20:59:39-06:00 (America/Chicago)
+Next run: 2026-12-06T02:59:39Z (UTC) · 2026-12-05T20:59:39-06:00 (America/Chicago)
 Definition file: `/home/hatch/workspace/system-cron.d/daily/feed-pulse-20__daily@20:00:00_user_current.md`
 Details: `cron.view({"id":"feed-pulse-20"})`
 Managed by the runtime; cron tools cannot change it.
@@ -290,7 +290,7 @@ Managed by the runtime; cron tools cannot change it.
 
 ID: `feed-pulse-21`
 Cadence: daily@21:00:00 (@user.current)
-Next run: 2026-12-05T03:59:39Z (UTC) · 2026-12-04T21:59:39-06:00 (America/Chicago)
+Next run: 2026-12-06T03:59:39Z (UTC) · 2026-12-05T21:59:39-06:00 (America/Chicago)
 Definition file: `/home/hatch/workspace/system-cron.d/daily/feed-pulse-21__daily@21:00:00_user_current.md`
 Details: `cron.view({"id":"feed-pulse-21"})`
 Managed by the runtime; cron tools cannot change it.
@@ -299,7 +299,7 @@ Managed by the runtime; cron tools cannot change it.
 
 ID: `feed-pulse-22`
 Cadence: daily@22:00:00 (@user.current)
-Next run: 2026-12-05T04:59:39Z (UTC) · 2026-12-04T22:59:39-06:00 (America/Chicago)
+Next run: 2026-12-06T04:59:39Z (UTC) · 2026-12-05T22:59:39-06:00 (America/Chicago)
 Definition file: `/home/hatch/workspace/system-cron.d/daily/feed-pulse-22__daily@22:00:00_user_current.md`
 Details: `cron.view({"id":"feed-pulse-22"})`
 Managed by the runtime; cron tools cannot change it.
@@ -308,7 +308,7 @@ Managed by the runtime; cron tools cannot change it.
 
 ID: `feed-pulse-23`
 Cadence: daily@23:00:00 (@user.current)
-Next run: 2026-12-05T05:59:39Z (UTC) · 2026-12-04T23:59:39-06:00 (America/Chicago)
+Next run: 2026-12-06T05:59:39Z (UTC) · 2026-12-05T23:59:39-06:00 (America/Chicago)
 Definition file: `/home/hatch/workspace/system-cron.d/daily/feed-pulse-23__daily@23:00:00_user_current.md`
 Details: `cron.view({"id":"feed-pulse-23"})`
 Managed by the runtime; cron tools cannot change it.
@@ -317,7 +317,7 @@ Managed by the runtime; cron tools cannot change it.
 
 ID: `garage-fiber-host-watch`
 Cadence: daily@09:29:38 (@user.current)
-Next run: 2026-12-05T15:29:38Z (UTC) · 2026-12-05T09:29:38-06:00 (America/Chicago)
+Next run: 2026-12-06T15:29:38Z (UTC) · 2026-12-06T09:29:38-06:00 (America/Chicago)
 Definition file: `/home/hatch/workspace/goals/garage-fiber-router-host-hunt/crons/daily/garage-fiber-host-watch__daily@09:29:38_user_current.md`
 Details: `cron.view({"id":"garage-fiber-host-watch"})`
 Edit: `cron.update` with this ID.
@@ -335,7 +335,7 @@ Edit: `cron.update` with this ID.
 
 ID: `ha-deal-radar`
 Cadence: interval@6h (America/Chicago)
-Next run: 2026-12-04T20:54:00Z (UTC) · 2026-12-04T14:54:00-06:00 (America/Chicago)
+Next run: 2026-12-05T20:54:00Z (UTC) · 2026-12-05T14:54:00-06:00 (America/Chicago)
 Definition file: `/home/hatch/workspace/goals/home-automation-deal-radar/crons/hourly/ha-deal-radar__interval@6h.md`
 Details: `cron.view({"id":"ha-deal-radar"})`
 Edit: `cron.update` with this ID.
@@ -344,7 +344,7 @@ Edit: `cron.update` with this ID.
 
 ID: `heartbeat`
 Cadence: interval@30m (UTC)
-Next run: 2026-12-04T16:20:37Z (UTC) · 2026-12-04T10:20:37-06:00 (America/Chicago)
+Next run: 2026-12-05T16:20:37Z (UTC) · 2026-12-05T10:20:37-06:00 (America/Chicago)
 Definition file: `/home/hatch/workspace/cron.d/minutely/heartbeat__interval@30m.md`
 Details: `cron.view({"id":"heartbeat"})`
 Edit: `cron.update` with this ID.
@@ -353,7 +353,7 @@ Edit: `cron.update` with this ID.
 
 ID: `marketplace-message-watch`
 Cadence: interval@30m (America/Chicago)
-Next run: 2026-12-04T16:12:21Z (UTC) · 2026-12-04T10:12:21-06:00 (America/Chicago)
+Next run: 2026-12-05T16:12:21Z (UTC) · 2026-12-05T10:12:21-06:00 (America/Chicago)
 Definition file: `/home/hatch/workspace/goals/marketplace-message-watcher/crons/minutely/marketplace-message-watch__interval@30m.md`
 Details: `cron.view({"id":"marketplace-message-watch"})`
 Edit: `cron.update` with this ID.
@@ -362,16 +362,25 @@ Edit: `cron.update` with this ID.
 
 ID: `matrix-e2e-watcher-guard`
 Cadence: interval@5m (America/Chicago)
-Next run: 2026-12-04T16:00:39Z (UTC) · 2026-12-04T10:00:39-06:00 (America/Chicago)
+Next run: 2026-12-05T16:00:39Z (UTC) · 2026-12-05T10:00:39-06:00 (America/Chicago)
 Definition file: `/home/hatch/workspace/cron.d/minutely/matrix-e2e-watcher-guard__interval@5m.md`
 Details: `cron.view({"id":"matrix-e2e-watcher-guard"})`
+Edit: `cron.update` with this ID.
+
+## Navy Pier 2027 fireworks schedule watch
+
+ID: `navy-pier-fireworks-2027-schedule-watch`
+Cadence: weekly@Mon-09:28:22 (@user.current)
+Next run: 2026-12-07T15:28:22Z (UTC) · 2026-12-07T09:28:22-06:00 (America/Chicago)
+Definition file: `/home/hatch/workspace/goals/navy-pier-centennial-wheel-free-tickets/crons/weekly/navy-pier-fireworks-2027-schedule-watch__weekly@Mon-09:28:22_user_current.md`
+Details: `cron.view({"id":"navy-pier-fireworks-2027-schedule-watch"})`
 Edit: `cron.update` with this ID.
 
 ## Pixel Watch 5 Fi order + stacked-credit check
 
 ID: `pixel-watch-5-fi-credit-check`
 Cadence: daily@08:17:36 (America/Chicago)
-Next run: 2026-12-05T14:17:36Z (UTC) · 2026-12-05T08:17:36-06:00 (America/Chicago)
+Next run: 2026-12-06T14:17:36Z (UTC) · 2026-12-06T08:17:36-06:00 (America/Chicago)
 Definition file: `/home/hatch/workspace/goals/pixel-watch-5-fi-order-and-stacked-credit-verification/crons/daily/pixel-watch-5-fi-credit-check__daily@08:17:36.md`
 Details: `cron.view({"id":"pixel-watch-5-fi-credit-check"})`
 Edit: `cron.update` with this ID.
@@ -398,7 +407,7 @@ Managed by the runtime; cron tools cannot change it.
 
 ID: `project-dashboard-daily-refresh`
 Cadence: daily@07:24:00 (@user.current)
-Next run: 2026-12-05T13:24:00Z (UTC) · 2026-12-05T07:24:00-06:00 (America/Chicago)
+Next run: 2026-12-06T13:24:00Z (UTC) · 2026-12-06T07:24:00-06:00 (America/Chicago)
 Definition file: `/home/hatch/workspace/cron.d/daily/project-dashboard-daily-refresh__daily@07:24:00_user_current.md`
 Details: `cron.view({"id":"project-dashboard-daily-refresh"})`
 Edit: `cron.update` with this ID.
@@ -434,7 +443,7 @@ Edit: `cron.update` with this ID.
 
 ID: `workspace-docs-sync`
 Cadence: interval@15m (America/Chicago)
-Next run: 2026-12-04T16:11:09Z (UTC) · 2026-12-04T10:11:09-06:00 (America/Chicago)
+Next run: 2026-12-05T16:11:09Z (UTC) · 2026-12-05T10:11:09-06:00 (America/Chicago)
 Definition file: `/home/hatch/workspace/cron.d/minutely/workspace-docs-sync__interval@15m.md`
 Details: `cron.view({"id":"workspace-docs-sync"})`
 Edit: `cron.update` with this ID.
