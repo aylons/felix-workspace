@@ -1,74 +1,4 @@
 {
- "1919693945682359": {
-  "group": "BUY NOTHING Uptown/Buena Park (Chicago)",
-  "tier": "ask",
-  "ts": 1793850857.1588364
- },
- "39849522171359839": {
-  "group": "Easy buy/sell-Lemont, Bolingbrook, Romeoville Area",
-  "ts": 1793850857.1588364,
-  "tier": "below_threshold"
- },
- "39849419504703439": {
-  "group": "Easy buy/sell-Lemont, Bolingbrook, Romeoville Area",
-  "ts": 1793850857.1588364,
-  "tier": "below_threshold"
- },
- "39849397468038976": {
-  "group": "Easy buy/sell-Lemont, Bolingbrook, Romeoville Area",
-  "ts": 1793850857.1588364,
-  "tier": "below_threshold"
- },
- "39849374934707896": {
-  "group": "Easy buy/sell-Lemont, Bolingbrook, Romeoville Area",
-  "ts": 1793850857.1588364,
-  "tier": "below_threshold"
- },
- "39849291394716250": {
-  "group": "Easy buy/sell-Lemont, Bolingbrook, Romeoville Area",
-  "ts": 1793850857.1588364,
-  "tier": "below_threshold"
- },
- "39849202554725134": {
-  "group": "Easy buy/sell-Lemont, Bolingbrook, Romeoville Area",
-  "ts": 1793850857.1588364,
-  "tier": "below_threshold"
- },
- "39849148038063919": {
-  "group": "Easy buy/sell-Lemont, Bolingbrook, Romeoville Area",
-  "ts": 1793850857.1588364,
-  "tier": "below_threshold"
- },
- "39849077331404323": {
-  "group": "Easy buy/sell-Lemont, Bolingbrook, Romeoville Area",
-  "ts": 1793850857.1588364,
-  "tier": "below_threshold"
- },
- "39849041664741223": {
-  "group": "Easy buy/sell-Lemont, Bolingbrook, Romeoville Area",
-  "ts": 1793850857.1588364,
-  "tier": "below_threshold"
- },
- "39849002588078464": {
-  "group": "Easy buy/sell-Lemont, Bolingbrook, Romeoville Area",
-  "ts": 1793850857.1588364,
-  "tier": "below_threshold"
- },
- "39848677778110945": {
-  "group": "Easy buy/sell-Lemont, Bolingbrook, Romeoville Area",
-  "ts": 1793850857.1588364,
-  "tier": "uncertain"
- },
- "1594920631901918": {
-  "group": "Chicago Buy Nothing",
-  "ts": 1793850857.1588364,
-  "tier": "below_threshold"
- },
- "1594905555236759": {
-  "group": "Chicago Buy Nothing",
-  "ts": 1793850857.1588364,
-  "tier": "below_threshold"
- },
  "1919738819011205": {
   "group": "BUY NOTHING Uptown/Buena Park (Chicago)",
   "tier": "ask",
@@ -108817,6 +108747,211 @@
  "4216870481949414": {
   "group": "Naperville, IL - Buy, Sell & Trade: $10+",
   "ts": 1796439270.0429857,
+  "tier": "below_threshold"
+ },
+ "1951576582494095": {
+  "group": "BUY NOTHING Uptown/Buena Park (Chicago)",
+  "ts": 1796442863.43798,
+  "tier": "below_threshold"
+ },
+ "29766259336361003": {
+  "group": "Uptown (Buena Park) Chicago",
+  "ts": 1796442863.43798,
+  "tier": "below_threshold"
+ },
+ "29766224313031172": {
+  "group": "Uptown (Buena Park) Chicago",
+  "ts": 1796442863.43798,
+  "tier": "popular"
+ },
+ "40575346778777371": {
+  "group": "Easy buy/sell-Lemont, Bolingbrook, Romeoville Area",
+  "ts": 1796442863.43798,
+  "tier": "below_threshold"
+ },
+ "40575340148778034": {
+  "group": "Easy buy/sell-Lemont, Bolingbrook, Romeoville Area",
+  "ts": 1796442863.43798,
+  "tier": "below_threshold"
+ },
+ "40575307898781259": {
+  "group": "Easy buy/sell-Lemont, Bolingbrook, Romeoville Area",
+  "ts": 1796442863.43798,
+  "tier": "below_threshold"
+ },
+ "40574764492168933": {
+  "group": "Easy buy/sell-Lemont, Bolingbrook, Romeoville Area",
+  "ts": 1796442863.43798,
+  "tier": "below_threshold"
+ },
+ "40574660855512630": {
+  "group": "Easy buy/sell-Lemont, Bolingbrook, Romeoville Area",
+  "ts": 1796442863.43798,
+  "tier": "below_threshold"
+ },
+ "40574604718851577": {
+  "group": "Easy buy/sell-Lemont, Bolingbrook, Romeoville Area",
+  "ts": 1796442863.43798,
+  "tier": "below_threshold"
+ },
+ "2025690692150324": {
+  "group": "Naperville free and curb alerts",
+  "ts": 1796442863.43798,
+  "tier": "below_threshold"
+ },
+ "29369573679404153": {
+  "group": "Buy, Sell, Trade in Montgomery, Oswego, Yorkville and surrounding areas",
+  "ts": 1796442863.43798,
+  "tier": "below_threshold"
+ },
+ "29369476292747225": {
+  "group": "Buy, Sell, Trade in Montgomery, Oswego, Yorkville and surrounding areas",
+  "ts": 1796442863.43798,
+  "tier": "below_threshold"
+ },
+ "29369408979420623": {
+  "group": "Buy, Sell, Trade in Montgomery, Oswego, Yorkville and surrounding areas",
+  "ts": 1796442863.43798,
+  "tier": "below_threshold"
+ },
+ "29369407269420794": {
+  "group": "Buy, Sell, Trade in Montgomery, Oswego, Yorkville and surrounding areas",
+  "ts": 1796442863.43798,
+  "tier": "below_threshold"
+ },
+ "29369350632759791": {
+  "group": "Buy, Sell, Trade in Montgomery, Oswego, Yorkville and surrounding areas",
+  "ts": 1796442863.43798,
+  "tier": "below_threshold"
+ },
+ "29369331356095052": {
+  "group": "Buy, Sell, Trade in Montgomery, Oswego, Yorkville and surrounding areas",
+  "ts": 1796442863.43798,
+  "tier": "below_threshold"
+ },
+ "29369325299428991": {
+  "group": "Buy, Sell, Trade in Montgomery, Oswego, Yorkville and surrounding areas",
+  "ts": 1796442863.43798,
+  "tier": "fast"
+ },
+ "29369322269429294": {
+  "group": "Buy, Sell, Trade in Montgomery, Oswego, Yorkville and surrounding areas",
+  "ts": 1796442863.43798,
+  "tier": "below_threshold"
+ },
+ "29369316639429857": {
+  "group": "Buy, Sell, Trade in Montgomery, Oswego, Yorkville and surrounding areas",
+  "ts": 1796442863.43798,
+  "tier": "below_threshold"
+ },
+ "29369314449430076": {
+  "group": "Buy, Sell, Trade in Montgomery, Oswego, Yorkville and surrounding areas",
+  "ts": 1796442863.43798,
+  "tier": "below_threshold"
+ },
+ "29369309592763895": {
+  "group": "Buy, Sell, Trade in Montgomery, Oswego, Yorkville and surrounding areas",
+  "ts": 1796442863.43798,
+  "tier": "below_threshold"
+ },
+ "29369306149430906": {
+  "group": "Buy, Sell, Trade in Montgomery, Oswego, Yorkville and surrounding areas",
+  "ts": 1796442863.43798,
+  "tier": "fast"
+ },
+ "29369302862764568": {
+  "group": "Buy, Sell, Trade in Montgomery, Oswego, Yorkville and surrounding areas",
+  "ts": 1796442863.43798,
+  "tier": "below_threshold"
+ },
+ "29369298019431719": {
+  "group": "Buy, Sell, Trade in Montgomery, Oswego, Yorkville and surrounding areas",
+  "ts": 1796442863.43798,
+  "tier": "below_threshold"
+ },
+ "29369291546099033": {
+  "group": "Buy, Sell, Trade in Montgomery, Oswego, Yorkville and surrounding areas",
+  "ts": 1796442863.43798,
+  "tier": "below_threshold"
+ },
+ "29369287766099411": {
+  "group": "Buy, Sell, Trade in Montgomery, Oswego, Yorkville and surrounding areas",
+  "ts": 1796442863.43798,
+  "tier": "below_threshold"
+ },
+ "29369282406099947": {
+  "group": "Buy, Sell, Trade in Montgomery, Oswego, Yorkville and surrounding areas",
+  "ts": 1796442863.43798,
+  "tier": "below_threshold"
+ },
+ "29369278676100320": {
+  "group": "Buy, Sell, Trade in Montgomery, Oswego, Yorkville and surrounding areas",
+  "ts": 1796442863.43798,
+  "tier": "below_threshold"
+ },
+ "29369275436100644": {
+  "group": "Buy, Sell, Trade in Montgomery, Oswego, Yorkville and surrounding areas",
+  "ts": 1796442863.43798,
+  "tier": "below_threshold"
+ },
+ "29369245822770272": {
+  "group": "Buy, Sell, Trade in Montgomery, Oswego, Yorkville and surrounding areas",
+  "ts": 1796442863.43798,
+  "tier": "below_threshold"
+ },
+ "4216962865273509": {
+  "group": "Naperville, IL - Buy, Sell & Trade: $10+",
+  "ts": 1796442863.43798,
+  "tier": "below_threshold"
+ },
+ "4216960815273714": {
+  "group": "Naperville, IL - Buy, Sell & Trade: $10+",
+  "ts": 1796442863.43798,
+  "tier": "below_threshold"
+ },
+ "4216948078608321": {
+  "group": "Naperville, IL - Buy, Sell & Trade: $10+",
+  "ts": 1796442863.43798,
+  "tier": "below_threshold"
+ },
+ "4216942851942177": {
+  "group": "Naperville, IL - Buy, Sell & Trade: $10+",
+  "ts": 1796442863.43798,
+  "tier": "below_threshold"
+ },
+ "4216938635275932": {
+  "group": "Naperville, IL - Buy, Sell & Trade: $10+",
+  "ts": 1796442863.43798,
+  "tier": "below_threshold"
+ },
+ "4216927731943689": {
+  "group": "Naperville, IL - Buy, Sell & Trade: $10+",
+  "ts": 1796442863.43798,
+  "tier": "below_threshold"
+ },
+ "4216927701943692": {
+  "group": "Naperville, IL - Buy, Sell & Trade: $10+",
+  "ts": 1796442863.43798,
+  "tier": "below_threshold"
+ },
+ "4216926605277135": {
+  "group": "Naperville, IL - Buy, Sell & Trade: $10+",
+  "ts": 1796442863.43798,
+  "tier": "below_threshold"
+ },
+ "4216925741943888": {
+  "group": "Naperville, IL - Buy, Sell & Trade: $10+",
+  "ts": 1796442863.43798,
+  "tier": "below_threshold"
+ },
+ "4216925478610581": {
+  "group": "Naperville, IL - Buy, Sell & Trade: $10+",
+  "ts": 1796442863.43798,
+  "tier": "below_threshold"
+ },
+ "4216921671944295": {
+  "group": "Naperville, IL - Buy, Sell & Trade: $10+",
+  "ts": 1796442863.43798,
   "tier": "below_threshold"
  }
 }

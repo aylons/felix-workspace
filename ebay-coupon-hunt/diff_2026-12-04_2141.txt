@@ -1,0 +1,12 @@
+--- badge_reel2: 1 NEW ---
+  no: $5.99 [da971227] Heavy Duty Metal Retractable Badge Reel Holder Steel Cord Belt Clip key Ring
+--- bulb_zigbee_e26: 3 NEW ---
+  no: $19.99 [mussal_11] Sengled Zigbee BR30 Smart Bulb, Works with SmartThings and Echo with Built-in...
+  no: $19.99 [mussal_11] Sengled Zigbee Smart Bulb, Smart Hub Required, Works with SmartThings and Ech...
+  no: $21.99 [tcgseller20-7] Sengled Smart Bulb, Zigbee Hub Required, Smart Light Bulb Works with Alexa, G...
+--- leak_sonoff: 1 NEW ---
+  no: $30.99 [nomadshop83] SONOFF SNZB-05P Zigbee Water Leak Sensor Smart Detector for Home Assistant
+--- magnets: 2 NEW ---
+  no: $9.00 [usacyber] N52/N35 LOT Neodymium Magnets Disc Round Super Strong Rare Earth Small Large
+  no: $9.10 [dgsl201888] 10~100 Pcs Super Strong Round Disc 10 x 3mm Magnets Rare Earth Neodymium N35 US
+DONE

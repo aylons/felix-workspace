@@ -322,5 +322,70 @@
   "why": [
    "high engagement (5 reacts, 7 comments)"
   ]
+ },
+ {
+  "post_id": "29766224313031172",
+  "group": "Uptown (Buena Park) Chicago",
+  "url": "https://facebook.com/groups/1640684066011907/permalink/29766224313031172/",
+  "posted": "2026-12-04 20:55",
+  "age": "58 min ago",
+  "price": null,
+  "is_free": false,
+  "category": null,
+  "category_score": 0.0,
+  "matched_terms": [],
+  "engagement": 22,
+  "snippet": "hi all. i’m hoping someone can help me. i live in uptown- off of w. montrose. i just moved here, im travel nurse and i d",
+  "tier": "popular",
+  "why": [
+   "high engagement (12 reacts, 10 comments)"
+  ]
+ },
+ {
+  "post_id": "29369325299428991",
+  "group": "Buy, Sell, Trade in Montgomery, Oswego, Yorkville and surrounding areas",
+  "url": "https://facebook.com/groups/681783835276520/permalink/29369325299428991/?sale_post_id=29369325299428991",
+  "posted": "2026-12-04 21:14",
+  "age": "39 min ago",
+  "price": 20,
+  "is_free": false,
+  "category": "kids",
+  "category_score": 2.37,
+  "matched_terms": [
+   "kid",
+   "kids",
+   "lego",
+   "plush",
+   "toy",
+   "toys"
+  ],
+  "engagement": 0,
+  "snippet": "Only $20🛑Lego Star Wars Darth Vader Holiday Plush Character. Brand New. Only $20 !!! $20 - Plainfield, IL  Only $20🛑Lego",
+  "tier": "fast",
+  "why": [
+   "very good deal in category"
+  ]
+ },
+ {
+  "post_id": "29369306149430906",
+  "group": "Buy, Sell, Trade in Montgomery, Oswego, Yorkville and surrounding areas",
+  "url": "https://facebook.com/groups/681783835276520/permalink/29369306149430906/?sale_post_id=29369306149430906",
+  "posted": "2026-12-04 21:12",
+  "age": "42 min ago",
+  "price": 15,
+  "is_free": false,
+  "category": "tools",
+  "category_score": 2.0,
+  "matched_terms": [
+   "level",
+   "miter",
+   "tool"
+  ],
+  "engagement": 0,
+  "snippet": "Only $15🌐CH Hanson 03065 Resin Pivot Square. Brand New.  Only $15 !!! $15 - 60544  Only $15🌐CH HANSON 3065 RESIN PIVOT S",
+  "tier": "fast",
+  "why": [
+   "very good deal in category"
+  ]
  }
 ]

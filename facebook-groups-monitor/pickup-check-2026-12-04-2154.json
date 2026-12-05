@@ -1,0 +1,43 @@
+{
+ "check": "2026-12-04 21:54 America/Chicago",
+ "checked_via": "facebook-cli post comments read",
+ "digest_candidates_this_run": 1,
+ "failed_group": "CHICAGO & SUBURBS CLASSIFIEDS COMMUNITY BOARD (HTTP 404 GROUP_NOT_FOUND) - note only per body step 8",
+ "fast_alerts": 2,
+ "fast_alerts_detail": [
+  {
+   "post_id": "29369325299428991",
+   "title": "Lego Star Wars Darth Vader Holiday Plush Character, brand new",
+   "price": 20,
+   "group": "Buy, Sell, Trade in Montgomery, Oswego, Yorkville and surrounding areas",
+   "category": "kids",
+   "score": 2.37,
+   "posted": "2026-12-04 21:14",
+   "location": "Plainfield, IL",
+   "url": "https://facebook.com/groups/681783835276520/permalink/29369325299428991/?sale_post_id=29369325299428991",
+   "action": "NO JUMP, alert suppressed - zero-fit rule: trivial-value plush, no recorded Star Wars/Darth Vader interest for Leo, far Plainfield pickup; fit not verified per marketplace gates"
+  },
+  {
+   "post_id": "29369306149430906",
+   "title": "CH Hanson 03065 Resin Pivot Square, brand new",
+   "price": 15,
+   "group": "Buy, Sell, Trade in Montgomery, Oswego, Yorkville and surrounding areas",
+   "category": "tools",
+   "score": 2.0,
+   "posted": "2026-12-04 21:12",
+   "location": "60544 (Plainfield area)",
+   "url": "https://facebook.com/groups/681783835276520/permalink/29369306149430906/?sale_post_id=29369306149430906",
+   "action": "NO JUMP, alert suppressed - zero-fit rule: no recorded need for a pivot square, $15 is marginal vs new retail, far pickup; fit not verified per marketplace gates"
+  }
+ ],
+ "fresh": 41,
+ "groups_failed": 1,
+ "groups_ok": 16,
+ "jumped_posts_checked": 3,
+ "jumped_posts_skipped_unavailable": 2,
+ "jumped_posts_skipped_vetoed": 11,
+ "new_pickup_proposal": false,
+ "new_seller_reply": false,
+ "notes": "FAST sweep: 41 posts scanned, 41 fresh, 2 fast alerts, 1 digest candidate (popular Uptown post). Both fast alerts suppressed under zero-fit rule (trivial value + far Plainfield pickup + unverified fit) - no jump, no comment, not added to jumped.json, nothing sent to user. Pickup check on non-vetoed jumped posts: 39762958516682872 (own comment only, reply_count 1 unchanged), 1916494779335609 (4 top-level, reply counts 3/0/2/0 unchanged; no new specific time/place proposal), 29130272133334310 (own only, reply_count 0); 2 POST_NOT_FOUND in prior checks (39731791923132865, 1943671539951266), not retried. No new seller reply, no new pickup time/place proposal. Vetoed posts (11) skipped - no acceptance regardless.",
+ "posts_scanned": 41
+}
